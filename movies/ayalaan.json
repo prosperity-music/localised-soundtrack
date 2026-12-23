@@ -1,134 +1,143 @@
 {
-    "movie":  "Ayalaan",
-    "movie_slug":  "ayalaan",
-    "year":  2024,
-    "music_director":  "A. R. Rahman",
-    "languages":  [
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "vera_level_sago",
-                      "canonical_title":  "Vera Level Sago",
-                      "approx_duration_sec":  254,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Vera Level Sago",
-                                                     "id":  "7WH405TL",
-                                                     "duration_sec":  254,
-                                                     "singers":  "A.R. Rahman",
-                                                     "album":  "Ayalaan",
-                                                     "yt_id":  "aegxlUBjHOc"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Vera Level Chinna",
-                                                      "id":  "wWkmhNnT",
-                                                      "duration_sec":  257,
-                                                      "singers":  "A.R. Rahman, Sarath Santosh",
-                                                      "album":  "Ayalaan (Telugu)",
-                                                      "yt_id":  "Z8YKUkv6gXM"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "ayalaa_ayalaa",
-                      "canonical_title":  "Ayalaa Ayalaa",
-                      "approx_duration_sec":  267,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Ayalaa Ayalaa",
-                                                     "id":  "4-Bc8Xpo",
-                                                     "duration_sec":  267,
-                                                     "singers":  "A.R. Rahman, Hriday Gattani, Naresh Iyer",
-                                                     "album":  "Ayalaan",
-                                                     "yt_id":  "lART3ik4ux8"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Ayalaa Ayalaa",
-                                                      "id":  "nPpCm38V",
-                                                      "duration_sec":  267,
-                                                      "singers":  "A.R. Rahman, Anurag Kulkarni, Sanjith Hegde",
-                                                      "album":  "Ayalaan (Telugu)",
-                                                      "yt_id":  "rEw8I9Kbw1Y"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "suro_suro",
-                      "canonical_title":  "Suro Suro",
-                      "approx_duration_sec":  235,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Suro Suro",
-                                                     "id":  "HFbcUCzv",
-                                                     "duration_sec":  235,
-                                                     "singers":  "A.R. Rahman, Mohit Chauhan, Nakul Abhyankar",
-                                                     "album":  "Ayalaan",
-                                                     "yt_id":  "qPgaS666B10"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Suro Suro",
-                                                      "id":  "VADdOrTV",
-                                                      "duration_sec":  231,
-                                                      "singers":  "A.R. Rahman, Nakul Abhyankar",
-                                                      "album":  "Ayalaan (Telugu)",
-                                                      "yt_id":  "XFwqFTmqVLg"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "maanja_nee",
-                      "canonical_title":  "Maanja Nee",
-                      "approx_duration_sec":  235,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Maanja Nee",
-                                                     "id":  "U2STwQGZ",
-                                                     "duration_sec":  235,
-                                                     "singers":  "A.R. Rahman, A.R. Ameen",
-                                                     "album":  "Ayalaan",
-                                                     "yt_id":  "hP5UotSuCSg"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Maanja",
-                                                      "id":  "FxN3I_lQ",
-                                                      "duration_sec":  232,
-                                                      "singers":  "A.R. Rahman, A.R. Ameen",
-                                                      "album":  "Ayalaan (Telugu)",
-                                                      "yt_id":  "GwuQNISfLVE"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "chella_rangi",
-                      "canonical_title":  "Chella Rangi",
-                      "approx_duration_sec":  205,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Chella Rangi",
-                                                     "id":  "liiV5z0A",
-                                                     "duration_sec":  205,
-                                                     "singers":  "A.R. Rahman, Sanjith Hegde, Shashaa Tirupati",
-                                                     "album":  "Ayalaan",
-                                                     "yt_id":  "4WM5xMxYmoI"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "chinna_chinnaga",
-                      "canonical_title":  "Chinna Chinnaga",
-                      "approx_duration_sec":  213,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Chinna Chinnaga",
-                                                      "id":  "F5uMeciF",
-                                                      "duration_sec":  213,
-                                                      "singers":  "A.R. Rahman, Sanjith Hegde, Shashaa Tirupati",
-                                                      "album":  "Ayalaan (Telugu)",
-                                                      "yt_id":  "mfDY7n1lQMM"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Ayalaan",
+    "movie_slug": "ayalaan",
+    "year": 2024,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "vera_level_sago",
+            "canonical_title": "Vera Level Sago",
+            "approx_duration_sec": 254,
+            "versions": {
+                "tamil": {
+                    "title": "Vera Level Sago",
+                    "id": "7WH405TL",
+                    "duration_sec": 254,
+                    "singers": "A.R. Rahman",
+                    "album": "Ayalaan",
+                    "yt_id": "aegxlUBjHOc"
+                },
+                "telugu": {
+                    "title": "Vera Level Chinna",
+                    "id": "wWkmhNnT",
+                    "duration_sec": 257,
+                    "singers": "A.R. Rahman, Sarath Santosh",
+                    "album": "Ayalaan (Telugu)",
+                    "yt_id": "Z8YKUkv6gXM"
+                }
+            }
+        },
+        {
+            "slug": "ayalaa_ayalaa",
+            "canonical_title": "Ayalaa Ayalaa",
+            "approx_duration_sec": 267,
+            "versions": {
+                "tamil": {
+                    "title": "Ayalaa Ayalaa",
+                    "id": "4-Bc8Xpo",
+                    "duration_sec": 267,
+                    "singers": "A.R. Rahman, Hriday Gattani, Naresh Iyer",
+                    "album": "Ayalaan",
+                    "yt_id": "lART3ik4ux8"
+                },
+                "telugu": {
+                    "title": "Ayalaa Ayalaa",
+                    "id": "nPpCm38V",
+                    "duration_sec": 267,
+                    "singers": "A.R. Rahman, Anurag Kulkarni, Sanjith Hegde",
+                    "album": "Ayalaan (Telugu)",
+                    "yt_id": "rEw8I9Kbw1Y"
+                }
+            }
+        },
+        {
+            "slug": "suro_suro",
+            "canonical_title": "Suro Suro",
+            "approx_duration_sec": 235,
+            "versions": {
+                "tamil": {
+                    "title": "Suro Suro",
+                    "id": "HFbcUCzv",
+                    "duration_sec": 235,
+                    "singers": "A.R. Rahman, Mohit Chauhan, Nakul Abhyankar",
+                    "album": "Ayalaan",
+                    "yt_id": "qPgaS666B10"
+                },
+                "telugu": {
+                    "title": "Suro Suro",
+                    "id": "VADdOrTV",
+                    "duration_sec": 231,
+                    "singers": "A.R. Rahman, Nakul Abhyankar",
+                    "album": "Ayalaan (Telugu)",
+                    "yt_id": "XFwqFTmqVLg"
+                }
+            }
+        },
+        {
+            "slug": "maanja_nee",
+            "canonical_title": "Maanja Nee",
+            "approx_duration_sec": 235,
+            "versions": {
+                "tamil": {
+                    "title": "Maanja Nee",
+                    "id": "U2STwQGZ",
+                    "duration_sec": 235,
+                    "singers": "A.R. Rahman, A.R. Ameen",
+                    "album": "Ayalaan",
+                    "yt_id": "hP5UotSuCSg"
+                },
+                "telugu": {
+                    "title": "Maanja",
+                    "id": "FxN3I_lQ",
+                    "duration_sec": 232,
+                    "singers": "A.R. Rahman, A.R. Ameen",
+                    "album": "Ayalaan (Telugu)",
+                    "yt_id": "GwuQNISfLVE"
+                }
+            }
+        },
+        {
+            "slug": "chella_rangi",
+            "canonical_title": "Chella Rangi",
+            "approx_duration_sec": 205,
+            "versions": {
+                "tamil": {
+                    "title": "Chella Rangi",
+                    "id": "liiV5z0A",
+                    "duration_sec": 205,
+                    "singers": "A.R. Rahman, Sanjith Hegde, Shashaa Tirupati",
+                    "album": "Ayalaan",
+                    "yt_id": "4WM5xMxYmoI"
+                }
+            }
+        },
+        {
+            "slug": "chinna_chinnaga",
+            "canonical_title": "Chinna Chinnaga",
+            "approx_duration_sec": 213,
+            "versions": {
+                "telugu": {
+                    "title": "Chinna Chinnaga",
+                    "id": "F5uMeciF",
+                    "duration_sec": 213,
+                    "singers": "A.R. Rahman, Sanjith Hegde, Shashaa Tirupati",
+                    "album": "Ayalaan (Telugu)",
+                    "yt_id": "mfDY7n1lQMM"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/94oAQeVJidml6sbTGN5u0MEOjG.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/IKAu2pWI6YiDPVfvMnbsI5H5Pl.jpg",
+        "phone_covers_by_lang": {
+            "tamil": "https://image.tmdb.org/t/p/original/IKAu2pWI6YiDPVfvMnbsI5H5Pl.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/dGV60fSnbeKPsJUlBLlsFYBxdfQ.jpg"
+        }
+    }
 }

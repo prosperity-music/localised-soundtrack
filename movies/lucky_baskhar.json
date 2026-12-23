@@ -1,156 +1,161 @@
 {
-    "movie":  "Lucky Baskhar",
-    "movie_slug":  "lucky_baskhar",
-    "year":  2024,
-    "music_director":  "G. V. Prakash Kumar",
-    "languages":  [
-                      "hindi",
-                      "kannada",
-                      "malayalam",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "naaraazgi",
-                      "canonical_title":  "Naaraazgi",
-                      "approx_duration_sec":  222,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Naaraazgi",
-                                                     "id":  "319tcR_I",
-                                                     "duration_sec":  222,
-                                                     "singers":  "Manoj Muntashir, G.V. Prakash Kumar, Vishal Mishra, Shweta Mohan",
-                                                     "album":  "Lucky Baskhar - Hindi",
-                                                     "yt_id":  "mBVCNhi_OPw"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Shrimati Avre",
-                                                       "id":  "Qmm6l1JB",
-                                                       "duration_sec":  222,
-                                                       "singers":  "G.V. Prakash Kumar, Amala Chebolu, Krishna Tejasvi",
-                                                       "album":  "Lucky Baskhar (Kannada)",
-                                                       "yt_id":  "ImhQfQFeNmQ"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Mindathe",
-                                                         "id":  "M9NFmFEb",
-                                                         "duration_sec":  222,
-                                                         "singers":  "G.V. Prakash Kumar, Yazin Nizar, Shweta Mohan",
-                                                         "album":  "Lucky Baskhar (Malayalam)",
-                                                         "yt_id":  "IV445VkuoBA"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Kolladhey",
-                                                     "id":  "wnnwKz3e",
-                                                     "duration_sec":  222,
-                                                     "singers":  "G.V. Prakash Kumar, Anand Aravindakshan, Shweta Mohan",
-                                                     "album":  "Lucky Baskhar (Tamil)",
-                                                     "yt_id":  "l0lM-dl-l8E"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Srimathi Garu",
-                                                      "id":  "rYwI6HGN",
-                                                      "duration_sec":  222,
-                                                      "singers":  "G.V. Prakash Kumar, Vishal Mishra, Shweta Mohan",
-                                                      "album":  "Lucky Baskhar",
-                                                      "yt_id":  "iquYTr96J0k"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "lucky_baskhar_title_track_hindi",
-                      "canonical_title":  "Lucky Baskhar Title Track - Hindi",
-                      "approx_duration_sec":  225,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Lucky Baskhar Title Track - Hindi",
-                                                     "id":  "MfD13GP4",
-                                                     "duration_sec":  225,
-                                                     "singers":  "G.V. Prakash Kumar, Usha Uthup",
-                                                     "album":  "Lucky Baskhar - Hindi",
-                                                     "yt_id":  "WYvNoSyGwhI"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Nijavaa Idoo",
-                                                       "id":  "Oz5DCqtn",
-                                                       "duration_sec":  227,
-                                                       "singers":  "G.V. Prakash Kumar, Krishna Tejasvi",
-                                                       "album":  "Lucky Baskhar (Kannada)",
-                                                       "yt_id":  "QINSXJ_oqBE"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Lucky Baskhar - Title Track (Malayalam)",
-                                                         "id":  "sIWjam4c",
-                                                         "duration_sec":  225,
-                                                         "singers":  "G.V. Prakash Kumar, Usha Uthup",
-                                                         "album":  "Lucky Baskhar (Malayalam)",
-                                                         "yt_id":  "2-ipPUNV82k"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Lucky Baskhar - Title Track (Tamil)",
-                                                     "id":  "19KGoNul",
-                                                     "duration_sec":  225,
-                                                     "singers":  "G.V. Prakash Kumar, Usha Uthup",
-                                                     "album":  "Lucky Baskhar (Tamil)",
-                                                     "yt_id":  "vu7ho07BM34"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Lucky Baskhar - Title Track (Telugu)",
-                                                      "id":  "09bRdtak",
-                                                      "duration_sec":  225,
-                                                      "singers":  "G.V. Prakash Kumar, Usha Uthup",
-                                                      "album":  "Lucky Baskhar",
-                                                      "yt_id":  "IC0mFIPoagI"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "duniya_meri",
-                      "canonical_title":  "Duniya Meri",
-                      "approx_duration_sec":  227,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Duniya Meri",
-                                                     "id":  "gjMZO9G9",
-                                                     "duration_sec":  227,
-                                                     "singers":  "G.V. Prakash Kumar, Krishna Tejasvi",
-                                                     "album":  "Lucky Baskhar - Hindi",
-                                                     "yt_id":  "1pD6ZwhXPyM"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Lucky Baskhar Title Track (Kannada)",
-                                                       "id":  "XsHE4A_5",
-                                                       "duration_sec":  224,
-                                                       "singers":  "G.V. Prakash Kumar, Sravana Bhargavi",
-                                                       "album":  "Lucky Baskhar (Kannada)",
-                                                       "yt_id":  "qj9IdOajWPM"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Mizhideepame",
-                                                         "id":  "IjH8kDie",
-                                                         "duration_sec":  227,
-                                                         "singers":  "G.V. Prakash Kumar, Aswin Sathya",
-                                                         "album":  "Lucky Baskhar (Malayalam)",
-                                                         "yt_id":  "rDyhRGOhWCM"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Vidhi Maarudha",
-                                                     "id":  "N7GUnvoL",
-                                                     "duration_sec":  227,
-                                                     "singers":  "G.V. Prakash Kumar, Krishna Tejasvi",
-                                                     "album":  "Lucky Baskhar (Tamil)",
-                                                     "yt_id":  "ExP-qAThAn0"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Nijamaa Kalaa",
-                                                      "id":  "xajCLZKw",
-                                                      "duration_sec":  227,
-                                                      "singers":  "G.V. Prakash Kumar, Krishna Tejasvi",
-                                                      "album":  "Lucky Baskhar",
-                                                      "yt_id":  "qDB_1cC-TSA"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Lucky Baskhar",
+    "movie_slug": "lucky_baskhar",
+    "year": 2024,
+    "music_director": "G. V. Prakash Kumar",
+    "languages": [
+        "hindi",
+        "kannada",
+        "malayalam",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "naaraazgi",
+            "canonical_title": "Naaraazgi",
+            "approx_duration_sec": 222,
+            "versions": {
+                "hindi": {
+                    "title": "Naaraazgi",
+                    "id": "319tcR_I",
+                    "duration_sec": 222,
+                    "singers": "Manoj Muntashir, G.V. Prakash Kumar, Vishal Mishra, Shweta Mohan",
+                    "album": "Lucky Baskhar - Hindi",
+                    "yt_id": "mBVCNhi_OPw"
+                },
+                "kannada": {
+                    "title": "Shrimati Avre",
+                    "id": "Qmm6l1JB",
+                    "duration_sec": 222,
+                    "singers": "G.V. Prakash Kumar, Amala Chebolu, Krishna Tejasvi",
+                    "album": "Lucky Baskhar (Kannada)",
+                    "yt_id": "ImhQfQFeNmQ"
+                },
+                "malayalam": {
+                    "title": "Mindathe",
+                    "id": "M9NFmFEb",
+                    "duration_sec": 222,
+                    "singers": "G.V. Prakash Kumar, Yazin Nizar, Shweta Mohan",
+                    "album": "Lucky Baskhar (Malayalam)",
+                    "yt_id": "IV445VkuoBA"
+                },
+                "tamil": {
+                    "title": "Kolladhey",
+                    "id": "wnnwKz3e",
+                    "duration_sec": 222,
+                    "singers": "G.V. Prakash Kumar, Anand Aravindakshan, Shweta Mohan",
+                    "album": "Lucky Baskhar (Tamil)",
+                    "yt_id": "l0lM-dl-l8E"
+                },
+                "telugu": {
+                    "title": "Srimathi Garu",
+                    "id": "rYwI6HGN",
+                    "duration_sec": 222,
+                    "singers": "G.V. Prakash Kumar, Vishal Mishra, Shweta Mohan",
+                    "album": "Lucky Baskhar",
+                    "yt_id": "iquYTr96J0k"
+                }
+            }
+        },
+        {
+            "slug": "lucky_baskhar_title_track_hindi",
+            "canonical_title": "Lucky Baskhar Title Track - Hindi",
+            "approx_duration_sec": 225,
+            "versions": {
+                "hindi": {
+                    "title": "Lucky Baskhar Title Track - Hindi",
+                    "id": "MfD13GP4",
+                    "duration_sec": 225,
+                    "singers": "G.V. Prakash Kumar, Usha Uthup",
+                    "album": "Lucky Baskhar - Hindi",
+                    "yt_id": "WYvNoSyGwhI"
+                },
+                "kannada": {
+                    "title": "Nijavaa Idoo",
+                    "id": "Oz5DCqtn",
+                    "duration_sec": 227,
+                    "singers": "G.V. Prakash Kumar, Krishna Tejasvi",
+                    "album": "Lucky Baskhar (Kannada)",
+                    "yt_id": "QINSXJ_oqBE"
+                },
+                "malayalam": {
+                    "title": "Lucky Baskhar - Title Track (Malayalam)",
+                    "id": "sIWjam4c",
+                    "duration_sec": 225,
+                    "singers": "G.V. Prakash Kumar, Usha Uthup",
+                    "album": "Lucky Baskhar (Malayalam)",
+                    "yt_id": "2-ipPUNV82k"
+                },
+                "tamil": {
+                    "title": "Lucky Baskhar - Title Track (Tamil)",
+                    "id": "19KGoNul",
+                    "duration_sec": 225,
+                    "singers": "G.V. Prakash Kumar, Usha Uthup",
+                    "album": "Lucky Baskhar (Tamil)",
+                    "yt_id": "vu7ho07BM34"
+                },
+                "telugu": {
+                    "title": "Lucky Baskhar - Title Track (Telugu)",
+                    "id": "09bRdtak",
+                    "duration_sec": 225,
+                    "singers": "G.V. Prakash Kumar, Usha Uthup",
+                    "album": "Lucky Baskhar",
+                    "yt_id": "IC0mFIPoagI"
+                }
+            }
+        },
+        {
+            "slug": "duniya_meri",
+            "canonical_title": "Duniya Meri",
+            "approx_duration_sec": 227,
+            "versions": {
+                "hindi": {
+                    "title": "Duniya Meri",
+                    "id": "gjMZO9G9",
+                    "duration_sec": 227,
+                    "singers": "G.V. Prakash Kumar, Krishna Tejasvi",
+                    "album": "Lucky Baskhar - Hindi",
+                    "yt_id": "1pD6ZwhXPyM"
+                },
+                "kannada": {
+                    "title": "Lucky Baskhar Title Track (Kannada)",
+                    "id": "XsHE4A_5",
+                    "duration_sec": 224,
+                    "singers": "G.V. Prakash Kumar, Sravana Bhargavi",
+                    "album": "Lucky Baskhar (Kannada)",
+                    "yt_id": "qj9IdOajWPM"
+                },
+                "malayalam": {
+                    "title": "Mizhideepame",
+                    "id": "IjH8kDie",
+                    "duration_sec": 227,
+                    "singers": "G.V. Prakash Kumar, Aswin Sathya",
+                    "album": "Lucky Baskhar (Malayalam)",
+                    "yt_id": "rDyhRGOhWCM"
+                },
+                "tamil": {
+                    "title": "Vidhi Maarudha",
+                    "id": "N7GUnvoL",
+                    "duration_sec": 227,
+                    "singers": "G.V. Prakash Kumar, Krishna Tejasvi",
+                    "album": "Lucky Baskhar (Tamil)",
+                    "yt_id": "ExP-qAThAn0"
+                },
+                "telugu": {
+                    "title": "Nijamaa Kalaa",
+                    "id": "xajCLZKw",
+                    "duration_sec": 227,
+                    "singers": "G.V. Prakash Kumar, Krishna Tejasvi",
+                    "album": "Lucky Baskhar",
+                    "yt_id": "qDB_1cC-TSA"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/iJgAQXiOCCJrXQj3g5bEmivRfNT.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/a47JQFl9L7VDa79tEvnTOJe0rPa.jpg"
+    }
 }

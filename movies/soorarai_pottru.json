@@ -1,0 +1,315 @@
+{
+    "movie": "Soorarai Pottru",
+    "movie_slug": "soorarai_pottru",
+    "year": 2020,
+    "music_director": "G.V. Prakash Kumar",
+    "languages": [
+        "tamil",
+        "kannada",
+        "malayalam",
+        "telugu"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/dmBvMA57gU6BfD1tA4xj7s4mbKZ.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/5uimlxPCgAei8JfQUDFEUQLoyyh.jpg"
+    },
+    "songs": [
+        {
+            "slug": "mannurunda",
+            "canonical_title": "Mannurunda",
+            "approx_duration_sec": 227,
+            "versions": {
+                "tamil": {
+                    "title": "Mannurunda",
+                    "id": "h-73IFz3",
+                    "duration_sec": 227,
+                    "singers": "G.V. Prakash Kumar, Senthil Ganesh",
+                    "album": "Soorarai Pottru",
+                    "yt_id": "tJcmNwEF1hs"
+                },
+                "kannada": {
+                    "title": "Mannaki",
+                    "id": "OkEcw4_f",
+                    "duration_sec": 231,
+                    "singers": "Aniruddha Sastry, G.V. Prakash Kumar",
+                    "album": "Soorarai Pottru (Kannada)",
+                    "yt_id": "pSnxSKbRqLw"
+                },
+                "malayalam": {
+                    "title": "Yennevittupoyo",
+                    "id": "JJvQNHMW",
+                    "duration_sec": 231,
+                    "singers": "G.V. Prakash Kumar, Sarath Santosh",
+                    "album": "Soorarai Pottru (Malayalam)",
+                    "yt_id": "aooH-d2vFrw"
+                },
+                "telugu": {
+                    "title": "Sithramaina Bhoomi",
+                    "id": "7skNaTkd",
+                    "duration_sec": 227,
+                    "singers": "G.V. Prakash Kumar, Rahul Sipligunj, Revanth",
+                    "album": "Aakaasam Nee Haddhu Ra",
+                    "yt_id": "9D45_Bf0IhU"
+                }
+            }
+        },
+        {
+            "slug": "veyyon_silli",
+            "canonical_title": "Veyyon Silli",
+            "approx_duration_sec": 304,
+            "versions": {
+                "tamil": {
+                    "title": "Veyyon Silli",
+                    "id": "UouQFxlK",
+                    "duration_sec": 304,
+                    "singers": "G.V. Prakash Kumar, Harish Sivaramakrishnan",
+                    "album": "Soorarai Pottru",
+                    "yt_id": "0f_ho4Wem0w"
+                },
+                "kannada": {
+                    "title": "Naguthalai",
+                    "id": "bdEW0bhg",
+                    "duration_sec": 307,
+                    "singers": "Aniruddha Sastry, G.V. Prakash Kumar",
+                    "album": "Soorarai Pottru (Kannada)",
+                    "yt_id": "664KGSBYjv8"
+                },
+                "malayalam": {
+                    "title": "Andhikku Kootu",
+                    "id": "et4kq2wT",
+                    "duration_sec": 307,
+                    "singers": "G.V. Prakash Kumar, Sarath Santosh",
+                    "album": "Soorarai Pottru (Malayalam)",
+                    "yt_id": "jXqgUuY6GRk"
+                },
+                "telugu": {
+                    "title": "Pilla Puli",
+                    "id": "bmbmkh5r",
+                    "duration_sec": 304,
+                    "singers": "G.V. Prakash Kumar, Anurag Kulkarni",
+                    "album": "Aakaasam Nee Haddhu Ra",
+                    "yt_id": "-IzkiPJ12x0"
+                }
+            }
+        },
+        {
+            "slug": "kaattu_payale",
+            "canonical_title": "Kaattu Payale",
+            "approx_duration_sec": 246,
+            "versions": {
+                "tamil": {
+                    "title": "Kaattu Payale",
+                    "id": "vD3NuMPu",
+                    "duration_sec": 246,
+                    "singers": "G.V. Prakash Kumar, Dhee, Snehan",
+                    "album": "Soorarai Pottru",
+                    "yt_id": "JwvM4Fiha7E"
+                },
+                "kannada": {
+                    "title": "Kande Kande",
+                    "id": "PaWBjlCp",
+                    "duration_sec": 248,
+                    "singers": "G.V. Prakash Kumar, Sindoori",
+                    "album": "Soorarai Pottru (Kannada)",
+                    "yt_id": "hBfHWgA80mE"
+                },
+                "malayalam": {
+                    "title": "Nottam Kandal",
+                    "id": "V2-y9HQG",
+                    "duration_sec": 248,
+                    "singers": "G.V. Prakash Kumar, Sindoori",
+                    "album": "Soorarai Pottru (Malayalam)",
+                    "yt_id": "cJvYkMqzEfw"
+                },
+                "telugu": {
+                    "title": "Kaatuka Kanule",
+                    "id": "fJ1PqZMU",
+                    "duration_sec": 246,
+                    "singers": "G.V. Prakash Kumar, Dhee, Bhaskarbhatla Ravikumar",
+                    "album": "Aakaasam Nee Haddhu Ra",
+                    "yt_id": "tWHhloZ7CP8"
+                }
+            }
+        },
+        {
+            "slug": "sooravali",
+            "canonical_title": "Sooravali",
+            "approx_duration_sec": 34,
+            "versions": {
+                "tamil": {
+                    "title": "Sooravali",
+                    "id": "EoFrSx1d",
+                    "duration_sec": 34,
+                    "singers": "G.V. Prakash Kumar, Krishnaraj",
+                    "album": "Soorarai Pottru",
+                    "yt_id": "9W1D5rF3djU"
+                },
+                "kannada": {
+                    "title": "Sundhara",
+                    "id": "RUpfWdKp",
+                    "duration_sec": 39,
+                    "singers": "G.V. Prakash Kumar, Shibukallar",
+                    "album": "Soorarai Pottru (Kannada)",
+                    "yt_id": "FO_jbIfhUGQ"
+                },
+                "malayalam": {
+                    "title": "Cheeripayum",
+                    "id": "u21WIeov",
+                    "duration_sec": 39,
+                    "singers": "G.V. Prakash Kumar, Shibukallar",
+                    "album": "Soorarai Pottru (Malayalam)",
+                    "yt_id": "lgk-d05PQ_0"
+                },
+                "telugu": {
+                    "title": "Horu Gali",
+                    "id": "e-C8CRrb",
+                    "duration_sec": 34,
+                    "singers": "G.V. Prakash Kumar, Revanth",
+                    "album": "Aakaasam Nee Haddhu Ra",
+                    "yt_id": "alKOrMQEGys"
+                }
+            }
+        },
+        {
+            "slug": "naalu_nimisham",
+            "canonical_title": "Naalu Nimisham",
+            "approx_duration_sec": 238,
+            "versions": {
+                "tamil": {
+                    "title": "Naalu Nimisham",
+                    "id": "5E3QUi3G",
+                    "duration_sec": 238,
+                    "singers": "G.V. Prakash Kumar, Krishnaraj",
+                    "album": "Soorarai Pottru",
+                    "yt_id": "1a1zeyR5Hd8"
+                },
+                "kannada": {
+                    "title": "Usire",
+                    "id": "z_H41LGE",
+                    "duration_sec": 238,
+                    "singers": "G.V. Prakash Kumar, Madhwesh Bharadwaj",
+                    "album": "Soorarai Pottru (Kannada)",
+                    "yt_id": "otx6vgMjT0I"
+                },
+                "malayalam": {
+                    "title": "Yevide",
+                    "id": "phTVVWC4",
+                    "duration_sec": 238,
+                    "singers": "G.V. Prakash Kumar, Sarath Santosh",
+                    "album": "Soorarai Pottru (Malayalam)",
+                    "yt_id": "-NINdVE4Nv0"
+                },
+                "telugu": {
+                    "title": "Sakhiyae",
+                    "id": "0JROtMIa",
+                    "duration_sec": 238,
+                    "singers": "G.V. Prakash Kumar, Yadu Krishnan",
+                    "album": "Aakaasam Nee Haddhu Ra",
+                    "yt_id": "8pdsBJ1DiOE"
+                }
+            }
+        },
+        {
+            "slug": "aagasam",
+            "canonical_title": "Aagasam",
+            "approx_duration_sec": 276,
+            "versions": {
+                "tamil": {
+                    "title": "Aagasam",
+                    "id": "in3IKh1U",
+                    "duration_sec": 276,
+                    "singers": "G.V. Prakash Kumar, Christin Jos, Govind Vasantha",
+                    "album": "Soorarai Pottru",
+                    "yt_id": "0UukU0V8P04"
+                },
+                "telugu": {
+                    "title": "Aakaasam Nee Haddhu Ra",
+                    "id": "eqOy4ZBS",
+                    "duration_sec": 276,
+                    "singers": "G.V. Prakash Kumar, Dhanunjay Seepana, Anurag Kulkarni",
+                    "album": "Aakaasam Nee Haddhu Ra",
+                    "yt_id": "CpBjIOzrYlQ"
+                }
+            }
+        },
+        {
+            "slug": "maara_theme_tamil",
+            "canonical_title": "Maara Theme (Tamil)",
+            "approx_duration_sec": 70,
+            "versions": {
+                "tamil": {
+                    "title": "Maara Theme (Tamil)",
+                    "id": "cchszyvQ",
+                    "duration_sec": 70,
+                    "singers": "Suriya, G.V. Prakash Kumar",
+                    "album": "Soorarai Pottru",
+                    "yt_id": "tXE1ipZKsGI"
+                },
+                "kannada": {
+                    "title": "Karshanabe",
+                    "id": "wLcITNzp",
+                    "duration_sec": 76,
+                    "singers": "Aniruddha Sastry, G.V. Prakash Kumar",
+                    "album": "Soorarai Pottru (Kannada)",
+                    "yt_id": "k6ZOG0BJIR4"
+                },
+                "malayalam": {
+                    "title": "Kalithullum",
+                    "id": "k_c2Wmxo",
+                    "duration_sec": 76,
+                    "singers": "G.V. Prakash Kumar, Shibukallar",
+                    "album": "Soorarai Pottru (Malayalam)",
+                    "yt_id": "ROMM2GxSbBg"
+                },
+                "telugu": {
+                    "title": "Maha Theme (Telugu)",
+                    "id": "EA_OxPoq",
+                    "duration_sec": 70,
+                    "singers": "Suriya, G.V. Prakash Kumar",
+                    "album": "Aakaasam Nee Haddhu Ra",
+                    "yt_id": "mgIZa4TUe-0"
+                }
+            }
+        },
+        {
+            "slug": "usurey",
+            "canonical_title": "Usurey",
+            "approx_duration_sec": 300,
+            "versions": {
+                "tamil": {
+                    "title": "Usurey",
+                    "id": "plInwdpM",
+                    "duration_sec": 300,
+                    "singers": "G.V. Prakash Kumar",
+                    "album": "Soorarai Pottru",
+                    "yt_id": "VaU9x057QhU"
+                },
+                "kannada": {
+                    "title": "Aakasa",
+                    "id": "lEqiK2p8",
+                    "duration_sec": 290,
+                    "singers": "G.V. Prakash Kumar, Madhwesh Bharadwaj",
+                    "album": "Soorarai Pottru (Kannada)",
+                    "yt_id": "udhd0FGXjsQ"
+                },
+                "malayalam": {
+                    "title": "Neelakasam",
+                    "id": "Fp2MATTa",
+                    "duration_sec": 290,
+                    "singers": "G.V. Prakash Kumar, Sarath Santosh",
+                    "album": "Soorarai Pottru (Malayalam)",
+                    "yt_id": "lzvKB3iULkI"
+                },
+                "telugu": {
+                    "title": "Okka Nimisham",
+                    "id": "YstDsMPz",
+                    "duration_sec": 300,
+                    "singers": "G.V. Prakash Kumar",
+                    "album": "Aakaasam Nee Haddhu Ra",
+                    "yt_id": "ugqFqCZZFX4"
+                }
+            }
+        }
+    ]
+}

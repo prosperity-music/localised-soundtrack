@@ -1,326 +1,331 @@
 {
-    "movie":  "L2: Empuraan",
-    "movie_slug":  "l2_empuraan",
-    "year":  2025,
-    "music_director":  "Deepak Dev",
-    "languages":  [
-                      "malayalam",
-                      "hindi",
-                      "kannada",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "kaavalaai_chekavar",
-                      "canonical_title":  "Kaavalaai Chekavar (From \"L2: Empuraan\")",
-                      "approx_duration_sec":  244,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Kaavalaai Chekavar (From \"L2: Empuraan\")",
-                                                         "id":  "x7mo096j",
-                                                         "alt_ids":  [
-                                                                         "bmjfJMGN"
-                                                                     ],
-                                                         "duration_sec":  244,
-                                                         "singers":  "Job Kurian, Murali Gopy, Deepak Dev",
-                                                         "album":  "Kaavalaai Chekavar (From \"L2: Empuraan\")",
-                                                         "yt_id":  "_mPiJqDPYiY",
-                                                         "alt_yt_ids":  [
-                                                                            "59rEEmjgznU"
-                                                                        ]
-                                                     },
-                                       "hindi":  {
-                                                     "title":  "Maseeha",
-                                                     "id":  "4VnIqZzw",
-                                                     "alt_ids":  [
-                                                                     "rnTQdcTS"
-                                                                 ],
-                                                     "duration_sec":  244,
-                                                     "singers":  "Siddharth Mahadevan, Tanishk Nabar, Deepak Dev",
-                                                     "album":  "L2: Empuraan (Original Motion Picture Soundtrack) (Hindi Version)",
-                                                     "yt_id":  "ldYNThQPzPk",
-                                                     "alt_yt_ids":  [
-                                                                        "oM6O0WTCUI0"
-                                                                    ]
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Kaavalugaaranu",
-                                                       "id":  "GDcyE6uB",
-                                                       "duration_sec":  244,
-                                                       "singers":  "Yazin Nizar, Hridaya Shiva, Deepak Dev",
-                                                       "album":  "L2: Empuraan (Original Motion Picture Soundtrack) (Kannada Version)",
-                                                       "yt_id":  "R4aYaGRvBnM",
-                                                       "alt_yt_ids":  [
-                                                                          "WUpkoZqH9wk"
-                                                                      ]
-                                                   },
-                                       "tamil":  {
-                                                     "title":  "Kaappavar",
-                                                     "id":  "rM32Nc-Y",
-                                                     "alt_ids":  [
-                                                                     "nlzpkLs8"
-                                                                 ],
-                                                     "duration_sec":  244,
-                                                     "singers":  "Palakkad Sriram, Mohan Rajan, Deepak Dev",
-                                                     "album":  "L2: Empuraan (Original Motion Picture Soundtrack) (Tamil Version)",
-                                                     "yt_id":  "ynz8ANi3Gn8",
-                                                     "alt_yt_ids":  [
-                                                                        "EmQshwXefbQ"
-                                                                    ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Rakshakudedi",
-                                                      "id":  "RCNPW2AL",
-                                                      "duration_sec":  245,
-                                                      "singers":  "Yazin Nizar, Krishna Kanth, Deepak Dev",
-                                                      "album":  "L2: Empuraan (Original Motion Picture Soundtrack) (Telugu Version)",
-                                                      "yt_id":  "CFhCYw1pEmo",
-                                                      "alt_yt_ids":  [
-                                                                         "JhzgvT0bY-Y"
-                                                                     ]
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "empuraane",
-                      "canonical_title":  "Empuraane (From \"L2: Empuraan\")",
-                      "approx_duration_sec":  165,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Empuraane (From \"L2: Empuraan\")",
-                                                         "id":  "gb9IpJdR",
-                                                         "alt_ids":  [
-                                                                         "4J-O5LQ8"
-                                                                     ],
-                                                         "duration_sec":  165,
-                                                         "singers":  "Anand Sreeraj, Alankrita Menon Prithviraj, Vinayak Sasikumar",
-                                                         "album":  "Empuraane (From \"L2: Empuraan\")",
-                                                         "yt_id":  "brkU_UomraY",
-                                                         "alt_yt_ids":  [
-                                                                            "uxLttB70Qs4"
-                                                                        ]
-                                                     },
-                                       "hindi":  {
-                                                     "title":  "Empuraane",
-                                                     "id":  "kH3lTsmG",
-                                                     "duration_sec":  165,
-                                                     "singers":  "Anand Bhaskar, Alankrita Menon Prithviraj, Tanishk Nabar, Deepak Dev",
-                                                     "album":  "L2: Empuraan (Original Motion Picture Soundtrack) (Hindi Version)",
-                                                     "yt_id":  "ZGjYHf6XJ-M"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Empuraane",
-                                                       "id":  "zUL8VqgA",
-                                                       "duration_sec":  165,
-                                                       "singers":  "Anand Sreeraj, Alankrita Menon Prithviraj, Hridaya Shiva, Deepak Dev",
-                                                       "album":  "L2: Empuraan (Original Motion Picture Soundtrack) (Kannada Version)",
-                                                       "yt_id":  "1WeY_kFmtGk"
-                                                   },
-                                       "tamil":  {
-                                                     "title":  "Empuraane",
-                                                     "id":  "sWYy6hD5",
-                                                     "duration_sec":  165,
-                                                     "singers":  "Anand Sreeraj, Alankritha Prithviraj, Mohan Rajan, Deepak Dev",
-                                                     "album":  "L2: Empuraan (Original Motion Picture Soundtrack) (Tamil Version)",
-                                                     "yt_id":  "Vk2rXeVnffE"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Empuraane",
-                                                      "id":  "ZeoD7vxa",
-                                                      "duration_sec":  165,
-                                                      "singers":  "Anand Sreeraj, Alankritha Prithviraj, Krishna Kanth, Deepak Dev",
-                                                      "album":  "L2: Empuraan (Original Motion Picture Soundtrack) (Telugu Version)",
-                                                      "yt_id":  "PQgHrX1Odvk"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "azrael",
-                      "canonical_title":  "Azrael (From \"L2: Empuraan\")",
-                      "approx_duration_sec":  292,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Azrael (From \"L2: Empuraan\")",
-                                                         "id":  "vsP37B7B",
-                                                         "alt_ids":  [
-                                                                         "_W7T0TqB"
-                                                                     ],
-                                                         "duration_sec":  292,
-                                                         "singers":  "Usha Uthup, Murali Gopy, Deepak Dev",
-                                                         "album":  "Azrael (From \"L2: Empuraan\")",
-                                                         "yt_id":  "umJi4zcJIzs",
-                                                         "alt_yt_ids":  [
-                                                                            "SI60lN1hi8Y"
-                                                                        ]
-                                                     },
-                                       "hindi":  {
-                                                     "title":  "Azrael",
-                                                     "id":  "q33jnr3l",
-                                                     "duration_sec":  292,
-                                                     "singers":  "Usha Uthup, Tanishk Nabar, Deepak Dev",
-                                                     "album":  "L2: Empuraan (Original Motion Picture Soundtrack) (Hindi Version)",
-                                                     "yt_id":  "3oW81USeYuk",
-                                                     "alt_yt_ids":  [
-                                                                        "t6TCKvvrUSM"
-                                                                    ]
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Azrael",
-                                                       "id":  "qtoWUU1m",
-                                                       "duration_sec":  292,
-                                                       "singers":  "Usha Uthup, Hridaya Shiva, Deepak Dev",
-                                                       "album":  "L2: Empuraan (Original Motion Picture Soundtrack) (Kannada Version)",
-                                                       "yt_id":  "X3wcNaT8HIo",
-                                                       "alt_yt_ids":  [
-                                                                          "-IJqyXmRfyU"
-                                                                      ]
-                                                   },
-                                       "tamil":  {
-                                                     "title":  "Azrael",
-                                                     "id":  "tjLFzT9x",
-                                                     "duration_sec":  292,
-                                                     "singers":  "Usha Uthup, Mohan Rajan, Deepak Dev",
-                                                     "album":  "L2: Empuraan (Original Motion Picture Soundtrack) (Tamil Version)",
-                                                     "yt_id":  "WFW1SGGmqto",
-                                                     "alt_yt_ids":  [
-                                                                        "r4MKw1eYtF4"
-                                                                    ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Azrael",
-                                                      "id":  "DuaOnPi0",
-                                                      "duration_sec":  292,
-                                                      "singers":  "Usha Uthup, Krishna Kanth, Deepak Dev",
-                                                      "album":  "L2: Empuraan (Original Motion Picture Soundtrack) (Telugu Version)",
-                                                      "yt_id":  "YA3FBYzuZz0",
-                                                      "alt_yt_ids":  [
-                                                                         "LTp33BPKWcI"
-                                                                     ]
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "sancharame",
-                      "canonical_title":  "Sancharame",
-                      "approx_duration_sec":  241,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Sancharame",
-                                                         "id":  "lXdVAYdh",
-                                                         "duration_sec":  239,
-                                                         "singers":  "Jakes Bejoy, Deepak Dev, Vinayak Sasikumar",
-                                                         "album":  "L2: Empuraan (Original Motion Picture Soundtrack)",
-                                                         "yt_id":  "KYFBdqwIFNY"
-                                                     },
-                                       "hindi":  {
-                                                     "title":  "Kyu Yeh Safar",
-                                                     "id":  "kuY6ZCfq",
-                                                     "duration_sec":  240,
-                                                     "singers":  "Deepak Dev, Tanishk Nabar",
-                                                     "album":  "L2: Empuraan (Original Motion Picture Soundtrack) (Hindi Version)",
-                                                     "yt_id":  "qytXTIXLJSA"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Sanjarave",
-                                                       "id":  "ELMwsMaA",
-                                                       "duration_sec":  242,
-                                                       "singers":  "Jakes Bejoy, Hridaya Shiva, Deepak Dev",
-                                                       "album":  "L2: Empuraan (Original Motion Picture Soundtrack) (Kannada Version)",
-                                                       "yt_id":  "QqMqwGVEOG4"
-                                                   },
-                                       "tamil":  {
-                                                     "title":  "Oh Payaname",
-                                                     "id":  "S_VW9g8L",
-                                                     "duration_sec":  241,
-                                                     "singers":  "Jakes Bejoy, Mohan Rajan, Deepak Dev",
-                                                     "album":  "L2: Empuraan (Original Motion Picture Soundtrack) (Tamil Version)",
-                                                     "yt_id":  "2NmDWUx6qUM"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Sancharame",
-                                                      "id":  "cXzLmJyu",
-                                                      "duration_sec":  241,
-                                                      "singers":  "Jakes Bejoy, Krishna Kanth, Deepak Dev",
-                                                      "album":  "L2: Empuraan (Original Motion Picture Soundtrack) (Telugu Version)",
-                                                      "yt_id":  "19Ll9oDhJ-4"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "phir_zinda",
-                      "canonical_title":  "Phir Zinda (From \"L2: Empuraan\")",
-                      "approx_duration_sec":  334,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Phir Zinda (From \"L2: Empuraan\")",
-                                                     "id":  "JiOgmchd",
-                                                     "alt_ids":  [
-                                                                     "T-hWr7Vz"
-                                                                 ],
-                                                     "duration_sec":  334,
-                                                     "singers":  "Anand Bhaskar, Tanishk Nabar, Deepak Dev",
-                                                     "album":  "Phir Zinda (From \"L2: Empuraan\")",
-                                                     "yt_id":  "omM2QaCBVzQ"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "l2_empuraan_trailer_theme",
-                      "canonical_title":  "L2: Empuraan Trailer Theme",
-                      "approx_duration_sec":  232,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "L2: Empuraan Trailer Theme",
-                                                         "id":  "rvhOkvWL",
-                                                         "alt_ids":  [
-                                                                         "HynhlURa"
-                                                                     ],
-                                                         "duration_sec":  232,
-                                                         "singers":  "Anand Sreeraj, Deepak Dev",
-                                                         "album":  "L2: Empuraan (Original Motion Picture Soundtrack)",
-                                                         "yt_id":  "G92haxCNlZA",
-                                                         "alt_yt_ids":  [
-                                                                            "-nhk9fxxucg"
-                                                                        ]
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "l2_empuraan_teaser_theme",
-                      "canonical_title":  "L2: Empuraan Teaser Theme",
-                      "approx_duration_sec":  139,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "L2: Empuraan Teaser Theme",
-                                                         "id":  "yhmKSIBk",
-                                                         "alt_ids":  [
-                                                                         "xWIhngvu"
-                                                                     ],
-                                                         "duration_sec":  139,
-                                                         "singers":  "Prarthana Indrajith, Deepak Dev, Prithviraj Sukumaran",
-                                                         "album":  "L2: Empuraan (Original Motion Picture Soundtrack)",
-                                                         "yt_id":  "qDwabAo64Fw",
-                                                         "alt_yt_ids":  [
-                                                                            "WAAD-M_0JLk"
-                                                                        ]
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "the_jungle_pwoli_kadavule_pole_reprise",
-                      "canonical_title":  "The Jungle Pwoli - Kadavule Pole (From \"L2: Empuraan\") (Reprise)",
-                      "approx_duration_sec":  217,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "The Jungle Pwoli - Kadavule Pole (From \"L2: Empuraan\") (Reprise)",
-                                                         "id":  "LeiGWjdu",
-                                                         "duration_sec":  217,
-                                                         "singers":  "Jakes Bejoy, Anand Sreeraj, Jeff J Panikulam, Rhyko, Logan, Deepak Dev",
-                                                         "album":  "The Jungle Pwoli - Kadavule Pole (From \"L2: Empuraan\") (Reprise)",
-                                                         "yt_id":  "kJqcIAxNNTY"
-                                                     }
-                                   }
-                  }
-              ]
+    "movie": "L2: Empuraan",
+    "movie_slug": "l2_empuraan",
+    "year": 2025,
+    "music_director": "Deepak Dev",
+    "languages": [
+        "malayalam",
+        "hindi",
+        "kannada",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "kaavalaai_chekavar",
+            "canonical_title": "Kaavalaai Chekavar (From \"L2: Empuraan\")",
+            "approx_duration_sec": 244,
+            "versions": {
+                "malayalam": {
+                    "title": "Kaavalaai Chekavar (From \"L2: Empuraan\")",
+                    "id": "x7mo096j",
+                    "alt_ids": [
+                        "bmjfJMGN"
+                    ],
+                    "duration_sec": 244,
+                    "singers": "Job Kurian, Murali Gopy, Deepak Dev",
+                    "album": "Kaavalaai Chekavar (From \"L2: Empuraan\")",
+                    "yt_id": "_mPiJqDPYiY",
+                    "alt_yt_ids": [
+                        "59rEEmjgznU"
+                    ]
+                },
+                "hindi": {
+                    "title": "Maseeha",
+                    "id": "4VnIqZzw",
+                    "alt_ids": [
+                        "rnTQdcTS"
+                    ],
+                    "duration_sec": 244,
+                    "singers": "Siddharth Mahadevan, Tanishk Nabar, Deepak Dev",
+                    "album": "L2: Empuraan (Original Motion Picture Soundtrack) (Hindi Version)",
+                    "yt_id": "ldYNThQPzPk",
+                    "alt_yt_ids": [
+                        "oM6O0WTCUI0"
+                    ]
+                },
+                "kannada": {
+                    "title": "Kaavalugaaranu",
+                    "id": "GDcyE6uB",
+                    "duration_sec": 244,
+                    "singers": "Yazin Nizar, Hridaya Shiva, Deepak Dev",
+                    "album": "L2: Empuraan (Original Motion Picture Soundtrack) (Kannada Version)",
+                    "yt_id": "R4aYaGRvBnM",
+                    "alt_yt_ids": [
+                        "WUpkoZqH9wk"
+                    ]
+                },
+                "tamil": {
+                    "title": "Kaappavar",
+                    "id": "rM32Nc-Y",
+                    "alt_ids": [
+                        "nlzpkLs8"
+                    ],
+                    "duration_sec": 244,
+                    "singers": "Palakkad Sriram, Mohan Rajan, Deepak Dev",
+                    "album": "L2: Empuraan (Original Motion Picture Soundtrack) (Tamil Version)",
+                    "yt_id": "ynz8ANi3Gn8",
+                    "alt_yt_ids": [
+                        "EmQshwXefbQ"
+                    ]
+                },
+                "telugu": {
+                    "title": "Rakshakudedi",
+                    "id": "RCNPW2AL",
+                    "duration_sec": 245,
+                    "singers": "Yazin Nizar, Krishna Kanth, Deepak Dev",
+                    "album": "L2: Empuraan (Original Motion Picture Soundtrack) (Telugu Version)",
+                    "yt_id": "CFhCYw1pEmo",
+                    "alt_yt_ids": [
+                        "JhzgvT0bY-Y"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "empuraane",
+            "canonical_title": "Empuraane (From \"L2: Empuraan\")",
+            "approx_duration_sec": 165,
+            "versions": {
+                "malayalam": {
+                    "title": "Empuraane (From \"L2: Empuraan\")",
+                    "id": "gb9IpJdR",
+                    "alt_ids": [
+                        "4J-O5LQ8"
+                    ],
+                    "duration_sec": 165,
+                    "singers": "Anand Sreeraj, Alankrita Menon Prithviraj, Vinayak Sasikumar",
+                    "album": "Empuraane (From \"L2: Empuraan\")",
+                    "yt_id": "brkU_UomraY",
+                    "alt_yt_ids": [
+                        "uxLttB70Qs4"
+                    ]
+                },
+                "hindi": {
+                    "title": "Empuraane",
+                    "id": "kH3lTsmG",
+                    "duration_sec": 165,
+                    "singers": "Anand Bhaskar, Alankrita Menon Prithviraj, Tanishk Nabar, Deepak Dev",
+                    "album": "L2: Empuraan (Original Motion Picture Soundtrack) (Hindi Version)",
+                    "yt_id": "ZGjYHf6XJ-M"
+                },
+                "kannada": {
+                    "title": "Empuraane",
+                    "id": "zUL8VqgA",
+                    "duration_sec": 165,
+                    "singers": "Anand Sreeraj, Alankrita Menon Prithviraj, Hridaya Shiva, Deepak Dev",
+                    "album": "L2: Empuraan (Original Motion Picture Soundtrack) (Kannada Version)",
+                    "yt_id": "1WeY_kFmtGk"
+                },
+                "tamil": {
+                    "title": "Empuraane",
+                    "id": "sWYy6hD5",
+                    "duration_sec": 165,
+                    "singers": "Anand Sreeraj, Alankritha Prithviraj, Mohan Rajan, Deepak Dev",
+                    "album": "L2: Empuraan (Original Motion Picture Soundtrack) (Tamil Version)",
+                    "yt_id": "Vk2rXeVnffE"
+                },
+                "telugu": {
+                    "title": "Empuraane",
+                    "id": "ZeoD7vxa",
+                    "duration_sec": 165,
+                    "singers": "Anand Sreeraj, Alankritha Prithviraj, Krishna Kanth, Deepak Dev",
+                    "album": "L2: Empuraan (Original Motion Picture Soundtrack) (Telugu Version)",
+                    "yt_id": "PQgHrX1Odvk"
+                }
+            }
+        },
+        {
+            "slug": "azrael",
+            "canonical_title": "Azrael (From \"L2: Empuraan\")",
+            "approx_duration_sec": 292,
+            "versions": {
+                "malayalam": {
+                    "title": "Azrael (From \"L2: Empuraan\")",
+                    "id": "vsP37B7B",
+                    "alt_ids": [
+                        "_W7T0TqB"
+                    ],
+                    "duration_sec": 292,
+                    "singers": "Usha Uthup, Murali Gopy, Deepak Dev",
+                    "album": "Azrael (From \"L2: Empuraan\")",
+                    "yt_id": "umJi4zcJIzs",
+                    "alt_yt_ids": [
+                        "SI60lN1hi8Y"
+                    ]
+                },
+                "hindi": {
+                    "title": "Azrael",
+                    "id": "q33jnr3l",
+                    "duration_sec": 292,
+                    "singers": "Usha Uthup, Tanishk Nabar, Deepak Dev",
+                    "album": "L2: Empuraan (Original Motion Picture Soundtrack) (Hindi Version)",
+                    "yt_id": "3oW81USeYuk",
+                    "alt_yt_ids": [
+                        "t6TCKvvrUSM"
+                    ]
+                },
+                "kannada": {
+                    "title": "Azrael",
+                    "id": "qtoWUU1m",
+                    "duration_sec": 292,
+                    "singers": "Usha Uthup, Hridaya Shiva, Deepak Dev",
+                    "album": "L2: Empuraan (Original Motion Picture Soundtrack) (Kannada Version)",
+                    "yt_id": "X3wcNaT8HIo",
+                    "alt_yt_ids": [
+                        "-IJqyXmRfyU"
+                    ]
+                },
+                "tamil": {
+                    "title": "Azrael",
+                    "id": "tjLFzT9x",
+                    "duration_sec": 292,
+                    "singers": "Usha Uthup, Mohan Rajan, Deepak Dev",
+                    "album": "L2: Empuraan (Original Motion Picture Soundtrack) (Tamil Version)",
+                    "yt_id": "WFW1SGGmqto",
+                    "alt_yt_ids": [
+                        "r4MKw1eYtF4"
+                    ]
+                },
+                "telugu": {
+                    "title": "Azrael",
+                    "id": "DuaOnPi0",
+                    "duration_sec": 292,
+                    "singers": "Usha Uthup, Krishna Kanth, Deepak Dev",
+                    "album": "L2: Empuraan (Original Motion Picture Soundtrack) (Telugu Version)",
+                    "yt_id": "YA3FBYzuZz0",
+                    "alt_yt_ids": [
+                        "LTp33BPKWcI"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "sancharame",
+            "canonical_title": "Sancharame",
+            "approx_duration_sec": 241,
+            "versions": {
+                "malayalam": {
+                    "title": "Sancharame",
+                    "id": "lXdVAYdh",
+                    "duration_sec": 239,
+                    "singers": "Jakes Bejoy, Deepak Dev, Vinayak Sasikumar",
+                    "album": "L2: Empuraan (Original Motion Picture Soundtrack)",
+                    "yt_id": "KYFBdqwIFNY"
+                },
+                "hindi": {
+                    "title": "Kyu Yeh Safar",
+                    "id": "kuY6ZCfq",
+                    "duration_sec": 240,
+                    "singers": "Deepak Dev, Tanishk Nabar",
+                    "album": "L2: Empuraan (Original Motion Picture Soundtrack) (Hindi Version)",
+                    "yt_id": "qytXTIXLJSA"
+                },
+                "kannada": {
+                    "title": "Sanjarave",
+                    "id": "ELMwsMaA",
+                    "duration_sec": 242,
+                    "singers": "Jakes Bejoy, Hridaya Shiva, Deepak Dev",
+                    "album": "L2: Empuraan (Original Motion Picture Soundtrack) (Kannada Version)",
+                    "yt_id": "QqMqwGVEOG4"
+                },
+                "tamil": {
+                    "title": "Oh Payaname",
+                    "id": "S_VW9g8L",
+                    "duration_sec": 241,
+                    "singers": "Jakes Bejoy, Mohan Rajan, Deepak Dev",
+                    "album": "L2: Empuraan (Original Motion Picture Soundtrack) (Tamil Version)",
+                    "yt_id": "2NmDWUx6qUM"
+                },
+                "telugu": {
+                    "title": "Sancharame",
+                    "id": "cXzLmJyu",
+                    "duration_sec": 241,
+                    "singers": "Jakes Bejoy, Krishna Kanth, Deepak Dev",
+                    "album": "L2: Empuraan (Original Motion Picture Soundtrack) (Telugu Version)",
+                    "yt_id": "19Ll9oDhJ-4"
+                }
+            }
+        },
+        {
+            "slug": "phir_zinda",
+            "canonical_title": "Phir Zinda (From \"L2: Empuraan\")",
+            "approx_duration_sec": 334,
+            "versions": {
+                "hindi": {
+                    "title": "Phir Zinda (From \"L2: Empuraan\")",
+                    "id": "JiOgmchd",
+                    "alt_ids": [
+                        "T-hWr7Vz"
+                    ],
+                    "duration_sec": 334,
+                    "singers": "Anand Bhaskar, Tanishk Nabar, Deepak Dev",
+                    "album": "Phir Zinda (From \"L2: Empuraan\")",
+                    "yt_id": "omM2QaCBVzQ"
+                }
+            }
+        },
+        {
+            "slug": "l2_empuraan_trailer_theme",
+            "canonical_title": "L2: Empuraan Trailer Theme",
+            "approx_duration_sec": 232,
+            "versions": {
+                "malayalam": {
+                    "title": "L2: Empuraan Trailer Theme",
+                    "id": "rvhOkvWL",
+                    "alt_ids": [
+                        "HynhlURa"
+                    ],
+                    "duration_sec": 232,
+                    "singers": "Anand Sreeraj, Deepak Dev",
+                    "album": "L2: Empuraan (Original Motion Picture Soundtrack)",
+                    "yt_id": "G92haxCNlZA",
+                    "alt_yt_ids": [
+                        "-nhk9fxxucg"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "l2_empuraan_teaser_theme",
+            "canonical_title": "L2: Empuraan Teaser Theme",
+            "approx_duration_sec": 139,
+            "versions": {
+                "malayalam": {
+                    "title": "L2: Empuraan Teaser Theme",
+                    "id": "yhmKSIBk",
+                    "alt_ids": [
+                        "xWIhngvu"
+                    ],
+                    "duration_sec": 139,
+                    "singers": "Prarthana Indrajith, Deepak Dev, Prithviraj Sukumaran",
+                    "album": "L2: Empuraan (Original Motion Picture Soundtrack)",
+                    "yt_id": "qDwabAo64Fw",
+                    "alt_yt_ids": [
+                        "WAAD-M_0JLk"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "the_jungle_pwoli_kadavule_pole_reprise",
+            "canonical_title": "The Jungle Pwoli - Kadavule Pole (From \"L2: Empuraan\") (Reprise)",
+            "approx_duration_sec": 217,
+            "versions": {
+                "malayalam": {
+                    "title": "The Jungle Pwoli - Kadavule Pole (From \"L2: Empuraan\") (Reprise)",
+                    "id": "LeiGWjdu",
+                    "duration_sec": 217,
+                    "singers": "Jakes Bejoy, Anand Sreeraj, Jeff J Panikulam, Rhyko, Logan, Deepak Dev",
+                    "album": "The Jungle Pwoli - Kadavule Pole (From \"L2: Empuraan\") (Reprise)",
+                    "yt_id": "kJqcIAxNNTY"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/2pGDB7BBGPQoMTZJx4VLGXRTaWC.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/rlK1u6zJp8AJ93XX8dgiZVsE5w8.jpg"
+    }
 }

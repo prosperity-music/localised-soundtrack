@@ -1,230 +1,242 @@
 {
-    "movie":  "Hari Hara Veera Mallu",
-    "movie_slug":  "hari_hara_veera_mallu",
-    "year":  2025,
-    "music_director":  "M. M. Keeravani",
-    "languages":  [
-                      "telugu",
-                      "hindi",
-                      "kannada"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "maata_vinaali_telugu",
-                      "canonical_title":  "Maata Vinaali (From \"Hari Hara Veera Mallu\") [Telugu]",
-                      "approx_duration_sec":  150,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Maata Vinaali (From \"Hari Hara Veera Mallu\") [Telugu]",
-                                                      "id":  "3t8m0U0o",
-                                                      "duration_sec":  150,
-                                                      "singers":  "Pawan Kalyan, M. M. Keeravani, Penchal Das",
-                                                      "album":  "Maata Vinaali (From \"Hari Hara Veera Mallu\") [Telugu]",
-                                                      "yt_id":  "y4Rp45vN2O0"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Baat Nirali (From \"Hari Hara Veera Mallu\") [Hindi]",
-                                                     "id":  "3SIe_Gtz",
-                                                     "duration_sec":  150,
-                                                     "singers":  "Lokeshwar Edara, M.M. Kreem, Abbas Tyrewala",
-                                                     "album":  "Hari Hara Veera Mallu (Hindi) [Original Motion Picture Soundtrack]",
-                                                     "yt_id":  "oW0GWK27T20"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Maathu Kelayya (From \"Hari Hara Veera Mallu\") [Kannada]",
-                                                       "id":  "AiE7zvYb",
-                                                       "duration_sec":  150,
-                                                       "singers":  "Lokeshwar Edara, M. M. Keeravani, Varadaraj Chikkaballapura",
-                                                       "album":  "Hari Hara Veera Mallu (Kannada) [Original Motion Picture Soundtrack]",
-                                                       "yt_id":  "5sNoex81fYs"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "kollagottinadhiro_telugu",
-                      "canonical_title":  "Kollagottinadhiro (From \"Hari Hara Veera Mallu\") [Telugu]",
-                      "approx_duration_sec":  268,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Kollagottinadhiro (From \"Hari Hara Veera Mallu\") [Telugu]",
-                                                      "id":  "nExW9f2y",
-                                                      "duration_sec":  268,
-                                                      "singers":  "Ramya Behara, Mangli, Rahul Sipligunj, Yamini Ghantasala, M. M. Keeravani, Chandrabose",
-                                                      "album":  "Kollagottinadhiro (From \"Hari Hara Veera Mallu\") [Telugu]",
-                                                      "yt_id":  "kWQEO-tMVdU"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Udaa Ke Le Gayi (From \"Hari Hara Veera Mallu\") [Hindi]",
-                                                     "id":  "DA37WEaJ",
-                                                     "duration_sec":  268,
-                                                     "singers":  "Rahul Sipligunj, Mohana Bhogaraju, Airaa Udupi, Yamini Ghantasala, M. M. Keeravani, Abbas Tyrewala",
-                                                     "album":  "Hari Hara Veera Mallu (Hindi) [Original Motion Picture Soundtrack]",
-                                                     "yt_id":  "R1vTa3VV3rI"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Kaddhukondu Hodalo (From \"Hari Hara Veera Mallu\") [Kannada]",
-                                                       "id":  "DnRdFs2H",
-                                                       "duration_sec":  268,
-                                                       "singers":  "Rahul Sipligunj, Mohana Bhogaraju, Airaa Udupi, Yamini Ghantasala, M. M. Keeravani, Varadaraj Chikkaballapura",
-                                                       "album":  "Hari Hara Veera Mallu (Kannada) [Original Motion Picture Soundtrack]",
-                                                       "yt_id":  "Khw2xAJ4T0A"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "asura_hananam_telugu",
-                      "canonical_title":  "Asura Hananam (From \"Hari Hara Veera Mallu\") [Telugu]",
-                      "approx_duration_sec":  245,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Asura Hananam (From \"Hari Hara Veera Mallu\") [Telugu]",
-                                                      "id":  "hagkRQZS",
-                                                      "duration_sec":  245,
-                                                      "singers":  "M. M. Keeravani, Airaa Udupi, Kala Bhairava, Saicharan Bhaskaruni, Lokeshwar Edara, Hymath Mohammed, Rambabu Gosala",
-                                                      "album":  "Asura Hananam (From \"Hari Hara Veera Mallu\") [Telugu]",
-                                                      "yt_id":  "qg_rgxwvjMA"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Asura Hananam (From \"Hari Hara Veera Mallu\") [Hindi]",
-                                                     "id":  "zlBCsMbC",
-                                                     "duration_sec":  245,
-                                                     "singers":  "M. M. Keeravani, Airaa Udupi, Kala Bhairava, Saicharan Bhaskaruni, Lokeshwar Edara, Hymath Mohammed, Abbas Tyrewala",
-                                                     "album":  "Hari Hara Veera Mallu (Hindi) [Original Motion Picture Soundtrack]",
-                                                     "yt_id":  "mS7V7XTkS7s"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Asura Hananam (From \"Hari Hara Veera Mallu\") [Kannada]",
-                                                       "id":  "zL88pq_s",
-                                                       "duration_sec":  245,
-                                                       "singers":  "M. M. Keeravani, Airaa Udupi, Kala Bhairava, Saicharan Bhaskaruni, Lokeshwar Edara, Hymath Mohammed, Varadaraj Chikkaballapura",
-                                                       "album":  "Hari Hara Veera Mallu (Kannada) [Original Motion Picture Soundtrack]",
-                                                       "yt_id":  "h9x1QAU6HO8"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "taara_taara_telugu",
-                      "canonical_title":  "Taara Taara (From \"Hari Hara Veera Mallu\") [Telugu]",
-                      "approx_duration_sec":  237,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Taara Taara (From \"Hari Hara Veera Mallu\") [Telugu]",
-                                                      "id":  "E997RaoV",
-                                                      "duration_sec":  237,
-                                                      "singers":  "M. M. Keeravani, Lipsika Bhashyam, Aditya Iyengar, Sri Harsha Emani",
-                                                      "album":  "Taara Taara (From \"Hari Hara Veera Mallu\") [Telugu]",
-                                                      "yt_id":  "2ZWupesLCec"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Taara Taara (From \"Hari Hara Veera Mallu\") [Hindi]",
-                                                     "id":  "R_vWMwSd",
-                                                     "duration_sec":  237,
-                                                     "singers":  "M. M. Keeravani, Lipsika Bhashyam, Aditya Iyengar, Abbas Tyrewala",
-                                                     "album":  "Hari Hara Veera Mallu (Hindi) [Original Motion Picture Soundtrack]",
-                                                     "yt_id":  "tO6fJAIK45w"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Taara Taara (From \"Hari Hara Veera Mallu\") [Kannada]",
-                                                       "id":  "cnGLdvDC",
-                                                       "duration_sec":  237,
-                                                       "singers":  "M. M. Keeravani, Lipsika Bhashyam, Aditya Iyengar, Varadaraj Chikkaballapura",
-                                                       "album":  "Hari Hara Veera Mallu (Kannada) [Original Motion Picture Soundtrack]",
-                                                       "yt_id":  "W-y6LRSVx34"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "puli_meka_game_telugu",
-                      "canonical_title":  "Puli, Meka - Game (From \"Hari Hara Veera Mallu\") [Telugu]",
-                      "approx_duration_sec":  177,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Puli, Meka - Game (From \"Hari Hara Veera Mallu\") [Telugu]",
-                                                      "id":  "yk_xxjkC",
-                                                      "duration_sec":  177,
-                                                      "singers":  "M. M. Keeravani, Harika Narayan, Chandra Bose",
-                                                      "album":  "Puli, Meka - Game (From \"Hari Hara Veera Mallu\") [Telugu]",
-                                                      "yt_id":  "fGtk0a8badE"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Cheeta, Bakri - Khel (From \"Hari Hara Veera Mallu\") [Hindi]",
-                                                     "id":  "4frAXFA-",
-                                                     "duration_sec":  177,
-                                                     "singers":  "M. M. Keeravani, Harika Narayan, Abbas Tyrewala",
-                                                     "album":  "Hari Hara Veera Mallu (Hindi) [Original Motion Picture Soundtrack]",
-                                                     "yt_id":  "f2QsBGfWwGY"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Huli, Meke - Aata (From \"Hari Hara Veera Mallu\") [Kannada]",
-                                                       "id":  "bZQQ1V6b",
-                                                       "duration_sec":  177,
-                                                       "singers":  "M. M. Keeravani, Harika Narayan, Varadaraj Chikkaballapura",
-                                                       "album":  "Hari Hara Veera Mallu (Kannada) [Original Motion Picture Soundtrack]",
-                                                       "yt_id":  "QJwfW16nKhU"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "evaradi_evaradi_from_hari_hara_veera_mallu_telugu",
-                      "canonical_title":  "Evaradi Evaradi ( From \"Hari Hara Veera Mallu\") [Telugu]",
-                      "approx_duration_sec":  95,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Evaradi Evaradi ( From \"Hari Hara Veera Mallu\") [Telugu]",
-                                                      "id":  "AbjvyGAB",
-                                                      "duration_sec":  95,
-                                                      "singers":  "M. M. Keeravani, Saicharan Bhaskaruni, Hymath Mohammed, Lokeshwar Edara, P V N S Rohit, Ramajogayya Sastry",
-                                                      "album":  "Evaradi Evaradi ( From \"Hari Hara Veera Mallu\") [Telugu]",
-                                                      "yt_id":  "FpEMnlKXAoY"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Agan Hai Agan Hai ( From \"Hari Hara Veera Mallu\") [Hindi]",
-                                                     "id":  "GG7-t2ik",
-                                                     "duration_sec":  93,
-                                                     "singers":  "M. M. Keeravani, Saicharan Bhaskaruni, Hymath Mohammed, Lokeshwar Edara, P V N S Rohit, Abbas Tyrewala",
-                                                     "album":  "Hari Hara Veera Mallu (Hindi) [Original Motion Picture Soundtrack]",
-                                                     "yt_id":  "g_FjYIcEl-o"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Yaarivanu Yaarivanu ( From \"Hari Hara Veera Mallu\") [Kannada]",
-                                                       "id":  "cG5oe1m8",
-                                                       "duration_sec":  95,
-                                                       "singers":  "M. M. Keeravani, Saicharan Bhaskaruni, Hymath Mohammed, Lokeshwar Edara, P V N S Rohit, Varadaraj Chikkaballapura",
-                                                       "album":  "Hari Hara Veera Mallu (Kannada) [Original Motion Picture Soundtrack]",
-                                                       "yt_id":  "u-YUeAfBecs"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "salasala_marige_telugu",
-                      "canonical_title":  "Salasala Marige (From \"Hari Hara Veera Mallu\") [Telugu]",
-                      "approx_duration_sec":  294,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Salasala Marige (From \"Hari Hara Veera Mallu\") [Telugu]",
-                                                      "id":  "S9txac2J",
-                                                      "duration_sec":  294,
-                                                      "singers":  "M. M. Keeravani, Saicharan Bhaskaruni, Lokeshwar Edara, Hymath Mohammed, P V N S Rohit, Lipsika Bhashyam, Harini Ivaturi, Nayana Nair, Harika Narayan, Gomathi Iyer, Chaitanya Prasad",
-                                                      "album":  "Salasala Marige (From \"Hari Hara Veera Mallu\") [Telugu]",
-                                                      "yt_id":  "M8mBTUzbnxo"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Jal Jal Ke Kyu (From \"Hari Hara Veera Mallu\") [Hindi]",
-                                                     "id":  "UVc5EqZR",
-                                                     "duration_sec":  294,
-                                                     "singers":  "M. M. Keeravani, Saicharan Bhaskaruni, Lokeshwar Edara, Hymath Mohammed, P V N S Rohit, Sri Soumya Varanasi, Harini Ivaturi, Gomathi Iyer, Nayana Nair, Lipsika Bhashyam, Abbas Tyrewala",
-                                                     "album":  "Hari Hara Veera Mallu (Hindi) [Original Motion Picture Soundtrack]",
-                                                     "yt_id":  "Cg8Kgs-7F7c"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Kudhi Kudhuyithe (From \"Hari Hara Veera Mallu\") [Kannada]",
-                                                       "id":  "E1D-zS_l",
-                                                       "duration_sec":  294,
-                                                       "singers":  "M. M. Keeravani, Saicharan Bhaskaruni, Lokeshwar Edara, Hymath Mohammed, P V N S Rohit, Sri Soumya Varanasi, Nayana Nair, Harika Narayan, Gomathi Iyer, Harini Ivaturi, Varadaraj Chikkaballapura",
-                                                       "album":  "Hari Hara Veera Mallu (Kannada) [Original Motion Picture Soundtrack]",
-                                                       "yt_id":  "T8LK_f5XIQQ"
-                                                   }
-                                   }
-                  }
-              ]
+    "movie": "Hari Hara Veera Mallu",
+    "movie_slug": "hari_hara_veera_mallu",
+    "year": 2025,
+    "music_director": "M. M. Keeravani",
+    "languages": [
+        "telugu",
+        "hindi",
+        "kannada"
+    ],
+    "songs": [
+        {
+            "slug": "maata_vinaali_telugu",
+            "canonical_title": "Maata Vinaali (From \"Hari Hara Veera Mallu\") [Telugu]",
+            "approx_duration_sec": 150,
+            "versions": {
+                "telugu": {
+                    "title": "Maata Vinaali (From \"Hari Hara Veera Mallu\") [Telugu]",
+                    "id": "3t8m0U0o",
+                    "duration_sec": 150,
+                    "singers": "Pawan Kalyan, M. M. Keeravani, Penchal Das",
+                    "album": "Maata Vinaali (From \"Hari Hara Veera Mallu\") [Telugu]",
+                    "yt_id": "y4Rp45vN2O0"
+                },
+                "hindi": {
+                    "title": "Baat Nirali (From \"Hari Hara Veera Mallu\") [Hindi]",
+                    "id": "3SIe_Gtz",
+                    "duration_sec": 150,
+                    "singers": "Lokeshwar Edara, M.M. Kreem, Abbas Tyrewala",
+                    "album": "Hari Hara Veera Mallu (Hindi) [Original Motion Picture Soundtrack]",
+                    "yt_id": "oW0GWK27T20"
+                },
+                "kannada": {
+                    "title": "Maathu Kelayya (From \"Hari Hara Veera Mallu\") [Kannada]",
+                    "id": "AiE7zvYb",
+                    "duration_sec": 150,
+                    "singers": "Lokeshwar Edara, M. M. Keeravani, Varadaraj Chikkaballapura",
+                    "album": "Hari Hara Veera Mallu (Kannada) [Original Motion Picture Soundtrack]",
+                    "yt_id": "5sNoex81fYs"
+                }
+            }
+        },
+        {
+            "slug": "kollagottinadhiro_telugu",
+            "canonical_title": "Kollagottinadhiro (From \"Hari Hara Veera Mallu\") [Telugu]",
+            "approx_duration_sec": 268,
+            "versions": {
+                "telugu": {
+                    "title": "Kollagottinadhiro (From \"Hari Hara Veera Mallu\") [Telugu]",
+                    "id": "nExW9f2y",
+                    "duration_sec": 268,
+                    "singers": "Ramya Behara, Mangli, Rahul Sipligunj, Yamini Ghantasala, M. M. Keeravani, Chandrabose",
+                    "album": "Kollagottinadhiro (From \"Hari Hara Veera Mallu\") [Telugu]",
+                    "yt_id": "kWQEO-tMVdU"
+                },
+                "hindi": {
+                    "title": "Udaa Ke Le Gayi (From \"Hari Hara Veera Mallu\") [Hindi]",
+                    "id": "DA37WEaJ",
+                    "duration_sec": 268,
+                    "singers": "Rahul Sipligunj, Mohana Bhogaraju, Airaa Udupi, Yamini Ghantasala, M. M. Keeravani, Abbas Tyrewala",
+                    "album": "Hari Hara Veera Mallu (Hindi) [Original Motion Picture Soundtrack]",
+                    "yt_id": "R1vTa3VV3rI"
+                },
+                "kannada": {
+                    "title": "Kaddhukondu Hodalo (From \"Hari Hara Veera Mallu\") [Kannada]",
+                    "id": "DnRdFs2H",
+                    "duration_sec": 268,
+                    "singers": "Rahul Sipligunj, Mohana Bhogaraju, Airaa Udupi, Yamini Ghantasala, M. M. Keeravani, Varadaraj Chikkaballapura",
+                    "album": "Hari Hara Veera Mallu (Kannada) [Original Motion Picture Soundtrack]",
+                    "yt_id": "Khw2xAJ4T0A"
+                }
+            }
+        },
+        {
+            "slug": "asura_hananam_telugu",
+            "canonical_title": "Asura Hananam (From \"Hari Hara Veera Mallu\") [Telugu]",
+            "approx_duration_sec": 245,
+            "versions": {
+                "telugu": {
+                    "title": "Asura Hananam (From \"Hari Hara Veera Mallu\") [Telugu]",
+                    "id": "hagkRQZS",
+                    "duration_sec": 245,
+                    "singers": "M. M. Keeravani, Airaa Udupi, Kala Bhairava, Saicharan Bhaskaruni, Lokeshwar Edara, Hymath Mohammed, Rambabu Gosala",
+                    "album": "Asura Hananam (From \"Hari Hara Veera Mallu\") [Telugu]",
+                    "yt_id": "qg_rgxwvjMA"
+                },
+                "hindi": {
+                    "title": "Asura Hananam (From \"Hari Hara Veera Mallu\") [Hindi]",
+                    "id": "zlBCsMbC",
+                    "duration_sec": 245,
+                    "singers": "M. M. Keeravani, Airaa Udupi, Kala Bhairava, Saicharan Bhaskaruni, Lokeshwar Edara, Hymath Mohammed, Abbas Tyrewala",
+                    "album": "Hari Hara Veera Mallu (Hindi) [Original Motion Picture Soundtrack]",
+                    "yt_id": "mS7V7XTkS7s"
+                },
+                "kannada": {
+                    "title": "Asura Hananam (From \"Hari Hara Veera Mallu\") [Kannada]",
+                    "id": "zL88pq_s",
+                    "duration_sec": 245,
+                    "singers": "M. M. Keeravani, Airaa Udupi, Kala Bhairava, Saicharan Bhaskaruni, Lokeshwar Edara, Hymath Mohammed, Varadaraj Chikkaballapura",
+                    "album": "Hari Hara Veera Mallu (Kannada) [Original Motion Picture Soundtrack]",
+                    "yt_id": "h9x1QAU6HO8"
+                }
+            }
+        },
+        {
+            "slug": "taara_taara_telugu",
+            "canonical_title": "Taara Taara (From \"Hari Hara Veera Mallu\") [Telugu]",
+            "approx_duration_sec": 237,
+            "versions": {
+                "telugu": {
+                    "title": "Taara Taara (From \"Hari Hara Veera Mallu\") [Telugu]",
+                    "id": "E997RaoV",
+                    "duration_sec": 237,
+                    "singers": "M. M. Keeravani, Lipsika Bhashyam, Aditya Iyengar, Sri Harsha Emani",
+                    "album": "Taara Taara (From \"Hari Hara Veera Mallu\") [Telugu]",
+                    "yt_id": "2ZWupesLCec"
+                },
+                "hindi": {
+                    "title": "Taara Taara (From \"Hari Hara Veera Mallu\") [Hindi]",
+                    "id": "R_vWMwSd",
+                    "duration_sec": 237,
+                    "singers": "M. M. Keeravani, Lipsika Bhashyam, Aditya Iyengar, Abbas Tyrewala",
+                    "album": "Hari Hara Veera Mallu (Hindi) [Original Motion Picture Soundtrack]",
+                    "yt_id": "tO6fJAIK45w"
+                },
+                "kannada": {
+                    "title": "Taara Taara (From \"Hari Hara Veera Mallu\") [Kannada]",
+                    "id": "cnGLdvDC",
+                    "duration_sec": 237,
+                    "singers": "M. M. Keeravani, Lipsika Bhashyam, Aditya Iyengar, Varadaraj Chikkaballapura",
+                    "album": "Hari Hara Veera Mallu (Kannada) [Original Motion Picture Soundtrack]",
+                    "yt_id": "W-y6LRSVx34"
+                }
+            }
+        },
+        {
+            "slug": "puli_meka_game_telugu",
+            "canonical_title": "Puli, Meka - Game (From \"Hari Hara Veera Mallu\") [Telugu]",
+            "approx_duration_sec": 177,
+            "versions": {
+                "telugu": {
+                    "title": "Puli, Meka - Game (From \"Hari Hara Veera Mallu\") [Telugu]",
+                    "id": "yk_xxjkC",
+                    "duration_sec": 177,
+                    "singers": "M. M. Keeravani, Harika Narayan, Chandra Bose",
+                    "album": "Puli, Meka - Game (From \"Hari Hara Veera Mallu\") [Telugu]",
+                    "yt_id": "fGtk0a8badE"
+                },
+                "hindi": {
+                    "title": "Cheeta, Bakri - Khel (From \"Hari Hara Veera Mallu\") [Hindi]",
+                    "id": "4frAXFA-",
+                    "duration_sec": 177,
+                    "singers": "M. M. Keeravani, Harika Narayan, Abbas Tyrewala",
+                    "album": "Hari Hara Veera Mallu (Hindi) [Original Motion Picture Soundtrack]",
+                    "yt_id": "f2QsBGfWwGY"
+                },
+                "kannada": {
+                    "title": "Huli, Meke - Aata (From \"Hari Hara Veera Mallu\") [Kannada]",
+                    "id": "bZQQ1V6b",
+                    "duration_sec": 177,
+                    "singers": "M. M. Keeravani, Harika Narayan, Varadaraj Chikkaballapura",
+                    "album": "Hari Hara Veera Mallu (Kannada) [Original Motion Picture Soundtrack]",
+                    "yt_id": "QJwfW16nKhU"
+                }
+            }
+        },
+        {
+            "slug": "evaradi_evaradi_from_hari_hara_veera_mallu_telugu",
+            "canonical_title": "Evaradi Evaradi ( From \"Hari Hara Veera Mallu\") [Telugu]",
+            "approx_duration_sec": 95,
+            "versions": {
+                "telugu": {
+                    "title": "Evaradi Evaradi ( From \"Hari Hara Veera Mallu\") [Telugu]",
+                    "id": "AbjvyGAB",
+                    "duration_sec": 95,
+                    "singers": "M. M. Keeravani, Saicharan Bhaskaruni, Hymath Mohammed, Lokeshwar Edara, P V N S Rohit, Ramajogayya Sastry",
+                    "album": "Evaradi Evaradi ( From \"Hari Hara Veera Mallu\") [Telugu]",
+                    "yt_id": "FpEMnlKXAoY"
+                },
+                "hindi": {
+                    "title": "Agan Hai Agan Hai ( From \"Hari Hara Veera Mallu\") [Hindi]",
+                    "id": "GG7-t2ik",
+                    "duration_sec": 93,
+                    "singers": "M. M. Keeravani, Saicharan Bhaskaruni, Hymath Mohammed, Lokeshwar Edara, P V N S Rohit, Abbas Tyrewala",
+                    "album": "Hari Hara Veera Mallu (Hindi) [Original Motion Picture Soundtrack]",
+                    "yt_id": "g_FjYIcEl-o"
+                },
+                "kannada": {
+                    "title": "Yaarivanu Yaarivanu ( From \"Hari Hara Veera Mallu\") [Kannada]",
+                    "id": "cG5oe1m8",
+                    "duration_sec": 95,
+                    "singers": "M. M. Keeravani, Saicharan Bhaskaruni, Hymath Mohammed, Lokeshwar Edara, P V N S Rohit, Varadaraj Chikkaballapura",
+                    "album": "Hari Hara Veera Mallu (Kannada) [Original Motion Picture Soundtrack]",
+                    "yt_id": "u-YUeAfBecs"
+                }
+            }
+        },
+        {
+            "slug": "salasala_marige_telugu",
+            "canonical_title": "Salasala Marige (From \"Hari Hara Veera Mallu\") [Telugu]",
+            "approx_duration_sec": 294,
+            "versions": {
+                "telugu": {
+                    "title": "Salasala Marige (From \"Hari Hara Veera Mallu\") [Telugu]",
+                    "id": "S9txac2J",
+                    "duration_sec": 294,
+                    "singers": "M. M. Keeravani, Saicharan Bhaskaruni, Lokeshwar Edara, Hymath Mohammed, P V N S Rohit, Lipsika Bhashyam, Harini Ivaturi, Nayana Nair, Harika Narayan, Gomathi Iyer, Chaitanya Prasad",
+                    "album": "Salasala Marige (From \"Hari Hara Veera Mallu\") [Telugu]",
+                    "yt_id": "M8mBTUzbnxo"
+                },
+                "hindi": {
+                    "title": "Jal Jal Ke Kyu (From \"Hari Hara Veera Mallu\") [Hindi]",
+                    "id": "UVc5EqZR",
+                    "duration_sec": 294,
+                    "singers": "M. M. Keeravani, Saicharan Bhaskaruni, Lokeshwar Edara, Hymath Mohammed, P V N S Rohit, Sri Soumya Varanasi, Harini Ivaturi, Gomathi Iyer, Nayana Nair, Lipsika Bhashyam, Abbas Tyrewala",
+                    "album": "Hari Hara Veera Mallu (Hindi) [Original Motion Picture Soundtrack]",
+                    "yt_id": "Cg8Kgs-7F7c"
+                },
+                "kannada": {
+                    "title": "Kudhi Kudhuyithe (From \"Hari Hara Veera Mallu\") [Kannada]",
+                    "id": "E1D-zS_l",
+                    "duration_sec": 294,
+                    "singers": "M. M. Keeravani, Saicharan Bhaskaruni, Lokeshwar Edara, Hymath Mohammed, P V N S Rohit, Sri Soumya Varanasi, Nayana Nair, Harika Narayan, Gomathi Iyer, Harini Ivaturi, Varadaraj Chikkaballapura",
+                    "album": "Hari Hara Veera Mallu (Kannada) [Original Motion Picture Soundtrack]",
+                    "yt_id": "T8LK_f5XIQQ"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/vg0n59EwKomMNJwlbt1CqlgFDI2.jpg",
+        "tv_position": "left",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/mKM3yC7kepjfs8A723dqd9hOky8.jpg",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/1gFSXInMYebLp89V2r0woRFIgZM.jpg",
+            "kannada": "https://image.tmdb.org/t/p/original/sjX8i1E6u0U6j1X3N1W4iZ44i6a.jpg",
+            "malayalam": "https://image.tmdb.org/t/p/original/ck5lZykIA7yWmZzsIgeHEjPSf0H.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/fKGAznsr068Q4T1bY5TE5tiqPnM.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/mKM3yC7kepjfs8A723dqd9hOky8.jpg"
+        }
+    }
 }

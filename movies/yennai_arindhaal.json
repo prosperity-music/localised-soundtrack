@@ -1,0 +1,178 @@
+{
+    "movie": "Yennai Arindhaal",
+    "movie_slug": "yennai_arindhaal",
+    "year": 2015,
+    "music_director": "Harris Jayaraj",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/cDuWMH2lXenwj5MfCtM9EqHONwK.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/1LSkVhc7UqkYl5kUwewj85bbkKh.jpg"
+    },
+    "songs": [
+        {
+            "slug": "yaen_ennai",
+            "canonical_title": "Yaen Ennai",
+            "approx_duration_sec": 252,
+            "versions": {
+                "tamil": {
+                    "title": "Yaen Ennai",
+                    "id": "hqt8JqdQ",
+                    "duration_sec": 252,
+                    "singers": "Harris Jayaraj, Sunitha Sarathy, Kharesma Ravichandran",
+                    "album": "Yennai Arindhaal",
+                    "yt_id": "-xXE0vcpjHU"
+                },
+                "telugu": {
+                    "title": "Nanu Gelichey Magavaadu",
+                    "id": "X-2bncLv",
+                    "duration_sec": 254,
+                    "singers": "Harris Jayaraj, Sunitha Sarathy, Kharesma Ravichandran",
+                    "album": "Yentha Vaadu Gaanie",
+                    "yt_id": "jUyEaQjeUho"
+                }
+            }
+        },
+        {
+            "slug": "mazhai_vara_pogudhae",
+            "canonical_title": "Mazhai Vara Pogudhae",
+            "approx_duration_sec": 342,
+            "versions": {
+                "tamil": {
+                    "title": "Mazhai Vara Pogudhae",
+                    "id": "N_0z0YO7",
+                    "duration_sec": 342,
+                    "singers": "Harris Jayaraj, Karthik, Emcee Jesz, Thamarai",
+                    "album": "Yennai Arindhaal",
+                    "yt_id": "RACt1djE4VI"
+                },
+                "telugu": {
+                    "title": "Mabbulu Kammeley",
+                    "id": "ZJeopMMe",
+                    "duration_sec": 341,
+                    "singers": "Harris Jayaraj, Karthik, Emcee Jesz",
+                    "album": "Yentha Vaadu Gaanie",
+                    "yt_id": "qkwB2ySJOSk"
+                }
+            }
+        },
+        {
+            "slug": "unakkenna_venum_sollu",
+            "canonical_title": "Unakkenna Venum Sollu",
+            "approx_duration_sec": 308,
+            "versions": {
+                "tamil": {
+                    "title": "Unakkenna Venum Sollu",
+                    "id": "xpf7ivHq",
+                    "duration_sec": 308,
+                    "singers": "Harris Jayaraj, Benny Dayal, Mahathi, Thamarai",
+                    "album": "Yennai Arindhaal",
+                    "yt_id": "SdcAN3dobz4"
+                },
+                "telugu": {
+                    "title": "Neekem Kaavaalo Cheppu",
+                    "id": "zZEG9g1X",
+                    "duration_sec": 310,
+                    "singers": "Harris Jayaraj, Benny Dayal, Mahathi",
+                    "album": "Yentha Vaadu Gaanie",
+                    "yt_id": "Zc2hWn67ZPk"
+                }
+            }
+        },
+        {
+            "slug": "yennai_arindhaal",
+            "canonical_title": "Yennai Arindhaal",
+            "approx_duration_sec": 346,
+            "versions": {
+                "tamil": {
+                    "title": "Yennai Arindhaal",
+                    "id": "Hl26Q0GB",
+                    "duration_sec": 346,
+                    "singers": "Harris Jayaraj, Devan Ekambaram, Mark Thomas, Abhishek",
+                    "album": "Yennai Arindhaal",
+                    "yt_id": "eeqZD2ZSwb0"
+                },
+                "telugu": {
+                    "title": "Yentha Vaadu Gaanie",
+                    "id": "tRvPUO5P",
+                    "duration_sec": 343,
+                    "singers": "Harris Jayaraj, Devan Ekambaram, Mark Thomas, Abhishek",
+                    "album": "Yentha Vaadu Gaanie",
+                    "yt_id": "Zc2hWn67ZPk"
+                }
+            }
+        },
+        {
+            "slug": "adhaaru_adhaaru",
+            "canonical_title": "Adhaaru Adhaaru",
+            "approx_duration_sec": 295,
+            "versions": {
+                "tamil": {
+                    "title": "Adhaaru Adhaaru",
+                    "id": "olP9mp5U",
+                    "duration_sec": 295,
+                    "singers": "Harris Jayaraj, Vijay Prakash, Gana Bala, Vignesh Shivan",
+                    "album": "Yennai Arindhaal",
+                    "yt_id": "Z6WFrQV5evA"
+                },
+                "telugu": {
+                    "title": "Bangaru Bangaru",
+                    "id": "abXkwrxF",
+                    "duration_sec": 297,
+                    "singers": "Harris Jayaraj, Vijay Prakash, Gana Bala",
+                    "album": "Yentha Vaadu Gaanie",
+                    "yt_id": "h8KuHZXIWNc"
+                }
+            }
+        },
+        {
+            "slug": "maya_bazaar",
+            "canonical_title": "Maya Bazaar",
+            "approx_duration_sec": 257,
+            "versions": {
+                "tamil": {
+                    "title": "Maya Bazaar",
+                    "id": "4ILsupcn",
+                    "duration_sec": 257,
+                    "singers": "Harris Jayaraj, Aalap Raju, Priya Subramanian, Velmurugan, Krishna Iyer",
+                    "album": "Yennai Arindhaal",
+                    "yt_id": "H22xJNRaNE0"
+                },
+                "telugu": {
+                    "title": "Maya Bazaar",
+                    "id": "rAR1GNxB",
+                    "duration_sec": 255,
+                    "singers": "Harris Jayaraj, Aalap Raju, Priya Subramanian, Velmurugan, Krishna Iyer",
+                    "album": "Yentha Vaadu Gaanie",
+                    "yt_id": "izVAsaJofV8"
+                }
+            }
+        },
+        {
+            "slug": "idhayathai_yedho_ondru",
+            "canonical_title": "Idhayathai Yedho Ondru",
+            "approx_duration_sec": 235,
+            "versions": {
+                "tamil": {
+                    "title": "Idhayathai Yedho Ondru",
+                    "id": "bekTKd9_",
+                    "duration_sec": 235,
+                    "singers": "Harris Jayaraj, Chinmayi, Thamarai",
+                    "album": "Yennai Arindhaal",
+                    "yt_id": "xCQE1R07FwM"
+                },
+                "telugu": {
+                    "title": "Manasuna Edho Raagam",
+                    "id": "Th4ah2lp",
+                    "duration_sec": 233,
+                    "singers": "Harris Jayaraj, Chinmayi",
+                    "album": "Yentha Vaadu Gaanie",
+                    "yt_id": "0QnlQ3gsC2c"
+                }
+            }
+        }
+    ]
+}

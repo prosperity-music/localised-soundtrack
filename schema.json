@@ -14,6 +14,32 @@
       "items": { "type": "string" },
       "description": "List of available official languages (telugu, hindi, tamil, kannada, malayalam, etc.)"
     },
+    "artwork": {
+      "type": "object",
+      "description": "Optional manual artwork overrides for TV (wide + position) and Phone (default + per-language)",
+      "properties": {
+        "tv_wide_url": { "type": "string", "description": "Wide 16:9 poster/backdrop URL for TV" },
+        "tv_position": { "type": "string", "enum": ["left", "right", "center"], "description": "Focal alignment on TV" },
+        "tv_wide_by_lang": {
+          "type": "object",
+          "description": "Per-language TV wide poster URL and position",
+          "additionalProperties": {
+            "type": "object",
+            "required": ["url"],
+            "properties": {
+              "url": { "type": "string" },
+              "position": { "type": "string", "enum": ["left", "right", "center"] }
+            }
+          }
+        },
+        "phone_cover_url": { "type": "string", "description": "Default square/portrait cover URL for Phone" },
+        "phone_covers_by_lang": {
+          "type": "object",
+          "description": "Per-language Phone cover URLs keyed by language",
+          "additionalProperties": { "type": "string" }
+        }
+      }
+    },
     "songs": {
       "type": "array",
       "items": {
@@ -23,6 +49,8 @@
           "slug": { "type": "string", "description": "Song slug (e.g. naatu_naatu)" },
           "canonical_title": { "type": "string", "description": "Original primary title" },
           "approx_duration_sec": { "type": "integer" },
+          "tv_wide_url": { "type": "string", "description": "Optional per-song TV wide poster override" },
+          "tv_position": { "type": "string", "enum": ["left", "right", "center"] },
           "versions": {
             "type": "object",
             "description": "Language keyed map of song metadata",
@@ -34,7 +62,8 @@
                 "id": { "type": "string", "description": "JioSaavn song ID" },
                 "duration_sec": { "type": "integer" },
                 "singers": { "type": "string" },
-                "album": { "type": "string" }
+                "album": { "type": "string" },
+                "cover_url": { "type": "string", "description": "Optional per-song per-language Phone cover URL" }
               }
             }
           }

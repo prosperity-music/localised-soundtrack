@@ -1,201 +1,206 @@
-﻿{
-    "movie":  "Geethanjali",
-    "movie_slug":  "geethanjali",
-    "year":  1989,
-    "music_director":  "Ilaiyaraaja",
-    "languages":  [
-                      "telugu",
-                      "tamil"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "jallantha",
-                      "canonical_title":  "Jallantha",
-                      "approx_duration_sec":  248,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Jallantha",
-                                                      "id":  "pW07pw6w",
-                                                      "duration_sec":  248,
-                                                      "singers":  "Ilaiyaraaja, K. S. Chithra",
-                                                      "album":  "Geetanjali",
-                                                      "yt_id":  "UvbdGV100HI"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "jagada_jagada",
-                      "canonical_title":  "Jagada Jagada",
-                      "approx_duration_sec":  264,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Jagada Jagada",
-                                                      "id":  "SxEbafeb",
-                                                      "duration_sec":  264,
-                                                      "singers":  "Ilaiyaraaja, S.P. Balasubrahmanyam",
-                                                      "album":  "Geetanjali",
-                                                      "yt_id":  "hQDJbbJUzHQ"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Aathaadi Ammadi",
-                                                     "id":  "_8-c7yEC",
-                                                     "duration_sec":  263,
-                                                     "singers":  "Ilaiyaraaja, K. S. Chithra",
-                                                     "album":  "Idhayathai Thirudadhey",
-                                                     "yt_id":  "KJAkssruPVg"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "nandikonda",
-                      "canonical_title":  "Nandikonda",
-                      "approx_duration_sec":  302,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Nandikonda",
-                                                      "id":  "RYV2yaRL",
-                                                      "duration_sec":  302,
-                                                      "singers":  "Ilaiyaraaja, S.P. Balasubrahmanyam, K. S. Chithra",
-                                                      "album":  "Geetanjali",
-                                                      "yt_id":  "o2eLnTMpPxA"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "aamani",
-                      "canonical_title":  "Aamani",
-                      "approx_duration_sec":  276,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Aamani",
-                                                      "id":  "zb21crKr",
-                                                      "duration_sec":  276,
-                                                      "singers":  "Ilaiyaraaja, S.P. Balasubrahmanyam",
-                                                      "album":  "Geetanjali",
-                                                      "yt_id":  "JK9Vjy_gVL4"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Vidiya Vidiya Nadanam",
-                                                     "id":  "z9-YAiHw",
-                                                     "duration_sec":  277,
-                                                     "singers":  "Ilaiyaraaja, Mano",
-                                                     "album":  "Idhayathai Thirudadhey",
-                                                     "yt_id":  "S1zbhZ94Buo"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "o_papa_lali",
-                      "canonical_title":  "O Papa Lali",
-                      "approx_duration_sec":  267,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "O Papa Lali",
-                                                      "id":  "GiYoYeU-",
-                                                      "duration_sec":  267,
-                                                      "singers":  "Ilaiyaraaja, S.P. Balasubrahmanyam",
-                                                      "album":  "Geetanjali",
-                                                      "yt_id":  "Lh2cQeKtn-w"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "o_priya",
-                      "canonical_title":  "O Priya",
-                      "approx_duration_sec":  344,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "O Priya",
-                                                      "id":  "AGabVc6n",
-                                                      "duration_sec":  344,
-                                                      "singers":  "Ilaiyaraaja, S.P. Balasubrahmanyam, K. S. Chithra",
-                                                      "album":  "Geetanjali",
-                                                      "yt_id":  "5EyQzK811AM"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "om_namaha",
-                      "canonical_title":  "Om Namaha",
-                      "approx_duration_sec":  243,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Om Namaha",
-                                                      "id":  "H9Y4ptUM",
-                                                      "duration_sec":  243,
-                                                      "singers":  "Ilaiyaraaja, S.P. Balasubrahmanyam, S. Janaki",
-                                                      "album":  "Geetanjali",
-                                                      "yt_id":  "SxwcqTVWgXI"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Om Namaha",
-                                                     "id":  "cPZZUCcb",
-                                                     "duration_sec":  254,
-                                                     "singers":  "Ilaiyaraaja, S. Janaki, Mano",
-                                                     "album":  "Idhayathai Thirudadhey",
-                                                     "yt_id":  "snamJSLMly4"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "o_priya_priya",
-                      "canonical_title":  "O Priya Priya",
-                      "approx_duration_sec":  361,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "O Priya Priya",
-                                                     "id":  "Pb0YMTh6",
-                                                     "duration_sec":  361,
-                                                     "singers":  "Ilaiyaraaja, K. S. Chithra, Mano",
-                                                     "album":  "Idhayathai Thirudadhey",
-                                                     "yt_id":  "-5ivefbWHHs"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kaatukkulle_paatu_sollum",
-                      "canonical_title":  "Kaatukkulle Paatu Sollum",
-                      "approx_duration_sec":  318,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kaatukkulle Paatu Sollum",
-                                                     "id":  "t7NQt_JU",
-                                                     "duration_sec":  318,
-                                                     "singers":  "Ilaiyaraaja, K. S. Chithra, Mano",
-                                                     "album":  "Idhayathai Thirudadhey",
-                                                     "yt_id":  "NKmGGkvqcuM"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "oh_papa_laali",
-                      "canonical_title":  "Oh Papa Laali",
-                      "approx_duration_sec":  280,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Oh Papa Laali",
-                                                     "id":  "l929bSFO",
-                                                     "duration_sec":  280,
-                                                     "singers":  "Ilaiyaraaja, Mano",
-                                                     "album":  "Idhayathai Thirudadhey",
-                                                     "yt_id":  "vng_HZ2CXeM"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kaaviyam_paadava",
-                      "canonical_title":  "Kaaviyam Paadava",
-                      "approx_duration_sec":  290,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kaaviyam Paadava",
-                                                     "id":  "_K7S3Myz",
-                                                     "duration_sec":  290,
-                                                     "singers":  "Ilaiyaraaja, Mano",
-                                                     "album":  "Idhayathai Thirudadhey",
-                                                     "yt_id":  "YjZ8ND1RdUY"
-                                                 }
-                                   }
-                  }
-              ]
+{
+    "movie": "Geethanjali",
+    "movie_slug": "geethanjali",
+    "year": 1989,
+    "music_director": "Ilaiyaraaja",
+    "languages": [
+        "telugu",
+        "tamil"
+    ],
+    "songs": [
+        {
+            "slug": "jallantha",
+            "canonical_title": "Jallantha",
+            "approx_duration_sec": 248,
+            "versions": {
+                "telugu": {
+                    "title": "Jallantha",
+                    "id": "pW07pw6w",
+                    "duration_sec": 248,
+                    "singers": "Ilaiyaraaja, K. S. Chithra",
+                    "album": "Geetanjali",
+                    "yt_id": "UvbdGV100HI"
+                }
+            }
+        },
+        {
+            "slug": "jagada_jagada",
+            "canonical_title": "Jagada Jagada",
+            "approx_duration_sec": 264,
+            "versions": {
+                "telugu": {
+                    "title": "Jagada Jagada",
+                    "id": "SxEbafeb",
+                    "duration_sec": 264,
+                    "singers": "Ilaiyaraaja, S.P. Balasubrahmanyam",
+                    "album": "Geetanjali",
+                    "yt_id": "hQDJbbJUzHQ"
+                },
+                "tamil": {
+                    "title": "Aathaadi Ammadi",
+                    "id": "_8-c7yEC",
+                    "duration_sec": 263,
+                    "singers": "Ilaiyaraaja, K. S. Chithra",
+                    "album": "Idhayathai Thirudadhey",
+                    "yt_id": "KJAkssruPVg"
+                }
+            }
+        },
+        {
+            "slug": "nandikonda",
+            "canonical_title": "Nandikonda",
+            "approx_duration_sec": 302,
+            "versions": {
+                "telugu": {
+                    "title": "Nandikonda",
+                    "id": "RYV2yaRL",
+                    "duration_sec": 302,
+                    "singers": "Ilaiyaraaja, S.P. Balasubrahmanyam, K. S. Chithra",
+                    "album": "Geetanjali",
+                    "yt_id": "o2eLnTMpPxA"
+                }
+            }
+        },
+        {
+            "slug": "aamani",
+            "canonical_title": "Aamani",
+            "approx_duration_sec": 276,
+            "versions": {
+                "telugu": {
+                    "title": "Aamani",
+                    "id": "zb21crKr",
+                    "duration_sec": 276,
+                    "singers": "Ilaiyaraaja, S.P. Balasubrahmanyam",
+                    "album": "Geetanjali",
+                    "yt_id": "JK9Vjy_gVL4"
+                },
+                "tamil": {
+                    "title": "Vidiya Vidiya Nadanam",
+                    "id": "z9-YAiHw",
+                    "duration_sec": 277,
+                    "singers": "Ilaiyaraaja, Mano",
+                    "album": "Idhayathai Thirudadhey",
+                    "yt_id": "S1zbhZ94Buo"
+                }
+            }
+        },
+        {
+            "slug": "o_papa_lali",
+            "canonical_title": "O Papa Lali",
+            "approx_duration_sec": 267,
+            "versions": {
+                "telugu": {
+                    "title": "O Papa Lali",
+                    "id": "GiYoYeU-",
+                    "duration_sec": 267,
+                    "singers": "Ilaiyaraaja, S.P. Balasubrahmanyam",
+                    "album": "Geetanjali",
+                    "yt_id": "Lh2cQeKtn-w"
+                }
+            }
+        },
+        {
+            "slug": "o_priya",
+            "canonical_title": "O Priya",
+            "approx_duration_sec": 344,
+            "versions": {
+                "telugu": {
+                    "title": "O Priya",
+                    "id": "AGabVc6n",
+                    "duration_sec": 344,
+                    "singers": "Ilaiyaraaja, S.P. Balasubrahmanyam, K. S. Chithra",
+                    "album": "Geetanjali",
+                    "yt_id": "5EyQzK811AM"
+                }
+            }
+        },
+        {
+            "slug": "om_namaha",
+            "canonical_title": "Om Namaha",
+            "approx_duration_sec": 243,
+            "versions": {
+                "telugu": {
+                    "title": "Om Namaha",
+                    "id": "H9Y4ptUM",
+                    "duration_sec": 243,
+                    "singers": "Ilaiyaraaja, S.P. Balasubrahmanyam, S. Janaki",
+                    "album": "Geetanjali",
+                    "yt_id": "SxwcqTVWgXI"
+                },
+                "tamil": {
+                    "title": "Om Namaha",
+                    "id": "cPZZUCcb",
+                    "duration_sec": 254,
+                    "singers": "Ilaiyaraaja, S. Janaki, Mano",
+                    "album": "Idhayathai Thirudadhey",
+                    "yt_id": "snamJSLMly4"
+                }
+            }
+        },
+        {
+            "slug": "o_priya_priya",
+            "canonical_title": "O Priya Priya",
+            "approx_duration_sec": 361,
+            "versions": {
+                "tamil": {
+                    "title": "O Priya Priya",
+                    "id": "Pb0YMTh6",
+                    "duration_sec": 361,
+                    "singers": "Ilaiyaraaja, K. S. Chithra, Mano",
+                    "album": "Idhayathai Thirudadhey",
+                    "yt_id": "-5ivefbWHHs"
+                }
+            }
+        },
+        {
+            "slug": "kaatukkulle_paatu_sollum",
+            "canonical_title": "Kaatukkulle Paatu Sollum",
+            "approx_duration_sec": 318,
+            "versions": {
+                "tamil": {
+                    "title": "Kaatukkulle Paatu Sollum",
+                    "id": "t7NQt_JU",
+                    "duration_sec": 318,
+                    "singers": "Ilaiyaraaja, K. S. Chithra, Mano",
+                    "album": "Idhayathai Thirudadhey",
+                    "yt_id": "NKmGGkvqcuM"
+                }
+            }
+        },
+        {
+            "slug": "oh_papa_laali",
+            "canonical_title": "Oh Papa Laali",
+            "approx_duration_sec": 280,
+            "versions": {
+                "tamil": {
+                    "title": "Oh Papa Laali",
+                    "id": "l929bSFO",
+                    "duration_sec": 280,
+                    "singers": "Ilaiyaraaja, Mano",
+                    "album": "Idhayathai Thirudadhey",
+                    "yt_id": "vng_HZ2CXeM"
+                }
+            }
+        },
+        {
+            "slug": "kaaviyam_paadava",
+            "canonical_title": "Kaaviyam Paadava",
+            "approx_duration_sec": 290,
+            "versions": {
+                "tamil": {
+                    "title": "Kaaviyam Paadava",
+                    "id": "_K7S3Myz",
+                    "duration_sec": 290,
+                    "singers": "Ilaiyaraaja, Mano",
+                    "album": "Idhayathai Thirudadhey",
+                    "yt_id": "YjZ8ND1RdUY"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/b2p8GKgeylD0o0Ka9FfSbBYXQMg.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/qZVWloCwvgP5JtaqBWoFY6YspzT.jpg"
+    }
 }

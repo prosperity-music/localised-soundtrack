@@ -1,137 +1,142 @@
-﻿{
-    "movie":  "Major",
-    "movie_slug":  "major",
-    "year":  2022,
-    "music_director":  "Sricharan Pakala",
-    "languages":  [
-                      "hindi",
-                      "malayalam",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "oh_isha",
-                      "canonical_title":  "Oh Isha",
-                      "approx_duration_sec":  186,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Oh Isha",
-                                                     "id":  "15nTXMp1",
-                                                     "duration_sec":  186,
-                                                     "singers":  "Armaan Malik, Chinmayi Sripada",
-                                                     "album":  "Major",
-                                                     "yt_id":  "05JOpxK-yfE"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Oh Isha",
-                                                         "id":  "JA076LSp",
-                                                         "duration_sec":  186,
-                                                         "singers":  "Sooraj Santhosh",
-                                                         "album":  "Major - Malayalam",
-                                                         "yt_id":  "hhaCLXKf6L4"
-                                                     },
-                                       "telugu":  {
-                                                      "title":  "Oh Isha",
-                                                      "id":  "azpaEnvz",
-                                                      "duration_sec":  186,
-                                                      "singers":  "Armaan Malik, Chinmayi Sripada",
-                                                      "album":  "Major - Telugu",
-                                                      "yt_id":  "ed5uHQ11Oe0"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "saathiya",
-                      "canonical_title":  "Saathiya",
-                      "approx_duration_sec":  214,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Saathiya",
-                                                     "id":  "0PeaAd4l",
-                                                     "duration_sec":  214,
-                                                     "singers":  "Javed Ali",
-                                                     "album":  "Major",
-                                                     "yt_id":  "QSQPqdFWkeE"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Pon Malare",
-                                                         "id":  "oP5OhOMM",
-                                                         "duration_sec":  214,
-                                                         "singers":  "Ayraan",
-                                                         "album":  "Major - Malayalam",
-                                                         "yt_id":  "9ELVcl2weAI"
-                                                     },
-                                       "telugu":  {
-                                                      "title":  "Hrudayama",
-                                                      "id":  "MiOQrnj0",
-                                                      "duration_sec":  214,
-                                                      "singers":  "Sid Sriram",
-                                                      "album":  "Major - Telugu",
-                                                      "yt_id":  "fc0c2uVB7Dg"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "jana_gana_mana",
-                      "canonical_title":  "Jana Gana Mana",
-                      "approx_duration_sec":  244,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Jana Gana Mana",
-                                                     "id":  "2_tBUxhO",
-                                                     "duration_sec":  244,
-                                                     "singers":  "Amit Mishra",
-                                                     "album":  "Major",
-                                                     "yt_id":  "s6Gz1Yffbzw"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Jana Gana Mana",
-                                                         "id":  "h3M1oDMq",
-                                                         "duration_sec":  244,
-                                                         "singers":  "Tojan Toby",
-                                                         "album":  "Major - Malayalam",
-                                                         "yt_id":  "184US4tN8r4"
-                                                     },
-                                       "telugu":  {
-                                                      "title":  "Jana Gana Mana",
-                                                      "id":  "vWLfwaB7",
-                                                      "duration_sec":  244,
-                                                      "singers":  "Tojan Toby",
-                                                      "album":  "Major - Telugu",
-                                                      "yt_id":  "3xKpG_QHtNQ"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "mere_laalna",
-                      "canonical_title":  "Mere Laalna",
-                      "approx_duration_sec":  222,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Mere Laalna",
-                                                     "id":  "OvDBoIQl",
-                                                     "duration_sec":  222,
-                                                     "singers":  "K. S. Chithra",
-                                                     "album":  "Major",
-                                                     "yt_id":  "UtHJMvjHOHk"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Naru Vennilaa",
-                                                         "id":  "XsFkp7al",
-                                                         "duration_sec":  222,
-                                                         "singers":  "K. S. Chithra",
-                                                         "album":  "Major - Malayalam",
-                                                         "yt_id":  "h1vJgt_hK3g"
-                                                     },
-                                       "telugu":  {
-                                                      "title":  "Kanna Kanna",
-                                                      "id":  "xZZRN919",
-                                                      "duration_sec":  222,
-                                                      "singers":  "K. S. Chithra",
-                                                      "album":  "Major - Telugu",
-                                                      "yt_id":  "twZ_GhwQta0"
-                                                  }
-                                   }
-                  }
-              ]
+{
+    "movie": "Major",
+    "movie_slug": "major",
+    "year": 2022,
+    "music_director": "Sricharan Pakala",
+    "languages": [
+        "hindi",
+        "malayalam",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "oh_isha",
+            "canonical_title": "Oh Isha",
+            "approx_duration_sec": 186,
+            "versions": {
+                "hindi": {
+                    "title": "Oh Isha",
+                    "id": "15nTXMp1",
+                    "duration_sec": 186,
+                    "singers": "Armaan Malik, Chinmayi Sripada",
+                    "album": "Major",
+                    "yt_id": "05JOpxK-yfE"
+                },
+                "malayalam": {
+                    "title": "Oh Isha",
+                    "id": "JA076LSp",
+                    "duration_sec": 186,
+                    "singers": "Sooraj Santhosh",
+                    "album": "Major - Malayalam",
+                    "yt_id": "hhaCLXKf6L4"
+                },
+                "telugu": {
+                    "title": "Oh Isha",
+                    "id": "azpaEnvz",
+                    "duration_sec": 186,
+                    "singers": "Armaan Malik, Chinmayi Sripada",
+                    "album": "Major - Telugu",
+                    "yt_id": "ed5uHQ11Oe0"
+                }
+            }
+        },
+        {
+            "slug": "saathiya",
+            "canonical_title": "Saathiya",
+            "approx_duration_sec": 214,
+            "versions": {
+                "hindi": {
+                    "title": "Saathiya",
+                    "id": "0PeaAd4l",
+                    "duration_sec": 214,
+                    "singers": "Javed Ali",
+                    "album": "Major",
+                    "yt_id": "QSQPqdFWkeE"
+                },
+                "malayalam": {
+                    "title": "Pon Malare",
+                    "id": "oP5OhOMM",
+                    "duration_sec": 214,
+                    "singers": "Ayraan",
+                    "album": "Major - Malayalam",
+                    "yt_id": "9ELVcl2weAI"
+                },
+                "telugu": {
+                    "title": "Hrudayama",
+                    "id": "MiOQrnj0",
+                    "duration_sec": 214,
+                    "singers": "Sid Sriram",
+                    "album": "Major - Telugu",
+                    "yt_id": "fc0c2uVB7Dg"
+                }
+            }
+        },
+        {
+            "slug": "jana_gana_mana",
+            "canonical_title": "Jana Gana Mana",
+            "approx_duration_sec": 244,
+            "versions": {
+                "hindi": {
+                    "title": "Jana Gana Mana",
+                    "id": "2_tBUxhO",
+                    "duration_sec": 244,
+                    "singers": "Amit Mishra",
+                    "album": "Major",
+                    "yt_id": "s6Gz1Yffbzw"
+                },
+                "malayalam": {
+                    "title": "Jana Gana Mana",
+                    "id": "h3M1oDMq",
+                    "duration_sec": 244,
+                    "singers": "Tojan Toby",
+                    "album": "Major - Malayalam",
+                    "yt_id": "184US4tN8r4"
+                },
+                "telugu": {
+                    "title": "Jana Gana Mana",
+                    "id": "vWLfwaB7",
+                    "duration_sec": 244,
+                    "singers": "Tojan Toby",
+                    "album": "Major - Telugu",
+                    "yt_id": "3xKpG_QHtNQ"
+                }
+            }
+        },
+        {
+            "slug": "mere_laalna",
+            "canonical_title": "Mere Laalna",
+            "approx_duration_sec": 222,
+            "versions": {
+                "hindi": {
+                    "title": "Mere Laalna",
+                    "id": "OvDBoIQl",
+                    "duration_sec": 222,
+                    "singers": "K. S. Chithra",
+                    "album": "Major",
+                    "yt_id": "UtHJMvjHOHk"
+                },
+                "malayalam": {
+                    "title": "Naru Vennilaa",
+                    "id": "XsFkp7al",
+                    "duration_sec": 222,
+                    "singers": "K. S. Chithra",
+                    "album": "Major - Malayalam",
+                    "yt_id": "h1vJgt_hK3g"
+                },
+                "telugu": {
+                    "title": "Kanna Kanna",
+                    "id": "xZZRN919",
+                    "duration_sec": 222,
+                    "singers": "K. S. Chithra",
+                    "album": "Major - Telugu",
+                    "yt_id": "twZ_GhwQta0"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/jI9ShmxK17AK0Or9KHcD5Yt2cUi.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/uuNYT6VOZb8sgeGjqDlwKj0xQRN.jpg"
+    }
 }

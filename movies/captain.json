@@ -1,355 +1,364 @@
 {
-    "movie":  "Captain",
-    "movie_slug":  "captain",
-    "year":  2022,
-    "music_director":  "D. Imman",
-    "languages":  [
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "ninaivugal",
-                      "canonical_title":  "Ninaivugal",
-                      "approx_duration_sec":  267,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Ninaivugal",
-                                                     "id":  "SAo-HZdy",
-                                                     "duration_sec":  267,
-                                                     "singers":  "Yuvan Shankar Raja",
-                                                     "album":  "Captain",
-                                                     "yt_id":  "_VFJiMmvZkg",
-                                                     "alt_ids":  [
-                                                                     "GMfAk2fj",
-                                                                     "K2YinSpz"
-                                                                 ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Mathurame",
-                                                      "id":  "vO_rBvAZ",
-                                                      "duration_sec":  266,
-                                                      "singers":  "Yazin Nizar",
-                                                      "album":  "Captain",
-                                                      "yt_id":  "dLvW9rvqw0Y",
-                                                      "alt_yt_ids":  [
-                                                                         "aWzd0jE8Cek"
-                                                                     ]
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kylaa",
-                      "canonical_title":  "Kylaa",
-                      "approx_duration_sec":  266,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kylaa",
-                                                     "id":  "zvGm_EtO",
-                                                     "duration_sec":  266,
-                                                     "singers":  "Shreya Ghoshal",
-                                                     "album":  "Captain",
-                                                     "yt_id":  "7snVmhEL4vw",
-                                                     "alt_ids":  [
-                                                                     "V7miYaOV",
-                                                                     "c1tf4-tQ"
-                                                                 ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kylaa",
-                                                      "id":  "Sr6dStd-",
-                                                      "duration_sec":  266,
-                                                      "singers":  "Yazin Nizar",
-                                                      "album":  "Captain",
-                                                      "yt_id":  "_FmpODh-OHY",
-                                                      "alt_yt_ids":  [
-                                                                         "S0jmEgOsf_A"
-                                                                     ]
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "hear_the_roar",
-                      "canonical_title":  "Hear The Roar",
-                      "approx_duration_sec":  82,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Hear The Roar",
-                                                     "id":  "7TEN5XIS",
-                                                     "duration_sec":  82,
-                                                     "singers":  "",
-                                                     "album":  "Captain",
-                                                     "yt_id":  "4K-_Um85MJQ",
-                                                     "alt_ids":  [
-                                                                     "80pi1JGV",
-                                                                     "6c4HGUaj"
-                                                                 ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Hear The Roar",
-                                                      "id":  "-Md0rA8E",
-                                                      "duration_sec":  82,
-                                                      "singers":  "D. Imman",
-                                                      "album":  "Captain",
-                                                      "yt_id":  "-9jLVCE2tug"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "akkrinai_naan",
-                      "canonical_title":  "Akkrinai Naan",
-                      "approx_duration_sec":  231,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Akkrinai Naan",
-                                                     "id":  "eHyDB9TK",
-                                                     "duration_sec":  231,
-                                                     "singers":  "Arivu",
-                                                     "album":  "Captain",
-                                                     "yt_id":  "fhMvZmjzpN0",
-                                                     "alt_ids":  [
-                                                                     "7Yspyt2K",
-                                                                     "4OFkdFg-"
-                                                                 ]
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "you_are_a_fighter",
-                      "canonical_title":  "You Are A Fighter",
-                      "approx_duration_sec":  241,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "You Are A Fighter",
-                                                     "id":  "ZF0qErVr",
-                                                     "duration_sec":  241,
-                                                     "singers":  "D. Imman",
-                                                     "album":  "Captain",
-                                                     "yt_id":  "SJTnanu6EP8",
-                                                     "alt_ids":  [
-                                                                     "9kMMtCHq"
-                                                                 ],
-                                                     "alt_yt_ids":  [
-                                                                        "yoXvoxb__xQ"
-                                                                    ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "You Are A Fighter",
-                                                      "id":  "RkF9ZkhR",
-                                                      "duration_sec":  241,
-                                                      "singers":  "D. Imman",
-                                                      "album":  "Captain",
-                                                      "yt_id":  "zvq0DUePDS4"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "captain_strike_minus_one",
-                      "canonical_title":  "Captain Strike - Minus One",
-                      "approx_duration_sec":  87,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Captain Strike - Minus One",
-                                                     "id":  "pm77Hs46",
-                                                     "duration_sec":  87,
-                                                     "singers":  "",
-                                                     "album":  "Captain",
-                                                     "yt_id":  "boHpGUDIu78",
-                                                     "alt_ids":  [
-                                                                     "RycVsq0S"
-                                                                 ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Captain Strike - Minus One",
-                                                      "id":  "x_cxzUfQ",
-                                                      "duration_sec":  87,
-                                                      "singers":  "D. Imman",
-                                                      "album":  "Captain",
-                                                      "yt_id":  "4BWGaYvaei4"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "sector_42_minus_one",
-                      "canonical_title":  "Sector 42 - Minus One",
-                      "approx_duration_sec":  60,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Sector 42 - Minus One",
-                                                     "id":  "m4_87qnM",
-                                                     "duration_sec":  60,
-                                                     "singers":  "",
-                                                     "album":  "Captain",
-                                                     "yt_id":  "HUHr3xKjvss",
-                                                     "alt_ids":  [
-                                                                     "eSCM_VCV"
-                                                                 ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Sector 42 - Minus One",
-                                                      "id":  "kgrIA_wC",
-                                                      "duration_sec":  60,
-                                                      "singers":  "D. Imman",
-                                                      "album":  "Captain",
-                                                      "yt_id":  "_Z8GPWr1fck"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "friends_forever_minus_one",
-                      "canonical_title":  "Friends Forever - Minus One",
-                      "approx_duration_sec":  194,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Friends Forever - Minus One",
-                                                     "id":  "ejUtvUNv",
-                                                     "duration_sec":  194,
-                                                     "singers":  "",
-                                                     "album":  "Captain",
-                                                     "yt_id":  "WXaZXF2w0EE",
-                                                     "alt_ids":  [
-                                                                     "DEr3omPP"
-                                                                 ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Friends Forever - Minus One",
-                                                      "id":  "KnwJVASE",
-                                                      "duration_sec":  194,
-                                                      "singers":  "D. Imman",
-                                                      "album":  "Captain",
-                                                      "yt_id":  "vijiFOt-Xw8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "minotaur_minus_one",
-                      "canonical_title":  "Minotaur - Minus One",
-                      "approx_duration_sec":  98,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Minotaur - Minus One",
-                                                     "id":  "hsmbqBTW",
-                                                     "duration_sec":  98,
-                                                     "singers":  "",
-                                                     "album":  "Captain",
-                                                     "yt_id":  "ZHOhN1yZ2Rg",
-                                                     "alt_ids":  [
-                                                                     "021PY_H8"
-                                                                 ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Minotaur - Minus One",
-                                                      "id":  "H3s7SMal",
-                                                      "duration_sec":  98,
-                                                      "singers":  "D. Imman",
-                                                      "album":  "Captain",
-                                                      "yt_id":  "_KTv2NBu074"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "the_king_has_come_minus_one",
-                      "canonical_title":  "The King Has Come - Minus One",
-                      "approx_duration_sec":  117,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "The King Has Come - Minus One",
-                                                     "id":  "kSn9AEfm",
-                                                     "duration_sec":  117,
-                                                     "singers":  "",
-                                                     "album":  "Captain",
-                                                     "yt_id":  "ddB2hq4fwZ8",
-                                                     "alt_ids":  [
-                                                                     "-hIdG1Xs"
-                                                                 ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "The King Has Come - Minus One",
-                                                      "id":  "tOOUnUBU",
-                                                      "duration_sec":  117,
-                                                      "singers":  "D. Imman",
-                                                      "album":  "Captain",
-                                                      "yt_id":  "wcZ2AHipDGw"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "gen_next_minus_one",
-                      "canonical_title":  "Gen Next - Minus One",
-                      "approx_duration_sec":  119,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Gen Next - Minus One",
-                                                     "id":  "goo-OH2F",
-                                                     "duration_sec":  119,
-                                                     "singers":  "",
-                                                     "album":  "Captain",
-                                                     "yt_id":  "8De5MpGnlag",
-                                                     "alt_ids":  [
-                                                                     "laUCXb1S"
-                                                                 ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Gen Next - Minus One",
-                                                      "id":  "TEc9HCEZ",
-                                                      "duration_sec":  119,
-                                                      "singers":  "D. Imman",
-                                                      "album":  "Captain",
-                                                      "yt_id":  "YYcKa75U8v4"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "ninaivugal_instrumental",
-                      "canonical_title":  "Ninaivugal - Instrumental",
-                      "approx_duration_sec":  267,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Ninaivugal - Instrumental",
-                                                     "id":  "zOyLpHBp",
-                                                     "duration_sec":  267,
-                                                     "singers":  "",
-                                                     "album":  "Captain",
-                                                     "yt_id":  "bK4MP6bpN8c",
-                                                     "alt_ids":  [
-                                                                     "udza0CtN"
-                                                                 ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Mathurame - Instrumental",
-                                                      "id":  "RI6u9xtt",
-                                                      "duration_sec":  266,
-                                                      "singers":  "D. Imman",
-                                                      "album":  "Captain",
-                                                      "yt_id":  "oLwBkYBmydA"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kylaa_instrumental",
-                      "canonical_title":  "Kylaa - Instrumental",
-                      "approx_duration_sec":  266,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kylaa - Instrumental",
-                                                     "id":  "SKCXZ_mS",
-                                                     "duration_sec":  266,
-                                                     "singers":  "",
-                                                     "album":  "Captain",
-                                                     "yt_id":  "05xbXxMOgeU",
-                                                     "alt_ids":  [
-                                                                     "hFIobTYa"
-                                                                 ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kylaa - Instrumental",
-                                                      "id":  "eaBtq2-5",
-                                                      "duration_sec":  266,
-                                                      "singers":  "D. Imman",
-                                                      "album":  "Captain",
-                                                      "yt_id":  "8dZ7wKzuG_M"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Captain",
+    "movie_slug": "captain",
+    "year": 2022,
+    "music_director": "D. Imman",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "ninaivugal",
+            "canonical_title": "Ninaivugal",
+            "approx_duration_sec": 267,
+            "versions": {
+                "tamil": {
+                    "title": "Ninaivugal",
+                    "id": "SAo-HZdy",
+                    "duration_sec": 267,
+                    "singers": "Yuvan Shankar Raja",
+                    "album": "Captain",
+                    "yt_id": "_VFJiMmvZkg",
+                    "alt_ids": [
+                        "GMfAk2fj",
+                        "K2YinSpz"
+                    ]
+                },
+                "telugu": {
+                    "title": "Mathurame",
+                    "id": "vO_rBvAZ",
+                    "duration_sec": 266,
+                    "singers": "Yazin Nizar",
+                    "album": "Captain",
+                    "yt_id": "dLvW9rvqw0Y",
+                    "alt_yt_ids": [
+                        "aWzd0jE8Cek"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "kylaa",
+            "canonical_title": "Kylaa",
+            "approx_duration_sec": 266,
+            "versions": {
+                "tamil": {
+                    "title": "Kylaa",
+                    "id": "zvGm_EtO",
+                    "duration_sec": 266,
+                    "singers": "Shreya Ghoshal",
+                    "album": "Captain",
+                    "yt_id": "7snVmhEL4vw",
+                    "alt_ids": [
+                        "V7miYaOV",
+                        "c1tf4-tQ"
+                    ]
+                },
+                "telugu": {
+                    "title": "Kylaa",
+                    "id": "Sr6dStd-",
+                    "duration_sec": 266,
+                    "singers": "Yazin Nizar",
+                    "album": "Captain",
+                    "yt_id": "_FmpODh-OHY",
+                    "alt_yt_ids": [
+                        "S0jmEgOsf_A"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "hear_the_roar",
+            "canonical_title": "Hear The Roar",
+            "approx_duration_sec": 82,
+            "versions": {
+                "tamil": {
+                    "title": "Hear The Roar",
+                    "id": "7TEN5XIS",
+                    "duration_sec": 82,
+                    "singers": "",
+                    "album": "Captain",
+                    "yt_id": "4K-_Um85MJQ",
+                    "alt_ids": [
+                        "80pi1JGV",
+                        "6c4HGUaj"
+                    ]
+                },
+                "telugu": {
+                    "title": "Hear The Roar",
+                    "id": "-Md0rA8E",
+                    "duration_sec": 82,
+                    "singers": "D. Imman",
+                    "album": "Captain",
+                    "yt_id": "-9jLVCE2tug"
+                }
+            }
+        },
+        {
+            "slug": "akkrinai_naan",
+            "canonical_title": "Akkrinai Naan",
+            "approx_duration_sec": 231,
+            "versions": {
+                "tamil": {
+                    "title": "Akkrinai Naan",
+                    "id": "eHyDB9TK",
+                    "duration_sec": 231,
+                    "singers": "Arivu",
+                    "album": "Captain",
+                    "yt_id": "fhMvZmjzpN0",
+                    "alt_ids": [
+                        "7Yspyt2K",
+                        "4OFkdFg-"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "you_are_a_fighter",
+            "canonical_title": "You Are A Fighter",
+            "approx_duration_sec": 241,
+            "versions": {
+                "tamil": {
+                    "title": "You Are A Fighter",
+                    "id": "ZF0qErVr",
+                    "duration_sec": 241,
+                    "singers": "D. Imman",
+                    "album": "Captain",
+                    "yt_id": "SJTnanu6EP8",
+                    "alt_ids": [
+                        "9kMMtCHq"
+                    ],
+                    "alt_yt_ids": [
+                        "yoXvoxb__xQ"
+                    ]
+                },
+                "telugu": {
+                    "title": "You Are A Fighter",
+                    "id": "RkF9ZkhR",
+                    "duration_sec": 241,
+                    "singers": "D. Imman",
+                    "album": "Captain",
+                    "yt_id": "zvq0DUePDS4"
+                }
+            }
+        },
+        {
+            "slug": "captain_strike_minus_one",
+            "canonical_title": "Captain Strike - Minus One",
+            "approx_duration_sec": 87,
+            "versions": {
+                "tamil": {
+                    "title": "Captain Strike - Minus One",
+                    "id": "pm77Hs46",
+                    "duration_sec": 87,
+                    "singers": "",
+                    "album": "Captain",
+                    "yt_id": "boHpGUDIu78",
+                    "alt_ids": [
+                        "RycVsq0S"
+                    ]
+                },
+                "telugu": {
+                    "title": "Captain Strike - Minus One",
+                    "id": "x_cxzUfQ",
+                    "duration_sec": 87,
+                    "singers": "D. Imman",
+                    "album": "Captain",
+                    "yt_id": "4BWGaYvaei4"
+                }
+            }
+        },
+        {
+            "slug": "sector_42_minus_one",
+            "canonical_title": "Sector 42 - Minus One",
+            "approx_duration_sec": 60,
+            "versions": {
+                "tamil": {
+                    "title": "Sector 42 - Minus One",
+                    "id": "m4_87qnM",
+                    "duration_sec": 60,
+                    "singers": "",
+                    "album": "Captain",
+                    "yt_id": "HUHr3xKjvss",
+                    "alt_ids": [
+                        "eSCM_VCV"
+                    ]
+                },
+                "telugu": {
+                    "title": "Sector 42 - Minus One",
+                    "id": "kgrIA_wC",
+                    "duration_sec": 60,
+                    "singers": "D. Imman",
+                    "album": "Captain",
+                    "yt_id": "_Z8GPWr1fck"
+                }
+            }
+        },
+        {
+            "slug": "friends_forever_minus_one",
+            "canonical_title": "Friends Forever - Minus One",
+            "approx_duration_sec": 194,
+            "versions": {
+                "tamil": {
+                    "title": "Friends Forever - Minus One",
+                    "id": "ejUtvUNv",
+                    "duration_sec": 194,
+                    "singers": "",
+                    "album": "Captain",
+                    "yt_id": "WXaZXF2w0EE",
+                    "alt_ids": [
+                        "DEr3omPP"
+                    ]
+                },
+                "telugu": {
+                    "title": "Friends Forever - Minus One",
+                    "id": "KnwJVASE",
+                    "duration_sec": 194,
+                    "singers": "D. Imman",
+                    "album": "Captain",
+                    "yt_id": "vijiFOt-Xw8"
+                }
+            }
+        },
+        {
+            "slug": "minotaur_minus_one",
+            "canonical_title": "Minotaur - Minus One",
+            "approx_duration_sec": 98,
+            "versions": {
+                "tamil": {
+                    "title": "Minotaur - Minus One",
+                    "id": "hsmbqBTW",
+                    "duration_sec": 98,
+                    "singers": "",
+                    "album": "Captain",
+                    "yt_id": "ZHOhN1yZ2Rg",
+                    "alt_ids": [
+                        "021PY_H8"
+                    ]
+                },
+                "telugu": {
+                    "title": "Minotaur - Minus One",
+                    "id": "H3s7SMal",
+                    "duration_sec": 98,
+                    "singers": "D. Imman",
+                    "album": "Captain",
+                    "yt_id": "_KTv2NBu074"
+                }
+            }
+        },
+        {
+            "slug": "the_king_has_come_minus_one",
+            "canonical_title": "The King Has Come - Minus One",
+            "approx_duration_sec": 117,
+            "versions": {
+                "tamil": {
+                    "title": "The King Has Come - Minus One",
+                    "id": "kSn9AEfm",
+                    "duration_sec": 117,
+                    "singers": "",
+                    "album": "Captain",
+                    "yt_id": "ddB2hq4fwZ8",
+                    "alt_ids": [
+                        "-hIdG1Xs"
+                    ]
+                },
+                "telugu": {
+                    "title": "The King Has Come - Minus One",
+                    "id": "tOOUnUBU",
+                    "duration_sec": 117,
+                    "singers": "D. Imman",
+                    "album": "Captain",
+                    "yt_id": "wcZ2AHipDGw"
+                }
+            }
+        },
+        {
+            "slug": "gen_next_minus_one",
+            "canonical_title": "Gen Next - Minus One",
+            "approx_duration_sec": 119,
+            "versions": {
+                "tamil": {
+                    "title": "Gen Next - Minus One",
+                    "id": "goo-OH2F",
+                    "duration_sec": 119,
+                    "singers": "",
+                    "album": "Captain",
+                    "yt_id": "8De5MpGnlag",
+                    "alt_ids": [
+                        "laUCXb1S"
+                    ]
+                },
+                "telugu": {
+                    "title": "Gen Next - Minus One",
+                    "id": "TEc9HCEZ",
+                    "duration_sec": 119,
+                    "singers": "D. Imman",
+                    "album": "Captain",
+                    "yt_id": "YYcKa75U8v4"
+                }
+            }
+        },
+        {
+            "slug": "ninaivugal_instrumental",
+            "canonical_title": "Ninaivugal - Instrumental",
+            "approx_duration_sec": 267,
+            "versions": {
+                "tamil": {
+                    "title": "Ninaivugal - Instrumental",
+                    "id": "zOyLpHBp",
+                    "duration_sec": 267,
+                    "singers": "",
+                    "album": "Captain",
+                    "yt_id": "bK4MP6bpN8c",
+                    "alt_ids": [
+                        "udza0CtN"
+                    ]
+                },
+                "telugu": {
+                    "title": "Mathurame - Instrumental",
+                    "id": "RI6u9xtt",
+                    "duration_sec": 266,
+                    "singers": "D. Imman",
+                    "album": "Captain",
+                    "yt_id": "oLwBkYBmydA"
+                }
+            }
+        },
+        {
+            "slug": "kylaa_instrumental",
+            "canonical_title": "Kylaa - Instrumental",
+            "approx_duration_sec": 266,
+            "versions": {
+                "tamil": {
+                    "title": "Kylaa - Instrumental",
+                    "id": "SKCXZ_mS",
+                    "duration_sec": 266,
+                    "singers": "",
+                    "album": "Captain",
+                    "yt_id": "05xbXxMOgeU",
+                    "alt_ids": [
+                        "hFIobTYa"
+                    ]
+                },
+                "telugu": {
+                    "title": "Kylaa - Instrumental",
+                    "id": "eaBtq2-5",
+                    "duration_sec": 266,
+                    "singers": "D. Imman",
+                    "album": "Captain",
+                    "yt_id": "8dZ7wKzuG_M"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/uNBdRxjOkh1AKgIKEMSDX6vK9au.jpg",
+        "tv_position": "right",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/xm0IlfdkwIDCeV0qtt9WwUdc37N.jpg",
+        "phone_covers_by_lang": {
+            "tamil": "https://image.tmdb.org/t/p/original/xm0IlfdkwIDCeV0qtt9WwUdc37N.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/7p1m6UJquYnP14uYDShMv0Xle2K.jpg"
+        }
+    }
 }

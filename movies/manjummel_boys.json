@@ -1,0 +1,86 @@
+{
+    "movie": "Manjummel Boys",
+    "movie_slug": "manjummel_boys",
+    "year": 2024,
+    "music_director": "Vedan, Sushin Shyam",
+    "languages": [
+        "malayalam",
+        "telugu"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/zGsHpuMN412VyzJZZnQeq4lMdjF.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/x2O1OyMcxBadbwT43iXaVLRE9Vk.jpg"
+    },
+    "songs": [
+        {
+            "slug": "kuthanthram",
+            "canonical_title": "Kuthanthram",
+            "approx_duration_sec": 240,
+            "versions": {
+                "malayalam": {
+                    "title": "Kuthanthram",
+                    "id": "DUjOqjSk",
+                    "duration_sec": 240,
+                    "singers": "Vedan, Sushin Shyam",
+                    "album": "Manjummel Boys (Original Motion Picture Soundtrack)",
+                    "yt_id": "njkr5TJeLH4"
+                },
+                "telugu": {
+                    "title": "Ammanu",
+                    "id": "8p_JxfG2",
+                    "duration_sec": 249,
+                    "singers": "Sushin Shyam, Parvatish Pradeep, Surmukhi Raman",
+                    "album": "Manjummel Boys (Original Motion Picture Soundtrack)",
+                    "yt_id": "asS85tZSgdg"
+                }
+            }
+        },
+        {
+            "slug": "nebulakal_travel_song",
+            "canonical_title": "Nebulakal - Travel Song",
+            "approx_duration_sec": 282,
+            "versions": {
+                "malayalam": {
+                    "title": "Nebulakal - Travel Song",
+                    "id": "f4cDyEnk",
+                    "duration_sec": 282,
+                    "singers": "Pradeep Kumar",
+                    "album": "Manjummel Boys (Original Motion Picture Soundtrack)",
+                    "yt_id": "MQs-6Oeobnw"
+                },
+                "telugu": {
+                    "title": "Travel Song",
+                    "id": "jCOXD4Ze",
+                    "duration_sec": 284,
+                    "singers": "Sushin Shyam, Parvatish Pradeep",
+                    "album": "Manjummel Boys (Original Motion Picture Soundtrack)",
+                    "yt_id": "MQs-6Oeobnw"
+                }
+            }
+        },
+        {
+            "slug": "thaai_manam",
+            "canonical_title": "Thaai Manam",
+            "approx_duration_sec": 248,
+            "versions": {
+                "malayalam": {
+                    "title": "Thaai Manam",
+                    "id": "5nB7p-qb",
+                    "duration_sec": 248,
+                    "singers": "Sushin Shyam, Urmila Krishnan",
+                    "album": "Manjummel Boys (Original Motion Picture Soundtrack)",
+                    "yt_id": "VsBKUyrJPXw"
+                },
+                "telugu": {
+                    "title": "Kuthanthram",
+                    "id": "66rcyZC7",
+                    "duration_sec": 254,
+                    "singers": "Sushin Shyam, MC Hari",
+                    "album": "Manjummel Boys (Original Motion Picture Soundtrack)",
+                    "yt_id": "W6-O00alJUo"
+                }
+            }
+        }
+    ]
+}

@@ -1,290 +1,295 @@
 {
-    "movie":  "Kochadaiiyaan",
-    "movie_slug":  "kochadaiiyaan",
-    "year":  2014,
-    "music_director":  "A. R. Rahman",
-    "languages":  [
-                      "tamil",
-                      "telugu",
-                      "hindi"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "engae_pogudho_vaanam",
-                      "canonical_title":  "Engae Pogudho Vaanam",
-                      "approx_duration_sec":  294,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Engae Pogudho Vaanam",
-                                                     "id":  "g0J8e0Su",
-                                                     "duration_sec":  294,
-                                                     "singers":  "A.R. Rahman, S.P. Balasubrahmanyam",
-                                                     "album":  "Kochadaiiyaan"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Choodham Aakasam Antham",
-                                                      "id":  "fzvkrIZt",
-                                                      "duration_sec":  294,
-                                                      "singers":  "A.R. Rahman, S.P. Balasubrahmanyam",
-                                                      "album":  "Vikramasimha",
-                                                      "yt_id":  "zPGmca8UgHY"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Aaya Khwaab Ka Mausam",
-                                                     "id":  "MoZPowLs",
-                                                     "duration_sec":  292,
-                                                     "singers":  "A.R. Rahman, Raghav Mathur",
-                                                     "album":  "Kochadaiiyaan",
-                                                     "yt_id":  "oAqJlb9ZrhE"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "medhuvaagathaan",
-                      "canonical_title":  "Medhuvaagathaan",
-                      "approx_duration_sec":  309,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Medhuvaagathaan",
-                                                     "id":  "YjrCW0Dm",
-                                                     "duration_sec":  309,
-                                                     "singers":  "A.R. Rahman, S.P. Balasubrahmanyam, Sadhana Sargam",
-                                                     "album":  "Kochadaiiyaan",
-                                                     "yt_id":  "z3-usYgf-qw"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Manasaayera",
-                                                      "id":  "4P_9-i0P",
-                                                      "duration_sec":  309,
-                                                      "singers":  "A.R. Rahman, S.P. Balasubrahmanyam, Sadhana Sargam",
-                                                      "album":  "Vikramasimha",
-                                                      "yt_id":  "uPZ9ZoAkJR4"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Dil Chaspiya",
-                                                     "id":  "XZz2UvZl",
-                                                     "duration_sec":  309,
-                                                     "singers":  "A.R. Rahman, Arijit Singh, Jonita Gandhi",
-                                                     "album":  "Kochadaiiyaan",
-                                                     "yt_id":  "35hLjIaFtDo"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "maattram_ondrudhaan_maaraadhadhu",
-                      "canonical_title":  "Maattram Ondrudhaan Maaraadhadhu",
-                      "approx_duration_sec":  357,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Maattram Ondrudhaan Maaraadhadhu",
-                                                     "id":  "AT56VeSg",
-                                                     "duration_sec":  357,
-                                                     "singers":  "Rajinikanth, A.R. Rahman, Haricharan",
-                                                     "album":  "Kochadaiiyaan",
-                                                     "yt_id":  "eim8FSUsKH8"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Yentho Nijame",
-                                                      "id":  "EPmxheoC",
-                                                      "duration_sec":  357,
-                                                      "singers":  "A.R. Rahman, Hemachandra, Mano",
-                                                      "album":  "Vikramasimha",
-                                                      "yt_id":  "9mKf4hMsf3g"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Bol De",
-                                                     "id":  "cjS4_o4C",
-                                                     "duration_sec":  362,
-                                                     "singers":  "A.R. Rahman, Javed Ali",
-                                                     "album":  "Kochadaiiyaan",
-                                                     "yt_id":  "02la-dO9xlc"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "manapennin_sathiyam",
-                      "canonical_title":  "Manapennin Sathiyam",
-                      "approx_duration_sec":  239,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Manapennin Sathiyam",
-                                                     "id":  "RC_RbL0K",
-                                                     "duration_sec":  239,
-                                                     "singers":  "A.R. Rahman, Latha Rajinikanth",
-                                                     "album":  "Kochadaiiyaan",
-                                                     "yt_id":  "xM8iJEs5UCM"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Yedemaina Sakha",
-                                                      "id":  "rI9PPETr",
-                                                      "duration_sec":  239,
-                                                      "singers":  "A.R. Rahman, Latha Rajinikanth",
-                                                      "album":  "Vikramasimha",
-                                                      "yt_id":  "PK860CeupXs"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Vaada Vaada (Female)",
-                                                     "id":  "Iu43xMJc",
-                                                     "duration_sec":  238,
-                                                     "singers":  "A.R. Rahman, Shashaa Tirupati",
-                                                     "album":  "Kochadaiiyaan",
-                                                     "yt_id":  "V39s5mE0cKc"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "idhayam",
-                      "canonical_title":  "Idhayam",
-                      "approx_duration_sec":  275,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Idhayam",
-                                                     "id":  "IlgJqzmw",
-                                                     "duration_sec":  275,
-                                                     "singers":  "A.R. Rahman, Chinmayi, Srinivas",
-                                                     "album":  "Kochadaiiyaan",
-                                                     "yt_id":  "5hGz9ghs5Q8"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Hridhayam",
-                                                      "id":  "ursjPh8G",
-                                                      "duration_sec":  274,
-                                                      "singers":  "A.R. Rahman, Chinmayi, Mano",
-                                                      "album":  "Vikramasimha",
-                                                      "yt_id":  "rfpe9GXmhxo"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Mera Gham",
-                                                     "id":  "fpbaSrRa",
-                                                     "duration_sec":  273,
-                                                     "singers":  "A.R. Rahman, Shreya Ghoshal, Javed Ali",
-                                                     "album":  "Kochadaiiyaan",
-                                                     "yt_id":  "I9BXzdeQzAA"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "engal_kochadaiiyaan",
-                      "canonical_title":  "Engal Kochadaiiyaan",
-                      "approx_duration_sec":  247,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Engal Kochadaiiyaan",
-                                                     "id":  "f3FgCOw4",
-                                                     "duration_sec":  247,
-                                                     "singers":  "A.R. Rahman, Kochadaiiyaan Ensemble",
-                                                     "album":  "Kochadaiiyaan",
-                                                     "yt_id":  "fH3yATy2iQE"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Vikramasimhudive",
-                                                      "id":  "1uqK2WvG",
-                                                      "duration_sec":  247,
-                                                      "singers":  "A.R. Rahman, Vikramasimha Ensemble",
-                                                      "album":  "Vikramasimha",
-                                                      "yt_id":  "Hsdrw_IwCFE"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Thandav",
-                                                     "id":  "mOsoSFVC",
-                                                     "duration_sec":  242,
-                                                     "singers":  "A.R. Rahman",
-                                                     "album":  "Kochadaiiyaan",
-                                                     "yt_id":  "TXyd7em8elY"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "manamaganin_sathiyam",
-                      "canonical_title":  "Manamaganin Sathiyam",
-                      "approx_duration_sec":  238,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Manamaganin Sathiyam",
-                                                     "id":  "-r76qwIc",
-                                                     "duration_sec":  238,
-                                                     "singers":  "A.R. Rahman, Haricharan, Vairamuthu",
-                                                     "album":  "Kochadaiiyaan",
-                                                     "yt_id":  "ywjU8cZvS90"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Yedemaina Sakhi",
-                                                      "id":  "5cPsnaSY",
-                                                      "duration_sec":  238,
-                                                      "singers":  "A.R. Rahman, P. Unnikrishnan",
-                                                      "album":  "Vikramasimha",
-                                                      "yt_id":  "o5UVQsC1u00"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Vaada Vaada (Male)",
-                                                     "id":  "C2IZSjTK",
-                                                     "duration_sec":  240,
-                                                     "singers":  "A.R. Rahman, Karthik",
-                                                     "album":  "Kochadaiiyaan",
-                                                     "yt_id":  "a8ff-imFBAg"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "rana_s_dream_instrumental",
-                      "canonical_title":  "Rana\u0027s Dream (Instrumental)",
-                      "approx_duration_sec":  241,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Rana\u0027s Dream (Instrumental)",
-                                                     "id":  "yhlgQ1Kn",
-                                                     "duration_sec":  241,
-                                                     "singers":  "A.R. Rahman, London Sessions Orchestra",
-                                                     "album":  "Kochadaiiyaan"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Rana\u0027s Dream",
-                                                      "id":  "xfZ_Rylp",
-                                                      "duration_sec":  241,
-                                                      "singers":  "A.R. Rahman, London Sessions Orchestra",
-                                                      "album":  "Vikramasimha",
-                                                      "yt_id":  "7cg-ecHVcFU"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Rana\u0027s Dream",
-                                                     "id":  "w5V5MsxT",
-                                                     "duration_sec":  241,
-                                                     "singers":  "A.R. Rahman",
-                                                     "album":  "Kochadaiiyaan",
-                                                     "yt_id":  "7cg-ecHVcFU"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "karma_veeran",
-                      "canonical_title":  "Karma Veeran",
-                      "approx_duration_sec":  406,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Karma Veeran",
-                                                     "id":  "ROLCUN5s",
-                                                     "duration_sec":  406,
-                                                     "singers":  "A.R. Rahman, A.R. Reihana",
-                                                     "album":  "Kochadaiiyaan",
-                                                     "yt_id":  "mml8Kr_ow9c"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Karma Veeruda",
-                                                      "id":  "ihBaLH4K",
-                                                      "duration_sec":  406,
-                                                      "singers":  "A.R. Rahman, A.R. Reihana",
-                                                      "album":  "Vikramasimha",
-                                                      "yt_id":  "Wk39CECnU4o"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Aye Jawaan",
-                                                     "id":  "cGcAmMIv",
-                                                     "duration_sec":  405,
-                                                     "singers":  "A.R. Rahman, Raihanna",
-                                                     "album":  "Kochadaiiyaan",
-                                                     "yt_id":  "gI56AKA4cjY"
-                                                 }
-                                   }
-                  }
-              ]
+    "movie": "Kochadaiiyaan",
+    "movie_slug": "kochadaiiyaan",
+    "year": 2014,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "tamil",
+        "telugu",
+        "hindi"
+    ],
+    "songs": [
+        {
+            "slug": "engae_pogudho_vaanam",
+            "canonical_title": "Engae Pogudho Vaanam",
+            "approx_duration_sec": 294,
+            "versions": {
+                "tamil": {
+                    "title": "Engae Pogudho Vaanam",
+                    "id": "g0J8e0Su",
+                    "duration_sec": 294,
+                    "singers": "A.R. Rahman, S.P. Balasubrahmanyam",
+                    "album": "Kochadaiiyaan"
+                },
+                "telugu": {
+                    "title": "Choodham Aakasam Antham",
+                    "id": "fzvkrIZt",
+                    "duration_sec": 294,
+                    "singers": "A.R. Rahman, S.P. Balasubrahmanyam",
+                    "album": "Vikramasimha",
+                    "yt_id": "zPGmca8UgHY"
+                },
+                "hindi": {
+                    "title": "Aaya Khwaab Ka Mausam",
+                    "id": "MoZPowLs",
+                    "duration_sec": 292,
+                    "singers": "A.R. Rahman, Raghav Mathur",
+                    "album": "Kochadaiiyaan",
+                    "yt_id": "oAqJlb9ZrhE"
+                }
+            }
+        },
+        {
+            "slug": "medhuvaagathaan",
+            "canonical_title": "Medhuvaagathaan",
+            "approx_duration_sec": 309,
+            "versions": {
+                "tamil": {
+                    "title": "Medhuvaagathaan",
+                    "id": "YjrCW0Dm",
+                    "duration_sec": 309,
+                    "singers": "A.R. Rahman, S.P. Balasubrahmanyam, Sadhana Sargam",
+                    "album": "Kochadaiiyaan",
+                    "yt_id": "z3-usYgf-qw"
+                },
+                "telugu": {
+                    "title": "Manasaayera",
+                    "id": "4P_9-i0P",
+                    "duration_sec": 309,
+                    "singers": "A.R. Rahman, S.P. Balasubrahmanyam, Sadhana Sargam",
+                    "album": "Vikramasimha",
+                    "yt_id": "uPZ9ZoAkJR4"
+                },
+                "hindi": {
+                    "title": "Dil Chaspiya",
+                    "id": "XZz2UvZl",
+                    "duration_sec": 309,
+                    "singers": "A.R. Rahman, Arijit Singh, Jonita Gandhi",
+                    "album": "Kochadaiiyaan",
+                    "yt_id": "35hLjIaFtDo"
+                }
+            }
+        },
+        {
+            "slug": "maattram_ondrudhaan_maaraadhadhu",
+            "canonical_title": "Maattram Ondrudhaan Maaraadhadhu",
+            "approx_duration_sec": 357,
+            "versions": {
+                "tamil": {
+                    "title": "Maattram Ondrudhaan Maaraadhadhu",
+                    "id": "AT56VeSg",
+                    "duration_sec": 357,
+                    "singers": "Rajinikanth, A.R. Rahman, Haricharan",
+                    "album": "Kochadaiiyaan",
+                    "yt_id": "eim8FSUsKH8"
+                },
+                "telugu": {
+                    "title": "Yentho Nijame",
+                    "id": "EPmxheoC",
+                    "duration_sec": 357,
+                    "singers": "A.R. Rahman, Hemachandra, Mano",
+                    "album": "Vikramasimha",
+                    "yt_id": "9mKf4hMsf3g"
+                },
+                "hindi": {
+                    "title": "Bol De",
+                    "id": "cjS4_o4C",
+                    "duration_sec": 362,
+                    "singers": "A.R. Rahman, Javed Ali",
+                    "album": "Kochadaiiyaan",
+                    "yt_id": "02la-dO9xlc"
+                }
+            }
+        },
+        {
+            "slug": "manapennin_sathiyam",
+            "canonical_title": "Manapennin Sathiyam",
+            "approx_duration_sec": 239,
+            "versions": {
+                "tamil": {
+                    "title": "Manapennin Sathiyam",
+                    "id": "RC_RbL0K",
+                    "duration_sec": 239,
+                    "singers": "A.R. Rahman, Latha Rajinikanth",
+                    "album": "Kochadaiiyaan",
+                    "yt_id": "xM8iJEs5UCM"
+                },
+                "telugu": {
+                    "title": "Yedemaina Sakha",
+                    "id": "rI9PPETr",
+                    "duration_sec": 239,
+                    "singers": "A.R. Rahman, Latha Rajinikanth",
+                    "album": "Vikramasimha",
+                    "yt_id": "PK860CeupXs"
+                },
+                "hindi": {
+                    "title": "Vaada Vaada (Female)",
+                    "id": "Iu43xMJc",
+                    "duration_sec": 238,
+                    "singers": "A.R. Rahman, Shashaa Tirupati",
+                    "album": "Kochadaiiyaan",
+                    "yt_id": "V39s5mE0cKc"
+                }
+            }
+        },
+        {
+            "slug": "idhayam",
+            "canonical_title": "Idhayam",
+            "approx_duration_sec": 275,
+            "versions": {
+                "tamil": {
+                    "title": "Idhayam",
+                    "id": "IlgJqzmw",
+                    "duration_sec": 275,
+                    "singers": "A.R. Rahman, Chinmayi, Srinivas",
+                    "album": "Kochadaiiyaan",
+                    "yt_id": "5hGz9ghs5Q8"
+                },
+                "telugu": {
+                    "title": "Hridhayam",
+                    "id": "ursjPh8G",
+                    "duration_sec": 274,
+                    "singers": "A.R. Rahman, Chinmayi, Mano",
+                    "album": "Vikramasimha",
+                    "yt_id": "rfpe9GXmhxo"
+                },
+                "hindi": {
+                    "title": "Mera Gham",
+                    "id": "fpbaSrRa",
+                    "duration_sec": 273,
+                    "singers": "A.R. Rahman, Shreya Ghoshal, Javed Ali",
+                    "album": "Kochadaiiyaan",
+                    "yt_id": "I9BXzdeQzAA"
+                }
+            }
+        },
+        {
+            "slug": "engal_kochadaiiyaan",
+            "canonical_title": "Engal Kochadaiiyaan",
+            "approx_duration_sec": 247,
+            "versions": {
+                "tamil": {
+                    "title": "Engal Kochadaiiyaan",
+                    "id": "f3FgCOw4",
+                    "duration_sec": 247,
+                    "singers": "A.R. Rahman, Kochadaiiyaan Ensemble",
+                    "album": "Kochadaiiyaan",
+                    "yt_id": "fH3yATy2iQE"
+                },
+                "telugu": {
+                    "title": "Vikramasimhudive",
+                    "id": "1uqK2WvG",
+                    "duration_sec": 247,
+                    "singers": "A.R. Rahman, Vikramasimha Ensemble",
+                    "album": "Vikramasimha",
+                    "yt_id": "Hsdrw_IwCFE"
+                },
+                "hindi": {
+                    "title": "Thandav",
+                    "id": "mOsoSFVC",
+                    "duration_sec": 242,
+                    "singers": "A.R. Rahman",
+                    "album": "Kochadaiiyaan",
+                    "yt_id": "TXyd7em8elY"
+                }
+            }
+        },
+        {
+            "slug": "manamaganin_sathiyam",
+            "canonical_title": "Manamaganin Sathiyam",
+            "approx_duration_sec": 238,
+            "versions": {
+                "tamil": {
+                    "title": "Manamaganin Sathiyam",
+                    "id": "-r76qwIc",
+                    "duration_sec": 238,
+                    "singers": "A.R. Rahman, Haricharan, Vairamuthu",
+                    "album": "Kochadaiiyaan",
+                    "yt_id": "ywjU8cZvS90"
+                },
+                "telugu": {
+                    "title": "Yedemaina Sakhi",
+                    "id": "5cPsnaSY",
+                    "duration_sec": 238,
+                    "singers": "A.R. Rahman, P. Unnikrishnan",
+                    "album": "Vikramasimha",
+                    "yt_id": "o5UVQsC1u00"
+                },
+                "hindi": {
+                    "title": "Vaada Vaada (Male)",
+                    "id": "C2IZSjTK",
+                    "duration_sec": 240,
+                    "singers": "A.R. Rahman, Karthik",
+                    "album": "Kochadaiiyaan",
+                    "yt_id": "a8ff-imFBAg"
+                }
+            }
+        },
+        {
+            "slug": "rana_s_dream_instrumental",
+            "canonical_title": "Rana's Dream (Instrumental)",
+            "approx_duration_sec": 241,
+            "versions": {
+                "tamil": {
+                    "title": "Rana's Dream (Instrumental)",
+                    "id": "yhlgQ1Kn",
+                    "duration_sec": 241,
+                    "singers": "A.R. Rahman, London Sessions Orchestra",
+                    "album": "Kochadaiiyaan"
+                },
+                "telugu": {
+                    "title": "Rana's Dream",
+                    "id": "xfZ_Rylp",
+                    "duration_sec": 241,
+                    "singers": "A.R. Rahman, London Sessions Orchestra",
+                    "album": "Vikramasimha",
+                    "yt_id": "7cg-ecHVcFU"
+                },
+                "hindi": {
+                    "title": "Rana's Dream",
+                    "id": "w5V5MsxT",
+                    "duration_sec": 241,
+                    "singers": "A.R. Rahman",
+                    "album": "Kochadaiiyaan",
+                    "yt_id": "7cg-ecHVcFU"
+                }
+            }
+        },
+        {
+            "slug": "karma_veeran",
+            "canonical_title": "Karma Veeran",
+            "approx_duration_sec": 406,
+            "versions": {
+                "tamil": {
+                    "title": "Karma Veeran",
+                    "id": "ROLCUN5s",
+                    "duration_sec": 406,
+                    "singers": "A.R. Rahman, A.R. Reihana",
+                    "album": "Kochadaiiyaan",
+                    "yt_id": "mml8Kr_ow9c"
+                },
+                "telugu": {
+                    "title": "Karma Veeruda",
+                    "id": "ihBaLH4K",
+                    "duration_sec": 406,
+                    "singers": "A.R. Rahman, A.R. Reihana",
+                    "album": "Vikramasimha",
+                    "yt_id": "Wk39CECnU4o"
+                },
+                "hindi": {
+                    "title": "Aye Jawaan",
+                    "id": "cGcAmMIv",
+                    "duration_sec": 405,
+                    "singers": "A.R. Rahman, Raihanna",
+                    "album": "Kochadaiiyaan",
+                    "yt_id": "gI56AKA4cjY"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/hnK7PRGUqg6N1b6OgMsAjr0mDf6.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/imvahgJM2w1LQnSnZEgaycRbgx.jpg"
+    }
 }

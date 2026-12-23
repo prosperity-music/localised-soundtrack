@@ -1,464 +1,469 @@
 {
-    "movie":  "Dasara",
-    "movie_slug":  "dasara",
-    "year":  2023,
-    "music_director":  "Santhosh Narayanan",
-    "languages":  [
-                      "telugu",
-                      "hindi",
-                      "kannada",
-                      "malayalam",
-                      "tamil"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "dhoom_dhaam",
-                      "canonical_title":  "Dhoom Dhaam",
-                      "approx_duration_sec":  242,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Dhoom Dhaam",
-                                                      "id":  "PzPWaJ-9",
-                                                      "duration_sec":  242,
-                                                      "singers":  "Kasarla Shyam, Santhosh Narayanan, Rahul Sipligunj, Gotte Kanakavva, Gannora Dasa Laxmi, Palamuru Jangireddy, Narsanna (Nalgonda Gaddar)",
-                                                      "album":  "Dasara (Telugu)",
-                                                      "yt_id":  "8-dcMZz041A"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Dhoom Dhaam",
-                                                     "id":  "_REVzngj",
-                                                     "duration_sec":  242,
-                                                     "singers":  "Raqueeb Alam, Santhosh Narayanan, Santosh Hariharan, Amira Gill",
-                                                     "album":  "Dasara (Hindi)",
-                                                     "yt_id":  "YEVMbRXPczM"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Dhoom Dhaam",
-                                                       "id":  "yVnfinhN",
-                                                       "duration_sec":  242,
-                                                       "singers":  "Santhosh Narayanan, Santosh Hariharan, Maalavika Sundar",
-                                                       "album":  "Dasara (Kannada)",
-                                                       "yt_id":  "1dkYfDcvroM"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Dhoom Dhaam",
-                                                         "id":  "3z7Ywtec",
-                                                         "duration_sec":  242,
-                                                         "singers":  "Santhosh Narayanan, Santosh Hariharan, Maalavika Sundar",
-                                                         "album":  "Dasara (Malayalam)",
-                                                         "yt_id":  "Bpcikqq2za0"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Dhoom Dhaam",
-                                                     "id":  "rYYoX6Td",
-                                                     "duration_sec":  242,
-                                                     "singers":  "Santhosh Narayanan, Santosh Hariharan, Meenakshi Elayaraja",
-                                                     "album":  "Dasara (Tamil)",
-                                                     "yt_id":  "XXuu-qoNHS8"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "ori_vaari",
-                      "canonical_title":  "Ori Vaari",
-                      "approx_duration_sec":  214,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Ori Vaari",
-                                                      "id":  "1fN_A1o4",
-                                                      "duration_sec":  214,
-                                                      "singers":  "Santhosh Narayanan",
-                                                      "album":  "Dasara (Telugu)",
-                                                      "yt_id":  "Hx2kUN2kd1c"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "chamkeela_angeelesi",
-                      "canonical_title":  "Chamkeela Angeelesi",
-                      "approx_duration_sec":  203,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Chamkeela Angeelesi",
-                                                      "id":  "QHVEB37G",
-                                                      "duration_sec":  203,
-                                                      "singers":  "Santhosh Narayanan, Ram Miriyala, Dhee",
-                                                      "album":  "Dasara (Telugu)",
-                                                      "yt_id":  "RlTEnfguyHc"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Chamkeeli Bushirt Mein",
-                                                     "id":  "aSUPf1lV",
-                                                     "duration_sec":  203,
-                                                     "singers":  "Santhosh Narayanan, Amrit Ramnath, Sarthak Kalyani, Amira Gill",
-                                                     "album":  "Dasara (Hindi)",
-                                                     "yt_id":  "8-Cc1V1VAXY"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Hoovina Angi Thottu",
-                                                       "id":  "gVOnrC6x",
-                                                       "duration_sec":  203,
-                                                       "singers":  "Santhosh Narayanan, Amrit Ramnath, Amira Gill",
-                                                       "album":  "Dasara (Kannada)",
-                                                       "yt_id":  "KEUY3gksUuo"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Pala Palaa Minnerunne",
-                                                         "id":  "9mwu-78U",
-                                                         "duration_sec":  203,
-                                                         "singers":  "Santhosh Narayanan, Aparna Harikumar, Santosh Hariharan",
-                                                         "album":  "Dasara (Malayalam)",
-                                                         "yt_id":  "JejZ0FNmt58"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Mainaru Vetti Katti",
-                                                     "id":  "A67_73GO",
-                                                     "duration_sec":  203,
-                                                     "singers":  "Santhosh Narayanan, Anirudh Ravichander, Dhee",
-                                                     "album":  "Dasara (Tamil)",
-                                                     "yt_id":  "gBzgpoq86U8"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "oh_ammalaalo_ammalaalo",
-                      "canonical_title":  "Oh Ammalaalo Ammalaalo",
-                      "approx_duration_sec":  167,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Oh Ammalaalo Ammalaalo",
-                                                      "id":  "FVWGF_RS",
-                                                      "duration_sec":  167,
-                                                      "singers":  "Santhosh Narayanan, Anurag Kulkarni",
-                                                      "album":  "Dasara (Telugu)",
-                                                      "yt_id":  "PQl6w1um-vo"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Oh Muskaa Do Muskaa Do",
-                                                     "id":  "MMF3i68j",
-                                                     "duration_sec":  167,
-                                                     "singers":  "Santhosh Narayanan, Anurag Kulkarni",
-                                                     "album":  "Dasara (Hindi)",
-                                                     "yt_id":  "Ar8PPbkgkaU"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Oh Ammalaali Ammalaali",
-                                                       "id":  "_zaosDXc",
-                                                       "duration_sec":  167,
-                                                       "singers":  "Santhosh Narayanan, Anurag Kulkarni",
-                                                       "album":  "Dasara (Kannada)",
-                                                       "yt_id":  "_yjaY9X1f7Q"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Aariraaro Raariraaro",
-                                                         "id":  "TuW3K-BS",
-                                                         "duration_sec":  167,
-                                                         "singers":  "Santhosh Narayanan, Anurag Kulkarni",
-                                                         "album":  "Dasara (Malayalam)",
-                                                         "yt_id":  "V9yz1GohI4U"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Oh Thallelaalo Thallelaalo",
-                                                     "id":  "CYjeONcw",
-                                                     "duration_sec":  167,
-                                                     "singers":  "Santhosh Narayanan, Anurag Kulkarni",
-                                                     "album":  "Dasara (Tamil)",
-                                                     "yt_id":  "TFKF-fQs8_o"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "celebration_of_vennela",
-                      "canonical_title":  "Celebration of Vennela",
-                      "approx_duration_sec":  46,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Celebration of Vennela",
-                                                      "id":  "G5q3nG3O",
-                                                      "duration_sec":  46,
-                                                      "singers":  "Santhosh Narayanan",
-                                                      "album":  "Dasara (Telugu)",
-                                                      "yt_id":  "RnMTo6wvtpw"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Celebration of Vennela",
-                                                     "id":  "Hbm4Dm6C",
-                                                     "duration_sec":  46,
-                                                     "singers":  "Santhosh Narayanan",
-                                                     "album":  "Dasara (Hindi)",
-                                                     "yt_id":  "A-ULAYRUBEs"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "cricket_rap",
-                      "canonical_title":  "Cricket Rap",
-                      "approx_duration_sec":  163,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Cricket Rap",
-                                                      "id":  "uhRhotLn",
-                                                      "duration_sec":  163,
-                                                      "singers":  "SVDP, Santhosh Narayanan",
-                                                      "album":  "Dasara (Telugu)",
-                                                      "yt_id":  "FRIcGDD0bNA"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "silk_bar",
-                      "canonical_title":  "Silk Bar",
-                      "approx_duration_sec":  186,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Silk Bar",
-                                                      "id":  "u2gcIU25",
-                                                      "duration_sec":  186,
-                                                      "singers":  "Santhosh Narayanan, Narsanna (Nalgonda Gaddar), Gotte Kanakavva",
-                                                      "album":  "Dasara (Telugu)",
-                                                      "yt_id":  "TSHF10yObZk"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Silk Bar",
-                                                     "id":  "rE5VEHWs",
-                                                     "duration_sec":  186,
-                                                     "singers":  "Santhosh Narayanan, Sarthak Kalyani, Pavithra Chari",
-                                                     "album":  "Dasara (Hindi)",
-                                                     "yt_id":  "6Yk0MXhfTTQ"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Silk Bar",
-                                                       "id":  "KGzkj0lW",
-                                                       "duration_sec":  186,
-                                                       "singers":  "Santhosh Narayanan, Abhijit Rao, Pavithra Chari",
-                                                       "album":  "Dasara (Kannada)",
-                                                       "yt_id":  "zdPVENE6GNw"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Silk Bar",
-                                                         "id":  "jJGFCf1a",
-                                                         "duration_sec":  186,
-                                                         "singers":  "Santhosh Narayanan, Yadhu Krishnan, Aparna Harikumar",
-                                                         "album":  "Dasara (Malayalam)",
-                                                         "yt_id":  "og9TLNVAtH0"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Silk Bar",
-                                                     "id":  "yrjqQF8z",
-                                                     "duration_sec":  186,
-                                                     "singers":  "Muthamil, Santhosh Narayanan, Pavithra Chari",
-                                                     "album":  "Dasara (Tamil)",
-                                                     "yt_id":  "b0THD-v0Pwg"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "chithu",
-                      "canonical_title":  "Chithu",
-                      "approx_duration_sec":  116,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Chithu",
-                                                      "id":  "Hh6-qJAG",
-                                                      "duration_sec":  116,
-                                                      "singers":  "Santhosh Narayanan, Gotte Kanakavva",
-                                                      "album":  "Dasara (Telugu)",
-                                                      "yt_id":  "Ad_ymnKH3dk"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Hey Bhagwan Kya",
-                                                     "id":  "BZzFyMLX",
-                                                     "duration_sec":  116,
-                                                     "singers":  "Santhosh Narayanan, Pavithra Chari",
-                                                     "album":  "Dasara (Hindi)",
-                                                     "yt_id":  "O7PYHxM3xD8"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Muthu",
-                                                       "id":  "aBTtfeAo",
-                                                       "duration_sec":  116,
-                                                       "singers":  "Santhosh Narayanan, Pavithra Chari",
-                                                       "album":  "Dasara (Kannada)",
-                                                       "yt_id":  "Cw1Utc0p1v8"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Chinna Chindhura",
-                                                         "id":  "hJKbjQAs",
-                                                         "duration_sec":  116,
-                                                         "singers":  "Santhosh Narayanan, Aparna Harikumar",
-                                                         "album":  "Dasara (Malayalam)",
-                                                         "yt_id":  "GSbgxLkAoXE"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Sittha Sivanoda Ponnu",
-                                                     "id":  "r8J2hDIA",
-                                                     "duration_sec":  116,
-                                                     "singers":  "Santhosh Narayanan, Aparna Harikumar",
-                                                     "album":  "Dasara (Tamil)",
-                                                     "yt_id":  "AL5Hq7hiU_M"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "ee_dharani",
-                      "canonical_title":  "Ee Dharani",
-                      "approx_duration_sec":  54,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Ee Dharani",
-                                                      "id":  "uXMTSD1Y",
-                                                      "duration_sec":  54,
-                                                      "singers":  "Santhosh Narayanan, Anurag Kulkarni",
-                                                      "album":  "Dasara (Telugu)",
-                                                      "yt_id":  "OabBwbrCncM"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Is Dharti",
-                                                     "id":  "Rd9WuXpf",
-                                                     "duration_sec":  54,
-                                                     "singers":  "Santhosh Narayanan, Anurag Kulkarni",
-                                                     "album":  "Dasara (Hindi)",
-                                                     "yt_id":  "coL9867d6zY"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Ee Dharani",
-                                                       "id":  "qX84s1wq",
-                                                       "duration_sec":  54,
-                                                       "singers":  "Santhosh Narayanan, Anurag Kulkarni",
-                                                       "album":  "Dasara (Kannada)",
-                                                       "yt_id":  "Ir8uKEnfnHc"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Ee Dharani",
-                                                         "id":  "dat9cwG2",
-                                                         "duration_sec":  54,
-                                                         "singers":  "Santhosh Narayanan, Anurag Kulkarni",
-                                                         "album":  "Dasara (Malayalam)",
-                                                         "yt_id":  "tkLAPnOLQd0"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Yaar Maraindhuthan",
-                                                     "id":  "6qysmqWL",
-                                                     "duration_sec":  54,
-                                                     "singers":  "Santhosh Narayanan, Anurag Kulkarni",
-                                                     "album":  "Dasara (Tamil)",
-                                                     "yt_id":  "V701q3jpm9c"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "monna_badilo",
-                      "canonical_title":  "Monna Badilo",
-                      "approx_duration_sec":  280,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Monna Badilo",
-                                                      "id":  "rz7tyRLg",
-                                                      "duration_sec":  280,
-                                                      "singers":  "Santhosh Narayanan, Pavithra Chari",
-                                                      "album":  "Dasara (Telugu)",
-                                                      "yt_id":  "kMRy1ZnQ8UM"
-                                                  },
-                                       "kannada":  {
-                                                       "title":  "Monne Saleya",
-                                                       "id":  "PbJE92-d",
-                                                       "duration_sec":  280,
-                                                       "singers":  "Santhosh Narayanan, Pavithra Chari",
-                                                       "album":  "Dasara (Kannada)",
-                                                       "yt_id":  "TB71Kukopsk"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Engu Poye",
-                                                         "id":  "ACQ5yVEK",
-                                                         "duration_sec":  280,
-                                                         "singers":  "Santhosh Narayanan, Pavithra Chari",
-                                                         "album":  "Dasara (Malayalam)",
-                                                         "yt_id":  "s5TagTzMCjA"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Pinji Manasa",
-                                                     "id":  "FqhgGUQa",
-                                                     "duration_sec":  280,
-                                                     "singers":  "Santhosh Narayanan, Pavithra Chari",
-                                                     "album":  "Dasara (Tamil)",
-                                                     "yt_id":  "A8DxAK-9gDY"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "o_re_chore",
-                      "canonical_title":  "O Re Chore",
-                      "approx_duration_sec":  223,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "O Re Chore",
-                                                     "id":  "0Ngp7ppu",
-                                                     "duration_sec":  223,
-                                                     "singers":  "Santhosh Narayanan, Vijaynarain",
-                                                     "album":  "Dasara (Hindi)",
-                                                     "yt_id":  "7G2a_ML3CuA"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "jaan_se_pyaara",
-                      "canonical_title":  "Jaan Se Pyaara",
-                      "approx_duration_sec":  275,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Jaan Se Pyaara",
-                                                     "id":  "61WsGFlU",
-                                                     "duration_sec":  275,
-                                                     "singers":  "Santhosh Narayanan, Pavithra Chari",
-                                                     "album":  "Dasara (Hindi)",
-                                                     "yt_id":  "64IUq-FNpDQ"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "orr_vaari",
-                      "canonical_title":  "Orr Vaari",
-                      "approx_duration_sec":  223,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Orr Vaari",
-                                                       "id":  "OzQLCY9i",
-                                                       "duration_sec":  223,
-                                                       "singers":  "Santhosh Narayanan, Vijaynarain",
-                                                       "album":  "Dasara (Kannada)",
-                                                       "yt_id":  "7G2a_ML3CuA"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "o_bhayee",
-                      "canonical_title":  "O Bhayee",
-                      "approx_duration_sec":  223,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "O Bhayee",
-                                                         "id":  "c3bzvX47",
-                                                         "duration_sec":  223,
-                                                         "singers":  "Santhosh Narayanan, Vijaynarain",
-                                                         "album":  "Dasara (Malayalam)",
-                                                         "yt_id":  "sdEvvv1qJ9k"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "theekari",
-                      "canonical_title":  "Theekari",
-                      "approx_duration_sec":  223,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Theekari",
-                                                     "id":  "94K3NJFc",
-                                                     "duration_sec":  223,
-                                                     "singers":  "Santhosh Narayanan",
-                                                     "album":  "Dasara (Tamil)",
-                                                     "yt_id":  "7G2a_ML3CuA"
-                                                 }
-                                   }
-                  }
-              ]
+    "movie": "Dasara",
+    "movie_slug": "dasara",
+    "year": 2023,
+    "music_director": "Santhosh Narayanan",
+    "languages": [
+        "telugu",
+        "hindi",
+        "kannada",
+        "malayalam",
+        "tamil"
+    ],
+    "songs": [
+        {
+            "slug": "dhoom_dhaam",
+            "canonical_title": "Dhoom Dhaam",
+            "approx_duration_sec": 242,
+            "versions": {
+                "telugu": {
+                    "title": "Dhoom Dhaam",
+                    "id": "PzPWaJ-9",
+                    "duration_sec": 242,
+                    "singers": "Kasarla Shyam, Santhosh Narayanan, Rahul Sipligunj, Gotte Kanakavva, Gannora Dasa Laxmi, Palamuru Jangireddy, Narsanna (Nalgonda Gaddar)",
+                    "album": "Dasara (Telugu)",
+                    "yt_id": "8-dcMZz041A"
+                },
+                "hindi": {
+                    "title": "Dhoom Dhaam",
+                    "id": "_REVzngj",
+                    "duration_sec": 242,
+                    "singers": "Raqueeb Alam, Santhosh Narayanan, Santosh Hariharan, Amira Gill",
+                    "album": "Dasara (Hindi)",
+                    "yt_id": "YEVMbRXPczM"
+                },
+                "kannada": {
+                    "title": "Dhoom Dhaam",
+                    "id": "yVnfinhN",
+                    "duration_sec": 242,
+                    "singers": "Santhosh Narayanan, Santosh Hariharan, Maalavika Sundar",
+                    "album": "Dasara (Kannada)",
+                    "yt_id": "1dkYfDcvroM"
+                },
+                "malayalam": {
+                    "title": "Dhoom Dhaam",
+                    "id": "3z7Ywtec",
+                    "duration_sec": 242,
+                    "singers": "Santhosh Narayanan, Santosh Hariharan, Maalavika Sundar",
+                    "album": "Dasara (Malayalam)",
+                    "yt_id": "Bpcikqq2za0"
+                },
+                "tamil": {
+                    "title": "Dhoom Dhaam",
+                    "id": "rYYoX6Td",
+                    "duration_sec": 242,
+                    "singers": "Santhosh Narayanan, Santosh Hariharan, Meenakshi Elayaraja",
+                    "album": "Dasara (Tamil)",
+                    "yt_id": "XXuu-qoNHS8"
+                }
+            }
+        },
+        {
+            "slug": "ori_vaari",
+            "canonical_title": "Ori Vaari",
+            "approx_duration_sec": 214,
+            "versions": {
+                "telugu": {
+                    "title": "Ori Vaari",
+                    "id": "1fN_A1o4",
+                    "duration_sec": 214,
+                    "singers": "Santhosh Narayanan",
+                    "album": "Dasara (Telugu)",
+                    "yt_id": "Hx2kUN2kd1c"
+                }
+            }
+        },
+        {
+            "slug": "chamkeela_angeelesi",
+            "canonical_title": "Chamkeela Angeelesi",
+            "approx_duration_sec": 203,
+            "versions": {
+                "telugu": {
+                    "title": "Chamkeela Angeelesi",
+                    "id": "QHVEB37G",
+                    "duration_sec": 203,
+                    "singers": "Santhosh Narayanan, Ram Miriyala, Dhee",
+                    "album": "Dasara (Telugu)",
+                    "yt_id": "RlTEnfguyHc"
+                },
+                "hindi": {
+                    "title": "Chamkeeli Bushirt Mein",
+                    "id": "aSUPf1lV",
+                    "duration_sec": 203,
+                    "singers": "Santhosh Narayanan, Amrit Ramnath, Sarthak Kalyani, Amira Gill",
+                    "album": "Dasara (Hindi)",
+                    "yt_id": "8-Cc1V1VAXY"
+                },
+                "kannada": {
+                    "title": "Hoovina Angi Thottu",
+                    "id": "gVOnrC6x",
+                    "duration_sec": 203,
+                    "singers": "Santhosh Narayanan, Amrit Ramnath, Amira Gill",
+                    "album": "Dasara (Kannada)",
+                    "yt_id": "KEUY3gksUuo"
+                },
+                "malayalam": {
+                    "title": "Pala Palaa Minnerunne",
+                    "id": "9mwu-78U",
+                    "duration_sec": 203,
+                    "singers": "Santhosh Narayanan, Aparna Harikumar, Santosh Hariharan",
+                    "album": "Dasara (Malayalam)",
+                    "yt_id": "JejZ0FNmt58"
+                },
+                "tamil": {
+                    "title": "Mainaru Vetti Katti",
+                    "id": "A67_73GO",
+                    "duration_sec": 203,
+                    "singers": "Santhosh Narayanan, Anirudh Ravichander, Dhee",
+                    "album": "Dasara (Tamil)",
+                    "yt_id": "gBzgpoq86U8"
+                }
+            }
+        },
+        {
+            "slug": "oh_ammalaalo_ammalaalo",
+            "canonical_title": "Oh Ammalaalo Ammalaalo",
+            "approx_duration_sec": 167,
+            "versions": {
+                "telugu": {
+                    "title": "Oh Ammalaalo Ammalaalo",
+                    "id": "FVWGF_RS",
+                    "duration_sec": 167,
+                    "singers": "Santhosh Narayanan, Anurag Kulkarni",
+                    "album": "Dasara (Telugu)",
+                    "yt_id": "PQl6w1um-vo"
+                },
+                "hindi": {
+                    "title": "Oh Muskaa Do Muskaa Do",
+                    "id": "MMF3i68j",
+                    "duration_sec": 167,
+                    "singers": "Santhosh Narayanan, Anurag Kulkarni",
+                    "album": "Dasara (Hindi)",
+                    "yt_id": "Ar8PPbkgkaU"
+                },
+                "kannada": {
+                    "title": "Oh Ammalaali Ammalaali",
+                    "id": "_zaosDXc",
+                    "duration_sec": 167,
+                    "singers": "Santhosh Narayanan, Anurag Kulkarni",
+                    "album": "Dasara (Kannada)",
+                    "yt_id": "_yjaY9X1f7Q"
+                },
+                "malayalam": {
+                    "title": "Aariraaro Raariraaro",
+                    "id": "TuW3K-BS",
+                    "duration_sec": 167,
+                    "singers": "Santhosh Narayanan, Anurag Kulkarni",
+                    "album": "Dasara (Malayalam)",
+                    "yt_id": "V9yz1GohI4U"
+                },
+                "tamil": {
+                    "title": "Oh Thallelaalo Thallelaalo",
+                    "id": "CYjeONcw",
+                    "duration_sec": 167,
+                    "singers": "Santhosh Narayanan, Anurag Kulkarni",
+                    "album": "Dasara (Tamil)",
+                    "yt_id": "TFKF-fQs8_o"
+                }
+            }
+        },
+        {
+            "slug": "celebration_of_vennela",
+            "canonical_title": "Celebration of Vennela",
+            "approx_duration_sec": 46,
+            "versions": {
+                "telugu": {
+                    "title": "Celebration of Vennela",
+                    "id": "G5q3nG3O",
+                    "duration_sec": 46,
+                    "singers": "Santhosh Narayanan",
+                    "album": "Dasara (Telugu)",
+                    "yt_id": "RnMTo6wvtpw"
+                },
+                "hindi": {
+                    "title": "Celebration of Vennela",
+                    "id": "Hbm4Dm6C",
+                    "duration_sec": 46,
+                    "singers": "Santhosh Narayanan",
+                    "album": "Dasara (Hindi)",
+                    "yt_id": "A-ULAYRUBEs"
+                }
+            }
+        },
+        {
+            "slug": "cricket_rap",
+            "canonical_title": "Cricket Rap",
+            "approx_duration_sec": 163,
+            "versions": {
+                "telugu": {
+                    "title": "Cricket Rap",
+                    "id": "uhRhotLn",
+                    "duration_sec": 163,
+                    "singers": "SVDP, Santhosh Narayanan",
+                    "album": "Dasara (Telugu)",
+                    "yt_id": "FRIcGDD0bNA"
+                }
+            }
+        },
+        {
+            "slug": "silk_bar",
+            "canonical_title": "Silk Bar",
+            "approx_duration_sec": 186,
+            "versions": {
+                "telugu": {
+                    "title": "Silk Bar",
+                    "id": "u2gcIU25",
+                    "duration_sec": 186,
+                    "singers": "Santhosh Narayanan, Narsanna (Nalgonda Gaddar), Gotte Kanakavva",
+                    "album": "Dasara (Telugu)",
+                    "yt_id": "TSHF10yObZk"
+                },
+                "hindi": {
+                    "title": "Silk Bar",
+                    "id": "rE5VEHWs",
+                    "duration_sec": 186,
+                    "singers": "Santhosh Narayanan, Sarthak Kalyani, Pavithra Chari",
+                    "album": "Dasara (Hindi)",
+                    "yt_id": "6Yk0MXhfTTQ"
+                },
+                "kannada": {
+                    "title": "Silk Bar",
+                    "id": "KGzkj0lW",
+                    "duration_sec": 186,
+                    "singers": "Santhosh Narayanan, Abhijit Rao, Pavithra Chari",
+                    "album": "Dasara (Kannada)",
+                    "yt_id": "zdPVENE6GNw"
+                },
+                "malayalam": {
+                    "title": "Silk Bar",
+                    "id": "jJGFCf1a",
+                    "duration_sec": 186,
+                    "singers": "Santhosh Narayanan, Yadhu Krishnan, Aparna Harikumar",
+                    "album": "Dasara (Malayalam)",
+                    "yt_id": "og9TLNVAtH0"
+                },
+                "tamil": {
+                    "title": "Silk Bar",
+                    "id": "yrjqQF8z",
+                    "duration_sec": 186,
+                    "singers": "Muthamil, Santhosh Narayanan, Pavithra Chari",
+                    "album": "Dasara (Tamil)",
+                    "yt_id": "b0THD-v0Pwg"
+                }
+            }
+        },
+        {
+            "slug": "chithu",
+            "canonical_title": "Chithu",
+            "approx_duration_sec": 116,
+            "versions": {
+                "telugu": {
+                    "title": "Chithu",
+                    "id": "Hh6-qJAG",
+                    "duration_sec": 116,
+                    "singers": "Santhosh Narayanan, Gotte Kanakavva",
+                    "album": "Dasara (Telugu)",
+                    "yt_id": "Ad_ymnKH3dk"
+                },
+                "hindi": {
+                    "title": "Hey Bhagwan Kya",
+                    "id": "BZzFyMLX",
+                    "duration_sec": 116,
+                    "singers": "Santhosh Narayanan, Pavithra Chari",
+                    "album": "Dasara (Hindi)",
+                    "yt_id": "O7PYHxM3xD8"
+                },
+                "kannada": {
+                    "title": "Muthu",
+                    "id": "aBTtfeAo",
+                    "duration_sec": 116,
+                    "singers": "Santhosh Narayanan, Pavithra Chari",
+                    "album": "Dasara (Kannada)",
+                    "yt_id": "Cw1Utc0p1v8"
+                },
+                "malayalam": {
+                    "title": "Chinna Chindhura",
+                    "id": "hJKbjQAs",
+                    "duration_sec": 116,
+                    "singers": "Santhosh Narayanan, Aparna Harikumar",
+                    "album": "Dasara (Malayalam)",
+                    "yt_id": "GSbgxLkAoXE"
+                },
+                "tamil": {
+                    "title": "Sittha Sivanoda Ponnu",
+                    "id": "r8J2hDIA",
+                    "duration_sec": 116,
+                    "singers": "Santhosh Narayanan, Aparna Harikumar",
+                    "album": "Dasara (Tamil)",
+                    "yt_id": "AL5Hq7hiU_M"
+                }
+            }
+        },
+        {
+            "slug": "ee_dharani",
+            "canonical_title": "Ee Dharani",
+            "approx_duration_sec": 54,
+            "versions": {
+                "telugu": {
+                    "title": "Ee Dharani",
+                    "id": "uXMTSD1Y",
+                    "duration_sec": 54,
+                    "singers": "Santhosh Narayanan, Anurag Kulkarni",
+                    "album": "Dasara (Telugu)",
+                    "yt_id": "OabBwbrCncM"
+                },
+                "hindi": {
+                    "title": "Is Dharti",
+                    "id": "Rd9WuXpf",
+                    "duration_sec": 54,
+                    "singers": "Santhosh Narayanan, Anurag Kulkarni",
+                    "album": "Dasara (Hindi)",
+                    "yt_id": "coL9867d6zY"
+                },
+                "kannada": {
+                    "title": "Ee Dharani",
+                    "id": "qX84s1wq",
+                    "duration_sec": 54,
+                    "singers": "Santhosh Narayanan, Anurag Kulkarni",
+                    "album": "Dasara (Kannada)",
+                    "yt_id": "Ir8uKEnfnHc"
+                },
+                "malayalam": {
+                    "title": "Ee Dharani",
+                    "id": "dat9cwG2",
+                    "duration_sec": 54,
+                    "singers": "Santhosh Narayanan, Anurag Kulkarni",
+                    "album": "Dasara (Malayalam)",
+                    "yt_id": "tkLAPnOLQd0"
+                },
+                "tamil": {
+                    "title": "Yaar Maraindhuthan",
+                    "id": "6qysmqWL",
+                    "duration_sec": 54,
+                    "singers": "Santhosh Narayanan, Anurag Kulkarni",
+                    "album": "Dasara (Tamil)",
+                    "yt_id": "V701q3jpm9c"
+                }
+            }
+        },
+        {
+            "slug": "monna_badilo",
+            "canonical_title": "Monna Badilo",
+            "approx_duration_sec": 280,
+            "versions": {
+                "telugu": {
+                    "title": "Monna Badilo",
+                    "id": "rz7tyRLg",
+                    "duration_sec": 280,
+                    "singers": "Santhosh Narayanan, Pavithra Chari",
+                    "album": "Dasara (Telugu)",
+                    "yt_id": "kMRy1ZnQ8UM"
+                },
+                "kannada": {
+                    "title": "Monne Saleya",
+                    "id": "PbJE92-d",
+                    "duration_sec": 280,
+                    "singers": "Santhosh Narayanan, Pavithra Chari",
+                    "album": "Dasara (Kannada)",
+                    "yt_id": "TB71Kukopsk"
+                },
+                "malayalam": {
+                    "title": "Engu Poye",
+                    "id": "ACQ5yVEK",
+                    "duration_sec": 280,
+                    "singers": "Santhosh Narayanan, Pavithra Chari",
+                    "album": "Dasara (Malayalam)",
+                    "yt_id": "s5TagTzMCjA"
+                },
+                "tamil": {
+                    "title": "Pinji Manasa",
+                    "id": "FqhgGUQa",
+                    "duration_sec": 280,
+                    "singers": "Santhosh Narayanan, Pavithra Chari",
+                    "album": "Dasara (Tamil)",
+                    "yt_id": "A8DxAK-9gDY"
+                }
+            }
+        },
+        {
+            "slug": "o_re_chore",
+            "canonical_title": "O Re Chore",
+            "approx_duration_sec": 223,
+            "versions": {
+                "hindi": {
+                    "title": "O Re Chore",
+                    "id": "0Ngp7ppu",
+                    "duration_sec": 223,
+                    "singers": "Santhosh Narayanan, Vijaynarain",
+                    "album": "Dasara (Hindi)",
+                    "yt_id": "7G2a_ML3CuA"
+                }
+            }
+        },
+        {
+            "slug": "jaan_se_pyaara",
+            "canonical_title": "Jaan Se Pyaara",
+            "approx_duration_sec": 275,
+            "versions": {
+                "hindi": {
+                    "title": "Jaan Se Pyaara",
+                    "id": "61WsGFlU",
+                    "duration_sec": 275,
+                    "singers": "Santhosh Narayanan, Pavithra Chari",
+                    "album": "Dasara (Hindi)",
+                    "yt_id": "64IUq-FNpDQ"
+                }
+            }
+        },
+        {
+            "slug": "orr_vaari",
+            "canonical_title": "Orr Vaari",
+            "approx_duration_sec": 223,
+            "versions": {
+                "kannada": {
+                    "title": "Orr Vaari",
+                    "id": "OzQLCY9i",
+                    "duration_sec": 223,
+                    "singers": "Santhosh Narayanan, Vijaynarain",
+                    "album": "Dasara (Kannada)",
+                    "yt_id": "7G2a_ML3CuA"
+                }
+            }
+        },
+        {
+            "slug": "o_bhayee",
+            "canonical_title": "O Bhayee",
+            "approx_duration_sec": 223,
+            "versions": {
+                "malayalam": {
+                    "title": "O Bhayee",
+                    "id": "c3bzvX47",
+                    "duration_sec": 223,
+                    "singers": "Santhosh Narayanan, Vijaynarain",
+                    "album": "Dasara (Malayalam)",
+                    "yt_id": "sdEvvv1qJ9k"
+                }
+            }
+        },
+        {
+            "slug": "theekari",
+            "canonical_title": "Theekari",
+            "approx_duration_sec": 223,
+            "versions": {
+                "tamil": {
+                    "title": "Theekari",
+                    "id": "94K3NJFc",
+                    "duration_sec": 223,
+                    "singers": "Santhosh Narayanan",
+                    "album": "Dasara (Tamil)",
+                    "yt_id": "7G2a_ML3CuA"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/hcqY0Er8AhU3UiSAxB5tT6sBiZv.jpg",
+        "tv_position": "right",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/cDi1E1b3x4BS8LnG8alHwfObqO0.jpg"
+    }
 }

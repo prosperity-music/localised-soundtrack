@@ -1,134 +1,143 @@
-﻿{
-    "movie":  "Bagheera",
-    "movie_slug":  "bagheera",
-    "year":  2024,
-    "music_director":  "B. Ajaneesh Loknath",
-    "languages":  [
-                      "kannada",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "parichayavade",
-                      "canonical_title":  "Parichayavade (From \"Bagheera\")",
-                      "approx_duration_sec":  214,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Parichayavade (From \"Bagheera\")",
-                                                       "id":  "ZsmQt0Kx",
-                                                       "duration_sec":  214,
-                                                       "singers":  "Pramod Maravante, B. Ajaneesh Loknath, Ritesh G Rao",
-                                                       "album":  "Bagheera - Kannada",
-                                                       "yt_id":  "YxGHpUUFCHw"
-                                                   },
-                                       "telugu":  {
-                                                      "title":  "Parichayamele (From \"Bagheera\")",
-                                                      "id":  "Wv3sXtoj",
-                                                      "duration_sec":  210,
-                                                      "singers":  "Rambabu Gosala, B. Ajaneesh Loknath, Ritesh G Rao",
-                                                      "album":  "Bagheera - Telugu",
-                                                      "yt_id":  "ukvwAGHC2Yg"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "rudhira_dhaara",
-                      "canonical_title":  "Rudhira Dhaara (From \"Bagheera\")",
-                      "approx_duration_sec":  208,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Rudhira Dhaara (From \"Bagheera\")",
-                                                       "id":  "kCJTLiHi",
-                                                       "duration_sec":  208,
-                                                       "singers":  "Aniruddha Sastry, B. Ajaneesh Loknath",
-                                                       "album":  "Bagheera - Kannada",
-                                                       "yt_id":  "zMsvfmSAX9A"
-                                                   },
-                                       "telugu":  {
-                                                      "title":  "Rudhira Haara (From \"Bagheera\")",
-                                                      "id":  "AF0HAj9I",
-                                                      "duration_sec":  209,
-                                                      "singers":  "Rambabu Gosala, B. Ajaneesh Loknath, Aniruddha Sastry",
-                                                      "album":  "Bagheera - Telugu",
-                                                      "yt_id":  "QtoDfpFNH3w"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "shiva_stotra",
-                      "canonical_title":  "Shiva Stotra (From \"Bagheera\")",
-                      "approx_duration_sec":  171,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Shiva Stotra (From \"Bagheera\")",
-                                                       "id":  "GaWt2Gj8",
-                                                       "duration_sec":  171,
-                                                       "singers":  "Kinnal Raj, B. Ajaneesh Loknath, Sai Veda Vagdevi",
-                                                       "album":  "Bagheera - Kannada",
-                                                       "yt_id":  "K88_gknjeIo"
-                                                   },
-                                       "telugu":  {
-                                                      "title":  "Shiva Stotra (From \"Bagheera\")",
-                                                      "id":  "jJcW_kwA",
-                                                      "duration_sec":  171,
-                                                      "singers":  "Kinnal Raj, B. Ajaneesh Loknath, Sai Veda Vagdevi",
-                                                      "album":  "Bagheera - Telugu",
-                                                      "yt_id":  "2v-RVjDCdH8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "stun_gun",
-                      "canonical_title":  "Stun Gun",
-                      "approx_duration_sec":  216,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Stun Gun",
-                                                       "id":  "-Tr9jubG",
-                                                       "duration_sec":  216,
-                                                       "singers":  "Anoop Bhandari, B. Ajaneesh Loknath, Aniruddha Sastry, Amogh Balaji",
-                                                       "album":  "Bagheera - Kannada",
-                                                       "yt_id":  "8IM2IY982wE"
-                                                   },
-                                       "telugu":  {
-                                                      "title":  "Stun Gun",
-                                                      "id":  "Hu4-mOSG",
-                                                      "duration_sec":  217,
-                                                      "singers":  "Rambabu Gosala, B. Ajaneesh Loknath, Aniruddha Sastry, Amogh Balaji",
-                                                      "album":  "Bagheera - Telugu",
-                                                      "yt_id":  "xnwZ4G8NdD8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kannalli_kannidu",
-                      "canonical_title":  "Kannalli Kannidu (From \"Bagheera\")",
-                      "approx_duration_sec":  278,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Kannalli Kannidu (From \"Bagheera\")",
-                                                       "id":  "Qk0ZsMKr",
-                                                       "duration_sec":  278,
-                                                       "singers":  "Pramod Maravante, B. Ajaneesh Loknath, Harshika Devanathan",
-                                                       "album":  "Bagheera - Kannada",
-                                                       "yt_id":  "LwF56su-p2g"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "kannullo_jaarina",
-                      "canonical_title":  "Kannullo Jaarina (From \"Bagheera\")",
-                      "approx_duration_sec":  271,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Kannullo Jaarina (From \"Bagheera\")",
-                                                      "id":  "2UiMayzT",
-                                                      "duration_sec":  271,
-                                                      "singers":  "Rambabu Gosala, B. Ajaneesh Loknath, Harshika Devanathan",
-                                                      "album":  "Bagheera - Telugu",
-                                                      "yt_id":  "rnQhifMHphs"
-                                                  }
-                                   }
-                  }
-              ]
+{
+    "movie": "Bagheera",
+    "movie_slug": "bagheera",
+    "year": 2024,
+    "music_director": "B. Ajaneesh Loknath",
+    "languages": [
+        "kannada",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "parichayavade",
+            "canonical_title": "Parichayavade (From \"Bagheera\")",
+            "approx_duration_sec": 214,
+            "versions": {
+                "kannada": {
+                    "title": "Parichayavade (From \"Bagheera\")",
+                    "id": "ZsmQt0Kx",
+                    "duration_sec": 214,
+                    "singers": "Pramod Maravante, B. Ajaneesh Loknath, Ritesh G Rao",
+                    "album": "Bagheera - Kannada",
+                    "yt_id": "YxGHpUUFCHw"
+                },
+                "telugu": {
+                    "title": "Parichayamele (From \"Bagheera\")",
+                    "id": "Wv3sXtoj",
+                    "duration_sec": 210,
+                    "singers": "Rambabu Gosala, B. Ajaneesh Loknath, Ritesh G Rao",
+                    "album": "Bagheera - Telugu",
+                    "yt_id": "ukvwAGHC2Yg"
+                }
+            }
+        },
+        {
+            "slug": "rudhira_dhaara",
+            "canonical_title": "Rudhira Dhaara (From \"Bagheera\")",
+            "approx_duration_sec": 208,
+            "versions": {
+                "kannada": {
+                    "title": "Rudhira Dhaara (From \"Bagheera\")",
+                    "id": "kCJTLiHi",
+                    "duration_sec": 208,
+                    "singers": "Aniruddha Sastry, B. Ajaneesh Loknath",
+                    "album": "Bagheera - Kannada",
+                    "yt_id": "zMsvfmSAX9A"
+                },
+                "telugu": {
+                    "title": "Rudhira Haara (From \"Bagheera\")",
+                    "id": "AF0HAj9I",
+                    "duration_sec": 209,
+                    "singers": "Rambabu Gosala, B. Ajaneesh Loknath, Aniruddha Sastry",
+                    "album": "Bagheera - Telugu",
+                    "yt_id": "QtoDfpFNH3w"
+                }
+            }
+        },
+        {
+            "slug": "shiva_stotra",
+            "canonical_title": "Shiva Stotra (From \"Bagheera\")",
+            "approx_duration_sec": 171,
+            "versions": {
+                "kannada": {
+                    "title": "Shiva Stotra (From \"Bagheera\")",
+                    "id": "GaWt2Gj8",
+                    "duration_sec": 171,
+                    "singers": "Kinnal Raj, B. Ajaneesh Loknath, Sai Veda Vagdevi",
+                    "album": "Bagheera - Kannada",
+                    "yt_id": "K88_gknjeIo"
+                },
+                "telugu": {
+                    "title": "Shiva Stotra (From \"Bagheera\")",
+                    "id": "jJcW_kwA",
+                    "duration_sec": 171,
+                    "singers": "Kinnal Raj, B. Ajaneesh Loknath, Sai Veda Vagdevi",
+                    "album": "Bagheera - Telugu",
+                    "yt_id": "2v-RVjDCdH8"
+                }
+            }
+        },
+        {
+            "slug": "stun_gun",
+            "canonical_title": "Stun Gun",
+            "approx_duration_sec": 216,
+            "versions": {
+                "kannada": {
+                    "title": "Stun Gun",
+                    "id": "-Tr9jubG",
+                    "duration_sec": 216,
+                    "singers": "Anoop Bhandari, B. Ajaneesh Loknath, Aniruddha Sastry, Amogh Balaji",
+                    "album": "Bagheera - Kannada",
+                    "yt_id": "8IM2IY982wE"
+                },
+                "telugu": {
+                    "title": "Stun Gun",
+                    "id": "Hu4-mOSG",
+                    "duration_sec": 217,
+                    "singers": "Rambabu Gosala, B. Ajaneesh Loknath, Aniruddha Sastry, Amogh Balaji",
+                    "album": "Bagheera - Telugu",
+                    "yt_id": "xnwZ4G8NdD8"
+                }
+            }
+        },
+        {
+            "slug": "kannalli_kannidu",
+            "canonical_title": "Kannalli Kannidu (From \"Bagheera\")",
+            "approx_duration_sec": 278,
+            "versions": {
+                "kannada": {
+                    "title": "Kannalli Kannidu (From \"Bagheera\")",
+                    "id": "Qk0ZsMKr",
+                    "duration_sec": 278,
+                    "singers": "Pramod Maravante, B. Ajaneesh Loknath, Harshika Devanathan",
+                    "album": "Bagheera - Kannada",
+                    "yt_id": "LwF56su-p2g"
+                }
+            }
+        },
+        {
+            "slug": "kannullo_jaarina",
+            "canonical_title": "Kannullo Jaarina (From \"Bagheera\")",
+            "approx_duration_sec": 271,
+            "versions": {
+                "telugu": {
+                    "title": "Kannullo Jaarina (From \"Bagheera\")",
+                    "id": "2UiMayzT",
+                    "duration_sec": 271,
+                    "singers": "Rambabu Gosala, B. Ajaneesh Loknath, Harshika Devanathan",
+                    "album": "Bagheera - Telugu",
+                    "yt_id": "rnQhifMHphs"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/r9GXAvybRDx613LzNRnZAPJyjrI.jpg",
+        "tv_position": "right",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/aIv7V3qF6JDyOJdSZelDmIQ7sJC.jpg",
+        "phone_covers_by_lang": {
+            "kannada": "https://image.tmdb.org/t/p/original/aIv7V3qF6JDyOJdSZelDmIQ7sJC.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/yTcYwgOLDPV7EnMP66d5oqGjmlt.jpg"
+        }
+    }
 }

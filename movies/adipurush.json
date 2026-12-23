@@ -10,6 +10,18 @@
                       "tamil",
                       "telugu"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/26ADSE6GAVFRL7dfe6C8D0GhQjV.jpg",
+                    "tv_position":  "right",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/sAauBwkOmjLzhv104zu9b9t2M0r.jpg",
+                    "phone_covers_by_lang":  {
+                                                 "hindi":  "https://image.tmdb.org/t/p/original/sAauBwkOmjLzhv104zu9b9t2M0r.jpg",
+                                                 "kannada":  "https://image.tmdb.org/t/p/original/wkx9tuhKnJPKEacmkO6lVpoRtXi.jpg",
+                                                 "malayalam":  "https://image.tmdb.org/t/p/original/iv01Icl1FnonjgpFofidbUA2U1j.jpg",
+                                                 "tamil":  "https://image.tmdb.org/t/p/original/azL7oSf1qZWs6DZHsfDMJf4E47N.jpg",
+                                                 "telugu":  "https://image.tmdb.org/t/p/original/PMzVcLPcam6ulnV0eTF0VVBgBX.jpg"
+                                             }
+                },
     "songs":  [
                   {
                       "slug":  "jai_shri_ram",

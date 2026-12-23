@@ -1,0 +1,64 @@
+{
+    "movie": "The Paradise",
+    "movie_slug": "the_paradise",
+    "year": 2026,
+    "music_director": "Anirudh Ravichander",
+    "languages": [
+        "telugu",
+        "hindi",
+        "tamil"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/7AcH5TFppoMusNkCBLaQP6UOODp.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/9k5F5Lk2bUP7ODifk1KP5Vw8yGm.jpg"
+    },
+    "songs": [
+        {
+            "slug": "aaya_sher",
+            "canonical_title": "Aaya Sher",
+            "approx_duration_sec": 286,
+            "versions": {
+                "telugu": {
+                    "title": "Aaya Sher",
+                    "id": "5542zCtW",
+                    "duration_sec": 286,
+                    "singers": "Anirudh Ravichander, Jangi Reddy, Arjun Chandy, Kasarla Shyam",
+                    "album": "The Paradise (Telugu)",
+                    "yt_id": "iAtoZar5W58"
+                },
+                "hindi": {
+                    "title": "Aaya Sher (From \"The Paradise\") (Hindi)",
+                    "id": "gnXIQhU6",
+                    "duration_sec": 286,
+                    "singers": "Raqueeb Alam, Anirudh Ravichander, Jangi Reddy, Arjun Chandy",
+                    "album": "Aaya Sher (From \"The Paradise\") (Hindi)",
+                    "yt_id": "Z036PFsvfso"
+                }
+            }
+        },
+        {
+            "slug": "vikram_maalik_theme",
+            "canonical_title": "Vikram Maalik Theme",
+            "approx_duration_sec": 49,
+            "versions": {
+                "telugu": {
+                    "title": "Vikram Maalik Theme",
+                    "id": "-rM7eSjK",
+                    "duration_sec": 49,
+                    "singers": "Anirudh Ravichander",
+                    "album": "The Paradise (Telugu)",
+                    "yt_id": "RzSXmdDe5fA"
+                },
+                "tamil": {
+                    "title": "Vikram Maalik Theme (From \"The Paradise\") (Tamil)",
+                    "id": "kW9_gW50",
+                    "duration_sec": 49,
+                    "singers": "Heisenberg, Anirudh Ravichander",
+                    "album": "Vikram Maalik Theme (From \"The Paradise\") (Tamil)",
+                    "yt_id": "RzSXmdDe5fA"
+                }
+            }
+        }
+    ]
+}

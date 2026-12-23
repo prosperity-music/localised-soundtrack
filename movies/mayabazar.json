@@ -1,774 +1,779 @@
 {
-    "movie":  "Mayabazar",
-    "movie_slug":  "mayabazar",
-    "year":  1957,
-    "music_director":  "Ghantasala",
-    "languages":  [
-                      "telugu",
-                      "tamil",
-                      "kannada"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "lahiri_laahiri_lo",
-                      "canonical_title":  "Lahiri Laahiri Lo",
-                      "approx_duration_sec":  230,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Lahiri Laahiri Lo",
-                                                      "id":  "TsN3dvrk",
-                                                      "duration_sec":  230,
-                                                      "singers":  "Ghantasala, P. Leela",
-                                                      "album":  "Maya Bazaar (Telugu)",
-                                                      "yt_id":  "cKBuUJDJ-tE"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Lahiri Lahiri Lahiri Lo",
-                                                     "id":  "Iv10toa5",
-                                                     "duration_sec":  230,
-                                                     "singers":  "Ghantasala, P. Leela",
-                                                     "album":  "Maya Bazaar"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "choopula_kalasina_subhavela",
-                      "canonical_title":  "Choopula Kalasina Subhavela",
-                      "approx_duration_sec":  195,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Choopula Kalasina Subhavela",
-                                                      "id":  "7PgleStH",
-                                                      "duration_sec":  195,
-                                                      "singers":  "Ghantasala, P. Leela",
-                                                      "album":  "Maya Bazaar (Telugu)",
-                                                      "yt_id":  "MvW_O3dRpGE"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Choopula Kalasina Subhavela",
-                                                     "id":  "U4bpcQK-",
-                                                     "duration_sec":  195,
-                                                     "singers":  "Ghantasala, P. Leela",
-                                                     "album":  "Maya Bazaar"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "neevena_nanu_thalachinadhi",
-                      "canonical_title":  "Neevena Nanu Thalachinadhi",
-                      "approx_duration_sec":  166,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Neevena Nanu Thalachinadhi",
-                                                      "id":  "JAqAU722",
-                                                      "duration_sec":  166,
-                                                      "singers":  "Ghantasala, P. Leela",
-                                                      "album":  "Maya Bazaar (Telugu)",
-                                                      "yt_id":  "he0qHQxhD1Y"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Neevena Nanu Thalachinadhi",
-                                                     "id":  "yucarmcZ",
-                                                     "duration_sec":  176,
-                                                     "singers":  "Ghantasala, P. Leela",
-                                                     "album":  "Maya Bazaar",
-                                                     "yt_id":  "Q1o0HYwsKu0"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "aha_naa_pelliyanta",
-                      "canonical_title":  "Aha Naa Pelliyanta",
-                      "approx_duration_sec":  157,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Aha Naa Pelliyanta",
-                                                      "id":  "KIB4e14s",
-                                                      "duration_sec":  157,
-                                                      "singers":  "P. Susheela, Ghantasala",
-                                                      "album":  "Maya Bazaar (Telugu)",
-                                                      "yt_id":  "QmX5kHrsdRo"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Aaha Naa Pelliyanta",
-                                                     "id":  "cRTwW4BP",
-                                                     "duration_sec":  156,
-                                                     "singers":  "Madhavapeddi Sathyam",
-                                                     "album":  "Maya Bazaar"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Aha Nan Madweyanthe Oho",
-                                                       "id":  "sYTI8nGp",
-                                                       "duration_sec":  153,
-                                                       "singers":  "Swarnalatha, Madhavapeddi Satyam, Ghantasala",
-                                                       "album":  "Maya Bazaar",
-                                                       "yt_id":  "boOq1mwc414"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "sundari_neevanti_divyaswaroopambu",
-                      "canonical_title":  "Sundari Neevanti Divyaswaroopambu",
-                      "approx_duration_sec":  144,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Sundari Neevanti Divyaswaroopambu",
-                                                      "id":  "d2gbcJz7",
-                                                      "duration_sec":  144,
-                                                      "singers":  "Ghantasala, Savithri",
-                                                      "album":  "Maya Bazaar (Telugu)",
-                                                      "yt_id":  "89lWIP13Q7Y"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Sundari Neevanti Divyaswaroopambu",
-                                                     "id":  "oZWXcyt-",
-                                                     "duration_sec":  144,
-                                                     "singers":  "Ghantasala, P. Leela",
-                                                     "album":  "Maya Bazaar",
-                                                     "yt_id":  "jvzqpoV8dQQ"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Vivaaha Bhojanavidu",
-                                                       "id":  "a46XEphT",
-                                                       "duration_sec":  145,
-                                                       "singers":  "Madhavapeddi Satyam, Ghantasala",
-                                                       "album":  "Maya Bazaar",
-                                                       "yt_id":  "4rgSrkFNHpQ"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "vinnaava_yesodhamma",
-                      "canonical_title":  "Vinnaava Yesodhamma",
-                      "approx_duration_sec":  230,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Vinnaava Yesodhamma",
-                                                      "id":  "VvejyxjZ",
-                                                      "duration_sec":  230,
-                                                      "singers":  "Ghantasala, P. Leela",
-                                                      "album":  "Maya Bazaar (Telugu)",
-                                                      "yt_id":  "YIqjRhF96Iw"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Vinnaava Yesodhamma",
-                                                     "id":  "6yK2Cm-M",
-                                                     "duration_sec":  230,
-                                                     "singers":  "Ghantasala, P. Leela",
-                                                     "album":  "Maya Bazaar"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "vivaaha_bhajananbu",
-                      "canonical_title":  "Vivaaha Bhajananbu",
-                      "approx_duration_sec":  159,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Vivaaha Bhajananbu",
-                                                      "id":  "Zd1m8xY0",
-                                                      "duration_sec":  159,
-                                                      "singers":  "M. Sathyam",
-                                                      "album":  "Maya Bazaar (Telugu)",
-                                                      "yt_id":  "F-LiQatb_2s"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Vivaaha Bhajananbu",
-                                                     "id":  "orAg_CUx",
-                                                     "duration_sec":  159,
-                                                     "singers":  "Madhavapeddi Sathyam",
-                                                     "album":  "Maya Bazaar",
-                                                     "yt_id":  "JdH9kGJyJS8"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Neeno Nannanu",
-                                                       "id":  "t3kePiOD",
-                                                       "duration_sec":  161,
-                                                       "singers":  "P. Leela, Ghantasala",
-                                                       "album":  "Maya Bazaar",
-                                                       "yt_id":  "FqhobpPquCI"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "neekosame_ne_jeevinchunadi",
-                      "canonical_title":  "Neekosame Ne Jeevinchunadi",
-                      "approx_duration_sec":  207,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Neekosame Ne Jeevinchunadi",
-                                                      "id":  "g2ZROFBP",
-                                                      "duration_sec":  207,
-                                                      "singers":  "Ghantasala, P. Leela",
-                                                      "album":  "Maya Bazaar (Telugu)",
-                                                      "yt_id":  "-GDTV50HpJo"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Neekosame Ne Jeevinchunadi",
-                                                     "id":  "kYouC2gs",
-                                                     "duration_sec":  207,
-                                                     "singers":  "Ghantasala, P. Leela",
-                                                     "album":  "Maya Bazaar"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Ninagosugave",
-                                                       "id":  "_x3FzSAc",
-                                                       "duration_sec":  207,
-                                                       "singers":  "Ghantasala, P. Leela",
-                                                       "album":  "Maya Bazaar",
-                                                       "yt_id":  "JrMauNIeXcw"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "bhali_bhali_devaa",
-                      "canonical_title":  "Bhali Bhali Devaa",
-                      "approx_duration_sec":  180,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Bhali Bhali Devaa",
-                                                      "id":  "i4CGhM-H",
-                                                      "duration_sec":  180,
-                                                      "singers":  "Madhavapeddi Satyam",
-                                                      "album":  "Maya Bazaar (Telugu)",
-                                                      "yt_id":  "UqHl0tM7Vaw"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Bhali Bhali Devaa",
-                                                     "id":  "H86cGXe5",
-                                                     "duration_sec":  179,
-                                                     "singers":  "Madhavapeddi Sathyam",
-                                                     "album":  "Maya Bazaar"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Bhale Bhale Deva",
-                                                       "id":  "YwBNRc89",
-                                                       "duration_sec":  178,
-                                                       "singers":  "Madhavapeddi Satyam, Ghantasala",
-                                                       "album":  "Maya Bazaar",
-                                                       "yt_id":  "TVQqYi_7QGY"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "lallilalaa",
-                      "canonical_title":  "Lallilalaa",
-                      "approx_duration_sec":  265,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Lallilalaa",
-                                                      "id":  "uvJuS9-4",
-                                                      "duration_sec":  265,
-                                                      "singers":  "Jikki, P. Susheela",
-                                                      "album":  "Maya Bazaar (Telugu)",
-                                                      "yt_id":  "wpMOzwFgzBQ"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Lallilalaa",
-                                                     "id":  "Y9upzx5g",
-                                                     "duration_sec":  265,
-                                                     "singers":  "Jikki, P. Susheela",
-                                                     "album":  "Maya Bazaar"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "srikarulu_devathalu",
-                      "canonical_title":  "Srikarulu Devathalu",
-                      "approx_duration_sec":  228,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Srikarulu Devathalu",
-                                                      "id":  "h_Kw8OH3",
-                                                      "duration_sec":  228,
-                                                      "singers":  "M.L. Vasanthakumari",
-                                                      "album":  "Maya Bazaar (Telugu)",
-                                                      "yt_id":  "dUjqF3l35JU"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Srikarulu Devathalu",
-                                                     "id":  "HrJDvVsU",
-                                                     "duration_sec":  228,
-                                                     "singers":  "M.L. Vasanthakumari",
-                                                     "album":  "Maya Bazaar"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "daya_cheyandi",
-                      "canonical_title":  "Daya Cheyandi",
-                      "approx_duration_sec":  441,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Daya Cheyandi",
-                                                      "id":  "ZXWgvQwf",
-                                                      "duration_sec":  441,
-                                                      "singers":  "Madhavapeddi Satyam, Pithapuram Nageswara Rao, P. Susheela, Ghantasala, K. Ravi, Swarnalatha",
-                                                      "album":  "Maya Bazaar (Telugu)",
-                                                      "yt_id":  "faeFbxpFXs0"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Daya Cheyandi",
-                                                     "id":  "3ekZeRkC",
-                                                     "duration_sec":  440,
-                                                     "singers":  "Madhavapeddi Sathyam, Pithapuram Nageswara Rao, P. Susheela",
-                                                     "album":  "Maya Bazaar"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "padyam",
-                      "canonical_title":  "Padyam",
-                      "approx_duration_sec":  47,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Padyam",
-                                                      "id":  "EjK6mEvy",
-                                                      "duration_sec":  47,
-                                                      "singers":  "C.S.R. Anjaneyulu",
-                                                      "album":  "Maya Bazaar (Telugu)",
-                                                      "yt_id":  "Fgg6vSzWEbg"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Padyam",
-                                                     "id":  "UN3OLuZe",
-                                                     "duration_sec":  46,
-                                                     "singers":  "C.S.R. Anjaneyulu",
-                                                     "album":  "Maya Bazaar"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "padyams_of_ghatotkaja",
-                      "canonical_title":  "Padyams Of Ghatotkaja",
-                      "approx_duration_sec":  264,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Padyams Of Ghatotkaja",
-                                                      "id":  "U0QjksMw",
-                                                      "duration_sec":  264,
-                                                      "singers":  "Madhavapeddi Satyam",
-                                                      "album":  "Maya Bazaar (Telugu)",
-                                                      "yt_id":  "_PiI4DxhQB8"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Padyams Of Ghatotkaja",
-                                                     "id":  "aZYDfFNd",
-                                                     "duration_sec":  263,
-                                                     "singers":  "Madhavapeddi Sathyam",
-                                                     "album":  "Maya Bazaar"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "mohini_bhasmasura_dance_music",
-                      "canonical_title":  "Mohini Bhasmasura (Dance Music)",
-                      "approx_duration_sec":  314,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Mohini Bhasmasura (Dance Music)",
-                                                      "id":  "WoaAyh3c",
-                                                      "duration_sec":  314,
-                                                      "singers":  "Ghantasala",
-                                                      "album":  "Maya Bazaar (Telugu)",
-                                                      "yt_id":  "uTJnSCg9a3A"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Mohini Bhasmasura - Dance Music",
-                                                     "id":  "7qpIdgNh",
-                                                     "duration_sec":  313,
-                                                     "singers":  "Ghantasala",
-                                                     "album":  "Maya Bazaar"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "title_music_of_maya_bazaar",
-                      "canonical_title":  "Title Music Of Maya Bazaar",
-                      "approx_duration_sec":  151,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Title Music Of Maya Bazaar",
-                                                      "id":  "FsPS6-Tq",
-                                                      "duration_sec":  151,
-                                                      "singers":  "Ghantasala",
-                                                      "album":  "Maya Bazaar (Telugu)",
-                                                      "yt_id":  "9dp4t3GgUzY"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Title Music Of Maya Bazaar",
-                                                     "id":  "Wr_P8OcM",
-                                                     "duration_sec":  150,
-                                                     "singers":  "Ghantasala",
-                                                     "album":  "Maya Bazaar"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "dum_dum_en",
-                      "canonical_title":  "Dum Dum En",
-                      "approx_duration_sec":  158,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Dum Dum En",
-                                                      "id":  "LHj4YGXx",
-                                                      "duration_sec":  158,
-                                                      "singers":  "G. Kasturi, Ghantasala",
-                                                      "album":  "Maya Bazaar (Telugu)",
-                                                      "yt_id":  "Wxa9vLMI7mw"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Neethana Enni Azhaitthathu",
-                                                     "id":  "l_HqQzQl",
-                                                     "duration_sec":  155,
-                                                     "singers":  "Ghantasala, P. Leela",
-                                                     "album":  "Maya Bazaar",
-                                                     "yt_id":  "gSNgXBLZnAQ"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "story_dialogues_and_songs_part_32",
-                      "canonical_title":  "Story, Dialogues And Songs-Part-32",
-                      "approx_duration_sec":  1767,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Story, Dialogues And Songs-Part-32",
-                                                      "id":  "Gsspfw66",
-                                                      "duration_sec":  1767,
-                                                      "singers":  "Various Artists",
-                                                      "album":  "Maya Bazaar (Telugu)"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "story_dialogues_and_songs_part_4",
-                      "canonical_title":  "Story, Dialogues And Songs-Part-4",
-                      "approx_duration_sec":  1764,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Story, Dialogues And Songs-Part-4",
-                                                      "id":  "hI_9nIEG",
-                                                      "duration_sec":  1764,
-                                                      "singers":  "Various Artists",
-                                                      "album":  "Maya Bazaar (Telugu)"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kalyana_samayal_saadham",
-                      "canonical_title":  "Kalyana Samayal Saadham",
-                      "approx_duration_sec":  145,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kalyana Samayal Saadham",
-                                                     "id":  "wWVsOF1i",
-                                                     "duration_sec":  145,
-                                                     "singers":  "Trichy Loganathan",
-                                                     "album":  "Maya Bazaar",
-                                                     "yt_id":  "-rJ_zSLIq5E"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "thangame_un_pole_with_dialogues",
-                      "canonical_title":  "Thangame Un Pole (With Dialogues)",
-                      "approx_duration_sec":  139,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Thangame Un Pole (With Dialogues)",
-                                                     "id":  "TUUmlRPL",
-                                                     "duration_sec":  139,
-                                                     "singers":  "S.C. Krishnan",
-                                                     "album":  "Maya Bazaar",
-                                                     "yt_id":  "8-2z9qdABis"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kannudan_kalandhidum",
-                      "canonical_title":  "Kannudan Kalandhidum",
-                      "approx_duration_sec":  186,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kannudan Kalandhidum",
-                                                     "id":  "-ZPLJMUb",
-                                                     "duration_sec":  186,
-                                                     "singers":  "Ghantasala, P. Leela",
-                                                     "album":  "Maya Bazaar",
-                                                     "yt_id":  "siISiZMlmu0"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "aaha_inba_nilaavinile",
-                      "canonical_title":  "Aaha Inba Nilaavinile",
-                      "approx_duration_sec":  171,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Aaha Inba Nilaavinile",
-                                                     "id":  "DynYpyF2",
-                                                     "duration_sec":  171,
-                                                     "singers":  "Ghantasala, P. Leela",
-                                                     "album":  "Maya Bazaar",
-                                                     "yt_id":  "jrJidOoQ9T4"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "umakkagave_naa",
-                      "canonical_title":  "Umakkagave Naa",
-                      "approx_duration_sec":  206,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Umakkagave Naa",
-                                                     "id":  "TBwyC88q",
-                                                     "duration_sec":  206,
-                                                     "singers":  "Ghantasala, P. Leela",
-                                                     "album":  "Maya Bazaar",
-                                                     "yt_id":  "BBLJ3hkV3uw"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "pambaramaiaadalaam",
-                      "canonical_title":  "Pambaramaiaadalaam",
-                      "approx_duration_sec":  201,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Pambaramaiaadalaam",
-                                                     "id":  "X4OVH6hT",
-                                                     "duration_sec":  201,
-                                                     "singers":  "P. Susheela, Jikki",
-                                                     "album":  "Maya Bazaar",
-                                                     "yt_id":  "w7HM9t6jRDE"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "dhayai_seiveerey",
-                      "canonical_title":  "Dhayai Seiveerey",
-                      "approx_duration_sec":  378,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Dhayai Seiveerey",
-                                                     "id":  "z8luRNCz",
-                                                     "duration_sec":  378,
-                                                     "singers":  "Dr. Seerkazhi S. Govindarajan",
-                                                     "album":  "Maya Bazaar",
-                                                     "yt_id":  "JzZpvvqW7yQ"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "dum_dum_dum_kalyanam",
-                      "canonical_title":  "Dum Dum Dum Kalyanam",
-                      "approx_duration_sec":  161,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Dum Dum Dum Kalyanam",
-                                                     "id":  "xPObONjI",
-                                                     "duration_sec":  161,
-                                                     "singers":  "G. Kasturi",
-                                                     "album":  "Maya Bazaar",
-                                                     "yt_id":  "kAnvK0DN8CE"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kalytana_samaiyal",
-                      "canonical_title":  "Kalytana Samaiyal",
-                      "approx_duration_sec":  185,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kalytana Samaiyal",
-                                                     "id":  "QUzdWAlH",
-                                                     "duration_sec":  185,
-                                                     "singers":  "Deepan Chakravarthy",
-                                                     "album":  "Maya Bazaar",
-                                                     "yt_id":  "blEBCMOSzSk"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "chellamudan_dhevargalum",
-                      "canonical_title":  "Chellamudan Dhevargalum",
-                      "approx_duration_sec":  220,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Chellamudan Dhevargalum",
-                                                     "id":  "ZZZUp9gl",
-                                                     "duration_sec":  220,
-                                                     "singers":  "M.L.Vasanthakumari, Group",
-                                                     "album":  "Maya Bazaar",
-                                                     "yt_id":  "mu5RPerH_kM"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "jai_sathya_sankalpa",
-                      "canonical_title":  "Jai Sathya Sankalpa",
-                      "approx_duration_sec":  53,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Jai Sathya Sankalpa",
-                                                     "id":  "CIvPmtFx",
-                                                     "duration_sec":  53,
-                                                     "singers":  "Ghantasala",
-                                                     "album":  "Maya Bazaar",
-                                                     "yt_id":  "o2qxqzpoiA8"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kelayo_yasodhamma",
-                      "canonical_title":  "Kelayo Yasodhamma",
-                      "approx_duration_sec":  104,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kelayo Yasodhamma",
-                                                     "id":  "o4vF4w0K",
-                                                     "duration_sec":  104,
-                                                     "singers":  "P.Suseela, P. Leela",
-                                                     "album":  "Maya Bazaar",
-                                                     "yt_id":  "VuH4Uabohvg"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "krishna_mukuntha_kurai_kelayo",
-                      "canonical_title":  "Krishna Mukuntha Kurai Kelayo",
-                      "approx_duration_sec":  36,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Krishna Mukuntha Kurai Kelayo",
-                                                     "id":  "l2mUwgXS",
-                                                     "duration_sec":  36,
-                                                     "singers":  "P. Leela",
-                                                     "album":  "Maya Bazaar",
-                                                     "yt_id":  "xKNYoKWK640"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "belagisu_belagisu",
-                      "canonical_title":  "Belagisu Belagisu",
-                      "approx_duration_sec":  361,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Belagisu Belagisu",
-                                                       "id":  "hpIR2T3k",
-                                                       "duration_sec":  361,
-                                                       "singers":  "P. Susheela, Ghantasala",
-                                                       "album":  "Maya Bazaar",
-                                                       "yt_id":  "rZEnMLZRb4Y"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "gotthenu_yashodamma",
-                      "canonical_title":  "Gotthenu Yashodamma",
-                      "approx_duration_sec":  183,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Gotthenu Yashodamma",
-                                                       "id":  "3MkbP2UP",
-                                                       "duration_sec":  183,
-                                                       "singers":  "P. Leela, P. Susheela, Swarnalatha, Ghantasala",
-                                                       "album":  "Maya Bazaar",
-                                                       "yt_id":  "dtovRaB0ST0"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "ivaru_yaare",
-                      "canonical_title":  "Ivaru Yaare",
-                      "approx_duration_sec":  190,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Ivaru Yaare",
-                                                       "id":  "Y6cQtcJc",
-                                                       "duration_sec":  190,
-                                                       "singers":  "P. Leela, A.P. Komala, K. Rani, Jikki, Ghantasala",
-                                                       "album":  "Maya Bazaar",
-                                                       "yt_id":  "MLyN3I1OUvI"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "notavu_kalethiha",
-                      "canonical_title":  "Notavu Kalethiha",
-                      "approx_duration_sec":  188,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Notavu Kalethiha",
-                                                       "id":  "KGs7DTeA",
-                                                       "duration_sec":  188,
-                                                       "singers":  "P. Leela, Ghantasala",
-                                                       "album":  "Maya Bazaar",
-                                                       "yt_id":  "uNbc6q4U9sU"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "saagali_theli_tharangadolu",
-                      "canonical_title":  "Saagali Theli Tharangadolu",
-                      "approx_duration_sec":  177,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Saagali Theli Tharangadolu",
-                                                       "id":  "jM5ONYbt",
-                                                       "duration_sec":  177,
-                                                       "singers":  "Ghantasala, P. Leela",
-                                                       "album":  "Maya Bazaar",
-                                                       "yt_id":  "nto0lhNy4u0"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "sree_suraru",
-                      "canonical_title":  "Sree Suraru",
-                      "approx_duration_sec":  182,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Sree Suraru",
-                                                       "id":  "iJku00kL",
-                                                       "duration_sec":  182,
-                                                       "singers":  "P. Leela, Ghantasala",
-                                                       "album":  "Maya Bazaar",
-                                                       "yt_id":  "2aWqI9YRsoU"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "sundari_naa",
-                      "canonical_title":  "Sundari Naa",
-                      "approx_duration_sec":  132,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Sundari Naa",
-                                                       "id":  "5IjTLh99",
-                                                       "duration_sec":  132,
-                                                       "singers":  "Ghantasala",
-                                                       "album":  "Maya Bazaar",
-                                                       "yt_id":  "evGCQTxYiSs"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "swagathavayya",
-                      "canonical_title":  "Swagathavayya",
-                      "approx_duration_sec":  384,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Swagathavayya",
-                                                       "id":  "lu8_A013",
-                                                       "duration_sec":  384,
-                                                       "singers":  "Madhavapeddi Satyam, Ghantasala",
-                                                       "album":  "Maya Bazaar",
-                                                       "yt_id":  "8hZKVXAAMQM"
-                                                   }
-                                   }
-                  }
-              ]
+    "movie": "Mayabazar",
+    "movie_slug": "mayabazar",
+    "year": 1957,
+    "music_director": "Ghantasala",
+    "languages": [
+        "telugu",
+        "tamil",
+        "kannada"
+    ],
+    "songs": [
+        {
+            "slug": "lahiri_laahiri_lo",
+            "canonical_title": "Lahiri Laahiri Lo",
+            "approx_duration_sec": 230,
+            "versions": {
+                "telugu": {
+                    "title": "Lahiri Laahiri Lo",
+                    "id": "TsN3dvrk",
+                    "duration_sec": 230,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Maya Bazaar (Telugu)",
+                    "yt_id": "cKBuUJDJ-tE"
+                },
+                "tamil": {
+                    "title": "Lahiri Lahiri Lahiri Lo",
+                    "id": "Iv10toa5",
+                    "duration_sec": 230,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Maya Bazaar"
+                }
+            }
+        },
+        {
+            "slug": "choopula_kalasina_subhavela",
+            "canonical_title": "Choopula Kalasina Subhavela",
+            "approx_duration_sec": 195,
+            "versions": {
+                "telugu": {
+                    "title": "Choopula Kalasina Subhavela",
+                    "id": "7PgleStH",
+                    "duration_sec": 195,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Maya Bazaar (Telugu)",
+                    "yt_id": "MvW_O3dRpGE"
+                },
+                "tamil": {
+                    "title": "Choopula Kalasina Subhavela",
+                    "id": "U4bpcQK-",
+                    "duration_sec": 195,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Maya Bazaar"
+                }
+            }
+        },
+        {
+            "slug": "neevena_nanu_thalachinadhi",
+            "canonical_title": "Neevena Nanu Thalachinadhi",
+            "approx_duration_sec": 166,
+            "versions": {
+                "telugu": {
+                    "title": "Neevena Nanu Thalachinadhi",
+                    "id": "JAqAU722",
+                    "duration_sec": 166,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Maya Bazaar (Telugu)",
+                    "yt_id": "he0qHQxhD1Y"
+                },
+                "tamil": {
+                    "title": "Neevena Nanu Thalachinadhi",
+                    "id": "yucarmcZ",
+                    "duration_sec": 176,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Maya Bazaar",
+                    "yt_id": "Q1o0HYwsKu0"
+                }
+            }
+        },
+        {
+            "slug": "aha_naa_pelliyanta",
+            "canonical_title": "Aha Naa Pelliyanta",
+            "approx_duration_sec": 157,
+            "versions": {
+                "telugu": {
+                    "title": "Aha Naa Pelliyanta",
+                    "id": "KIB4e14s",
+                    "duration_sec": 157,
+                    "singers": "P. Susheela, Ghantasala",
+                    "album": "Maya Bazaar (Telugu)",
+                    "yt_id": "QmX5kHrsdRo"
+                },
+                "tamil": {
+                    "title": "Aaha Naa Pelliyanta",
+                    "id": "cRTwW4BP",
+                    "duration_sec": 156,
+                    "singers": "Madhavapeddi Sathyam",
+                    "album": "Maya Bazaar"
+                },
+                "kannada": {
+                    "title": "Aha Nan Madweyanthe Oho",
+                    "id": "sYTI8nGp",
+                    "duration_sec": 153,
+                    "singers": "Swarnalatha, Madhavapeddi Satyam, Ghantasala",
+                    "album": "Maya Bazaar",
+                    "yt_id": "boOq1mwc414"
+                }
+            }
+        },
+        {
+            "slug": "sundari_neevanti_divyaswaroopambu",
+            "canonical_title": "Sundari Neevanti Divyaswaroopambu",
+            "approx_duration_sec": 144,
+            "versions": {
+                "telugu": {
+                    "title": "Sundari Neevanti Divyaswaroopambu",
+                    "id": "d2gbcJz7",
+                    "duration_sec": 144,
+                    "singers": "Ghantasala, Savithri",
+                    "album": "Maya Bazaar (Telugu)",
+                    "yt_id": "89lWIP13Q7Y"
+                },
+                "tamil": {
+                    "title": "Sundari Neevanti Divyaswaroopambu",
+                    "id": "oZWXcyt-",
+                    "duration_sec": 144,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Maya Bazaar",
+                    "yt_id": "jvzqpoV8dQQ"
+                },
+                "kannada": {
+                    "title": "Vivaaha Bhojanavidu",
+                    "id": "a46XEphT",
+                    "duration_sec": 145,
+                    "singers": "Madhavapeddi Satyam, Ghantasala",
+                    "album": "Maya Bazaar",
+                    "yt_id": "4rgSrkFNHpQ"
+                }
+            }
+        },
+        {
+            "slug": "vinnaava_yesodhamma",
+            "canonical_title": "Vinnaava Yesodhamma",
+            "approx_duration_sec": 230,
+            "versions": {
+                "telugu": {
+                    "title": "Vinnaava Yesodhamma",
+                    "id": "VvejyxjZ",
+                    "duration_sec": 230,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Maya Bazaar (Telugu)",
+                    "yt_id": "YIqjRhF96Iw"
+                },
+                "tamil": {
+                    "title": "Vinnaava Yesodhamma",
+                    "id": "6yK2Cm-M",
+                    "duration_sec": 230,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Maya Bazaar"
+                }
+            }
+        },
+        {
+            "slug": "vivaaha_bhajananbu",
+            "canonical_title": "Vivaaha Bhajananbu",
+            "approx_duration_sec": 159,
+            "versions": {
+                "telugu": {
+                    "title": "Vivaaha Bhajananbu",
+                    "id": "Zd1m8xY0",
+                    "duration_sec": 159,
+                    "singers": "M. Sathyam",
+                    "album": "Maya Bazaar (Telugu)",
+                    "yt_id": "F-LiQatb_2s"
+                },
+                "tamil": {
+                    "title": "Vivaaha Bhajananbu",
+                    "id": "orAg_CUx",
+                    "duration_sec": 159,
+                    "singers": "Madhavapeddi Sathyam",
+                    "album": "Maya Bazaar",
+                    "yt_id": "JdH9kGJyJS8"
+                },
+                "kannada": {
+                    "title": "Neeno Nannanu",
+                    "id": "t3kePiOD",
+                    "duration_sec": 161,
+                    "singers": "P. Leela, Ghantasala",
+                    "album": "Maya Bazaar",
+                    "yt_id": "FqhobpPquCI"
+                }
+            }
+        },
+        {
+            "slug": "neekosame_ne_jeevinchunadi",
+            "canonical_title": "Neekosame Ne Jeevinchunadi",
+            "approx_duration_sec": 207,
+            "versions": {
+                "telugu": {
+                    "title": "Neekosame Ne Jeevinchunadi",
+                    "id": "g2ZROFBP",
+                    "duration_sec": 207,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Maya Bazaar (Telugu)",
+                    "yt_id": "-GDTV50HpJo"
+                },
+                "tamil": {
+                    "title": "Neekosame Ne Jeevinchunadi",
+                    "id": "kYouC2gs",
+                    "duration_sec": 207,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Maya Bazaar"
+                },
+                "kannada": {
+                    "title": "Ninagosugave",
+                    "id": "_x3FzSAc",
+                    "duration_sec": 207,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Maya Bazaar",
+                    "yt_id": "JrMauNIeXcw"
+                }
+            }
+        },
+        {
+            "slug": "bhali_bhali_devaa",
+            "canonical_title": "Bhali Bhali Devaa",
+            "approx_duration_sec": 180,
+            "versions": {
+                "telugu": {
+                    "title": "Bhali Bhali Devaa",
+                    "id": "i4CGhM-H",
+                    "duration_sec": 180,
+                    "singers": "Madhavapeddi Satyam",
+                    "album": "Maya Bazaar (Telugu)",
+                    "yt_id": "UqHl0tM7Vaw"
+                },
+                "tamil": {
+                    "title": "Bhali Bhali Devaa",
+                    "id": "H86cGXe5",
+                    "duration_sec": 179,
+                    "singers": "Madhavapeddi Sathyam",
+                    "album": "Maya Bazaar"
+                },
+                "kannada": {
+                    "title": "Bhale Bhale Deva",
+                    "id": "YwBNRc89",
+                    "duration_sec": 178,
+                    "singers": "Madhavapeddi Satyam, Ghantasala",
+                    "album": "Maya Bazaar",
+                    "yt_id": "TVQqYi_7QGY"
+                }
+            }
+        },
+        {
+            "slug": "lallilalaa",
+            "canonical_title": "Lallilalaa",
+            "approx_duration_sec": 265,
+            "versions": {
+                "telugu": {
+                    "title": "Lallilalaa",
+                    "id": "uvJuS9-4",
+                    "duration_sec": 265,
+                    "singers": "Jikki, P. Susheela",
+                    "album": "Maya Bazaar (Telugu)",
+                    "yt_id": "wpMOzwFgzBQ"
+                },
+                "tamil": {
+                    "title": "Lallilalaa",
+                    "id": "Y9upzx5g",
+                    "duration_sec": 265,
+                    "singers": "Jikki, P. Susheela",
+                    "album": "Maya Bazaar"
+                }
+            }
+        },
+        {
+            "slug": "srikarulu_devathalu",
+            "canonical_title": "Srikarulu Devathalu",
+            "approx_duration_sec": 228,
+            "versions": {
+                "telugu": {
+                    "title": "Srikarulu Devathalu",
+                    "id": "h_Kw8OH3",
+                    "duration_sec": 228,
+                    "singers": "M.L. Vasanthakumari",
+                    "album": "Maya Bazaar (Telugu)",
+                    "yt_id": "dUjqF3l35JU"
+                },
+                "tamil": {
+                    "title": "Srikarulu Devathalu",
+                    "id": "HrJDvVsU",
+                    "duration_sec": 228,
+                    "singers": "M.L. Vasanthakumari",
+                    "album": "Maya Bazaar"
+                }
+            }
+        },
+        {
+            "slug": "daya_cheyandi",
+            "canonical_title": "Daya Cheyandi",
+            "approx_duration_sec": 441,
+            "versions": {
+                "telugu": {
+                    "title": "Daya Cheyandi",
+                    "id": "ZXWgvQwf",
+                    "duration_sec": 441,
+                    "singers": "Madhavapeddi Satyam, Pithapuram Nageswara Rao, P. Susheela, Ghantasala, K. Ravi, Swarnalatha",
+                    "album": "Maya Bazaar (Telugu)",
+                    "yt_id": "faeFbxpFXs0"
+                },
+                "tamil": {
+                    "title": "Daya Cheyandi",
+                    "id": "3ekZeRkC",
+                    "duration_sec": 440,
+                    "singers": "Madhavapeddi Sathyam, Pithapuram Nageswara Rao, P. Susheela",
+                    "album": "Maya Bazaar"
+                }
+            }
+        },
+        {
+            "slug": "padyam",
+            "canonical_title": "Padyam",
+            "approx_duration_sec": 47,
+            "versions": {
+                "telugu": {
+                    "title": "Padyam",
+                    "id": "EjK6mEvy",
+                    "duration_sec": 47,
+                    "singers": "C.S.R. Anjaneyulu",
+                    "album": "Maya Bazaar (Telugu)",
+                    "yt_id": "Fgg6vSzWEbg"
+                },
+                "tamil": {
+                    "title": "Padyam",
+                    "id": "UN3OLuZe",
+                    "duration_sec": 46,
+                    "singers": "C.S.R. Anjaneyulu",
+                    "album": "Maya Bazaar"
+                }
+            }
+        },
+        {
+            "slug": "padyams_of_ghatotkaja",
+            "canonical_title": "Padyams Of Ghatotkaja",
+            "approx_duration_sec": 264,
+            "versions": {
+                "telugu": {
+                    "title": "Padyams Of Ghatotkaja",
+                    "id": "U0QjksMw",
+                    "duration_sec": 264,
+                    "singers": "Madhavapeddi Satyam",
+                    "album": "Maya Bazaar (Telugu)",
+                    "yt_id": "_PiI4DxhQB8"
+                },
+                "tamil": {
+                    "title": "Padyams Of Ghatotkaja",
+                    "id": "aZYDfFNd",
+                    "duration_sec": 263,
+                    "singers": "Madhavapeddi Sathyam",
+                    "album": "Maya Bazaar"
+                }
+            }
+        },
+        {
+            "slug": "mohini_bhasmasura_dance_music",
+            "canonical_title": "Mohini Bhasmasura (Dance Music)",
+            "approx_duration_sec": 314,
+            "versions": {
+                "telugu": {
+                    "title": "Mohini Bhasmasura (Dance Music)",
+                    "id": "WoaAyh3c",
+                    "duration_sec": 314,
+                    "singers": "Ghantasala",
+                    "album": "Maya Bazaar (Telugu)",
+                    "yt_id": "uTJnSCg9a3A"
+                },
+                "tamil": {
+                    "title": "Mohini Bhasmasura - Dance Music",
+                    "id": "7qpIdgNh",
+                    "duration_sec": 313,
+                    "singers": "Ghantasala",
+                    "album": "Maya Bazaar"
+                }
+            }
+        },
+        {
+            "slug": "title_music_of_maya_bazaar",
+            "canonical_title": "Title Music Of Maya Bazaar",
+            "approx_duration_sec": 151,
+            "versions": {
+                "telugu": {
+                    "title": "Title Music Of Maya Bazaar",
+                    "id": "FsPS6-Tq",
+                    "duration_sec": 151,
+                    "singers": "Ghantasala",
+                    "album": "Maya Bazaar (Telugu)",
+                    "yt_id": "9dp4t3GgUzY"
+                },
+                "tamil": {
+                    "title": "Title Music Of Maya Bazaar",
+                    "id": "Wr_P8OcM",
+                    "duration_sec": 150,
+                    "singers": "Ghantasala",
+                    "album": "Maya Bazaar"
+                }
+            }
+        },
+        {
+            "slug": "dum_dum_en",
+            "canonical_title": "Dum Dum En",
+            "approx_duration_sec": 158,
+            "versions": {
+                "telugu": {
+                    "title": "Dum Dum En",
+                    "id": "LHj4YGXx",
+                    "duration_sec": 158,
+                    "singers": "G. Kasturi, Ghantasala",
+                    "album": "Maya Bazaar (Telugu)",
+                    "yt_id": "Wxa9vLMI7mw"
+                },
+                "tamil": {
+                    "title": "Neethana Enni Azhaitthathu",
+                    "id": "l_HqQzQl",
+                    "duration_sec": 155,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Maya Bazaar",
+                    "yt_id": "gSNgXBLZnAQ"
+                }
+            }
+        },
+        {
+            "slug": "story_dialogues_and_songs_part_32",
+            "canonical_title": "Story, Dialogues And Songs-Part-32",
+            "approx_duration_sec": 1767,
+            "versions": {
+                "telugu": {
+                    "title": "Story, Dialogues And Songs-Part-32",
+                    "id": "Gsspfw66",
+                    "duration_sec": 1767,
+                    "singers": "Various Artists",
+                    "album": "Maya Bazaar (Telugu)"
+                }
+            }
+        },
+        {
+            "slug": "story_dialogues_and_songs_part_4",
+            "canonical_title": "Story, Dialogues And Songs-Part-4",
+            "approx_duration_sec": 1764,
+            "versions": {
+                "telugu": {
+                    "title": "Story, Dialogues And Songs-Part-4",
+                    "id": "hI_9nIEG",
+                    "duration_sec": 1764,
+                    "singers": "Various Artists",
+                    "album": "Maya Bazaar (Telugu)"
+                }
+            }
+        },
+        {
+            "slug": "kalyana_samayal_saadham",
+            "canonical_title": "Kalyana Samayal Saadham",
+            "approx_duration_sec": 145,
+            "versions": {
+                "tamil": {
+                    "title": "Kalyana Samayal Saadham",
+                    "id": "wWVsOF1i",
+                    "duration_sec": 145,
+                    "singers": "Trichy Loganathan",
+                    "album": "Maya Bazaar",
+                    "yt_id": "-rJ_zSLIq5E"
+                }
+            }
+        },
+        {
+            "slug": "thangame_un_pole_with_dialogues",
+            "canonical_title": "Thangame Un Pole (With Dialogues)",
+            "approx_duration_sec": 139,
+            "versions": {
+                "tamil": {
+                    "title": "Thangame Un Pole (With Dialogues)",
+                    "id": "TUUmlRPL",
+                    "duration_sec": 139,
+                    "singers": "S.C. Krishnan",
+                    "album": "Maya Bazaar",
+                    "yt_id": "8-2z9qdABis"
+                }
+            }
+        },
+        {
+            "slug": "kannudan_kalandhidum",
+            "canonical_title": "Kannudan Kalandhidum",
+            "approx_duration_sec": 186,
+            "versions": {
+                "tamil": {
+                    "title": "Kannudan Kalandhidum",
+                    "id": "-ZPLJMUb",
+                    "duration_sec": 186,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Maya Bazaar",
+                    "yt_id": "siISiZMlmu0"
+                }
+            }
+        },
+        {
+            "slug": "aaha_inba_nilaavinile",
+            "canonical_title": "Aaha Inba Nilaavinile",
+            "approx_duration_sec": 171,
+            "versions": {
+                "tamil": {
+                    "title": "Aaha Inba Nilaavinile",
+                    "id": "DynYpyF2",
+                    "duration_sec": 171,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Maya Bazaar",
+                    "yt_id": "jrJidOoQ9T4"
+                }
+            }
+        },
+        {
+            "slug": "umakkagave_naa",
+            "canonical_title": "Umakkagave Naa",
+            "approx_duration_sec": 206,
+            "versions": {
+                "tamil": {
+                    "title": "Umakkagave Naa",
+                    "id": "TBwyC88q",
+                    "duration_sec": 206,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Maya Bazaar",
+                    "yt_id": "BBLJ3hkV3uw"
+                }
+            }
+        },
+        {
+            "slug": "pambaramaiaadalaam",
+            "canonical_title": "Pambaramaiaadalaam",
+            "approx_duration_sec": 201,
+            "versions": {
+                "tamil": {
+                    "title": "Pambaramaiaadalaam",
+                    "id": "X4OVH6hT",
+                    "duration_sec": 201,
+                    "singers": "P. Susheela, Jikki",
+                    "album": "Maya Bazaar",
+                    "yt_id": "w7HM9t6jRDE"
+                }
+            }
+        },
+        {
+            "slug": "dhayai_seiveerey",
+            "canonical_title": "Dhayai Seiveerey",
+            "approx_duration_sec": 378,
+            "versions": {
+                "tamil": {
+                    "title": "Dhayai Seiveerey",
+                    "id": "z8luRNCz",
+                    "duration_sec": 378,
+                    "singers": "Dr. Seerkazhi S. Govindarajan",
+                    "album": "Maya Bazaar",
+                    "yt_id": "JzZpvvqW7yQ"
+                }
+            }
+        },
+        {
+            "slug": "dum_dum_dum_kalyanam",
+            "canonical_title": "Dum Dum Dum Kalyanam",
+            "approx_duration_sec": 161,
+            "versions": {
+                "tamil": {
+                    "title": "Dum Dum Dum Kalyanam",
+                    "id": "xPObONjI",
+                    "duration_sec": 161,
+                    "singers": "G. Kasturi",
+                    "album": "Maya Bazaar",
+                    "yt_id": "kAnvK0DN8CE"
+                }
+            }
+        },
+        {
+            "slug": "kalytana_samaiyal",
+            "canonical_title": "Kalytana Samaiyal",
+            "approx_duration_sec": 185,
+            "versions": {
+                "tamil": {
+                    "title": "Kalytana Samaiyal",
+                    "id": "QUzdWAlH",
+                    "duration_sec": 185,
+                    "singers": "Deepan Chakravarthy",
+                    "album": "Maya Bazaar",
+                    "yt_id": "blEBCMOSzSk"
+                }
+            }
+        },
+        {
+            "slug": "chellamudan_dhevargalum",
+            "canonical_title": "Chellamudan Dhevargalum",
+            "approx_duration_sec": 220,
+            "versions": {
+                "tamil": {
+                    "title": "Chellamudan Dhevargalum",
+                    "id": "ZZZUp9gl",
+                    "duration_sec": 220,
+                    "singers": "M.L.Vasanthakumari, Group",
+                    "album": "Maya Bazaar",
+                    "yt_id": "mu5RPerH_kM"
+                }
+            }
+        },
+        {
+            "slug": "jai_sathya_sankalpa",
+            "canonical_title": "Jai Sathya Sankalpa",
+            "approx_duration_sec": 53,
+            "versions": {
+                "tamil": {
+                    "title": "Jai Sathya Sankalpa",
+                    "id": "CIvPmtFx",
+                    "duration_sec": 53,
+                    "singers": "Ghantasala",
+                    "album": "Maya Bazaar",
+                    "yt_id": "o2qxqzpoiA8"
+                }
+            }
+        },
+        {
+            "slug": "kelayo_yasodhamma",
+            "canonical_title": "Kelayo Yasodhamma",
+            "approx_duration_sec": 104,
+            "versions": {
+                "tamil": {
+                    "title": "Kelayo Yasodhamma",
+                    "id": "o4vF4w0K",
+                    "duration_sec": 104,
+                    "singers": "P.Suseela, P. Leela",
+                    "album": "Maya Bazaar",
+                    "yt_id": "VuH4Uabohvg"
+                }
+            }
+        },
+        {
+            "slug": "krishna_mukuntha_kurai_kelayo",
+            "canonical_title": "Krishna Mukuntha Kurai Kelayo",
+            "approx_duration_sec": 36,
+            "versions": {
+                "tamil": {
+                    "title": "Krishna Mukuntha Kurai Kelayo",
+                    "id": "l2mUwgXS",
+                    "duration_sec": 36,
+                    "singers": "P. Leela",
+                    "album": "Maya Bazaar",
+                    "yt_id": "xKNYoKWK640"
+                }
+            }
+        },
+        {
+            "slug": "belagisu_belagisu",
+            "canonical_title": "Belagisu Belagisu",
+            "approx_duration_sec": 361,
+            "versions": {
+                "kannada": {
+                    "title": "Belagisu Belagisu",
+                    "id": "hpIR2T3k",
+                    "duration_sec": 361,
+                    "singers": "P. Susheela, Ghantasala",
+                    "album": "Maya Bazaar",
+                    "yt_id": "rZEnMLZRb4Y"
+                }
+            }
+        },
+        {
+            "slug": "gotthenu_yashodamma",
+            "canonical_title": "Gotthenu Yashodamma",
+            "approx_duration_sec": 183,
+            "versions": {
+                "kannada": {
+                    "title": "Gotthenu Yashodamma",
+                    "id": "3MkbP2UP",
+                    "duration_sec": 183,
+                    "singers": "P. Leela, P. Susheela, Swarnalatha, Ghantasala",
+                    "album": "Maya Bazaar",
+                    "yt_id": "dtovRaB0ST0"
+                }
+            }
+        },
+        {
+            "slug": "ivaru_yaare",
+            "canonical_title": "Ivaru Yaare",
+            "approx_duration_sec": 190,
+            "versions": {
+                "kannada": {
+                    "title": "Ivaru Yaare",
+                    "id": "Y6cQtcJc",
+                    "duration_sec": 190,
+                    "singers": "P. Leela, A.P. Komala, K. Rani, Jikki, Ghantasala",
+                    "album": "Maya Bazaar",
+                    "yt_id": "MLyN3I1OUvI"
+                }
+            }
+        },
+        {
+            "slug": "notavu_kalethiha",
+            "canonical_title": "Notavu Kalethiha",
+            "approx_duration_sec": 188,
+            "versions": {
+                "kannada": {
+                    "title": "Notavu Kalethiha",
+                    "id": "KGs7DTeA",
+                    "duration_sec": 188,
+                    "singers": "P. Leela, Ghantasala",
+                    "album": "Maya Bazaar",
+                    "yt_id": "uNbc6q4U9sU"
+                }
+            }
+        },
+        {
+            "slug": "saagali_theli_tharangadolu",
+            "canonical_title": "Saagali Theli Tharangadolu",
+            "approx_duration_sec": 177,
+            "versions": {
+                "kannada": {
+                    "title": "Saagali Theli Tharangadolu",
+                    "id": "jM5ONYbt",
+                    "duration_sec": 177,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Maya Bazaar",
+                    "yt_id": "nto0lhNy4u0"
+                }
+            }
+        },
+        {
+            "slug": "sree_suraru",
+            "canonical_title": "Sree Suraru",
+            "approx_duration_sec": 182,
+            "versions": {
+                "kannada": {
+                    "title": "Sree Suraru",
+                    "id": "iJku00kL",
+                    "duration_sec": 182,
+                    "singers": "P. Leela, Ghantasala",
+                    "album": "Maya Bazaar",
+                    "yt_id": "2aWqI9YRsoU"
+                }
+            }
+        },
+        {
+            "slug": "sundari_naa",
+            "canonical_title": "Sundari Naa",
+            "approx_duration_sec": 132,
+            "versions": {
+                "kannada": {
+                    "title": "Sundari Naa",
+                    "id": "5IjTLh99",
+                    "duration_sec": 132,
+                    "singers": "Ghantasala",
+                    "album": "Maya Bazaar",
+                    "yt_id": "evGCQTxYiSs"
+                }
+            }
+        },
+        {
+            "slug": "swagathavayya",
+            "canonical_title": "Swagathavayya",
+            "approx_duration_sec": 384,
+            "versions": {
+                "kannada": {
+                    "title": "Swagathavayya",
+                    "id": "lu8_A013",
+                    "duration_sec": 384,
+                    "singers": "Madhavapeddi Satyam, Ghantasala",
+                    "album": "Maya Bazaar",
+                    "yt_id": "8hZKVXAAMQM"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/9kXbl8y334SpEENW0vy8JzVm6oa.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/pJfpDHlmVgMgg0VNCufj9gIhnbU.jpg"
+    }
 }

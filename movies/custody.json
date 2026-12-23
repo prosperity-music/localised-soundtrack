@@ -1,104 +1,113 @@
 {
-    "movie":  "Custody",
-    "movie_slug":  "custody",
-    "year":  2023,
-    "music_director":  "Ilaiyaraaja / Yuvan Shankar Raja",
-    "languages":  [
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "head_up_high",
-                      "canonical_title":  "Head Up High",
-                      "approx_duration_sec":  251,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Head Up High",
-                                                     "id":  "t70KfI9e",
-                                                     "duration_sec":  251,
-                                                     "singers":  "Yuvan Shankar Raja, Asal Kolar, Arun Kaundinya",
-                                                     "album":  "Custody  (Tamil)",
-                                                     "yt_id":  "LTa4XRw5v0g"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Head Up High",
-                                                      "id":  "U-z6yb_R",
-                                                      "duration_sec":  251,
-                                                      "singers":  "Yuvan Shankar Raja, Asal Kolar, Arun Kaundinya",
-                                                      "album":  "Custody  (Telugu)",
-                                                      "yt_id":  "SccfwlMe4lE"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "timeless_love",
-                      "canonical_title":  "Timeless Love",
-                      "approx_duration_sec":  250,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Timeless Love",
-                                                     "id":  "cAKz3574",
-                                                     "duration_sec":  250,
-                                                     "singers":  "Yuvan Shankar Raja, Kapil Kapilan",
-                                                     "album":  "Custody  (Tamil)",
-                                                     "yt_id":  "16frQEcxeeY"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Timeless Love",
-                                                      "id":  "mA_27EGr",
-                                                      "duration_sec":  252,
-                                                      "singers":  "Yuvan Shankar Raja, Kapil Kapilan",
-                                                      "album":  "Custody  (Telugu)",
-                                                      "yt_id":  "2bLSKJa-ZPE"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "amani_rukkuma_i",
-                      "canonical_title":  "Amani Rukkumaṇi",
-                      "approx_duration_sec":  198,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Amani Rukkumaṇi",
-                                                     "id":  "bscZs_V_",
-                                                     "duration_sec":  198,
-                                                     "singers":  "Yuvan Shankar Raja, Premgi, M M Manasi",
-                                                     "album":  "Custody  (Tamil)",
-                                                     "yt_id":  "nScQeqLq7ts"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Ammo Nee Rukkumini",
-                                                      "id":  "IETAgI39",
-                                                      "duration_sec":  198,
-                                                      "singers":  "Yuvan Shankar Raja Premgi, M M Manasi",
-                                                      "album":  "Custody  (Telugu)",
-                                                      "yt_id":  "HLrsaNTKxoo"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "ettu_thisai_ellam",
-                      "canonical_title":  "Ettu Thisai Ellam",
-                      "approx_duration_sec":  205,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Ettu Thisai Ellam",
-                                                     "id":  "c2r7cAQ2",
-                                                     "duration_sec":  205,
-                                                     "singers":  "Yuvan Shankar Raja, Vijay Yesudas",
-                                                     "album":  "Custody  (Tamil)",
-                                                     "yt_id":  "Sp6xHA_1bSI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Anna Thammulante",
-                                                      "id":  "aOSznoDy",
-                                                      "duration_sec":  203,
-                                                      "singers":  "Yuvan Shankar Raja, Vijay Yesudas",
-                                                      "album":  "Custody  (Telugu)",
-                                                      "yt_id":  "t2TaRuolBVI"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Custody",
+    "movie_slug": "custody",
+    "year": 2023,
+    "music_director": "Ilaiyaraaja / Yuvan Shankar Raja",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "head_up_high",
+            "canonical_title": "Head Up High",
+            "approx_duration_sec": 251,
+            "versions": {
+                "tamil": {
+                    "title": "Head Up High",
+                    "id": "t70KfI9e",
+                    "duration_sec": 251,
+                    "singers": "Yuvan Shankar Raja, Asal Kolar, Arun Kaundinya",
+                    "album": "Custody  (Tamil)",
+                    "yt_id": "LTa4XRw5v0g"
+                },
+                "telugu": {
+                    "title": "Head Up High",
+                    "id": "U-z6yb_R",
+                    "duration_sec": 251,
+                    "singers": "Yuvan Shankar Raja, Asal Kolar, Arun Kaundinya",
+                    "album": "Custody  (Telugu)",
+                    "yt_id": "SccfwlMe4lE"
+                }
+            }
+        },
+        {
+            "slug": "timeless_love",
+            "canonical_title": "Timeless Love",
+            "approx_duration_sec": 250,
+            "versions": {
+                "tamil": {
+                    "title": "Timeless Love",
+                    "id": "cAKz3574",
+                    "duration_sec": 250,
+                    "singers": "Yuvan Shankar Raja, Kapil Kapilan",
+                    "album": "Custody  (Tamil)",
+                    "yt_id": "16frQEcxeeY"
+                },
+                "telugu": {
+                    "title": "Timeless Love",
+                    "id": "mA_27EGr",
+                    "duration_sec": 252,
+                    "singers": "Yuvan Shankar Raja, Kapil Kapilan",
+                    "album": "Custody  (Telugu)",
+                    "yt_id": "2bLSKJa-ZPE"
+                }
+            }
+        },
+        {
+            "slug": "amani_rukkuma_i",
+            "canonical_title": "Amani Rukkumaṇi",
+            "approx_duration_sec": 198,
+            "versions": {
+                "tamil": {
+                    "title": "Amani Rukkumaṇi",
+                    "id": "bscZs_V_",
+                    "duration_sec": 198,
+                    "singers": "Yuvan Shankar Raja, Premgi, M M Manasi",
+                    "album": "Custody  (Tamil)",
+                    "yt_id": "nScQeqLq7ts"
+                },
+                "telugu": {
+                    "title": "Ammo Nee Rukkumini",
+                    "id": "IETAgI39",
+                    "duration_sec": 198,
+                    "singers": "Yuvan Shankar Raja Premgi, M M Manasi",
+                    "album": "Custody  (Telugu)",
+                    "yt_id": "HLrsaNTKxoo"
+                }
+            }
+        },
+        {
+            "slug": "ettu_thisai_ellam",
+            "canonical_title": "Ettu Thisai Ellam",
+            "approx_duration_sec": 205,
+            "versions": {
+                "tamil": {
+                    "title": "Ettu Thisai Ellam",
+                    "id": "c2r7cAQ2",
+                    "duration_sec": 205,
+                    "singers": "Yuvan Shankar Raja, Vijay Yesudas",
+                    "album": "Custody  (Tamil)",
+                    "yt_id": "Sp6xHA_1bSI"
+                },
+                "telugu": {
+                    "title": "Anna Thammulante",
+                    "id": "aOSznoDy",
+                    "duration_sec": 203,
+                    "singers": "Yuvan Shankar Raja, Vijay Yesudas",
+                    "album": "Custody  (Telugu)",
+                    "yt_id": "t2TaRuolBVI"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/cFpsxdJQoVLqMTSRACmnwNqe27w.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/uFuw9zyxZx2HrB47PEdFwa95ri8.jpg",
+        "phone_covers_by_lang": {
+            "tamil": "https://image.tmdb.org/t/p/original/uFuw9zyxZx2HrB47PEdFwa95ri8.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/xitq8FlSKXQB0sYJsGMoNFnH1fx.jpg"
+        }
+    }
 }

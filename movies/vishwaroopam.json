@@ -8,6 +8,11 @@
                       "hindi",
                       "telugu"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/hHc3IJQ1ESPpoaFsPVvMQ2tKAU7.jpg",
+                    "tv_position":  "center",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/6j0ie6qImOH0ndS7uaZb4879PwC.jpg"
+                },
     "songs":  [
                   {
                       "slug":  "vishwaroopam",

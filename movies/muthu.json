@@ -1,190 +1,195 @@
-﻿{
-    "movie":  "Muthu",
-    "movie_slug":  "muthu",
-    "year":  1995,
-    "music_director":  "A. R. Rahman",
-    "languages":  [
-                      "tamil",
-                      "telugu",
-                      "hindi"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "oruvan_oruvan_mudalali",
-                      "canonical_title":  "Oruvan Oruvan Mudalali",
-                      "approx_duration_sec":  381,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Oruvan Oruvan Mudalali",
-                                                     "id":  "Pt4QayxJ",
-                                                     "duration_sec":  381,
-                                                     "singers":  "S.P. Balasubrahmanyam, Makumba",
-                                                     "album":  "Muthu",
-                                                     "yt_id":  "cMIEVz6mNcg"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Tilana Tilana",
-                                                      "id":  "_5exET45",
-                                                      "duration_sec":  383,
-                                                      "singers":  "Mano, Sujatha Mohan",
-                                                      "album":  "Muthu",
-                                                      "yt_id":  "pxTnavHRsls"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Ooparwala Malik Hai",
-                                                     "id":  "kZJTpdHs",
-                                                     "duration_sec":  382,
-                                                     "singers":  "A.R. Rahman, S.P. Balasubrahmanyam",
-                                                     "album":  "Muthu Maharaja",
-                                                     "yt_id":  "8lVi7GMBk9k"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kulu_valilay",
-                      "canonical_title":  "Kulu Valilay",
-                      "approx_duration_sec":  371,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kulu Valilay",
-                                                     "id":  "NDtSzAKq",
-                                                     "duration_sec":  371,
-                                                     "singers":  "Udit Narayan, K. S. Chithra, Kalyani Menon, G.V. Prakash Kumar",
-                                                     "album":  "Muthu",
-                                                     "yt_id":  "-yc8GCRLG5I"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Visririnda Vidhi Galam",
-                                                      "id":  "Ju2_KvJQ",
-                                                      "duration_sec":  373,
-                                                      "singers":  "Hariharan",
-                                                      "album":  "Muthu",
-                                                      "yt_id":  "tYGH0KDvhpE"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Phulwali Ne Loota Mujh Ko",
-                                                     "id":  "MPPGTR0U",
-                                                     "duration_sec":  371,
-                                                     "singers":  "A.R. Rahman, Udit Narayan, K. S. Chithra, G.V. Prakash Kumar",
-                                                     "album":  "Muthu Maharaja",
-                                                     "yt_id":  "2ADPwbxSlRk"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "vidu_kadhaiya",
-                      "canonical_title":  "Vidu Kadhaiya",
-                      "approx_duration_sec":  379,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Vidu Kadhaiya",
-                                                     "id":  "0ZJxLazv",
-                                                     "duration_sec":  379,
-                                                     "singers":  "Hariharan",
-                                                     "album":  "Muthu",
-                                                     "yt_id":  "PDzXTMVKRYw"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Okade Okkadu",
-                                                      "id":  "fuzMxYxo",
-                                                      "duration_sec":  379,
-                                                      "singers":  "S.P. Balasubrahmanyam",
-                                                      "album":  "Muthu",
-                                                      "yt_id":  "EsFgGljuO38"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Chhod Chala Nirmohi",
-                                                     "id":  "SrNkJa1N",
-                                                     "duration_sec":  375,
-                                                     "singers":  "A.R. Rahman, A. Hariharan",
-                                                     "album":  "Muthu Maharaja",
-                                                     "yt_id":  "JlGw8i55YQE"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "muthu_theme_music",
-                      "canonical_title":  "Muthu Theme Music",
-                      "approx_duration_sec":  189,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Muthu Theme Music",
-                                                     "id":  "KiDnEHAQ",
-                                                     "duration_sec":  189,
-                                                     "singers":  "A.R.Rahman",
-                                                     "album":  "Muthu",
-                                                     "yt_id":  "otKkYocWdCM"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "koku_saiva_koku",
-                      "canonical_title":  "Koku Saiva Koku",
-                      "approx_duration_sec":  328,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Koku Saiva Koku",
-                                                     "id":  "-Kfmxb7h",
-                                                     "duration_sec":  328,
-                                                     "singers":  "S.P. Balasubrahmanyam, Theni Kunjaramma",
-                                                     "album":  "Muthu",
-                                                     "yt_id":  "S2W7xDCa8w8"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Konga Chiti Konga",
-                                                      "id":  "YR2YAESd",
-                                                      "duration_sec":  330,
-                                                      "singers":  "Ila Arun, S.P. Balasubrahmanyam",
-                                                      "album":  "Muthu",
-                                                      "yt_id":  "6UFKvg3adEA"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Koi Samjha De",
-                                                     "id":  "Dh7Vueb3",
-                                                     "duration_sec":  326,
-                                                     "singers":  "A.R. Rahman, S.P. Balasubrahmanyam, Ila Arun",
-                                                     "album":  "Muthu Maharaja",
-                                                     "yt_id":  "gb2eV92d5lI"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "thilana",
-                      "canonical_title":  "Thilana",
-                      "approx_duration_sec":  383,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Thilana",
-                                                     "id":  "jn1TqLWm",
-                                                     "duration_sec":  383,
-                                                     "singers":  "Mano, Sujatha Mohan",
-                                                     "album":  "Muthu",
-                                                     "yt_id":  "QUf4pEuuKxs"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Rangeela Rangeela",
-                                                     "id":  "hyxDn8Pf",
-                                                     "duration_sec":  385,
-                                                     "singers":  "A.R. Rahman, Mano, Sujata",
-                                                     "album":  "Muthu Maharaja",
-                                                     "yt_id":  "8srNyBVzxaA"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kalagalle_prema",
-                      "canonical_title":  "Kalagalle Prema",
-                      "approx_duration_sec":  353,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Kalagalle Prema",
-                                                      "id":  "ZE9ZPGtl",
-                                                      "duration_sec":  353,
-                                                      "singers":  "S.P. Balasubrahmanyam, K. S. Chithra, G.V. Prakash Kumar",
-                                                      "album":  "Muthu",
-                                                      "yt_id":  "nPnPXNOA_40"
-                                                  }
-                                   }
-                  }
-              ]
+{
+    "movie": "Muthu",
+    "movie_slug": "muthu",
+    "year": 1995,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "tamil",
+        "telugu",
+        "hindi"
+    ],
+    "songs": [
+        {
+            "slug": "oruvan_oruvan_mudalali",
+            "canonical_title": "Oruvan Oruvan Mudalali",
+            "approx_duration_sec": 381,
+            "versions": {
+                "tamil": {
+                    "title": "Oruvan Oruvan Mudalali",
+                    "id": "Pt4QayxJ",
+                    "duration_sec": 381,
+                    "singers": "S.P. Balasubrahmanyam, Makumba",
+                    "album": "Muthu",
+                    "yt_id": "cMIEVz6mNcg"
+                },
+                "telugu": {
+                    "title": "Tilana Tilana",
+                    "id": "_5exET45",
+                    "duration_sec": 383,
+                    "singers": "Mano, Sujatha Mohan",
+                    "album": "Muthu",
+                    "yt_id": "pxTnavHRsls"
+                },
+                "hindi": {
+                    "title": "Ooparwala Malik Hai",
+                    "id": "kZJTpdHs",
+                    "duration_sec": 382,
+                    "singers": "A.R. Rahman, S.P. Balasubrahmanyam",
+                    "album": "Muthu Maharaja",
+                    "yt_id": "8lVi7GMBk9k"
+                }
+            }
+        },
+        {
+            "slug": "kulu_valilay",
+            "canonical_title": "Kulu Valilay",
+            "approx_duration_sec": 371,
+            "versions": {
+                "tamil": {
+                    "title": "Kulu Valilay",
+                    "id": "NDtSzAKq",
+                    "duration_sec": 371,
+                    "singers": "Udit Narayan, K. S. Chithra, Kalyani Menon, G.V. Prakash Kumar",
+                    "album": "Muthu",
+                    "yt_id": "-yc8GCRLG5I"
+                },
+                "telugu": {
+                    "title": "Visririnda Vidhi Galam",
+                    "id": "Ju2_KvJQ",
+                    "duration_sec": 373,
+                    "singers": "Hariharan",
+                    "album": "Muthu",
+                    "yt_id": "tYGH0KDvhpE"
+                },
+                "hindi": {
+                    "title": "Phulwali Ne Loota Mujh Ko",
+                    "id": "MPPGTR0U",
+                    "duration_sec": 371,
+                    "singers": "A.R. Rahman, Udit Narayan, K. S. Chithra, G.V. Prakash Kumar",
+                    "album": "Muthu Maharaja",
+                    "yt_id": "2ADPwbxSlRk"
+                }
+            }
+        },
+        {
+            "slug": "vidu_kadhaiya",
+            "canonical_title": "Vidu Kadhaiya",
+            "approx_duration_sec": 379,
+            "versions": {
+                "tamil": {
+                    "title": "Vidu Kadhaiya",
+                    "id": "0ZJxLazv",
+                    "duration_sec": 379,
+                    "singers": "Hariharan",
+                    "album": "Muthu",
+                    "yt_id": "PDzXTMVKRYw"
+                },
+                "telugu": {
+                    "title": "Okade Okkadu",
+                    "id": "fuzMxYxo",
+                    "duration_sec": 379,
+                    "singers": "S.P. Balasubrahmanyam",
+                    "album": "Muthu",
+                    "yt_id": "EsFgGljuO38"
+                },
+                "hindi": {
+                    "title": "Chhod Chala Nirmohi",
+                    "id": "SrNkJa1N",
+                    "duration_sec": 375,
+                    "singers": "A.R. Rahman, A. Hariharan",
+                    "album": "Muthu Maharaja",
+                    "yt_id": "JlGw8i55YQE"
+                }
+            }
+        },
+        {
+            "slug": "muthu_theme_music",
+            "canonical_title": "Muthu Theme Music",
+            "approx_duration_sec": 189,
+            "versions": {
+                "tamil": {
+                    "title": "Muthu Theme Music",
+                    "id": "KiDnEHAQ",
+                    "duration_sec": 189,
+                    "singers": "A.R.Rahman",
+                    "album": "Muthu",
+                    "yt_id": "otKkYocWdCM"
+                }
+            }
+        },
+        {
+            "slug": "koku_saiva_koku",
+            "canonical_title": "Koku Saiva Koku",
+            "approx_duration_sec": 328,
+            "versions": {
+                "tamil": {
+                    "title": "Koku Saiva Koku",
+                    "id": "-Kfmxb7h",
+                    "duration_sec": 328,
+                    "singers": "S.P. Balasubrahmanyam, Theni Kunjaramma",
+                    "album": "Muthu",
+                    "yt_id": "S2W7xDCa8w8"
+                },
+                "telugu": {
+                    "title": "Konga Chiti Konga",
+                    "id": "YR2YAESd",
+                    "duration_sec": 330,
+                    "singers": "Ila Arun, S.P. Balasubrahmanyam",
+                    "album": "Muthu",
+                    "yt_id": "6UFKvg3adEA"
+                },
+                "hindi": {
+                    "title": "Koi Samjha De",
+                    "id": "Dh7Vueb3",
+                    "duration_sec": 326,
+                    "singers": "A.R. Rahman, S.P. Balasubrahmanyam, Ila Arun",
+                    "album": "Muthu Maharaja",
+                    "yt_id": "gb2eV92d5lI"
+                }
+            }
+        },
+        {
+            "slug": "thilana",
+            "canonical_title": "Thilana",
+            "approx_duration_sec": 383,
+            "versions": {
+                "tamil": {
+                    "title": "Thilana",
+                    "id": "jn1TqLWm",
+                    "duration_sec": 383,
+                    "singers": "Mano, Sujatha Mohan",
+                    "album": "Muthu",
+                    "yt_id": "QUf4pEuuKxs"
+                },
+                "hindi": {
+                    "title": "Rangeela Rangeela",
+                    "id": "hyxDn8Pf",
+                    "duration_sec": 385,
+                    "singers": "A.R. Rahman, Mano, Sujata",
+                    "album": "Muthu Maharaja",
+                    "yt_id": "8srNyBVzxaA"
+                }
+            }
+        },
+        {
+            "slug": "kalagalle_prema",
+            "canonical_title": "Kalagalle Prema",
+            "approx_duration_sec": 353,
+            "versions": {
+                "telugu": {
+                    "title": "Kalagalle Prema",
+                    "id": "ZE9ZPGtl",
+                    "duration_sec": 353,
+                    "singers": "S.P. Balasubrahmanyam, K. S. Chithra, G.V. Prakash Kumar",
+                    "album": "Muthu",
+                    "yt_id": "nPnPXNOA_40"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/erOK92hxmce76VtxgBwLPvBJTsD.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/nqBG4BhFVtrL0w23Bqi5gHKKW33.jpg"
+    }
 }

@@ -1,490 +1,502 @@
 {
-    "movie":  "Kurup",
-    "movie_slug":  "kurup",
-    "year":  2021,
-    "music_director":  "Sushin Shyam",
-    "languages":  [
-                      "hindi",
-                      "kannada",
-                      "malayalam",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "pal_itna_mera",
-                      "canonical_title":  "Pal Itna Mera",
-                      "approx_duration_sec":  213,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Pal Itna Mera",
-                                                     "id":  "Z-3JrvI0",
-                                                     "duration_sec":  213,
-                                                     "singers":  "Haripriya",
-                                                     "album":  "Kurup - Hindi",
-                                                     "yt_id":  "HpJ2v6zv8KI"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Arerere Ragale",
-                                                       "id":  "B6yN6D1_",
-                                                       "duration_sec":  213,
-                                                       "singers":  "Haripriya",
-                                                       "album":  "Kurup - Kannada",
-                                                       "yt_id":  "t76OahaHJSk"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "PakalIravukal",
-                                                         "id":  "41DoFBU_",
-                                                         "duration_sec":  213,
-                                                         "singers":  "Neha Nair",
-                                                         "album":  "Kurup - Malayalam",
-                                                         "yt_id":  "eC7ZXijy_8Y"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Uravenum Vazhiyea",
-                                                     "id":  "gTu6-u4d",
-                                                     "duration_sec":  213,
-                                                     "singers":  "Haripriya",
-                                                     "album":  "Kurup - Tamil",
-                                                     "yt_id":  "4QhZ1F8BQp0"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Edi Paravasamo",
-                                                      "id":  "P7bE68YI",
-                                                      "duration_sec":  213,
-                                                      "singers":  "Haripriya",
-                                                      "album":  "Kurup - Telugu",
-                                                      "yt_id":  "Yh3ATSUKLV4"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "dingiri_dingale",
-                      "canonical_title":  "Dingiri Dingale",
-                      "approx_duration_sec":  136,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Dingiri Dingale",
-                                                     "id":  "jC5Y2-5p",
-                                                     "duration_sec":  136,
-                                                     "singers":  "Deepak Blue",
-                                                     "album":  "Kurup - Hindi",
-                                                     "yt_id":  "GBf_Hy0VBlE"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Dingiri Dingale",
-                                                       "id":  "2ZtfuTL9",
-                                                       "duration_sec":  136,
-                                                       "singers":  "Deepak Blue",
-                                                       "album":  "Kurup - Kannada",
-                                                       "yt_id":  "8g3cZjas-Pc"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Dingiri Dingale",
-                                                         "id":  "9EsArD_E",
-                                                         "duration_sec":  180,
-                                                         "singers":  "Dulquer Salmaan",
-                                                         "album":  "Kurup - Malayalam",
-                                                         "yt_id":  "JqjXnOgygmU"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Dingiri Dingale",
-                                                     "id":  "XHbRv3wA",
-                                                     "duration_sec":  136,
-                                                     "singers":  "Deepak Blue",
-                                                     "album":  "Kurup - Tamil",
-                                                     "yt_id":  "WniBswLfjCA"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Dingiri Dingale",
-                                                      "id":  "ygnbnhqQ",
-                                                      "duration_sec":  136,
-                                                      "singers":  "Deepak Blue",
-                                                      "album":  "Kurup - Telugu",
-                                                      "yt_id":  "h_Y9ltlcLnE"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "neele_se_sagar_mein",
-                      "canonical_title":  "Neele Se Sagar Mein",
-                      "approx_duration_sec":  136,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Neele Se Sagar Mein",
-                                                     "id":  "n5U4vt94",
-                                                     "duration_sec":  136,
-                                                     "singers":  "Shenbagaraj Ganesalingam",
-                                                     "album":  "Kurup - Hindi",
-                                                     "yt_id":  "eE_T-DcCTrE"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Neeli Kadalina Taladi",
-                                                       "id":  "DMZFNssn",
-                                                       "duration_sec":  136,
-                                                       "singers":  "Shenbagaraj Ganesalingam",
-                                                       "album":  "Kurup - Kannada",
-                                                       "yt_id":  "6Rfms5WFlqM"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Neela Kadalin Adiyil",
-                                                         "id":  "S-Z8BIf0",
-                                                         "duration_sec":  136,
-                                                         "singers":  "Anand Sreeraj",
-                                                         "album":  "Kurup - Malayalam",
-                                                         "yt_id":  "j9jX5PnolXc"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Neela Kadalukkadiyil",
-                                                     "id":  "X1-QkSKO",
-                                                     "duration_sec":  136,
-                                                     "singers":  "Shenbagaraj Ganesalingam",
-                                                     "album":  "Kurup - Tamil",
-                                                     "yt_id":  "V8db1KEYL9c"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Simhapujulu Ni Patti",
-                                                      "id":  "gdT_-kSN",
-                                                      "duration_sec":  136,
-                                                      "singers":  "Shenbagaraj Ganesalingam",
-                                                      "album":  "Kurup - Telugu",
-                                                      "yt_id":  "LuQaZ1ybEWo"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "mujhe_aa_bharle",
-                      "canonical_title":  "Mujhe Aa Bharle",
-                      "approx_duration_sec":  229,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Mujhe Aa Bharle",
-                                                     "id":  "mKcYmhxg",
-                                                     "duration_sec":  229,
-                                                     "singers":  "Surmukhi Raman",
-                                                     "album":  "Kurup - Hindi",
-                                                     "yt_id":  "ikZIvXJaNwk"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Aledaata Kaata",
-                                                       "id":  "mVvUIFYl",
-                                                       "duration_sec":  228,
-                                                       "singers":  "Surmukhi Raman",
-                                                       "album":  "Kurup - Kannada",
-                                                       "yt_id":  "YbCS67PNsZE"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Paathira Kaalam",
-                                                         "id":  "_nCt6tMf",
-                                                         "duration_sec":  229,
-                                                         "singers":  "Tribemama Marykali",
-                                                         "album":  "Kurup - Malayalam",
-                                                         "yt_id":  "bBtAHfAcj-g"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Kaar Kaala Velai",
-                                                     "id":  "hWcCmtwi",
-                                                     "duration_sec":  228,
-                                                     "singers":  "Surmukhi Raman",
-                                                     "album":  "Kurup - Tamil",
-                                                     "yt_id":  "-KgUvQYvL5M"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Anuvynakaalam",
-                                                      "id":  "95LyLcPw",
-                                                      "duration_sec":  229,
-                                                      "singers":  "Surmukhi Raman",
-                                                      "album":  "Kurup - Telugu",
-                                                      "yt_id":  "G0EsrNOwzYg"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "aage_seema_unko_dhundne",
-                      "canonical_title":  "Aage Seema Unko Dhundne",
-                      "approx_duration_sec":  132,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Aage Seema Unko Dhundne",
-                                                     "id":  "xF9cQ6tD",
-                                                     "duration_sec":  132,
-                                                     "singers":  "Shenbagaraj Ganesalingam",
-                                                     "album":  "Kurup - Hindi",
-                                                     "yt_id":  "rnTEBKRH7yA"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Eni Beda",
-                                                       "id":  "-kSODXBU",
-                                                       "duration_sec":  132,
-                                                       "singers":  "Shenbagaraj Ganesalingam",
-                                                       "album":  "Kurup - Kannada",
-                                                       "yt_id":  "HtIuMjEDGO4"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Mele Theera",
-                                                         "id":  "YcVQpz6s",
-                                                         "duration_sec":  132,
-                                                         "singers":  "Anand Sreeraj",
-                                                         "album":  "Kurup - Malayalam",
-                                                         "yt_id":  "j9f7_M_QLzc"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Vanam Thaandi",
-                                                     "id":  "FnoWH_Gj",
-                                                     "duration_sec":  132,
-                                                     "singers":  "Shenbagaraj Ganesalingam",
-                                                     "album":  "Kurup - Tamil",
-                                                     "yt_id":  "CGK3S70k1YU"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Dhaarelekunna",
-                                                      "id":  "DXBnUTWY",
-                                                      "duration_sec":  132,
-                                                      "singers":  "Shenbagaraj Ganesalingam",
-                                                      "album":  "Kurup - Telugu",
-                                                      "yt_id":  "XmXsPv52vck"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "fugitive",
-                      "canonical_title":  "Fugitive",
-                      "approx_duration_sec":  249,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Fugitive",
-                                                         "id":  "mXpx7iXt",
-                                                         "duration_sec":  249,
-                                                         "singers":  "Sushin Shyam",
-                                                         "album":  "Kurup - Malayalam",
-                                                         "yt_id":  "ghrdg7K96dg"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "training_camp",
-                      "canonical_title":  "Training Camp",
-                      "approx_duration_sec":  102,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Training Camp",
-                                                         "id":  "FYs2NGuB",
-                                                         "duration_sec":  102,
-                                                         "singers":  "Sushin Shyam",
-                                                         "album":  "Kurup - Malayalam",
-                                                         "yt_id":  "kZWSYLVCdeE"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "training_camp_2",
-                      "canonical_title":  "Training Camp-2",
-                      "approx_duration_sec":  194,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Training Camp-2",
-                                                         "id":  "8ntXprs_",
-                                                         "duration_sec":  194,
-                                                         "singers":  "Sushin Shyam",
-                                                         "album":  "Kurup - Malayalam",
-                                                         "yt_id":  "NsjHeoBofvc"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "friendship",
-                      "canonical_title":  "Friendship",
-                      "approx_duration_sec":  209,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Friendship",
-                                                         "id":  "Az912KeE",
-                                                         "duration_sec":  209,
-                                                         "singers":  "Sushin Shyam",
-                                                         "album":  "Kurup - Malayalam",
-                                                         "yt_id":  "6fXmz0iYZJQ"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "love_theme",
-                      "canonical_title":  "Love Theme",
-                      "approx_duration_sec":  464,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Love Theme",
-                                                         "id":  "4y1BAzFF",
-                                                         "duration_sec":  464,
-                                                         "singers":  "Sushin Shyam",
-                                                         "album":  "Kurup - Malayalam",
-                                                         "yt_id":  "P9VhiCKWoqU"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "a_greed_s_saga",
-                      "canonical_title":  "A Greed\u0027s  Saga",
-                      "approx_duration_sec":  134,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "A Greed\u0027s  Saga",
-                                                         "id":  "2ys0xJKN",
-                                                         "duration_sec":  134,
-                                                         "singers":  "Sushin Shyam",
-                                                         "album":  "Kurup - Malayalam",
-                                                         "yt_id":  "2fr48aY4PKA"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "airprt_intro",
-                      "canonical_title":  "Airprt Intro",
-                      "approx_duration_sec":  40,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Airprt Intro",
-                                                         "id":  "c7maSx6a",
-                                                         "duration_sec":  40,
-                                                         "singers":  "Sushin Shyam",
-                                                         "album":  "Kurup - Malayalam",
-                                                         "yt_id":  "c9dS-Qo3gnQ"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "looking_for_body_double",
-                      "canonical_title":  "Looking for Body Double",
-                      "approx_duration_sec":  222,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Looking for Body Double",
-                                                         "id":  "TcIgYY1z",
-                                                         "duration_sec":  222,
-                                                         "singers":  "Sushin Shyam",
-                                                         "album":  "Kurup - Malayalam",
-                                                         "yt_id":  "B3sbxoLFzBU"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "up_above_the_bar",
-                      "canonical_title":  "Up Above The Bar",
-                      "approx_duration_sec":  93,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Up Above The Bar",
-                                                         "id":  "9yv-pwO9",
-                                                         "duration_sec":  93,
-                                                         "singers":  "Sushin Shyam",
-                                                         "album":  "Kurup - Malayalam",
-                                                         "yt_id":  "y5TM7Z1cMec"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "killing_chacko",
-                      "canonical_title":  "Killing Chacko",
-                      "approx_duration_sec":  440,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Killing Chacko",
-                                                         "id":  "pTnnEmnD",
-                                                         "duration_sec":  440,
-                                                         "singers":  "Sushin Shyam",
-                                                         "album":  "Kurup - Malayalam",
-                                                         "yt_id":  "6T32Mceef5Y"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "burning_car",
-                      "canonical_title":  "Burning Car",
-                      "approx_duration_sec":  59,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Burning Car",
-                                                         "id":  "nw3q_fOS",
-                                                         "duration_sec":  59,
-                                                         "singers":  "Sushin Shyam",
-                                                         "album":  "Kurup - Malayalam",
-                                                         "yt_id":  "hUz1L7oydIA"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "on_the_run",
-                      "canonical_title":  "On the Run",
-                      "approx_duration_sec":  261,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "On the Run",
-                                                         "id":  "MMpjBXcG",
-                                                         "duration_sec":  261,
-                                                         "singers":  "Sushin Shyam",
-                                                         "album":  "Kurup - Malayalam",
-                                                         "yt_id":  "qHLkReWq964"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "pieces_coming_together",
-                      "canonical_title":  "Pieces Coming Together",
-                      "approx_duration_sec":  228,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Pieces Coming Together",
-                                                         "id":  "0t2SSVf0",
-                                                         "duration_sec":  228,
-                                                         "singers":  "Sushin Shyam",
-                                                         "album":  "Kurup - Malayalam",
-                                                         "yt_id":  "vmMTxCwQc9Y"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "desert_safari",
-                      "canonical_title":  "Desert Safari",
-                      "approx_duration_sec":  80,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Desert Safari",
-                                                         "id":  "XwF6V0tr",
-                                                         "duration_sec":  80,
-                                                         "singers":  "Sushin Shyam",
-                                                         "album":  "Kurup - Malayalam",
-                                                         "yt_id":  "z45hmZFINzI"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "the_great_escape",
-                      "canonical_title":  "The Great Escape",
-                      "approx_duration_sec":  350,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "The Great Escape",
-                                                         "id":  "qrFBRsse",
-                                                         "duration_sec":  350,
-                                                         "singers":  "Sushin Shyam",
-                                                         "album":  "Kurup - Malayalam",
-                                                         "yt_id":  "tyRoruD4Y5A"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "alexander_theme",
-                      "canonical_title":  "Alexander Theme",
-                      "approx_duration_sec":  232,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Alexander Theme",
-                                                         "id":  "HQp4AzVn",
-                                                         "duration_sec":  232,
-                                                         "singers":  "Sushin Shyam",
-                                                         "album":  "Kurup - Malayalam",
-                                                         "yt_id":  "2w9qJtqM_yI"
-                                                     }
-                                   }
-                  }
-              ]
+    "movie": "Kurup",
+    "movie_slug": "kurup",
+    "year": 2021,
+    "music_director": "Sushin Shyam",
+    "languages": [
+        "hindi",
+        "kannada",
+        "malayalam",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "pal_itna_mera",
+            "canonical_title": "Pal Itna Mera",
+            "approx_duration_sec": 213,
+            "versions": {
+                "hindi": {
+                    "title": "Pal Itna Mera",
+                    "id": "Z-3JrvI0",
+                    "duration_sec": 213,
+                    "singers": "Haripriya",
+                    "album": "Kurup - Hindi",
+                    "yt_id": "HpJ2v6zv8KI"
+                },
+                "kannada": {
+                    "title": "Arerere Ragale",
+                    "id": "B6yN6D1_",
+                    "duration_sec": 213,
+                    "singers": "Haripriya",
+                    "album": "Kurup - Kannada",
+                    "yt_id": "t76OahaHJSk"
+                },
+                "malayalam": {
+                    "title": "PakalIravukal",
+                    "id": "41DoFBU_",
+                    "duration_sec": 213,
+                    "singers": "Neha Nair",
+                    "album": "Kurup - Malayalam",
+                    "yt_id": "eC7ZXijy_8Y"
+                },
+                "tamil": {
+                    "title": "Uravenum Vazhiyea",
+                    "id": "gTu6-u4d",
+                    "duration_sec": 213,
+                    "singers": "Haripriya",
+                    "album": "Kurup - Tamil",
+                    "yt_id": "4QhZ1F8BQp0"
+                },
+                "telugu": {
+                    "title": "Edi Paravasamo",
+                    "id": "P7bE68YI",
+                    "duration_sec": 213,
+                    "singers": "Haripriya",
+                    "album": "Kurup - Telugu",
+                    "yt_id": "Yh3ATSUKLV4"
+                }
+            }
+        },
+        {
+            "slug": "dingiri_dingale",
+            "canonical_title": "Dingiri Dingale",
+            "approx_duration_sec": 136,
+            "versions": {
+                "hindi": {
+                    "title": "Dingiri Dingale",
+                    "id": "jC5Y2-5p",
+                    "duration_sec": 136,
+                    "singers": "Deepak Blue",
+                    "album": "Kurup - Hindi",
+                    "yt_id": "GBf_Hy0VBlE"
+                },
+                "kannada": {
+                    "title": "Dingiri Dingale",
+                    "id": "2ZtfuTL9",
+                    "duration_sec": 136,
+                    "singers": "Deepak Blue",
+                    "album": "Kurup - Kannada",
+                    "yt_id": "8g3cZjas-Pc"
+                },
+                "malayalam": {
+                    "title": "Dingiri Dingale",
+                    "id": "9EsArD_E",
+                    "duration_sec": 180,
+                    "singers": "Dulquer Salmaan",
+                    "album": "Kurup - Malayalam",
+                    "yt_id": "JqjXnOgygmU"
+                },
+                "tamil": {
+                    "title": "Dingiri Dingale",
+                    "id": "XHbRv3wA",
+                    "duration_sec": 136,
+                    "singers": "Deepak Blue",
+                    "album": "Kurup - Tamil",
+                    "yt_id": "WniBswLfjCA"
+                },
+                "telugu": {
+                    "title": "Dingiri Dingale",
+                    "id": "ygnbnhqQ",
+                    "duration_sec": 136,
+                    "singers": "Deepak Blue",
+                    "album": "Kurup - Telugu",
+                    "yt_id": "h_Y9ltlcLnE"
+                }
+            }
+        },
+        {
+            "slug": "neele_se_sagar_mein",
+            "canonical_title": "Neele Se Sagar Mein",
+            "approx_duration_sec": 136,
+            "versions": {
+                "hindi": {
+                    "title": "Neele Se Sagar Mein",
+                    "id": "n5U4vt94",
+                    "duration_sec": 136,
+                    "singers": "Shenbagaraj Ganesalingam",
+                    "album": "Kurup - Hindi",
+                    "yt_id": "eE_T-DcCTrE"
+                },
+                "kannada": {
+                    "title": "Neeli Kadalina Taladi",
+                    "id": "DMZFNssn",
+                    "duration_sec": 136,
+                    "singers": "Shenbagaraj Ganesalingam",
+                    "album": "Kurup - Kannada",
+                    "yt_id": "6Rfms5WFlqM"
+                },
+                "malayalam": {
+                    "title": "Neela Kadalin Adiyil",
+                    "id": "S-Z8BIf0",
+                    "duration_sec": 136,
+                    "singers": "Anand Sreeraj",
+                    "album": "Kurup - Malayalam",
+                    "yt_id": "j9jX5PnolXc"
+                },
+                "tamil": {
+                    "title": "Neela Kadalukkadiyil",
+                    "id": "X1-QkSKO",
+                    "duration_sec": 136,
+                    "singers": "Shenbagaraj Ganesalingam",
+                    "album": "Kurup - Tamil",
+                    "yt_id": "V8db1KEYL9c"
+                },
+                "telugu": {
+                    "title": "Simhapujulu Ni Patti",
+                    "id": "gdT_-kSN",
+                    "duration_sec": 136,
+                    "singers": "Shenbagaraj Ganesalingam",
+                    "album": "Kurup - Telugu",
+                    "yt_id": "LuQaZ1ybEWo"
+                }
+            }
+        },
+        {
+            "slug": "mujhe_aa_bharle",
+            "canonical_title": "Mujhe Aa Bharle",
+            "approx_duration_sec": 229,
+            "versions": {
+                "hindi": {
+                    "title": "Mujhe Aa Bharle",
+                    "id": "mKcYmhxg",
+                    "duration_sec": 229,
+                    "singers": "Surmukhi Raman",
+                    "album": "Kurup - Hindi",
+                    "yt_id": "ikZIvXJaNwk"
+                },
+                "kannada": {
+                    "title": "Aledaata Kaata",
+                    "id": "mVvUIFYl",
+                    "duration_sec": 228,
+                    "singers": "Surmukhi Raman",
+                    "album": "Kurup - Kannada",
+                    "yt_id": "YbCS67PNsZE"
+                },
+                "malayalam": {
+                    "title": "Paathira Kaalam",
+                    "id": "_nCt6tMf",
+                    "duration_sec": 229,
+                    "singers": "Tribemama Marykali",
+                    "album": "Kurup - Malayalam",
+                    "yt_id": "bBtAHfAcj-g"
+                },
+                "tamil": {
+                    "title": "Kaar Kaala Velai",
+                    "id": "hWcCmtwi",
+                    "duration_sec": 228,
+                    "singers": "Surmukhi Raman",
+                    "album": "Kurup - Tamil",
+                    "yt_id": "-KgUvQYvL5M"
+                },
+                "telugu": {
+                    "title": "Anuvynakaalam",
+                    "id": "95LyLcPw",
+                    "duration_sec": 229,
+                    "singers": "Surmukhi Raman",
+                    "album": "Kurup - Telugu",
+                    "yt_id": "G0EsrNOwzYg"
+                }
+            }
+        },
+        {
+            "slug": "aage_seema_unko_dhundne",
+            "canonical_title": "Aage Seema Unko Dhundne",
+            "approx_duration_sec": 132,
+            "versions": {
+                "hindi": {
+                    "title": "Aage Seema Unko Dhundne",
+                    "id": "xF9cQ6tD",
+                    "duration_sec": 132,
+                    "singers": "Shenbagaraj Ganesalingam",
+                    "album": "Kurup - Hindi",
+                    "yt_id": "rnTEBKRH7yA"
+                },
+                "kannada": {
+                    "title": "Eni Beda",
+                    "id": "-kSODXBU",
+                    "duration_sec": 132,
+                    "singers": "Shenbagaraj Ganesalingam",
+                    "album": "Kurup - Kannada",
+                    "yt_id": "HtIuMjEDGO4"
+                },
+                "malayalam": {
+                    "title": "Mele Theera",
+                    "id": "YcVQpz6s",
+                    "duration_sec": 132,
+                    "singers": "Anand Sreeraj",
+                    "album": "Kurup - Malayalam",
+                    "yt_id": "j9f7_M_QLzc"
+                },
+                "tamil": {
+                    "title": "Vanam Thaandi",
+                    "id": "FnoWH_Gj",
+                    "duration_sec": 132,
+                    "singers": "Shenbagaraj Ganesalingam",
+                    "album": "Kurup - Tamil",
+                    "yt_id": "CGK3S70k1YU"
+                },
+                "telugu": {
+                    "title": "Dhaarelekunna",
+                    "id": "DXBnUTWY",
+                    "duration_sec": 132,
+                    "singers": "Shenbagaraj Ganesalingam",
+                    "album": "Kurup - Telugu",
+                    "yt_id": "XmXsPv52vck"
+                }
+            }
+        },
+        {
+            "slug": "fugitive",
+            "canonical_title": "Fugitive",
+            "approx_duration_sec": 249,
+            "versions": {
+                "malayalam": {
+                    "title": "Fugitive",
+                    "id": "mXpx7iXt",
+                    "duration_sec": 249,
+                    "singers": "Sushin Shyam",
+                    "album": "Kurup - Malayalam",
+                    "yt_id": "ghrdg7K96dg"
+                }
+            }
+        },
+        {
+            "slug": "training_camp",
+            "canonical_title": "Training Camp",
+            "approx_duration_sec": 102,
+            "versions": {
+                "malayalam": {
+                    "title": "Training Camp",
+                    "id": "FYs2NGuB",
+                    "duration_sec": 102,
+                    "singers": "Sushin Shyam",
+                    "album": "Kurup - Malayalam",
+                    "yt_id": "kZWSYLVCdeE"
+                }
+            }
+        },
+        {
+            "slug": "training_camp_2",
+            "canonical_title": "Training Camp-2",
+            "approx_duration_sec": 194,
+            "versions": {
+                "malayalam": {
+                    "title": "Training Camp-2",
+                    "id": "8ntXprs_",
+                    "duration_sec": 194,
+                    "singers": "Sushin Shyam",
+                    "album": "Kurup - Malayalam",
+                    "yt_id": "NsjHeoBofvc"
+                }
+            }
+        },
+        {
+            "slug": "friendship",
+            "canonical_title": "Friendship",
+            "approx_duration_sec": 209,
+            "versions": {
+                "malayalam": {
+                    "title": "Friendship",
+                    "id": "Az912KeE",
+                    "duration_sec": 209,
+                    "singers": "Sushin Shyam",
+                    "album": "Kurup - Malayalam",
+                    "yt_id": "6fXmz0iYZJQ"
+                }
+            }
+        },
+        {
+            "slug": "love_theme",
+            "canonical_title": "Love Theme",
+            "approx_duration_sec": 464,
+            "versions": {
+                "malayalam": {
+                    "title": "Love Theme",
+                    "id": "4y1BAzFF",
+                    "duration_sec": 464,
+                    "singers": "Sushin Shyam",
+                    "album": "Kurup - Malayalam",
+                    "yt_id": "P9VhiCKWoqU"
+                }
+            }
+        },
+        {
+            "slug": "a_greed_s_saga",
+            "canonical_title": "A Greed's  Saga",
+            "approx_duration_sec": 134,
+            "versions": {
+                "malayalam": {
+                    "title": "A Greed's  Saga",
+                    "id": "2ys0xJKN",
+                    "duration_sec": 134,
+                    "singers": "Sushin Shyam",
+                    "album": "Kurup - Malayalam",
+                    "yt_id": "2fr48aY4PKA"
+                }
+            }
+        },
+        {
+            "slug": "airprt_intro",
+            "canonical_title": "Airprt Intro",
+            "approx_duration_sec": 40,
+            "versions": {
+                "malayalam": {
+                    "title": "Airprt Intro",
+                    "id": "c7maSx6a",
+                    "duration_sec": 40,
+                    "singers": "Sushin Shyam",
+                    "album": "Kurup - Malayalam",
+                    "yt_id": "c9dS-Qo3gnQ"
+                }
+            }
+        },
+        {
+            "slug": "looking_for_body_double",
+            "canonical_title": "Looking for Body Double",
+            "approx_duration_sec": 222,
+            "versions": {
+                "malayalam": {
+                    "title": "Looking for Body Double",
+                    "id": "TcIgYY1z",
+                    "duration_sec": 222,
+                    "singers": "Sushin Shyam",
+                    "album": "Kurup - Malayalam",
+                    "yt_id": "B3sbxoLFzBU"
+                }
+            }
+        },
+        {
+            "slug": "up_above_the_bar",
+            "canonical_title": "Up Above The Bar",
+            "approx_duration_sec": 93,
+            "versions": {
+                "malayalam": {
+                    "title": "Up Above The Bar",
+                    "id": "9yv-pwO9",
+                    "duration_sec": 93,
+                    "singers": "Sushin Shyam",
+                    "album": "Kurup - Malayalam",
+                    "yt_id": "y5TM7Z1cMec"
+                }
+            }
+        },
+        {
+            "slug": "killing_chacko",
+            "canonical_title": "Killing Chacko",
+            "approx_duration_sec": 440,
+            "versions": {
+                "malayalam": {
+                    "title": "Killing Chacko",
+                    "id": "pTnnEmnD",
+                    "duration_sec": 440,
+                    "singers": "Sushin Shyam",
+                    "album": "Kurup - Malayalam",
+                    "yt_id": "6T32Mceef5Y"
+                }
+            }
+        },
+        {
+            "slug": "burning_car",
+            "canonical_title": "Burning Car",
+            "approx_duration_sec": 59,
+            "versions": {
+                "malayalam": {
+                    "title": "Burning Car",
+                    "id": "nw3q_fOS",
+                    "duration_sec": 59,
+                    "singers": "Sushin Shyam",
+                    "album": "Kurup - Malayalam",
+                    "yt_id": "hUz1L7oydIA"
+                }
+            }
+        },
+        {
+            "slug": "on_the_run",
+            "canonical_title": "On the Run",
+            "approx_duration_sec": 261,
+            "versions": {
+                "malayalam": {
+                    "title": "On the Run",
+                    "id": "MMpjBXcG",
+                    "duration_sec": 261,
+                    "singers": "Sushin Shyam",
+                    "album": "Kurup - Malayalam",
+                    "yt_id": "qHLkReWq964"
+                }
+            }
+        },
+        {
+            "slug": "pieces_coming_together",
+            "canonical_title": "Pieces Coming Together",
+            "approx_duration_sec": 228,
+            "versions": {
+                "malayalam": {
+                    "title": "Pieces Coming Together",
+                    "id": "0t2SSVf0",
+                    "duration_sec": 228,
+                    "singers": "Sushin Shyam",
+                    "album": "Kurup - Malayalam",
+                    "yt_id": "vmMTxCwQc9Y"
+                }
+            }
+        },
+        {
+            "slug": "desert_safari",
+            "canonical_title": "Desert Safari",
+            "approx_duration_sec": 80,
+            "versions": {
+                "malayalam": {
+                    "title": "Desert Safari",
+                    "id": "XwF6V0tr",
+                    "duration_sec": 80,
+                    "singers": "Sushin Shyam",
+                    "album": "Kurup - Malayalam",
+                    "yt_id": "z45hmZFINzI"
+                }
+            }
+        },
+        {
+            "slug": "the_great_escape",
+            "canonical_title": "The Great Escape",
+            "approx_duration_sec": 350,
+            "versions": {
+                "malayalam": {
+                    "title": "The Great Escape",
+                    "id": "qrFBRsse",
+                    "duration_sec": 350,
+                    "singers": "Sushin Shyam",
+                    "album": "Kurup - Malayalam",
+                    "yt_id": "tyRoruD4Y5A"
+                }
+            }
+        },
+        {
+            "slug": "alexander_theme",
+            "canonical_title": "Alexander Theme",
+            "approx_duration_sec": 232,
+            "versions": {
+                "malayalam": {
+                    "title": "Alexander Theme",
+                    "id": "HQp4AzVn",
+                    "duration_sec": 232,
+                    "singers": "Sushin Shyam",
+                    "album": "Kurup - Malayalam",
+                    "yt_id": "2w9qJtqM_yI"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/uAxfRNDmaLN9M1hjbGuBtJEVKfG.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/7DUKMFykp7pNpppbf8M6YDWrTYb.jpg",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/ufKX3fwJM2N3zuerRgwNJ3ZfYpJ.jpg",
+            "kannada": "https://image.tmdb.org/t/p/original/2x4IxiFxfgC1ktgf24GeCebQcvp.jpg",
+            "malayalam": "https://image.tmdb.org/t/p/original/7DUKMFykp7pNpppbf8M6YDWrTYb.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/lWl0oaU3uZSropErGrEVqfYx3vb.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/kNy4PP7AJrBusWtsc260O5YfUCm.jpg"
+        }
+    }
 }

@@ -1,310 +1,315 @@
-﻿{
-    "movie":  "Marco",
-    "movie_slug":  "marco",
-    "year":  2024,
-    "music_director":  "Ravi Basrur",
-    "languages":  [
-                      "hindi",
-                      "kannada",
-                      "malayalam",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "blood_hindi",
-                      "canonical_title":  "Blood (Hindi)",
-                      "approx_duration_sec":  209,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Blood (Hindi)",
-                                                     "id":  "y58RT-FN",
-                                                     "duration_sec":  209,
-                                                     "singers":  "Ravi Basrur, V. Nagendra Prasad, Santosh Venky",
-                                                     "album":  "Marco (Hindi)",
-                                                     "yt_id":  "ekkaDPNn_t0"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Blood (Kannada)",
-                                                       "id":  "hPt4iKKF",
-                                                       "duration_sec":  209,
-                                                       "singers":  "Ravi Basrur, Santhosh, Shivakumar Jayaram",
-                                                       "album":  "Marco (Kannada)",
-                                                       "yt_id":  "gOsYWc8iMWs"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Blood",
-                                                         "id":  "PMoevUvn",
-                                                         "duration_sec":  211,
-                                                         "singers":  "Ravi Basrur, Dabzee, Rohith Siddappa, Vinayak Sasikumar",
-                                                         "album":  "Marco",
-                                                         "yt_id":  "NP8hZM7d-oI"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Blood (Tamil)",
-                                                     "id":  "AW_zZv6t",
-                                                     "duration_sec":  209,
-                                                     "singers":  "Ravi Basrur, Deepak Blue",
-                                                     "album":  "Marco (Tamil)",
-                                                     "yt_id":  "OAPI5tcgrJg"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Blood (Telugu)",
-                                                      "id":  "fH9TR3-S",
-                                                      "duration_sec":  209,
-                                                      "singers":  "Ravi Basrur, Deepak Blue",
-                                                      "album":  "Marco (Telugu)",
-                                                      "yt_id":  "z-DOfC2hFWs"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "asuran_hindi",
-                      "canonical_title":  "Asuran (Hindi)",
-                      "approx_duration_sec":  188,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Asuran (Hindi)",
-                                                     "id":  "0dSs-t38",
-                                                     "duration_sec":  188,
-                                                     "singers":  "Ravi Basrur, V. Nagendra Prasad, Snigdhajit Bhowmik",
-                                                     "album":  "Marco (Hindi)",
-                                                     "yt_id":  "NzBPvxmWI74"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Asuran (Kannada)",
-                                                       "id":  "WdNPzQxe",
-                                                       "duration_sec":  188,
-                                                       "singers":  "Ravi Basrur, Poorna Basrur",
-                                                       "album":  "Marco (Kannada)",
-                                                       "yt_id":  "0RAZtbz-swA"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Asuran",
-                                                         "id":  "iAb9Uepx",
-                                                         "duration_sec":  188,
-                                                         "singers":  "Ravi Basrur, Santhosh",
-                                                         "album":  "Marco",
-                                                         "yt_id":  "514eLasC7iA"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Asuran (Tamil)",
-                                                     "id":  "6gPxhWan",
-                                                     "duration_sec":  188,
-                                                     "singers":  "Ravi Basrur, Shenbagaraj Ganesalingam",
-                                                     "album":  "Marco (Tamil)",
-                                                     "yt_id":  "KEIVJh-lVSM"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Asuran (Telugu)",
-                                                      "id":  "-zFVcC8y",
-                                                      "duration_sec":  188,
-                                                      "singers":  "Ravi Basrur, Shenbagaraj Ganesalingam",
-                                                      "album":  "Marco (Telugu)",
-                                                      "yt_id":  "Ptbi-ojmgfQ"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "family_man_hindi",
-                      "canonical_title":  "Family Man (Hindi)",
-                      "approx_duration_sec":  214,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Family Man (Hindi)",
-                                                     "id":  "ItLTJ_P1",
-                                                     "duration_sec":  214,
-                                                     "singers":  "Ravi Basrur, Deepak Bharti, Saaj Bhatt",
-                                                     "album":  "Marco (Hindi)",
-                                                     "yt_id":  "Br92nv9aVFQ"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Family Man (Kannada)",
-                                                       "id":  "B_wKGcpp",
-                                                       "duration_sec":  217,
-                                                       "singers":  "Ravi Basrur, Sachin Basrur",
-                                                       "album":  "Marco (Kannada)",
-                                                       "yt_id":  "Sklh3cXTaN0"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Family Man",
-                                                         "id":  "9PO-dqh5",
-                                                         "duration_sec":  217,
-                                                         "singers":  "Ravi Basrur, Jithin Raj",
-                                                         "album":  "Marco",
-                                                         "yt_id":  "t6f7MuGYcCo"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Family Man (Tamil)",
-                                                     "id":  "jzHiGUOj",
-                                                     "duration_sec":  217,
-                                                     "singers":  "Ravi Basrur, Aalap Raju",
-                                                     "album":  "Marco (Tamil)",
-                                                     "yt_id":  "5q_YtJxXD3k"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Family Man (Telugu)",
-                                                      "id":  "1yZV-OsJ",
-                                                      "duration_sec":  217,
-                                                      "singers":  "Ravi Basrur, Aalap Raju",
-                                                      "album":  "Marco (Telugu)",
-                                                      "yt_id":  "NSkF_JXtgH8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "marco_theme_1",
-                      "canonical_title":  "Marco Theme 1",
-                      "approx_duration_sec":  103,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Marco Theme 1",
-                                                     "id":  "G2sM_bFL",
-                                                     "duration_sec":  103,
-                                                     "singers":  "Ravi Basrur, Santhosh, Vijay Basrur, Krishna Basrur, Nagaprakash Kota, Chethan Handattu, Krishnamurthy Basrur, Nanndhu J K.G.F, Ramakrishna Basrur, Poornanandha Basrur, Nikhil Basrur, Jagadish Venky",
-                                                     "album":  "Marco (Hindi)",
-                                                     "yt_id":  "ivMHxxShgrw"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Marco Theme 1",
-                                                       "id":  "E69PQ318",
-                                                       "duration_sec":  103,
-                                                       "singers":  "Ravi Basrur, Santhosh, Vijay Basrur, Krishna Basrur, Nagaprakash Kota, Chethan Handattu, Krishnamurthy Basrur, Nanndhu J K.G.F, Ramakrishna Basrur, Poornanandha Basrur, Nikhil Basrur, Jagadish Venky",
-                                                       "album":  "Marco (Kannada)",
-                                                       "yt_id":  "ivMHxxShgrw"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Marco Theme 1",
-                                                         "id":  "9Aw9zDne",
-                                                         "duration_sec":  103,
-                                                         "singers":  "Ravi Basrur, Santhosh, Vijay Basrur, Krishna Basrur, Nagaprakash Kota, Chethan Handattu, Krishnamurthy Basrur, Nanndhu J K.G.F, Ramakrishna Basrur, Poornanandha Basrur, Nikhil Basrur, Jagadish Venky",
-                                                         "album":  "Marco",
-                                                         "yt_id":  "ivMHxxShgrw"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Marco Theme 1",
-                                                     "id":  "wCbJE72b",
-                                                     "duration_sec":  103,
-                                                     "singers":  "Ravi Basrur, Santhosh, Vijay Basrur, Krishna Basrur, Nagaprakash Kota, Chethan Handattu, Krishnamurthy Basrur, Nanndhu J K.G.F, Ramakrishna Basrur, Poornanandha Basrur, Nikhil Basrur, Jagadish Venky",
-                                                     "album":  "Marco (Tamil)",
-                                                     "yt_id":  "ivMHxxShgrw"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Marco Theme 1",
-                                                      "id":  "fsmc-P8-",
-                                                      "duration_sec":  103,
-                                                      "singers":  "Ravi Basrur, Santhosh, Vijay Basrur, Krishna Basrur, Nagaprakash Kota, Chethan Handattu, Krishnamurthy Basrur, Nanndhu J K.G.F, Ramakrishna Basrur, Poornanandha Basrur, Nikhil Basrur, Jagadish Venky",
-                                                      "album":  "Marco (Telugu)",
-                                                      "yt_id":  "ivMHxxShgrw"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "marco_teaser_theme",
-                      "canonical_title":  "Marco Teaser Theme",
-                      "approx_duration_sec":  72,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Marco Teaser Theme",
-                                                     "id":  "mQk8cnzp",
-                                                     "duration_sec":  72,
-                                                     "singers":  "Ravi Basrur",
-                                                     "album":  "Marco (Hindi)",
-                                                     "yt_id":  "wNfvhkVbJTg"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Marco Teaser Theme",
-                                                       "id":  "T5bbWKU3",
-                                                       "duration_sec":  72,
-                                                       "singers":  "Ravi Basrur",
-                                                       "album":  "Marco (Kannada)",
-                                                       "yt_id":  "wNfvhkVbJTg"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Marco Teaser Theme",
-                                                         "id":  "ORW6Lp4w",
-                                                         "duration_sec":  72,
-                                                         "singers":  "Ravi Basrur",
-                                                         "album":  "Marco",
-                                                         "yt_id":  "wNfvhkVbJTg"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Marco Teaser Theme",
-                                                     "id":  "LveFyIKT",
-                                                     "duration_sec":  72,
-                                                     "singers":  "Ravi Basrur",
-                                                     "album":  "Marco (Tamil)",
-                                                     "yt_id":  "wNfvhkVbJTg"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Marco Teaser Theme",
-                                                      "id":  "RPpL3fP8",
-                                                      "duration_sec":  72,
-                                                      "singers":  "Ravi Basrur",
-                                                      "album":  "Marco (Telugu)",
-                                                      "yt_id":  "wNfvhkVbJTg"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "marpapa",
-                      "canonical_title":  "Marpapa",
-                      "approx_duration_sec":  170,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Marpapa",
-                                                         "id":  "0rd8CPRD",
-                                                         "duration_sec":  170,
-                                                         "singers":  "Baby Jean, Saeed Abbas, Vinayak Sasikumar",
-                                                         "album":  "Marco",
-                                                         "yt_id":  "eN7m7sputBA"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "family",
-                      "canonical_title":  "Family",
-                      "approx_duration_sec":  241,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Family",
-                                                         "id":  "aSvKlyYC",
-                                                         "duration_sec":  241,
-                                                         "singers":  "Shaan Rahman, Anohnymouss, Fil$",
-                                                         "album":  "Marco",
-                                                         "yt_id":  "bq3FGYTCHjQ"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "blood_version_02",
-                      "canonical_title":  "Blood (Version, 02)",
-                      "approx_duration_sec":  209,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Blood (Version, 02)",
-                                                         "id":  "-ndmUAqd",
-                                                         "duration_sec":  209,
-                                                         "singers":  "Ravi Basrur, Santhosh, Rohith Siddappa, Vinayak Sasikumar",
-                                                         "album":  "Marco",
-                                                         "yt_id":  "NP8hZM7d-oI"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "marpapa_fast_version",
-                      "canonical_title":  "Marpapa (Fast Version)",
-                      "approx_duration_sec":  144,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Marpapa (Fast Version)",
-                                                         "id":  "nTvF2u08",
-                                                         "duration_sec":  144,
-                                                         "singers":  "Saeed Abbas, Baby Jean, Vinayak Sasikumar",
-                                                         "album":  "Marco",
-                                                         "yt_id":  "8yS9J6PmV-o"
-                                                     }
-                                   }
-                  }
-              ]
+{
+    "movie": "Marco",
+    "movie_slug": "marco",
+    "year": 2024,
+    "music_director": "Ravi Basrur",
+    "languages": [
+        "hindi",
+        "kannada",
+        "malayalam",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "blood_hindi",
+            "canonical_title": "Blood (Hindi)",
+            "approx_duration_sec": 209,
+            "versions": {
+                "hindi": {
+                    "title": "Blood (Hindi)",
+                    "id": "y58RT-FN",
+                    "duration_sec": 209,
+                    "singers": "Ravi Basrur, V. Nagendra Prasad, Santosh Venky",
+                    "album": "Marco (Hindi)",
+                    "yt_id": "ekkaDPNn_t0"
+                },
+                "kannada": {
+                    "title": "Blood (Kannada)",
+                    "id": "hPt4iKKF",
+                    "duration_sec": 209,
+                    "singers": "Ravi Basrur, Santhosh, Shivakumar Jayaram",
+                    "album": "Marco (Kannada)",
+                    "yt_id": "gOsYWc8iMWs"
+                },
+                "malayalam": {
+                    "title": "Blood",
+                    "id": "PMoevUvn",
+                    "duration_sec": 211,
+                    "singers": "Ravi Basrur, Dabzee, Rohith Siddappa, Vinayak Sasikumar",
+                    "album": "Marco",
+                    "yt_id": "NP8hZM7d-oI"
+                },
+                "tamil": {
+                    "title": "Blood (Tamil)",
+                    "id": "AW_zZv6t",
+                    "duration_sec": 209,
+                    "singers": "Ravi Basrur, Deepak Blue",
+                    "album": "Marco (Tamil)",
+                    "yt_id": "OAPI5tcgrJg"
+                },
+                "telugu": {
+                    "title": "Blood (Telugu)",
+                    "id": "fH9TR3-S",
+                    "duration_sec": 209,
+                    "singers": "Ravi Basrur, Deepak Blue",
+                    "album": "Marco (Telugu)",
+                    "yt_id": "z-DOfC2hFWs"
+                }
+            }
+        },
+        {
+            "slug": "asuran_hindi",
+            "canonical_title": "Asuran (Hindi)",
+            "approx_duration_sec": 188,
+            "versions": {
+                "hindi": {
+                    "title": "Asuran (Hindi)",
+                    "id": "0dSs-t38",
+                    "duration_sec": 188,
+                    "singers": "Ravi Basrur, V. Nagendra Prasad, Snigdhajit Bhowmik",
+                    "album": "Marco (Hindi)",
+                    "yt_id": "NzBPvxmWI74"
+                },
+                "kannada": {
+                    "title": "Asuran (Kannada)",
+                    "id": "WdNPzQxe",
+                    "duration_sec": 188,
+                    "singers": "Ravi Basrur, Poorna Basrur",
+                    "album": "Marco (Kannada)",
+                    "yt_id": "0RAZtbz-swA"
+                },
+                "malayalam": {
+                    "title": "Asuran",
+                    "id": "iAb9Uepx",
+                    "duration_sec": 188,
+                    "singers": "Ravi Basrur, Santhosh",
+                    "album": "Marco",
+                    "yt_id": "514eLasC7iA"
+                },
+                "tamil": {
+                    "title": "Asuran (Tamil)",
+                    "id": "6gPxhWan",
+                    "duration_sec": 188,
+                    "singers": "Ravi Basrur, Shenbagaraj Ganesalingam",
+                    "album": "Marco (Tamil)",
+                    "yt_id": "KEIVJh-lVSM"
+                },
+                "telugu": {
+                    "title": "Asuran (Telugu)",
+                    "id": "-zFVcC8y",
+                    "duration_sec": 188,
+                    "singers": "Ravi Basrur, Shenbagaraj Ganesalingam",
+                    "album": "Marco (Telugu)",
+                    "yt_id": "Ptbi-ojmgfQ"
+                }
+            }
+        },
+        {
+            "slug": "family_man_hindi",
+            "canonical_title": "Family Man (Hindi)",
+            "approx_duration_sec": 214,
+            "versions": {
+                "hindi": {
+                    "title": "Family Man (Hindi)",
+                    "id": "ItLTJ_P1",
+                    "duration_sec": 214,
+                    "singers": "Ravi Basrur, Deepak Bharti, Saaj Bhatt",
+                    "album": "Marco (Hindi)",
+                    "yt_id": "Br92nv9aVFQ"
+                },
+                "kannada": {
+                    "title": "Family Man (Kannada)",
+                    "id": "B_wKGcpp",
+                    "duration_sec": 217,
+                    "singers": "Ravi Basrur, Sachin Basrur",
+                    "album": "Marco (Kannada)",
+                    "yt_id": "Sklh3cXTaN0"
+                },
+                "malayalam": {
+                    "title": "Family Man",
+                    "id": "9PO-dqh5",
+                    "duration_sec": 217,
+                    "singers": "Ravi Basrur, Jithin Raj",
+                    "album": "Marco",
+                    "yt_id": "t6f7MuGYcCo"
+                },
+                "tamil": {
+                    "title": "Family Man (Tamil)",
+                    "id": "jzHiGUOj",
+                    "duration_sec": 217,
+                    "singers": "Ravi Basrur, Aalap Raju",
+                    "album": "Marco (Tamil)",
+                    "yt_id": "5q_YtJxXD3k"
+                },
+                "telugu": {
+                    "title": "Family Man (Telugu)",
+                    "id": "1yZV-OsJ",
+                    "duration_sec": 217,
+                    "singers": "Ravi Basrur, Aalap Raju",
+                    "album": "Marco (Telugu)",
+                    "yt_id": "NSkF_JXtgH8"
+                }
+            }
+        },
+        {
+            "slug": "marco_theme_1",
+            "canonical_title": "Marco Theme 1",
+            "approx_duration_sec": 103,
+            "versions": {
+                "hindi": {
+                    "title": "Marco Theme 1",
+                    "id": "G2sM_bFL",
+                    "duration_sec": 103,
+                    "singers": "Ravi Basrur, Santhosh, Vijay Basrur, Krishna Basrur, Nagaprakash Kota, Chethan Handattu, Krishnamurthy Basrur, Nanndhu J K.G.F, Ramakrishna Basrur, Poornanandha Basrur, Nikhil Basrur, Jagadish Venky",
+                    "album": "Marco (Hindi)",
+                    "yt_id": "ivMHxxShgrw"
+                },
+                "kannada": {
+                    "title": "Marco Theme 1",
+                    "id": "E69PQ318",
+                    "duration_sec": 103,
+                    "singers": "Ravi Basrur, Santhosh, Vijay Basrur, Krishna Basrur, Nagaprakash Kota, Chethan Handattu, Krishnamurthy Basrur, Nanndhu J K.G.F, Ramakrishna Basrur, Poornanandha Basrur, Nikhil Basrur, Jagadish Venky",
+                    "album": "Marco (Kannada)",
+                    "yt_id": "ivMHxxShgrw"
+                },
+                "malayalam": {
+                    "title": "Marco Theme 1",
+                    "id": "9Aw9zDne",
+                    "duration_sec": 103,
+                    "singers": "Ravi Basrur, Santhosh, Vijay Basrur, Krishna Basrur, Nagaprakash Kota, Chethan Handattu, Krishnamurthy Basrur, Nanndhu J K.G.F, Ramakrishna Basrur, Poornanandha Basrur, Nikhil Basrur, Jagadish Venky",
+                    "album": "Marco",
+                    "yt_id": "ivMHxxShgrw"
+                },
+                "tamil": {
+                    "title": "Marco Theme 1",
+                    "id": "wCbJE72b",
+                    "duration_sec": 103,
+                    "singers": "Ravi Basrur, Santhosh, Vijay Basrur, Krishna Basrur, Nagaprakash Kota, Chethan Handattu, Krishnamurthy Basrur, Nanndhu J K.G.F, Ramakrishna Basrur, Poornanandha Basrur, Nikhil Basrur, Jagadish Venky",
+                    "album": "Marco (Tamil)",
+                    "yt_id": "ivMHxxShgrw"
+                },
+                "telugu": {
+                    "title": "Marco Theme 1",
+                    "id": "fsmc-P8-",
+                    "duration_sec": 103,
+                    "singers": "Ravi Basrur, Santhosh, Vijay Basrur, Krishna Basrur, Nagaprakash Kota, Chethan Handattu, Krishnamurthy Basrur, Nanndhu J K.G.F, Ramakrishna Basrur, Poornanandha Basrur, Nikhil Basrur, Jagadish Venky",
+                    "album": "Marco (Telugu)",
+                    "yt_id": "ivMHxxShgrw"
+                }
+            }
+        },
+        {
+            "slug": "marco_teaser_theme",
+            "canonical_title": "Marco Teaser Theme",
+            "approx_duration_sec": 72,
+            "versions": {
+                "hindi": {
+                    "title": "Marco Teaser Theme",
+                    "id": "mQk8cnzp",
+                    "duration_sec": 72,
+                    "singers": "Ravi Basrur",
+                    "album": "Marco (Hindi)",
+                    "yt_id": "wNfvhkVbJTg"
+                },
+                "kannada": {
+                    "title": "Marco Teaser Theme",
+                    "id": "T5bbWKU3",
+                    "duration_sec": 72,
+                    "singers": "Ravi Basrur",
+                    "album": "Marco (Kannada)",
+                    "yt_id": "wNfvhkVbJTg"
+                },
+                "malayalam": {
+                    "title": "Marco Teaser Theme",
+                    "id": "ORW6Lp4w",
+                    "duration_sec": 72,
+                    "singers": "Ravi Basrur",
+                    "album": "Marco",
+                    "yt_id": "wNfvhkVbJTg"
+                },
+                "tamil": {
+                    "title": "Marco Teaser Theme",
+                    "id": "LveFyIKT",
+                    "duration_sec": 72,
+                    "singers": "Ravi Basrur",
+                    "album": "Marco (Tamil)",
+                    "yt_id": "wNfvhkVbJTg"
+                },
+                "telugu": {
+                    "title": "Marco Teaser Theme",
+                    "id": "RPpL3fP8",
+                    "duration_sec": 72,
+                    "singers": "Ravi Basrur",
+                    "album": "Marco (Telugu)",
+                    "yt_id": "wNfvhkVbJTg"
+                }
+            }
+        },
+        {
+            "slug": "marpapa",
+            "canonical_title": "Marpapa",
+            "approx_duration_sec": 170,
+            "versions": {
+                "malayalam": {
+                    "title": "Marpapa",
+                    "id": "0rd8CPRD",
+                    "duration_sec": 170,
+                    "singers": "Baby Jean, Saeed Abbas, Vinayak Sasikumar",
+                    "album": "Marco",
+                    "yt_id": "eN7m7sputBA"
+                }
+            }
+        },
+        {
+            "slug": "family",
+            "canonical_title": "Family",
+            "approx_duration_sec": 241,
+            "versions": {
+                "malayalam": {
+                    "title": "Family",
+                    "id": "aSvKlyYC",
+                    "duration_sec": 241,
+                    "singers": "Shaan Rahman, Anohnymouss, Fil$",
+                    "album": "Marco",
+                    "yt_id": "bq3FGYTCHjQ"
+                }
+            }
+        },
+        {
+            "slug": "blood_version_02",
+            "canonical_title": "Blood (Version, 02)",
+            "approx_duration_sec": 209,
+            "versions": {
+                "malayalam": {
+                    "title": "Blood (Version, 02)",
+                    "id": "-ndmUAqd",
+                    "duration_sec": 209,
+                    "singers": "Ravi Basrur, Santhosh, Rohith Siddappa, Vinayak Sasikumar",
+                    "album": "Marco",
+                    "yt_id": "NP8hZM7d-oI"
+                }
+            }
+        },
+        {
+            "slug": "marpapa_fast_version",
+            "canonical_title": "Marpapa (Fast Version)",
+            "approx_duration_sec": 144,
+            "versions": {
+                "malayalam": {
+                    "title": "Marpapa (Fast Version)",
+                    "id": "nTvF2u08",
+                    "duration_sec": 144,
+                    "singers": "Saeed Abbas, Baby Jean, Vinayak Sasikumar",
+                    "album": "Marco",
+                    "yt_id": "8yS9J6PmV-o"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/a6RkQIOZ6wThQOEDv6lHsfH53hD.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/il3ao5gcF6fZNqo1o9o7lusmEyU.jpg"
+    }
 }

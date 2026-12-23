@@ -1,418 +1,464 @@
 {
-    "movie":  "Coolie",
-    "movie_slug":  "coolie",
-    "year":  2025,
-    "music_director":  "Anirudh Ravichander",
-    "languages":  [
-                      "tamil",
-                      "hindi",
-                      "telugu",
-                      "kannada",
-                      "malayalam"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "coolie_disco",
-                      "canonical_title":  "Coolie Disco",
-                      "approx_duration_sec":  129,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Coolie Disco",
-                                                     "id":  "m6pA6cJ6",
-                                                     "duration_sec":  129,
-                                                     "singers":  "Anirudh Ravichander",
-                                                     "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "6iVTpjGewDc",
-                                                     "alt_ids":  [
-                                                                     "F-56awXj"
-                                                                 ]
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Coolie Disco",
-                                                     "id":  "39wx_xIi",
-                                                     "duration_sec":  129,
-                                                     "singers":  "Anirudh Ravichander",
-                                                     "album":  "Coolie The Powerhouse (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "kwlgFtnY82E"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Coolie Disco",
-                                                      "id":  "QM4cQlL6",
-                                                      "duration_sec":  129,
-                                                      "singers":  "Anirudh Ravichander",
-                                                      "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "_yhvij41qDo"
-                                                  },
-                                       "kannada":  {
-                                                       "title":  "Coolie Disco",
-                                                       "id":  "GneunZlX",
-                                                       "duration_sec":  129,
-                                                       "singers":  "Anirudh Ravichander",
-                                                       "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "AFrZ1GtZMX8"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Coolie Disco",
-                                                         "id":  "tNs4TmXA",
-                                                         "duration_sec":  129,
-                                                         "singers":  "Anirudh Ravichander",
-                                                         "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                         "yt_id":  "j1DCQBC_PFA"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "chikitu",
-                      "canonical_title":  "Chikitu",
-                      "approx_duration_sec":  216,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Chikitu",
-                                                     "id":  "_SWvkAl2",
-                                                     "duration_sec":  216,
-                                                     "singers":  "Anirudh Ravichander, T. Rajendar, Arivu",
-                                                     "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "UAm_vPosQY8",
-                                                     "alt_yt_ids":  [
-                                                                        "dnBC1MAZPjQ"
-                                                                    ]
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Chikitu",
-                                                     "id":  "y2enEAbH",
-                                                     "duration_sec":  216,
-                                                     "singers":  "Anirudh Ravichander, T. Rajendar, Kumaar, Arivu",
-                                                     "album":  "Coolie The Powerhouse (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "ZCeRetdfsmc",
-                                                     "alt_yt_ids":  [
-                                                                        "MSy6DU7VjDs"
-                                                                    ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Chikitu",
-                                                      "id":  "Wc4D19Pg",
-                                                      "duration_sec":  216,
-                                                      "singers":  "Anirudh Ravichander, T. Rajendar, Arivu, Srinivasa Mouli",
-                                                      "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "-nVa_6nEUo0"
-                                                  },
-                                       "kannada":  {
-                                                       "title":  "Chikitu",
-                                                       "id":  "Akkf_3N_",
-                                                       "duration_sec":  217,
-                                                       "singers":  "Anirudh Ravichander, Arivu, Dinker kalvala, T. Rajendar, Nagarjun Sharma",
-                                                       "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "QcRTxf7tTVc"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Chikitu",
-                                                         "id":  "PiDjB5zM",
-                                                         "duration_sec":  217,
-                                                         "singers":  "Anirudh Ravichander, Arivu, Arjun Vijay, T. Rajendar, Deepak Ram",
-                                                         "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                         "yt_id":  "7ikuZRFybug"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "uyirnaadi_nanbane",
-                      "canonical_title":  "Uyirnaadi Nanbane",
-                      "approx_duration_sec":  228,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Uyirnaadi Nanbane",
-                                                     "id":  "uKQPcex_",
-                                                     "duration_sec":  228,
-                                                     "singers":  "Anirudh Ravichander, Sai Smriti",
-                                                     "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "7VQaZxRqkgY"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Milna Ye Aakhri Hai Kya",
-                                                     "id":  "hYxfXpk0",
-                                                     "duration_sec":  229,
-                                                     "singers":  "Sai Smriti, Anirudh Ravichander, Raqueeb Alam",
-                                                     "album":  "Coolie The Powerhouse (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "6-X-kMX5xlk"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Oopirive",
-                                                      "id":  "KxSFH8fs",
-                                                      "duration_sec":  229,
-                                                      "singers":  "Sai Smriti, Anirudh Ravichander, Krishna Kanth",
-                                                      "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "epFe_zdTmTo"
-                                                  },
-                                       "kannada":  {
-                                                       "title":  "Dhooragbeda",
-                                                       "id":  "oQe3j7Nj",
-                                                       "duration_sec":  236,
-                                                       "singers":  "Priya Mali, Anirudh Ravichander, Nagarjun Sharma",
-                                                       "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "DffVih64sHQ"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Uyirakum Bandhame",
-                                                         "id":  "e3FTfyqZ",
-                                                         "duration_sec":  236,
-                                                         "singers":  "Anirudh Ravichander, Priya Mali, Deepak Ram",
-                                                         "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                         "yt_id":  "f6HV68FwDTQ"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "i_am_the_danger",
-                      "canonical_title":  "I Am The Danger",
-                      "approx_duration_sec":  214,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "I Am The Danger",
-                                                     "id":  "qlRAIVDv",
-                                                     "duration_sec":  214,
-                                                     "singers":  "Anirudh Ravichander, Siddharth Basrur, Heisenberg",
-                                                     "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "B6A0A0VJKK8"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "I Am The Danger",
-                                                     "id":  "vDC7_Csp",
-                                                     "duration_sec":  214,
-                                                     "singers":  "Anirudh Ravichander, Siddharth Basrur, Heisenberg",
-                                                     "album":  "Coolie The Powerhouse (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "cE0zYC8toJo"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "I Am The Danger",
-                                                      "id":  "uRXCSFIo",
-                                                      "duration_sec":  214,
-                                                      "singers":  "Siddharth Basrur, Anirudh Ravichander, Heisenberg",
-                                                      "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "Srxv6TZ23eg"
-                                                  },
-                                       "kannada":  {
-                                                       "title":  "I Am The Danger",
-                                                       "id":  "o2lEUxi8",
-                                                       "duration_sec":  214,
-                                                       "singers":  "Anirudh Ravichander, Siddharth Basrur, Heisenberg",
-                                                       "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "Fd86K7VPrmc"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "I Am The Danger",
-                                                         "id":  "CKsbY4BP",
-                                                         "duration_sec":  214,
-                                                         "singers":  "Siddharth Basrur, Anirudh Ravichander, Heisenberg",
-                                                         "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                         "yt_id":  "9G-wBhn0dgI"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "monica",
-                      "canonical_title":  "Monica",
-                      "approx_duration_sec":  217,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Monica",
-                                                     "id":  "MYrooqI2",
-                                                     "duration_sec":  217,
-                                                     "singers":  "Anirudh Ravichander, Sublahshini, Asal Kolaar, Vishnu Edavan",
-                                                     "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "A2hCPRKT-S8",
-                                                     "alt_yt_ids":  [
-                                                                        "pgMCk_T5jnU"
-                                                                    ]
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Monica",
-                                                     "id":  "V_HOKQfq",
-                                                     "duration_sec":  188,
-                                                     "singers":  "Anirudh Ravichander, Sublahshini, Asal Kolaar, Kumaar",
-                                                     "album":  "Coolie The Powerhouse (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "sg4xYCgr8FQ",
-                                                     "alt_yt_ids":  [
-                                                                        "Pa_GaeMWLHc"
-                                                                    ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Monica",
-                                                      "id":  "tr4vCIzU",
-                                                      "duration_sec":  188,
-                                                      "singers":  "Anirudh Ravichander, Sublahshini, Asal Kolaar, Krishna Kanth",
-                                                      "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "J2c8Z_epCNg",
-                                                      "alt_yt_ids":  [
-                                                                         "yDSnoBS1Xd4"
-                                                                     ]
-                                                  },
-                                       "kannada":  {
-                                                       "title":  "Monica",
-                                                       "id":  "NVF8USBM",
-                                                       "duration_sec":  191,
-                                                       "singers":  "Sublahshini, Anirudh Ravichander, Kumaar",
-                                                       "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "yY-nUm7o4G4"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Monica",
-                                                         "id":  "jbxAF7z-",
-                                                         "duration_sec":  191,
-                                                         "singers":  "Anirudh Ravichander, Sublahshini, Asal Kolaar, Deepak Ram",
-                                                         "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                         "yt_id":  "BDk8vOKBBqQ"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "kokki",
-                      "canonical_title":  "Kokki",
-                      "approx_duration_sec":  232,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kokki",
-                                                     "id":  "9reB6Idg",
-                                                     "duration_sec":  232,
-                                                     "singers":  "Sooraj Santhosh, Amogh Balaji, Anirudh Ravichander",
-                                                     "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "xdU_pks-NLk"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Kokki",
-                                                     "id":  "zI1Q2rJe",
-                                                     "duration_sec":  232,
-                                                     "singers":  "Sooraj Santhosh, Amogh Balaji",
-                                                     "album":  "Coolie The Powerhouse (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "r-fyrFGKFkQ"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kokki",
-                                                      "id":  "HeZy2Fu7",
-                                                      "duration_sec":  232,
-                                                      "singers":  "Anirudh Ravichander, Sooraj Santhosh, Amogh Balaji",
-                                                      "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "xwxXLhe04EI"
-                                                  },
-                                       "kannada":  {
-                                                       "title":  "Kokki",
-                                                       "id":  "C3jlv-0W",
-                                                       "duration_sec":  232,
-                                                       "singers":  "Sooraj Santhosh, Amogh Balaji",
-                                                       "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "K_TKhfpFT4k"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Kokki",
-                                                         "id":  "w49cdJve",
-                                                         "duration_sec":  232,
-                                                         "singers":  "Sooraj Santhosh, Amogh Balaji",
-                                                         "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                         "yt_id":  "PsmIxM4BjpA"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "powerhouse",
-                      "canonical_title":  "Powerhouse",
-                      "approx_duration_sec":  206,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Powerhouse",
-                                                     "id":  "oALPDLfF",
-                                                     "duration_sec":  206,
-                                                     "singers":  "Anirudh Ravichander, Arivu",
-                                                     "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "ydOmIefN1Og",
-                                                     "alt_yt_ids":  [
-                                                                        "H89qGpQo7NA"
-                                                                    ]
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Powerhouse",
-                                                     "id":  "kB34yCDw",
-                                                     "duration_sec":  206,
-                                                     "singers":  "Arivu, Anirudh Ravichander, Kumaar",
-                                                     "album":  "Coolie The Powerhouse (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "ienJox5hQJ0",
-                                                     "alt_yt_ids":  [
-                                                                        "yQAWTnsWI8c"
-                                                                    ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Powerhouse",
-                                                      "id":  "BH0utDZV",
-                                                      "duration_sec":  206,
-                                                      "singers":  "Arivu, Anirudh Ravichander, Rambabu Gosala",
-                                                      "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "m5D94XsoD3o",
-                                                      "alt_yt_ids":  [
-                                                                         "cgIGanAxp0A"
-                                                                     ]
-                                                  },
-                                       "kannada":  {
-                                                       "title":  "Powerhouse",
-                                                       "id":  "uN1p5cfj",
-                                                       "duration_sec":  206,
-                                                       "singers":  "Dinker kalvala, Kumaar",
-                                                       "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "T3BXnrQ1ITY"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Powerhouse",
-                                                         "id":  "lpyg1GzF",
-                                                         "duration_sec":  206,
-                                                         "singers":  "Dinker kalvala, Deepak Ram",
-                                                         "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                         "yt_id":  "AnCLJb6l9_Y"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "mobsta",
-                      "canonical_title":  "Mobsta",
-                      "approx_duration_sec":  114,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Mobsta",
-                                                     "id":  "6pkD_YDy",
-                                                     "duration_sec":  114,
-                                                     "singers":  "Anirudh Ravichander, Heisenberg",
-                                                     "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "XPeGLq3MACI"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Mobsta",
-                                                     "id":  "-P1PzTsn",
-                                                     "duration_sec":  116,
-                                                     "singers":  "Anirudh Ravichander, Heisenberg",
-                                                     "album":  "Coolie The Powerhouse (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "zOXfA6l-ECg"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Mobsta",
-                                                      "id":  "BMKhicFA",
-                                                      "duration_sec":  116,
-                                                      "singers":  "Anirudh Ravichander, Heisenberg",
-                                                      "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "cYN905KkpyI"
-                                                  },
-                                       "kannada":  {
-                                                       "title":  "Mobsta",
-                                                       "id":  "_LJqBvgF",
-                                                       "duration_sec":  116,
-                                                       "singers":  "Anirudh Ravichander, Heisenberg",
-                                                       "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "QH5c-_IX1Uo"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Mobsta",
-                                                         "id":  "QlaCsmpF",
-                                                         "duration_sec":  116,
-                                                         "singers":  "Anirudh Ravichander, Heisenberg",
-                                                         "album":  "Coolie (Original Motion Picture Soundtrack)",
-                                                         "yt_id":  "-s3gH_18HxE"
-                                                     }
-                                   }
-                  }
-              ]
+    "movie": "Coolie",
+    "movie_slug": "coolie",
+    "year": 2025,
+    "music_director": "Anirudh Ravichander",
+    "languages": [
+        "tamil",
+        "hindi",
+        "telugu",
+        "kannada",
+        "malayalam"
+    ],
+    "songs": [
+        {
+            "slug": "coolie_disco",
+            "canonical_title": "Coolie Disco",
+            "approx_duration_sec": 129,
+            "versions": {
+                "tamil": {
+                    "title": "Coolie Disco",
+                    "id": "m6pA6cJ6",
+                    "duration_sec": 129,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "6iVTpjGewDc",
+                    "alt_ids": [
+                        "F-56awXj"
+                    ],
+                    "cover_url": "https://image.tmdb.org/t/p/original/4AhDFeTLQEpjngFxgwtKq5EQLRL.jpg"
+                },
+                "hindi": {
+                    "title": "Coolie Disco",
+                    "id": "39wx_xIi",
+                    "duration_sec": 129,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Coolie The Powerhouse (Original Motion Picture Soundtrack)",
+                    "yt_id": "kwlgFtnY82E",
+                    "cover_url": "https://image.tmdb.org/t/p/original/4AhDFeTLQEpjngFxgwtKq5EQLRL.jpg"
+                },
+                "telugu": {
+                    "title": "Coolie Disco",
+                    "id": "QM4cQlL6",
+                    "duration_sec": 129,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "_yhvij41qDo",
+                    "cover_url": "https://image.tmdb.org/t/p/original/4AhDFeTLQEpjngFxgwtKq5EQLRL.jpg"
+                },
+                "kannada": {
+                    "title": "Coolie Disco",
+                    "id": "GneunZlX",
+                    "duration_sec": 129,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "AFrZ1GtZMX8",
+                    "cover_url": "https://image.tmdb.org/t/p/original/4AhDFeTLQEpjngFxgwtKq5EQLRL.jpg"
+                },
+                "malayalam": {
+                    "title": "Coolie Disco",
+                    "id": "tNs4TmXA",
+                    "duration_sec": 129,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "j1DCQBC_PFA",
+                    "cover_url": "https://image.tmdb.org/t/p/original/4AhDFeTLQEpjngFxgwtKq5EQLRL.jpg"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/76vhj0zuj65ApXrUtfHTYnLQX0s.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "chikitu",
+            "canonical_title": "Chikitu",
+            "approx_duration_sec": 216,
+            "versions": {
+                "tamil": {
+                    "title": "Chikitu",
+                    "id": "_SWvkAl2",
+                    "duration_sec": 216,
+                    "singers": "Anirudh Ravichander, T. Rajendar, Arivu",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "UAm_vPosQY8",
+                    "alt_yt_ids": [
+                        "dnBC1MAZPjQ"
+                    ]
+                },
+                "hindi": {
+                    "title": "Chikitu",
+                    "id": "y2enEAbH",
+                    "duration_sec": 216,
+                    "singers": "Anirudh Ravichander, T. Rajendar, Kumaar, Arivu",
+                    "album": "Coolie The Powerhouse (Original Motion Picture Soundtrack)",
+                    "yt_id": "ZCeRetdfsmc",
+                    "alt_yt_ids": [
+                        "MSy6DU7VjDs"
+                    ]
+                },
+                "telugu": {
+                    "title": "Chikitu",
+                    "id": "Wc4D19Pg",
+                    "duration_sec": 216,
+                    "singers": "Anirudh Ravichander, T. Rajendar, Arivu, Srinivasa Mouli",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "-nVa_6nEUo0"
+                },
+                "kannada": {
+                    "title": "Chikitu",
+                    "id": "Akkf_3N_",
+                    "duration_sec": 217,
+                    "singers": "Anirudh Ravichander, Arivu, Dinker kalvala, T. Rajendar, Nagarjun Sharma",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "QcRTxf7tTVc"
+                },
+                "malayalam": {
+                    "title": "Chikitu",
+                    "id": "PiDjB5zM",
+                    "duration_sec": 217,
+                    "singers": "Anirudh Ravichander, Arivu, Arjun Vijay, T. Rajendar, Deepak Ram",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "7ikuZRFybug"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/a0klh2j0qrZYaCfUYtAlmtxqE5j.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "uyirnaadi_nanbane",
+            "canonical_title": "Uyirnaadi Nanbane",
+            "approx_duration_sec": 228,
+            "versions": {
+                "tamil": {
+                    "title": "Uyirnaadi Nanbane",
+                    "id": "uKQPcex_",
+                    "duration_sec": 228,
+                    "singers": "Anirudh Ravichander, Sai Smriti",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "7VQaZxRqkgY"
+                },
+                "hindi": {
+                    "title": "Milna Ye Aakhri Hai Kya",
+                    "id": "hYxfXpk0",
+                    "duration_sec": 229,
+                    "singers": "Sai Smriti, Anirudh Ravichander, Raqueeb Alam",
+                    "album": "Coolie The Powerhouse (Original Motion Picture Soundtrack)",
+                    "yt_id": "6-X-kMX5xlk"
+                },
+                "telugu": {
+                    "title": "Oopirive",
+                    "id": "KxSFH8fs",
+                    "duration_sec": 229,
+                    "singers": "Sai Smriti, Anirudh Ravichander, Krishna Kanth",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "epFe_zdTmTo"
+                },
+                "kannada": {
+                    "title": "Dhooragbeda",
+                    "id": "oQe3j7Nj",
+                    "duration_sec": 236,
+                    "singers": "Priya Mali, Anirudh Ravichander, Nagarjun Sharma",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "DffVih64sHQ"
+                },
+                "malayalam": {
+                    "title": "Uyirakum Bandhame",
+                    "id": "e3FTfyqZ",
+                    "duration_sec": 236,
+                    "singers": "Anirudh Ravichander, Priya Mali, Deepak Ram",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "f6HV68FwDTQ"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/8FIUpGjmETgzwQcr2ycIRSwMhob.jpg",
+            "tv_position": "left"
+        },
+        {
+            "slug": "i_am_the_danger",
+            "canonical_title": "I Am The Danger",
+            "approx_duration_sec": 214,
+            "versions": {
+                "tamil": {
+                    "title": "I Am The Danger",
+                    "id": "qlRAIVDv",
+                    "duration_sec": 214,
+                    "singers": "Anirudh Ravichander, Siddharth Basrur, Heisenberg",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "B6A0A0VJKK8",
+                    "cover_url": "https://image.tmdb.org/t/p/original/horaqZT6aB8BC3xeNmQltE8WypN.jpg"
+                },
+                "hindi": {
+                    "title": "I Am The Danger",
+                    "id": "vDC7_Csp",
+                    "duration_sec": 214,
+                    "singers": "Anirudh Ravichander, Siddharth Basrur, Heisenberg",
+                    "album": "Coolie The Powerhouse (Original Motion Picture Soundtrack)",
+                    "yt_id": "cE0zYC8toJo",
+                    "cover_url": "https://image.tmdb.org/t/p/original/horaqZT6aB8BC3xeNmQltE8WypN.jpg"
+                },
+                "telugu": {
+                    "title": "I Am The Danger",
+                    "id": "uRXCSFIo",
+                    "duration_sec": 214,
+                    "singers": "Siddharth Basrur, Anirudh Ravichander, Heisenberg",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "Srxv6TZ23eg",
+                    "cover_url": "https://image.tmdb.org/t/p/original/horaqZT6aB8BC3xeNmQltE8WypN.jpg"
+                },
+                "kannada": {
+                    "title": "I Am The Danger",
+                    "id": "o2lEUxi8",
+                    "duration_sec": 214,
+                    "singers": "Anirudh Ravichander, Siddharth Basrur, Heisenberg",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "Fd86K7VPrmc",
+                    "cover_url": "https://image.tmdb.org/t/p/original/horaqZT6aB8BC3xeNmQltE8WypN.jpg"
+                },
+                "malayalam": {
+                    "title": "I Am The Danger",
+                    "id": "CKsbY4BP",
+                    "duration_sec": 214,
+                    "singers": "Siddharth Basrur, Anirudh Ravichander, Heisenberg",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "9G-wBhn0dgI",
+                    "cover_url": "https://image.tmdb.org/t/p/original/horaqZT6aB8BC3xeNmQltE8WypN.jpg"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/a2oBEWoU2g7LCLphSxTAZcN8JCZ.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "monica",
+            "canonical_title": "Monica",
+            "approx_duration_sec": 217,
+            "versions": {
+                "tamil": {
+                    "title": "Monica",
+                    "id": "MYrooqI2",
+                    "duration_sec": 217,
+                    "singers": "Anirudh Ravichander, Sublahshini, Asal Kolaar, Vishnu Edavan",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "A2hCPRKT-S8",
+                    "alt_yt_ids": [
+                        "pgMCk_T5jnU"
+                    ],
+                    "cover_url": "https://image.tmdb.org/t/p/original/m4niKlKqneKwPaMmlIgDQMPihs8.jpg"
+                },
+                "hindi": {
+                    "title": "Monica",
+                    "id": "V_HOKQfq",
+                    "duration_sec": 188,
+                    "singers": "Anirudh Ravichander, Sublahshini, Asal Kolaar, Kumaar",
+                    "album": "Coolie The Powerhouse (Original Motion Picture Soundtrack)",
+                    "yt_id": "sg4xYCgr8FQ",
+                    "alt_yt_ids": [
+                        "Pa_GaeMWLHc"
+                    ],
+                    "cover_url": "https://image.tmdb.org/t/p/original/m4niKlKqneKwPaMmlIgDQMPihs8.jpg"
+                },
+                "telugu": {
+                    "title": "Monica",
+                    "id": "tr4vCIzU",
+                    "duration_sec": 188,
+                    "singers": "Anirudh Ravichander, Sublahshini, Asal Kolaar, Krishna Kanth",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "J2c8Z_epCNg",
+                    "alt_yt_ids": [
+                        "yDSnoBS1Xd4"
+                    ],
+                    "cover_url": "https://image.tmdb.org/t/p/original/m4niKlKqneKwPaMmlIgDQMPihs8.jpg"
+                },
+                "kannada": {
+                    "title": "Monica",
+                    "id": "NVF8USBM",
+                    "duration_sec": 191,
+                    "singers": "Sublahshini, Anirudh Ravichander, Kumaar",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "yY-nUm7o4G4",
+                    "cover_url": "https://image.tmdb.org/t/p/original/m4niKlKqneKwPaMmlIgDQMPihs8.jpg"
+                },
+                "malayalam": {
+                    "title": "Monica",
+                    "id": "jbxAF7z-",
+                    "duration_sec": 191,
+                    "singers": "Anirudh Ravichander, Sublahshini, Asal Kolaar, Deepak Ram",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "BDk8vOKBBqQ",
+                    "cover_url": "https://image.tmdb.org/t/p/original/m4niKlKqneKwPaMmlIgDQMPihs8.jpg"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/bUeFRketUasUW2SoCG74ebtic9Q.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "kokki",
+            "canonical_title": "Kokki",
+            "approx_duration_sec": 232,
+            "versions": {
+                "tamil": {
+                    "title": "Kokki",
+                    "id": "9reB6Idg",
+                    "duration_sec": 232,
+                    "singers": "Sooraj Santhosh, Amogh Balaji, Anirudh Ravichander",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "xdU_pks-NLk"
+                },
+                "hindi": {
+                    "title": "Kokki",
+                    "id": "zI1Q2rJe",
+                    "duration_sec": 232,
+                    "singers": "Sooraj Santhosh, Amogh Balaji",
+                    "album": "Coolie The Powerhouse (Original Motion Picture Soundtrack)",
+                    "yt_id": "r-fyrFGKFkQ"
+                },
+                "telugu": {
+                    "title": "Kokki",
+                    "id": "HeZy2Fu7",
+                    "duration_sec": 232,
+                    "singers": "Anirudh Ravichander, Sooraj Santhosh, Amogh Balaji",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "xwxXLhe04EI"
+                },
+                "kannada": {
+                    "title": "Kokki",
+                    "id": "C3jlv-0W",
+                    "duration_sec": 232,
+                    "singers": "Sooraj Santhosh, Amogh Balaji",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "K_TKhfpFT4k"
+                },
+                "malayalam": {
+                    "title": "Kokki",
+                    "id": "w49cdJve",
+                    "duration_sec": 232,
+                    "singers": "Sooraj Santhosh, Amogh Balaji",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "PsmIxM4BjpA"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/9QEFCBwjamK0OpDxpw8CymkZ5Sv.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "powerhouse",
+            "canonical_title": "Powerhouse",
+            "approx_duration_sec": 206,
+            "versions": {
+                "tamil": {
+                    "title": "Powerhouse",
+                    "id": "oALPDLfF",
+                    "duration_sec": 206,
+                    "singers": "Anirudh Ravichander, Arivu",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "ydOmIefN1Og",
+                    "alt_yt_ids": [
+                        "H89qGpQo7NA"
+                    ],
+                    "cover_url": "https://image.tmdb.org/t/p/original/AsFadizhZ9eV7Ci9duAYkRL4Gh7.jpg"
+                },
+                "hindi": {
+                    "title": "Powerhouse",
+                    "id": "kB34yCDw",
+                    "duration_sec": 206,
+                    "singers": "Arivu, Anirudh Ravichander, Kumaar",
+                    "album": "Coolie The Powerhouse (Original Motion Picture Soundtrack)",
+                    "yt_id": "ienJox5hQJ0",
+                    "alt_yt_ids": [
+                        "yQAWTnsWI8c"
+                    ],
+                    "cover_url": "https://image.tmdb.org/t/p/original/AsFadizhZ9eV7Ci9duAYkRL4Gh7.jpg"
+                },
+                "telugu": {
+                    "title": "Powerhouse",
+                    "id": "BH0utDZV",
+                    "duration_sec": 206,
+                    "singers": "Arivu, Anirudh Ravichander, Rambabu Gosala",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "m5D94XsoD3o",
+                    "alt_yt_ids": [
+                        "cgIGanAxp0A"
+                    ],
+                    "cover_url": "https://image.tmdb.org/t/p/original/AsFadizhZ9eV7Ci9duAYkRL4Gh7.jpg"
+                },
+                "kannada": {
+                    "title": "Powerhouse",
+                    "id": "uN1p5cfj",
+                    "duration_sec": 206,
+                    "singers": "Dinker kalvala, Kumaar",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "T3BXnrQ1ITY",
+                    "cover_url": "https://image.tmdb.org/t/p/original/AsFadizhZ9eV7Ci9duAYkRL4Gh7.jpg"
+                },
+                "malayalam": {
+                    "title": "Powerhouse",
+                    "id": "lpyg1GzF",
+                    "duration_sec": 206,
+                    "singers": "Dinker kalvala, Deepak Ram",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "AnCLJb6l9_Y",
+                    "cover_url": "https://image.tmdb.org/t/p/original/AsFadizhZ9eV7Ci9duAYkRL4Gh7.jpg"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/bLn0CPzrrqFLicjNTgrzaIyE0gZ.jpg",
+            "tv_position": "right"
+        },
+        {
+            "slug": "mobsta",
+            "canonical_title": "Mobsta",
+            "approx_duration_sec": 114,
+            "versions": {
+                "tamil": {
+                    "title": "Mobsta",
+                    "id": "6pkD_YDy",
+                    "duration_sec": 114,
+                    "singers": "Anirudh Ravichander, Heisenberg",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "XPeGLq3MACI"
+                },
+                "hindi": {
+                    "title": "Mobsta",
+                    "id": "-P1PzTsn",
+                    "duration_sec": 116,
+                    "singers": "Anirudh Ravichander, Heisenberg",
+                    "album": "Coolie The Powerhouse (Original Motion Picture Soundtrack)",
+                    "yt_id": "zOXfA6l-ECg"
+                },
+                "telugu": {
+                    "title": "Mobsta",
+                    "id": "BMKhicFA",
+                    "duration_sec": 116,
+                    "singers": "Anirudh Ravichander, Heisenberg",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "cYN905KkpyI"
+                },
+                "kannada": {
+                    "title": "Mobsta",
+                    "id": "_LJqBvgF",
+                    "duration_sec": 116,
+                    "singers": "Anirudh Ravichander, Heisenberg",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "QH5c-_IX1Uo"
+                },
+                "malayalam": {
+                    "title": "Mobsta",
+                    "id": "QlaCsmpF",
+                    "duration_sec": 116,
+                    "singers": "Anirudh Ravichander, Heisenberg",
+                    "album": "Coolie (Original Motion Picture Soundtrack)",
+                    "yt_id": "-s3gH_18HxE"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/76vhj0zuj65ApXrUtfHTYnLQX0s.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/s5cdfSBEwncTN64Ex81YjPiB4r.jpg",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/u9ZZy2R5sSe4iLIwLeGOPIIB4jj.jpg",
+            "kannada": "https://image.tmdb.org/t/p/original/M6BlIJVVvJ8qIBnEe7NPVhbvVG.jpg",
+            "malayalam": "https://image.tmdb.org/t/p/original/owiaxxqUG04gVT6senTMbuMtLKS.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/s5cdfSBEwncTN64Ex81YjPiB4r.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/4AjvjQzTNK69DRnsj08r7yLiCBk.jpg"
+        }
+    }
 }

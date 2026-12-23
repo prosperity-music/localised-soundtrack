@@ -1,228 +1,238 @@
-﻿{
-    "movie":  "Minsara Kanavu (Sapnay)",
-    "movie_slug":  "minsara_kanavu",
-    "year":  1997,
-    "music_director":  "A. R. Rahman",
-    "languages":  [
-                      "tamil",
-                      "hindi",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "poo_pookkum_osai_adhai",
-                      "canonical_title":  "Poo Pookkum Osai Adhai",
-                      "approx_duration_sec":  404,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Poo Pookkum Osai Adhai",
-                                                     "id":  "HjatqdrK",
-                                                     "duration_sec":  404,
-                                                     "singers":  "Vairamuthu, A.R. Rahman, M. Vasudevan, Sujatha Mohan",
-                                                     "album":  "Minsara Kanavu",
-                                                     "yt_id":  "bZRVr3v7nSU"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Awaara Bhanwara",
-                                                     "id":  "8zyUtIEp",
-                                                     "duration_sec":  408,
-                                                     "singers":  "Hema Sardesai, Malaysia Vasudevan, A.R. Rahman",
-                                                     "album":  "Sapnay",
-                                                     "yt_id":  "eFx0eYavjiM"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Oh Vaana Padithe",
-                                                      "id":  "ttSHIt6a",
-                                                      "duration_sec":  409,
-                                                      "singers":  "Sujatha Mohan, Malaysia Vasudevan",
-                                                      "album":  "Merupu Kalalu",
-                                                      "yt_id":  "PrpybEy-lrM"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "huu_huu_lalala_manamadurai",
-                      "canonical_title":  "Huu Huu Lalala-Manamadurai",
-                      "approx_duration_sec":  354,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Huu Huu Lalala-Manamadurai",
-                                                     "id":  "e1M15tNG",
-                                                     "duration_sec":  354,
-                                                     "singers":  "Vairamuthu, A.R. Rahman, Unnimenon, Shreeni, K. S. Chithra",
-                                                     "album":  "Minsara Kanavu",
-                                                     "yt_id":  "mDpcZGjf5b8"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Ek Bagiya Mein",
-                                                     "id":  "StTuzlDw",
-                                                     "duration_sec":  357,
-                                                     "singers":  "K. S. Chithra, Shankar Mahadevan, Srinivas, A.R. Rahman",
-                                                     "album":  "Sapnay",
-                                                     "yt_id":  "33MVBpptXCA"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Machili Patnam Mamidi",
-                                                      "id":  "UkfgRt8X",
-                                                      "duration_sec":  357,
-                                                      "singers":  "Chitra, Unni Krishnan, Shreeni",
-                                                      "album":  "Merupu Kalalu",
-                                                      "yt_id":  "LJ7E7sFrF_A"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "anbendru_mazhaieley_agilangal",
-                      "canonical_title":  "Anbendru Mazhaieley Agilangal",
-                      "approx_duration_sec":  218,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Anbendru Mazhaieley Agilangal",
-                                                     "id":  "CUpE8B84",
-                                                     "duration_sec":  218,
-                                                     "singers":  "Vairamuthu, A.R. Rahman, Anuradha Sriram",
-                                                     "album":  "Minsara Kanavu",
-                                                     "yt_id":  "1qbG0LIKdIg"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Roshan Huyi Raat",
-                                                     "id":  "4SJzzw-j",
-                                                     "duration_sec":  219,
-                                                     "singers":  "Anuradha Sriram, A.R. Rahman",
-                                                     "album":  "Sapnay",
-                                                     "yt_id":  "XfCHsMb1faA"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Aparanji Madanudi",
-                                                      "id":  "6E0EASZX",
-                                                      "duration_sec":  221,
-                                                      "singers":  "Anuradha Sriram",
-                                                      "album":  "Merupu Kalalu",
-                                                      "yt_id":  "BfPavBLj1kY"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "thanga_thamari_magale",
-                      "canonical_title":  "Thanga Thamari Magale",
-                      "approx_duration_sec":  302,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Thanga Thamari Magale",
-                                                     "id":  "vjeF2gT5",
-                                                     "duration_sec":  302,
-                                                     "singers":  "Vairamuthu, A.R. Rahman, S. P. Balasubrahmanyam",
-                                                     "album":  "Minsara Kanavu",
-                                                     "yt_id":  "OO527A-kupU"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Door Na Ja Mujh Se",
-                                                     "id":  "sgQDhxZt",
-                                                     "duration_sec":  305,
-                                                     "singers":  "S.P. Balasubrahmanyam, Shuba, A.R. Rahman",
-                                                     "album":  "Sapnay",
-                                                     "yt_id":  "gzNQtJsG_0g"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Tallo Tamara",
-                                                      "id":  "4_SRKXfa",
-                                                      "duration_sec":  305,
-                                                      "singers":  "S.P. Balasubrahmanyam, Subha",
-                                                      "album":  "Merupu Kalalu",
-                                                      "yt_id":  "DE0rQ6L07zo"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "strawberry_kanne_vinveli_penne",
-                      "canonical_title":  "Strawberry Kanne Vinveli Penne",
-                      "approx_duration_sec":  265,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Strawberry Kanne Vinveli Penne",
-                                                     "id":  "Ze8jTXL-",
-                                                     "duration_sec":  265,
-                                                     "singers":  "Vairamuthu, A.R. Rahman, Krishnakumar, Febi Mani",
-                                                     "album":  "Minsara Kanavu",
-                                                     "yt_id":  "Lqk8Za67Jig"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Strawberry Aankhen",
-                                                     "id":  "9zd3f7DQ",
-                                                     "duration_sec":  269,
-                                                     "singers":  "Kavita Paudwal, KK, A.R. Rahman",
-                                                     "album":  "Sapnay",
-                                                     "yt_id":  "0Xotx3eb-BI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Straw Berry Kanne",
-                                                      "id":  "oRKlrznY",
-                                                      "duration_sec":  268,
-                                                      "singers":  "Mano Swarnalatha",
-                                                      "album":  "Merupu Kalalu",
-                                                      "yt_id":  "RiQ6edWZicI"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "vennilave_vennilave_vinnai",
-                      "canonical_title":  "Vennilave Vennilave Vinnai",
-                      "approx_duration_sec":  351,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Vennilave Vennilave Vinnai",
-                                                     "id":  "Gj2KOsf3",
-                                                     "duration_sec":  351,
-                                                     "singers":  "Vairamuthu, A.R. Rahman, Hariharan, Sadana Sargam",
-                                                     "album":  "Minsara Kanavu",
-                                                     "yt_id":  "cjeetK3Q84Q"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "chanda_re_chanda_re",
-                      "canonical_title":  "Chanda Re Chanda Re",
-                      "approx_duration_sec":  357,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Chanda Re Chanda Re",
-                                                     "id":  "_MgRB2_n",
-                                                     "duration_sec":  357,
-                                                     "singers":  "Hariharan, Sadhana Sargam, A.R. Rahman",
-                                                     "album":  "Sapnay",
-                                                     "yt_id":  "lak922k9xBg"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "teri_meri_baat",
-                      "canonical_title":  "Teri Meri Baat",
-                      "approx_duration_sec":  319,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Teri Meri Baat",
-                                                     "id":  "jbpZ2LR6",
-                                                     "duration_sec":  319,
-                                                     "singers":  "Abhijeet, Hema Sardesai, A.R. Rahman",
-                                                     "album":  "Sapnay",
-                                                     "yt_id":  "QqkkxNrYohA"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "vennelave_vennelave",
-                      "canonical_title":  "Vennelave Vennelave",
-                      "approx_duration_sec":  359,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Vennelave Vennelave",
-                                                      "id":  "LYzVQFSg",
-                                                      "duration_sec":  359,
-                                                      "singers":  "Hariharan, Sadhana Sargam",
-                                                      "album":  "Merupu Kalalu",
-                                                      "yt_id":  "OliBi_wXTLU"
-                                                  }
-                                   }
-                  }
-              ]
+{
+    "movie": "Minsara Kanavu (Sapnay)",
+    "movie_slug": "minsara_kanavu",
+    "year": 1997,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "tamil",
+        "hindi",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "poo_pookkum_osai_adhai",
+            "canonical_title": "Poo Pookkum Osai Adhai",
+            "approx_duration_sec": 404,
+            "versions": {
+                "tamil": {
+                    "title": "Poo Pookkum Osai Adhai",
+                    "id": "HjatqdrK",
+                    "duration_sec": 404,
+                    "singers": "Vairamuthu, A.R. Rahman, M. Vasudevan, Sujatha Mohan",
+                    "album": "Minsara Kanavu",
+                    "yt_id": "bZRVr3v7nSU"
+                },
+                "hindi": {
+                    "title": "Awaara Bhanwara",
+                    "id": "8zyUtIEp",
+                    "duration_sec": 408,
+                    "singers": "Hema Sardesai, Malaysia Vasudevan, A.R. Rahman",
+                    "album": "Sapnay",
+                    "yt_id": "eFx0eYavjiM"
+                },
+                "telugu": {
+                    "title": "Oh Vaana Padithe",
+                    "id": "ttSHIt6a",
+                    "duration_sec": 409,
+                    "singers": "Sujatha Mohan, Malaysia Vasudevan",
+                    "album": "Merupu Kalalu",
+                    "yt_id": "PrpybEy-lrM"
+                }
+            }
+        },
+        {
+            "slug": "huu_huu_lalala_manamadurai",
+            "canonical_title": "Huu Huu Lalala-Manamadurai",
+            "approx_duration_sec": 354,
+            "versions": {
+                "tamil": {
+                    "title": "Huu Huu Lalala-Manamadurai",
+                    "id": "e1M15tNG",
+                    "duration_sec": 354,
+                    "singers": "Vairamuthu, A.R. Rahman, Unnimenon, Shreeni, K. S. Chithra",
+                    "album": "Minsara Kanavu",
+                    "yt_id": "mDpcZGjf5b8"
+                },
+                "hindi": {
+                    "title": "Ek Bagiya Mein",
+                    "id": "StTuzlDw",
+                    "duration_sec": 357,
+                    "singers": "K. S. Chithra, Shankar Mahadevan, Srinivas, A.R. Rahman",
+                    "album": "Sapnay",
+                    "yt_id": "33MVBpptXCA"
+                },
+                "telugu": {
+                    "title": "Machili Patnam Mamidi",
+                    "id": "UkfgRt8X",
+                    "duration_sec": 357,
+                    "singers": "Chitra, Unni Krishnan, Shreeni",
+                    "album": "Merupu Kalalu",
+                    "yt_id": "LJ7E7sFrF_A"
+                }
+            }
+        },
+        {
+            "slug": "anbendru_mazhaieley_agilangal",
+            "canonical_title": "Anbendru Mazhaieley Agilangal",
+            "approx_duration_sec": 218,
+            "versions": {
+                "tamil": {
+                    "title": "Anbendru Mazhaieley Agilangal",
+                    "id": "CUpE8B84",
+                    "duration_sec": 218,
+                    "singers": "Vairamuthu, A.R. Rahman, Anuradha Sriram",
+                    "album": "Minsara Kanavu",
+                    "yt_id": "1qbG0LIKdIg"
+                },
+                "hindi": {
+                    "title": "Roshan Huyi Raat",
+                    "id": "4SJzzw-j",
+                    "duration_sec": 219,
+                    "singers": "Anuradha Sriram, A.R. Rahman",
+                    "album": "Sapnay",
+                    "yt_id": "XfCHsMb1faA"
+                },
+                "telugu": {
+                    "title": "Aparanji Madanudi",
+                    "id": "6E0EASZX",
+                    "duration_sec": 221,
+                    "singers": "Anuradha Sriram",
+                    "album": "Merupu Kalalu",
+                    "yt_id": "BfPavBLj1kY"
+                }
+            }
+        },
+        {
+            "slug": "thanga_thamari_magale",
+            "canonical_title": "Thanga Thamari Magale",
+            "approx_duration_sec": 302,
+            "versions": {
+                "tamil": {
+                    "title": "Thanga Thamari Magale",
+                    "id": "vjeF2gT5",
+                    "duration_sec": 302,
+                    "singers": "Vairamuthu, A.R. Rahman, S. P. Balasubrahmanyam",
+                    "album": "Minsara Kanavu",
+                    "yt_id": "OO527A-kupU"
+                },
+                "hindi": {
+                    "title": "Door Na Ja Mujh Se",
+                    "id": "sgQDhxZt",
+                    "duration_sec": 305,
+                    "singers": "S.P. Balasubrahmanyam, Shuba, A.R. Rahman",
+                    "album": "Sapnay",
+                    "yt_id": "gzNQtJsG_0g"
+                },
+                "telugu": {
+                    "title": "Tallo Tamara",
+                    "id": "4_SRKXfa",
+                    "duration_sec": 305,
+                    "singers": "S.P. Balasubrahmanyam, Subha",
+                    "album": "Merupu Kalalu",
+                    "yt_id": "DE0rQ6L07zo"
+                }
+            }
+        },
+        {
+            "slug": "strawberry_kanne_vinveli_penne",
+            "canonical_title": "Strawberry Kanne Vinveli Penne",
+            "approx_duration_sec": 265,
+            "versions": {
+                "tamil": {
+                    "title": "Strawberry Kanne Vinveli Penne",
+                    "id": "Ze8jTXL-",
+                    "duration_sec": 265,
+                    "singers": "Vairamuthu, A.R. Rahman, Krishnakumar, Febi Mani",
+                    "album": "Minsara Kanavu",
+                    "yt_id": "Lqk8Za67Jig"
+                },
+                "hindi": {
+                    "title": "Strawberry Aankhen",
+                    "id": "9zd3f7DQ",
+                    "duration_sec": 269,
+                    "singers": "Kavita Paudwal, KK, A.R. Rahman",
+                    "album": "Sapnay",
+                    "yt_id": "0Xotx3eb-BI"
+                },
+                "telugu": {
+                    "title": "Straw Berry Kanne",
+                    "id": "oRKlrznY",
+                    "duration_sec": 268,
+                    "singers": "Mano Swarnalatha",
+                    "album": "Merupu Kalalu",
+                    "yt_id": "RiQ6edWZicI"
+                }
+            }
+        },
+        {
+            "slug": "vennilave_vennilave_vinnai",
+            "canonical_title": "Vennilave Vennilave Vinnai",
+            "approx_duration_sec": 351,
+            "versions": {
+                "tamil": {
+                    "title": "Vennilave Vennilave Vinnai",
+                    "id": "Gj2KOsf3",
+                    "duration_sec": 351,
+                    "singers": "Vairamuthu, A.R. Rahman, Hariharan, Sadana Sargam",
+                    "album": "Minsara Kanavu",
+                    "yt_id": "cjeetK3Q84Q"
+                }
+            }
+        },
+        {
+            "slug": "chanda_re_chanda_re",
+            "canonical_title": "Chanda Re Chanda Re",
+            "approx_duration_sec": 357,
+            "versions": {
+                "hindi": {
+                    "title": "Chanda Re Chanda Re",
+                    "id": "_MgRB2_n",
+                    "duration_sec": 357,
+                    "singers": "Hariharan, Sadhana Sargam, A.R. Rahman",
+                    "album": "Sapnay",
+                    "yt_id": "lak922k9xBg"
+                }
+            }
+        },
+        {
+            "slug": "teri_meri_baat",
+            "canonical_title": "Teri Meri Baat",
+            "approx_duration_sec": 319,
+            "versions": {
+                "hindi": {
+                    "title": "Teri Meri Baat",
+                    "id": "jbpZ2LR6",
+                    "duration_sec": 319,
+                    "singers": "Abhijeet, Hema Sardesai, A.R. Rahman",
+                    "album": "Sapnay",
+                    "yt_id": "QqkkxNrYohA"
+                }
+            }
+        },
+        {
+            "slug": "vennelave_vennelave",
+            "canonical_title": "Vennelave Vennelave",
+            "approx_duration_sec": 359,
+            "versions": {
+                "telugu": {
+                    "title": "Vennelave Vennelave",
+                    "id": "LYzVQFSg",
+                    "duration_sec": 359,
+                    "singers": "Hariharan, Sadhana Sargam",
+                    "album": "Merupu Kalalu",
+                    "yt_id": "OliBi_wXTLU"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/em2X6JSHaioKsRS3StUO3hpbuVg.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/fAet30jOD12zba47n5MsfeMSLWD.jpg",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/d30RcTQUXl2kl6agslmHSTeJYB8.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/fAet30jOD12zba47n5MsfeMSLWD.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/dswsfE2M7d4YruewK6kow2YtFYF.jpg"
+        }
+    }
 }

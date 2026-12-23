@@ -1,375 +1,390 @@
 {
-    "movie":  "They Call Him OG",
-    "movie_slug":  "they_call_him_og",
-    "year":  2025,
-    "music_director":  "S. Thaman",
-    "languages":  [
-                      "hindi",
-                      "kannada",
-                      "malayalam",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "firestorm",
-                      "canonical_title":  "Firestorm",
-                      "approx_duration_sec":  240,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Firestorm",
-                                                     "id":  "3Ra9K48i",
-                                                     "duration_sec":  240,
-                                                     "singers":  "Thaman S, Silambarasan Tr, Raja Kumari, Deepak Blue",
-                                                     "album":  "They Call Him OG (Hindi)",
-                                                     "yt_id":  "Zln5xWoSUE8"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Firestorm",
-                                                       "id":  "6MOOqrCp",
-                                                       "duration_sec":  240,
-                                                       "singers":  "Thaman S, Nanda Kishore, Srinath Komanduri, Siddharth Shandilyasa, Vishak Nagalapura",
-                                                       "album":  "They Call Him OG (Kannada)",
-                                                       "yt_id":  "ktUzUD_Ep8Q"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Firestorm",
-                                                         "id":  "cS5V37r_",
-                                                         "duration_sec":  240,
-                                                         "singers":  "Thaman S, Arjun Vijay, Srinath Komanduri, Siddharth Shandilyasa, Kailas Rishi, Raja Kumari, Adviteeya Vojjala",
-                                                         "album":  "They Call Him OG (Malayalam)",
-                                                         "yt_id":  "waCY5_sZ-ZI"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Firestorm",
-                                                     "id":  "QnEqtC2Y",
-                                                     "duration_sec":  240,
-                                                     "singers":  "Thaman S, Str, Raja Kumari, Deepak Blue",
-                                                     "album":  "They Call Him OG (Tamil)",
-                                                     "yt_id":  "1qiqtf7jL3Y"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Firestorm",
-                                                      "id":  "Xn7l87Dl",
-                                                      "duration_sec":  240,
-                                                      "singers":  "Thaman S, Str, Raja Kumari, Deepak Blue, Nazeeruddin, Bharath Raj Ravula",
-                                                      "album":  "They Call Him OG",
-                                                      "yt_id":  "Nh8ugPyL1FE"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "apsara_tu_apsara",
-                      "canonical_title":  "Apsara Tu Apsara",
-                      "approx_duration_sec":  275,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Apsara Tu Apsara",
-                                                     "id":  "G-Dk1cn2",
-                                                     "duration_sec":  275,
-                                                     "singers":  "Thaman S, Sruthi Ranjani, M. Prasad Babu",
-                                                     "album":  "They Call Him OG (Hindi)",
-                                                     "yt_id":  "tbfRrxX4bGQ"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Suvvi Suvvi",
-                                                       "id":  "tSeb388P",
-                                                       "duration_sec":  275,
-                                                       "singers":  "Thaman S, Sruthi Ranjani, Vishak Nagalapura",
-                                                       "album":  "They Call Him OG (Kannada)",
-                                                       "yt_id":  "jJyj184iOwQ"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Thulli Thulli",
-                                                         "id":  "7-WH3Ubd",
-                                                         "duration_sec":  275,
-                                                         "singers":  "Thaman S, Sruthi Ranjani, Kailas Rishi",
-                                                         "album":  "They Call Him OG (Malayalam)",
-                                                         "yt_id":  "Wj7CEkqCxzM"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Thulli Thulli",
-                                                     "id":  "K7BgpJBr",
-                                                     "duration_sec":  275,
-                                                     "singers":  "Thaman S, Sruthi Ranjani, D. Mohan Kumar",
-                                                     "album":  "They Call Him OG (Tamil)",
-                                                     "yt_id":  "vIkGd0-wEOY"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Suvvi Suvvi",
-                                                      "id":  "zcI67foZ",
-                                                      "duration_sec":  275,
-                                                      "singers":  "Thaman S, Sruthi Ranjani, Kalyan Chakravarthy Tripuraneni",
-                                                      "album":  "They Call Him OG",
-                                                      "yt_id":  "cS--D_ROf2w"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "guns_and_roses",
-                      "canonical_title":  "Guns And Roses",
-                      "approx_duration_sec":  253,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Guns And Roses",
-                                                     "id":  "7GQqpar6",
-                                                     "duration_sec":  253,
-                                                     "singers":  "Thaman S, Ritesh G Rao, Saatvik G Rao, M. Prasad Babu, Adviteeya Vojjala",
-                                                     "album":  "They Call Him OG (Hindi)",
-                                                     "yt_id":  "sxBeYlsKiFE"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Guns and Roses",
-                                                       "id":  "olU3fUnm",
-                                                       "duration_sec":  253,
-                                                       "singers":  "Thaman S, Bhavani Rakesh, Siddharth Shandilyasa, Srinath Komanduri, Vishak Nagalapura, Adviteeya Vojjala",
-                                                       "album":  "They Call Him OG (Kannada)",
-                                                       "yt_id":  "gENKAVjeITg"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Guns and Roses",
-                                                         "id":  "TwRj0K-k",
-                                                         "duration_sec":  253,
-                                                         "singers":  "Thaman S, Arjun Vijay, Srinath Komanduri, Nanda Kishore, Kailas Rishi, Adviteeya Vojjala",
-                                                         "album":  "They Call Him OG (Malayalam)",
-                                                         "yt_id":  "1Np5REmdt0c"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Guns and Roses",
-                                                     "id":  "Bg76pIFj",
-                                                     "duration_sec":  253,
-                                                     "singers":  "Thaman S, Deepak Blue, Aravind Srinivas, Shenbagaraj Ganesalingam, D. Mohan Kumar",
-                                                     "album":  "They Call Him OG (Tamil)",
-                                                     "yt_id":  "-dhEqwCbtZA"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Guns and Roses",
-                                                      "id":  "Wl20L1AB",
-                                                      "duration_sec":  253,
-                                                      "singers":  "Harsha Darivemula, Thaman S",
-                                                      "album":  "They Call Him OG",
-                                                      "yt_id":  "ziM_K-n6svk"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "trance_of_omi",
-                      "canonical_title":  "Trance of Omi",
-                      "approx_duration_sec":  167,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Trance of Omi",
-                                                     "id":  "8xvJL7-J",
-                                                     "duration_sec":  167,
-                                                     "singers":  "Thaman S, Harsha Darivemula, Adviteeya Vojjala",
-                                                     "album":  "They Call Him OG (Hindi)",
-                                                     "yt_id":  "7O-q7dPrtCo"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Trance of Omi",
-                                                       "id":  "zSjpKcFa",
-                                                       "duration_sec":  167,
-                                                       "singers":  "Thaman S, Harsha Darivemula, Adviteeya Vojjala",
-                                                       "album":  "They Call Him OG (Kannada)",
-                                                       "yt_id":  "KQp_7QVTK58"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Trance of Omi",
-                                                         "id":  "A1AHzSDr",
-                                                         "duration_sec":  167,
-                                                         "singers":  "Thaman S, Harsha Darivemula, Adviteeya Vojjala",
-                                                         "album":  "They Call Him OG (Malayalam)",
-                                                         "yt_id":  ""
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Trance of Omi",
-                                                     "id":  "_LJaPu1t",
-                                                     "duration_sec":  167,
-                                                     "singers":  "Thaman S, Harsha Darivemula, Adviteeya Vojjala",
-                                                     "album":  "They Call Him OG (Tamil)",
-                                                     "yt_id":  ""
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Trance of Omi",
-                                                      "id":  "c4Dyiln5",
-                                                      "duration_sec":  167,
-                                                      "singers":  "Thaman S, Harsha Darivemula, Adviteeya Vojjala",
-                                                      "album":  "They Call Him OG",
-                                                      "yt_id":  ""
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "hungry_cheetah",
-                      "canonical_title":  "Hungry Cheetah",
-                      "approx_duration_sec":  119,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Hungry Cheetah",
-                                                     "id":  "9dVTW12t",
-                                                     "duration_sec":  119,
-                                                     "singers":  "Thaman S, Ritesh G Rao",
-                                                     "album":  "They Call Him OG (Hindi)",
-                                                     "yt_id":  "S8E0QdfWw_8"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Hungry Cheetah",
-                                                       "id":  "xmPAR0Bs",
-                                                       "duration_sec":  119,
-                                                       "singers":  "Thaman S, Nanda Kishore, Bhavani Rakesh, Srinath Komanduri, Vishak Nagalapura",
-                                                       "album":  "They Call Him OG (Kannada)",
-                                                       "yt_id":  "cRpptSJ4IrQ"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Hungry Cheetah",
-                                                         "id":  "LHQZWZMz",
-                                                         "duration_sec":  119,
-                                                         "singers":  "Thaman S, Arjun Vijay, Nanda Kishore, Bhavani Rakesh, Kailas Rishi",
-                                                         "album":  "They Call Him OG (Malayalam)",
-                                                         "yt_id":  "07-2CtUB4Bs"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Hungry Cheetah",
-                                                     "id":  "3y-7dzys",
-                                                     "duration_sec":  119,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "They Call Him OG (Tamil)",
-                                                     "yt_id":  "wjy0AjREIdk"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Hungry Cheetah",
-                                                      "id":  "WKSa2tzj",
-                                                      "duration_sec":  119,
-                                                      "singers":  "Thaman S, Raghuram Dronavajjala",
-                                                      "album":  "They Call Him OG",
-                                                      "yt_id":  "t75R326cwYY"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "washi_yo_washi",
-                      "canonical_title":  "Washi Yo Washi",
-                      "approx_duration_sec":  112,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Washi Yo Washi",
-                                                     "id":  "nj31BMX6",
-                                                     "duration_sec":  112,
-                                                     "singers":  "Pawan Kalyan, Thaman S, Sujeeth",
-                                                     "album":  "They Call Him OG (Hindi)",
-                                                     "yt_id":  "aZJ4TNRE8Kw"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Washi Yo Washi",
-                                                       "id":  "0Uj63yCG",
-                                                       "duration_sec":  112,
-                                                       "singers":  "Pawan Kalyan, Thaman S, Sujeeth",
-                                                       "album":  "They Call Him OG (Kannada)",
-                                                       "yt_id":  "0MfMztBIeKY"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Washi Yo Washi",
-                                                         "id":  "ZiSvPZrb",
-                                                         "duration_sec":  112,
-                                                         "singers":  "Pawan Kalyan, Thaman S, Sujeeth",
-                                                         "album":  "They Call Him OG (Malayalam)",
-                                                         "yt_id":  ""
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Washi Yo Washi",
-                                                     "id":  "YsJEsrK7",
-                                                     "duration_sec":  112,
-                                                     "singers":  "Pawan Kalyan, Thaman S, Sujeeth",
-                                                     "album":  "They Call Him OG (Tamil)",
-                                                     "yt_id":  ""
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Washi Yo Washi",
-                                                      "id":  "vZIyZISu",
-                                                      "duration_sec":  112,
-                                                      "singers":  "Thaman S, Pawan Kalyan, Sujeeth",
-                                                      "album":  "They Call Him OG",
-                                                      "yt_id":  ""
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kiss_kiss_bang_bang",
-                      "canonical_title":  "Kiss Kiss Bang Bang",
-                      "approx_duration_sec":  257,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Kiss Kiss Bang Bang",
-                                                     "id":  "1sY_-iHx",
-                                                     "duration_sec":  257,
-                                                     "singers":  "Thaman S, Sanjana Kalmanje, Soha, Madhubanti Bagchi, M. Prasad Babu",
-                                                     "album":  "They Call Him OG (Hindi)",
-                                                     "yt_id":  "iH72f2zUGQQ"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Kiss Kiss Bang Bang",
-                                                       "id":  "j3wvwL_J",
-                                                       "duration_sec":  257,
-                                                       "singers":  "Thaman S, Sanjana Kalmanje, Soha, Vishak Nagalapura",
-                                                       "album":  "They Call Him OG (Kannada)",
-                                                       "yt_id":  "Kn0105RHuwk"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Kiss Kiss Bang Bang",
-                                                         "id":  "xE2TK4cy",
-                                                         "duration_sec":  257,
-                                                         "singers":  "Thaman S, Sanjana Kalmanje, Soha, Kailas Rishi",
-                                                         "album":  "They Call Him OG (Malayalam)",
-                                                         "yt_id":  "wC7PHn_TfrI"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Kiss Kiss Bang Bang",
-                                                     "id":  "m32kIYUS",
-                                                     "duration_sec":  257,
-                                                     "singers":  "Thaman S, Sanjana Kalmanje, Soha, D. Mohan Kumar",
-                                                     "album":  "They Call Him OG (Tamil)",
-                                                     "yt_id":  "GAEGA8IRKJQ"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "in_the_streets_of_fire",
-                      "canonical_title":  "In the Streets of Fire",
-                      "approx_duration_sec":  113,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "In the Streets of Fire",
-                                                     "id":  "v7lews8e",
-                                                     "duration_sec":  113,
-                                                     "singers":  "Thaman S, Harsha Darivemula",
-                                                     "album":  "They Call Him OG (Hindi)",
-                                                     "yt_id":  "Zln5xWoSUE8"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "In the Streets of Fire",
-                                                       "id":  "P273iVwl",
-                                                       "duration_sec":  113,
-                                                       "singers":  "Thaman S, Harsha Darivemula",
-                                                       "album":  "They Call Him OG (Kannada)",
-                                                       "yt_id":  "nqyQu9-8MMo"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "In the Streets of Fire",
-                                                         "id":  "cMLw7zQH",
-                                                         "duration_sec":  114,
-                                                         "singers":  "Thaman S, Harsha Darivemula",
-                                                         "album":  "They Call Him OG (Malayalam)",
-                                                         "yt_id":  "_2i7qlkpdcA"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "In the Streets of Fire",
-                                                     "id":  "wR-dCTCc",
-                                                     "duration_sec":  113,
-                                                     "singers":  "Thaman S, Harsha Darivemula",
-                                                     "album":  "They Call Him OG (Tamil)",
-                                                     "yt_id":  "1qiqtf7jL3Y"
-                                                 }
-                                   }
-                  }
-              ]
+    "movie": "They Call Him OG",
+    "movie_slug": "they_call_him_og",
+    "year": 2025,
+    "music_director": "S. Thaman",
+    "languages": [
+        "hindi",
+        "kannada",
+        "malayalam",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "firestorm",
+            "canonical_title": "Firestorm",
+            "approx_duration_sec": 240,
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/lBJR69jrQ8I84irRexFfO70v0EA.jpg",
+            "tv_position": "center",
+            "versions": {
+                "hindi": {
+                    "title": "Firestorm",
+                    "id": "3Ra9K48i",
+                    "duration_sec": 240,
+                    "singers": "Thaman S, Silambarasan Tr, Raja Kumari, Deepak Blue",
+                    "album": "They Call Him OG (Hindi)",
+                    "yt_id": "Zln5xWoSUE8"
+                },
+                "kannada": {
+                    "title": "Firestorm",
+                    "id": "6MOOqrCp",
+                    "duration_sec": 240,
+                    "singers": "Thaman S, Nanda Kishore, Srinath Komanduri, Siddharth Shandilyasa, Vishak Nagalapura",
+                    "album": "They Call Him OG (Kannada)",
+                    "yt_id": "ktUzUD_Ep8Q"
+                },
+                "malayalam": {
+                    "title": "Firestorm",
+                    "id": "cS5V37r_",
+                    "duration_sec": 240,
+                    "singers": "Thaman S, Arjun Vijay, Srinath Komanduri, Siddharth Shandilyasa, Kailas Rishi, Raja Kumari, Adviteeya Vojjala",
+                    "album": "They Call Him OG (Malayalam)",
+                    "yt_id": "waCY5_sZ-ZI"
+                },
+                "tamil": {
+                    "title": "Firestorm",
+                    "id": "QnEqtC2Y",
+                    "duration_sec": 240,
+                    "singers": "Thaman S, Str, Raja Kumari, Deepak Blue",
+                    "album": "They Call Him OG (Tamil)",
+                    "yt_id": "1qiqtf7jL3Y"
+                },
+                "telugu": {
+                    "title": "Firestorm",
+                    "id": "Xn7l87Dl",
+                    "duration_sec": 240,
+                    "singers": "Thaman S, Str, Raja Kumari, Deepak Blue, Nazeeruddin, Bharath Raj Ravula",
+                    "album": "They Call Him OG",
+                    "yt_id": "Nh8ugPyL1FE"
+                }
+            }
+        },
+        {
+            "slug": "apsara_tu_apsara",
+            "canonical_title": "Apsara Tu Apsara",
+            "approx_duration_sec": 275,
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/w2Vt4KzzIbTtv1MQ174PIX2yCsn.jpg",
+            "tv_position": "center",
+            "versions": {
+                "hindi": {
+                    "title": "Apsara Tu Apsara",
+                    "id": "G-Dk1cn2",
+                    "duration_sec": 275,
+                    "singers": "Thaman S, Sruthi Ranjani, M. Prasad Babu",
+                    "album": "They Call Him OG (Hindi)",
+                    "yt_id": "tbfRrxX4bGQ"
+                },
+                "kannada": {
+                    "title": "Suvvi Suvvi",
+                    "id": "tSeb388P",
+                    "duration_sec": 275,
+                    "singers": "Thaman S, Sruthi Ranjani, Vishak Nagalapura",
+                    "album": "They Call Him OG (Kannada)",
+                    "yt_id": "jJyj184iOwQ"
+                },
+                "malayalam": {
+                    "title": "Thulli Thulli",
+                    "id": "7-WH3Ubd",
+                    "duration_sec": 275,
+                    "singers": "Thaman S, Sruthi Ranjani, Kailas Rishi",
+                    "album": "They Call Him OG (Malayalam)",
+                    "yt_id": "Wj7CEkqCxzM"
+                },
+                "tamil": {
+                    "title": "Thulli Thulli",
+                    "id": "K7BgpJBr",
+                    "duration_sec": 275,
+                    "singers": "Thaman S, Sruthi Ranjani, D. Mohan Kumar",
+                    "album": "They Call Him OG (Tamil)",
+                    "yt_id": "vIkGd0-wEOY"
+                },
+                "telugu": {
+                    "title": "Suvvi Suvvi",
+                    "id": "zcI67foZ",
+                    "duration_sec": 275,
+                    "singers": "Thaman S, Sruthi Ranjani, Kalyan Chakravarthy Tripuraneni",
+                    "album": "They Call Him OG",
+                    "yt_id": "cS--D_ROf2w"
+                }
+            }
+        },
+        {
+            "slug": "guns_and_roses",
+            "canonical_title": "Guns And Roses",
+            "approx_duration_sec": 253,
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/qIxm08PAk9MhV6GeDjpI46iTvCn.jpg",
+            "tv_position": "right",
+            "versions": {
+                "hindi": {
+                    "title": "Guns And Roses",
+                    "id": "7GQqpar6",
+                    "duration_sec": 253,
+                    "singers": "Thaman S, Ritesh G Rao, Saatvik G Rao, M. Prasad Babu, Adviteeya Vojjala",
+                    "album": "They Call Him OG (Hindi)",
+                    "yt_id": "sxBeYlsKiFE"
+                },
+                "kannada": {
+                    "title": "Guns and Roses",
+                    "id": "olU3fUnm",
+                    "duration_sec": 253,
+                    "singers": "Thaman S, Bhavani Rakesh, Siddharth Shandilyasa, Srinath Komanduri, Vishak Nagalapura, Adviteeya Vojjala",
+                    "album": "They Call Him OG (Kannada)",
+                    "yt_id": "gENKAVjeITg"
+                },
+                "malayalam": {
+                    "title": "Guns and Roses",
+                    "id": "TwRj0K-k",
+                    "duration_sec": 253,
+                    "singers": "Thaman S, Arjun Vijay, Srinath Komanduri, Nanda Kishore, Kailas Rishi, Adviteeya Vojjala",
+                    "album": "They Call Him OG (Malayalam)",
+                    "yt_id": "1Np5REmdt0c"
+                },
+                "tamil": {
+                    "title": "Guns and Roses",
+                    "id": "Bg76pIFj",
+                    "duration_sec": 253,
+                    "singers": "Thaman S, Deepak Blue, Aravind Srinivas, Shenbagaraj Ganesalingam, D. Mohan Kumar",
+                    "album": "They Call Him OG (Tamil)",
+                    "yt_id": "-dhEqwCbtZA"
+                },
+                "telugu": {
+                    "title": "Guns and Roses",
+                    "id": "Wl20L1AB",
+                    "duration_sec": 253,
+                    "singers": "Harsha Darivemula, Thaman S",
+                    "album": "They Call Him OG",
+                    "yt_id": "ziM_K-n6svk"
+                }
+            }
+        },
+        {
+            "slug": "trance_of_omi",
+            "canonical_title": "Trance of Omi",
+            "approx_duration_sec": 167,
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/kKJ3eZhGAf31ft82t2b9PhipBHd.jpg",
+            "tv_position": "center",
+            "versions": {
+                "hindi": {
+                    "title": "Trance of Omi",
+                    "id": "8xvJL7-J",
+                    "duration_sec": 167,
+                    "singers": "Thaman S, Harsha Darivemula, Adviteeya Vojjala",
+                    "album": "They Call Him OG (Hindi)",
+                    "yt_id": "7O-q7dPrtCo"
+                },
+                "kannada": {
+                    "title": "Trance of Omi",
+                    "id": "zSjpKcFa",
+                    "duration_sec": 167,
+                    "singers": "Thaman S, Harsha Darivemula, Adviteeya Vojjala",
+                    "album": "They Call Him OG (Kannada)",
+                    "yt_id": "KQp_7QVTK58"
+                },
+                "malayalam": {
+                    "title": "Trance of Omi",
+                    "id": "A1AHzSDr",
+                    "duration_sec": 167,
+                    "singers": "Thaman S, Harsha Darivemula, Adviteeya Vojjala",
+                    "album": "They Call Him OG (Malayalam)",
+                    "yt_id": ""
+                },
+                "tamil": {
+                    "title": "Trance of Omi",
+                    "id": "_LJaPu1t",
+                    "duration_sec": 167,
+                    "singers": "Thaman S, Harsha Darivemula, Adviteeya Vojjala",
+                    "album": "They Call Him OG (Tamil)",
+                    "yt_id": ""
+                },
+                "telugu": {
+                    "title": "Trance of Omi",
+                    "id": "c4Dyiln5",
+                    "duration_sec": 167,
+                    "singers": "Thaman S, Harsha Darivemula, Adviteeya Vojjala",
+                    "album": "They Call Him OG",
+                    "yt_id": ""
+                }
+            }
+        },
+        {
+            "slug": "hungry_cheetah",
+            "canonical_title": "Hungry Cheetah",
+            "approx_duration_sec": 119,
+            "versions": {
+                "hindi": {
+                    "title": "Hungry Cheetah",
+                    "id": "9dVTW12t",
+                    "duration_sec": 119,
+                    "singers": "Thaman S, Ritesh G Rao",
+                    "album": "They Call Him OG (Hindi)",
+                    "yt_id": "S8E0QdfWw_8"
+                },
+                "kannada": {
+                    "title": "Hungry Cheetah",
+                    "id": "xmPAR0Bs",
+                    "duration_sec": 119,
+                    "singers": "Thaman S, Nanda Kishore, Bhavani Rakesh, Srinath Komanduri, Vishak Nagalapura",
+                    "album": "They Call Him OG (Kannada)",
+                    "yt_id": "cRpptSJ4IrQ"
+                },
+                "malayalam": {
+                    "title": "Hungry Cheetah",
+                    "id": "LHQZWZMz",
+                    "duration_sec": 119,
+                    "singers": "Thaman S, Arjun Vijay, Nanda Kishore, Bhavani Rakesh, Kailas Rishi",
+                    "album": "They Call Him OG (Malayalam)",
+                    "yt_id": "07-2CtUB4Bs"
+                },
+                "tamil": {
+                    "title": "Hungry Cheetah",
+                    "id": "3y-7dzys",
+                    "duration_sec": 119,
+                    "singers": "Thaman S",
+                    "album": "They Call Him OG (Tamil)",
+                    "yt_id": "wjy0AjREIdk"
+                },
+                "telugu": {
+                    "title": "Hungry Cheetah",
+                    "id": "WKSa2tzj",
+                    "duration_sec": 119,
+                    "singers": "Thaman S, Raghuram Dronavajjala",
+                    "album": "They Call Him OG",
+                    "yt_id": "t75R326cwYY"
+                }
+            }
+        },
+        {
+            "slug": "washi_yo_washi",
+            "canonical_title": "Washi Yo Washi",
+            "approx_duration_sec": 112,
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/zlL0fA323fsAi2n7BnfMEtfFEyK.jpg",
+            "tv_position": "center",
+            "versions": {
+                "hindi": {
+                    "title": "Washi Yo Washi",
+                    "id": "nj31BMX6",
+                    "duration_sec": 112,
+                    "singers": "Pawan Kalyan, Thaman S, Sujeeth",
+                    "album": "They Call Him OG (Hindi)",
+                    "yt_id": "aZJ4TNRE8Kw"
+                },
+                "kannada": {
+                    "title": "Washi Yo Washi",
+                    "id": "0Uj63yCG",
+                    "duration_sec": 112,
+                    "singers": "Pawan Kalyan, Thaman S, Sujeeth",
+                    "album": "They Call Him OG (Kannada)",
+                    "yt_id": "0MfMztBIeKY"
+                },
+                "malayalam": {
+                    "title": "Washi Yo Washi",
+                    "id": "ZiSvPZrb",
+                    "duration_sec": 112,
+                    "singers": "Pawan Kalyan, Thaman S, Sujeeth",
+                    "album": "They Call Him OG (Malayalam)",
+                    "yt_id": ""
+                },
+                "tamil": {
+                    "title": "Washi Yo Washi",
+                    "id": "YsJEsrK7",
+                    "duration_sec": 112,
+                    "singers": "Pawan Kalyan, Thaman S, Sujeeth",
+                    "album": "They Call Him OG (Tamil)",
+                    "yt_id": ""
+                },
+                "telugu": {
+                    "title": "Washi Yo Washi",
+                    "id": "vZIyZISu",
+                    "duration_sec": 112,
+                    "singers": "Thaman S, Pawan Kalyan, Sujeeth",
+                    "album": "They Call Him OG",
+                    "yt_id": ""
+                }
+            }
+        },
+        {
+            "slug": "kiss_kiss_bang_bang",
+            "canonical_title": "Kiss Kiss Bang Bang",
+            "approx_duration_sec": 257,
+            "versions": {
+                "hindi": {
+                    "title": "Kiss Kiss Bang Bang",
+                    "id": "1sY_-iHx",
+                    "duration_sec": 257,
+                    "singers": "Thaman S, Sanjana Kalmanje, Soha, Madhubanti Bagchi, M. Prasad Babu",
+                    "album": "They Call Him OG (Hindi)",
+                    "yt_id": "iH72f2zUGQQ"
+                },
+                "kannada": {
+                    "title": "Kiss Kiss Bang Bang",
+                    "id": "j3wvwL_J",
+                    "duration_sec": 257,
+                    "singers": "Thaman S, Sanjana Kalmanje, Soha, Vishak Nagalapura",
+                    "album": "They Call Him OG (Kannada)",
+                    "yt_id": "Kn0105RHuwk"
+                },
+                "malayalam": {
+                    "title": "Kiss Kiss Bang Bang",
+                    "id": "xE2TK4cy",
+                    "duration_sec": 257,
+                    "singers": "Thaman S, Sanjana Kalmanje, Soha, Kailas Rishi",
+                    "album": "They Call Him OG (Malayalam)",
+                    "yt_id": "wC7PHn_TfrI"
+                },
+                "tamil": {
+                    "title": "Kiss Kiss Bang Bang",
+                    "id": "m32kIYUS",
+                    "duration_sec": 257,
+                    "singers": "Thaman S, Sanjana Kalmanje, Soha, D. Mohan Kumar",
+                    "album": "They Call Him OG (Tamil)",
+                    "yt_id": "GAEGA8IRKJQ"
+                }
+            }
+        },
+        {
+            "slug": "in_the_streets_of_fire",
+            "canonical_title": "In the Streets of Fire",
+            "approx_duration_sec": 113,
+            "versions": {
+                "hindi": {
+                    "title": "In the Streets of Fire",
+                    "id": "v7lews8e",
+                    "duration_sec": 113,
+                    "singers": "Thaman S, Harsha Darivemula",
+                    "album": "They Call Him OG (Hindi)",
+                    "yt_id": "Zln5xWoSUE8"
+                },
+                "kannada": {
+                    "title": "In the Streets of Fire",
+                    "id": "P273iVwl",
+                    "duration_sec": 113,
+                    "singers": "Thaman S, Harsha Darivemula",
+                    "album": "They Call Him OG (Kannada)",
+                    "yt_id": "nqyQu9-8MMo"
+                },
+                "malayalam": {
+                    "title": "In the Streets of Fire",
+                    "id": "cMLw7zQH",
+                    "duration_sec": 114,
+                    "singers": "Thaman S, Harsha Darivemula",
+                    "album": "They Call Him OG (Malayalam)",
+                    "yt_id": "_2i7qlkpdcA"
+                },
+                "tamil": {
+                    "title": "In the Streets of Fire",
+                    "id": "wR-dCTCc",
+                    "duration_sec": 113,
+                    "singers": "Thaman S, Harsha Darivemula",
+                    "album": "They Call Him OG (Tamil)",
+                    "yt_id": "1qiqtf7jL3Y"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/rIXW8sbzw888cBOZbuWdajiA21H.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/jCjXP26jkeV0TCMqkSvJTDKCDNk.jpg"
+    }
 }

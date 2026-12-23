@@ -1,133 +1,142 @@
-﻿{
-    "movie":  "Bhola Shankar",
-    "movie_slug":  "bhola_shankar",
-    "year":  2023,
-    "music_director":  "Mahati Swara Sagar",
-    "languages":  [
-                      "telugu",
-                      "hindi"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "bholaa_mania",
-                      "canonical_title":  "Bholaa Mania",
-                      "approx_duration_sec":  231,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Bholaa Mania",
-                                                      "id":  "MApDuBv6",
-                                                      "duration_sec":  231,
-                                                      "singers":  "Mahati Swara Sagar, Revanth",
-                                                      "album":  "Bholaa Shankar",
-                                                      "yt_id":  "91RtI6ZG2bc"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Bholaa Mania",
-                                                     "id":  "7A5zLwNK",
-                                                     "duration_sec":  229,
-                                                     "singers":  "Revanth, Mahati Swara Sagar",
-                                                     "album":  "Bholaa Shankar (Hindi)",
-                                                     "yt_id":  "Mc5mlYrYHMk"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "jam_jam_jajjanaka",
-                      "canonical_title":  "Jam Jam Jajjanaka",
-                      "approx_duration_sec":  200,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Jam Jam Jajjanaka",
-                                                      "id":  "mI5rvole",
-                                                      "duration_sec":  200,
-                                                      "singers":  "Mahati Swara Sagar, Anurag Kulkarni, Mangli",
-                                                      "album":  "Bholaa Shankar",
-                                                      "yt_id":  "cJeb5_XljVo"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Jam Jam Jajjanaka",
-                                                     "id":  "bC3H_ItZ",
-                                                     "duration_sec":  203,
-                                                     "singers":  "Vinayak Satish Kumar, Mahati Swara Sagar, Sindhuja Srinivasan",
-                                                     "album":  "Bholaa Shankar (Hindi)",
-                                                     "yt_id":  "j6hCv-EgIhU"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "milky_beauty",
-                      "canonical_title":  "Milky Beauty",
-                      "approx_duration_sec":  213,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Milky Beauty",
-                                                      "id":  "gqAVJpHc",
-                                                      "duration_sec":  213,
-                                                      "singers":  "Sanjana Kalmanje, Mahati Swara Sagar, Vijay Prakash",
-                                                      "album":  "Bholaa Shankar",
-                                                      "yt_id":  "MQ8y6-7-fbY"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "rage_of_bhola",
-                      "canonical_title":  "Rage Of Bhola",
-                      "approx_duration_sec":  158,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Rage Of Bhola",
-                                                      "id":  "jTbzkHEP",
-                                                      "duration_sec":  158,
-                                                      "singers":  "Feroz Israel, Asura, Nawab Gang",
-                                                      "album":  "Bholaa Shankar",
-                                                      "yt_id":  "Abi-IIhyE9Q"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kottara_kottu_teenumaaru",
-                      "canonical_title":  "Kottara Kottu Teenumaaru",
-                      "approx_duration_sec":  201,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Kottara Kottu Teenumaaru",
-                                                      "id":  "rEg_pnIL",
-                                                      "duration_sec":  201,
-                                                      "singers":  "Rahul Sipligunj",
-                                                      "album":  "Bholaa Shankar",
-                                                      "yt_id":  "QNIG-MXgMeQ"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "mishti_beauty",
-                      "canonical_title":  "Mishti Beauty",
-                      "approx_duration_sec":  182,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Mishti Beauty",
-                                                     "id":  "CS5zcdso",
-                                                     "duration_sec":  182,
-                                                     "singers":  "Mahati Swara Sagar, Ganta Ritesh, Sravana Bhargavi",
-                                                     "album":  "Bholaa Shankar (Hindi)",
-                                                     "yt_id":  "eHZWHvZlF2o"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "jille_le_jille_le",
-                      "canonical_title":  "Jille le Jille le",
-                      "approx_duration_sec":  194,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Jille le Jille le",
-                                                     "id":  "OVPTwgPW",
-                                                     "duration_sec":  194,
-                                                     "singers":  "Vinayaka Satish Kumar",
-                                                     "album":  "Bholaa Shankar (Hindi)",
-                                                     "yt_id":  "KiH8XbGNh-8"
-                                                 }
-                                   }
-                  }
-              ]
+{
+    "movie": "Bhola Shankar",
+    "movie_slug": "bhola_shankar",
+    "year": 2023,
+    "music_director": "Mahati Swara Sagar",
+    "languages": [
+        "telugu",
+        "hindi"
+    ],
+    "songs": [
+        {
+            "slug": "bholaa_mania",
+            "canonical_title": "Bholaa Mania",
+            "approx_duration_sec": 231,
+            "versions": {
+                "telugu": {
+                    "title": "Bholaa Mania",
+                    "id": "MApDuBv6",
+                    "duration_sec": 231,
+                    "singers": "Mahati Swara Sagar, Revanth",
+                    "album": "Bholaa Shankar",
+                    "yt_id": "91RtI6ZG2bc"
+                },
+                "hindi": {
+                    "title": "Bholaa Mania",
+                    "id": "7A5zLwNK",
+                    "duration_sec": 229,
+                    "singers": "Revanth, Mahati Swara Sagar",
+                    "album": "Bholaa Shankar (Hindi)",
+                    "yt_id": "Mc5mlYrYHMk"
+                }
+            }
+        },
+        {
+            "slug": "jam_jam_jajjanaka",
+            "canonical_title": "Jam Jam Jajjanaka",
+            "approx_duration_sec": 200,
+            "versions": {
+                "telugu": {
+                    "title": "Jam Jam Jajjanaka",
+                    "id": "mI5rvole",
+                    "duration_sec": 200,
+                    "singers": "Mahati Swara Sagar, Anurag Kulkarni, Mangli",
+                    "album": "Bholaa Shankar",
+                    "yt_id": "cJeb5_XljVo"
+                },
+                "hindi": {
+                    "title": "Jam Jam Jajjanaka",
+                    "id": "bC3H_ItZ",
+                    "duration_sec": 203,
+                    "singers": "Vinayak Satish Kumar, Mahati Swara Sagar, Sindhuja Srinivasan",
+                    "album": "Bholaa Shankar (Hindi)",
+                    "yt_id": "j6hCv-EgIhU"
+                }
+            }
+        },
+        {
+            "slug": "milky_beauty",
+            "canonical_title": "Milky Beauty",
+            "approx_duration_sec": 213,
+            "versions": {
+                "telugu": {
+                    "title": "Milky Beauty",
+                    "id": "gqAVJpHc",
+                    "duration_sec": 213,
+                    "singers": "Sanjana Kalmanje, Mahati Swara Sagar, Vijay Prakash",
+                    "album": "Bholaa Shankar",
+                    "yt_id": "MQ8y6-7-fbY"
+                }
+            }
+        },
+        {
+            "slug": "rage_of_bhola",
+            "canonical_title": "Rage Of Bhola",
+            "approx_duration_sec": 158,
+            "versions": {
+                "telugu": {
+                    "title": "Rage Of Bhola",
+                    "id": "jTbzkHEP",
+                    "duration_sec": 158,
+                    "singers": "Feroz Israel, Asura, Nawab Gang",
+                    "album": "Bholaa Shankar",
+                    "yt_id": "Abi-IIhyE9Q"
+                }
+            }
+        },
+        {
+            "slug": "kottara_kottu_teenumaaru",
+            "canonical_title": "Kottara Kottu Teenumaaru",
+            "approx_duration_sec": 201,
+            "versions": {
+                "telugu": {
+                    "title": "Kottara Kottu Teenumaaru",
+                    "id": "rEg_pnIL",
+                    "duration_sec": 201,
+                    "singers": "Rahul Sipligunj",
+                    "album": "Bholaa Shankar",
+                    "yt_id": "QNIG-MXgMeQ"
+                }
+            }
+        },
+        {
+            "slug": "mishti_beauty",
+            "canonical_title": "Mishti Beauty",
+            "approx_duration_sec": 182,
+            "versions": {
+                "hindi": {
+                    "title": "Mishti Beauty",
+                    "id": "CS5zcdso",
+                    "duration_sec": 182,
+                    "singers": "Mahati Swara Sagar, Ganta Ritesh, Sravana Bhargavi",
+                    "album": "Bholaa Shankar (Hindi)",
+                    "yt_id": "eHZWHvZlF2o"
+                }
+            }
+        },
+        {
+            "slug": "jille_le_jille_le",
+            "canonical_title": "Jille le Jille le",
+            "approx_duration_sec": 194,
+            "versions": {
+                "hindi": {
+                    "title": "Jille le Jille le",
+                    "id": "OVPTwgPW",
+                    "duration_sec": 194,
+                    "singers": "Vinayaka Satish Kumar",
+                    "album": "Bholaa Shankar (Hindi)",
+                    "yt_id": "KiH8XbGNh-8"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/aIZDssvWpzniJNSWOZfgkikM7Pj.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/tICjJnOPakHijTBksoTd53PFDc8.jpg",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/kG63t05rRkIIRB0F2DNCExh3GwK.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/tICjJnOPakHijTBksoTd53PFDc8.jpg"
+        }
+    }
 }

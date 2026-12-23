@@ -1,171 +1,175 @@
 {
-    "movie":  "Kadhal Desam (Premikula Raju)",
-    "movie_slug":  "kadhal_desam",
-    "year":  1996,
-    "music_director":  "A. R. Rahman",
-    "languages":  [
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "ennai_kaanavillaiye",
-                      "canonical_title":  "Ennai Kaanavillaiye",
-                      "approx_duration_sec":  346,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Ennai Kaanavillaiye",
-                                                     "id":  "6YFP-r1-",
-                                                     "duration_sec":  346,
-                                                     "singers":  "S P Balasubrahmanyam, O S Arun, Rafee",
-                                                     "album":  "Kadhal Desam",
-                                                     "yt_id":  "aH2VAnvUaaU"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "hello_doctor",
-                      "canonical_title":  "Hello Doctor",
-                      "approx_duration_sec":  387,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Hello Doctor",
-                                                     "id":  "0V6c8sCJ",
-                                                     "duration_sec":  387,
-                                                     "singers":  "A R Rahman, Storms, Noel James, Anupama",
-                                                     "album":  "Kadhal Desam",
-                                                     "yt_id":  "HWYfJkvR9fs"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Hello Doctor",
-                                                      "id":  "AA3AstSV",
-                                                      "duration_sec":  374,
-                                                      "singers":  "KK, Srinivas, Noel James",
-                                                      "album":  "Prema Desam",
-                                                      "yt_id":  "wwXjRV4V-1U"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kalluri_salai",
-                      "canonical_title":  "Kalluri Salai",
-                      "approx_duration_sec":  358,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kalluri Salai",
-                                                     "id":  "qGG--CY7",
-                                                     "duration_sec":  358,
-                                                     "singers":  "A R Rahman, Hariharan, Aslam Mustafa",
-                                                     "album":  "Kadhal Desam",
-                                                     "yt_id":  "H-CMK5toIm0"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "mustafa_mustafa",
-                      "canonical_title":  "Mustafa Mustafa",
-                      "approx_duration_sec":  368,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Mustafa Mustafa",
-                                                     "id":  "7GkuVl_Z",
-                                                     "duration_sec":  368,
-                                                     "singers":  "A R Rahman",
-                                                     "album":  "Kadhal Desam",
-                                                     "yt_id":  "WtnvetwiU_4"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Mustafa Mustafa",
-                                                      "id":  "vIH8V1ZZ",
-                                                      "duration_sec":  365,
-                                                      "singers":  "A.R. Rahman",
-                                                      "album":  "Prema Desam",
-                                                      "yt_id":  "PBEAxWdD1ko"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "thendrale",
-                      "canonical_title":  "Thendrale",
-                      "approx_duration_sec":  400,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Thendrale",
-                                                     "id":  "RwWU9TRS",
-                                                     "duration_sec":  400,
-                                                     "singers":  "Mano, Unni Krishnan, Dominique Cerejo",
-                                                     "album":  "Kadhal Desam",
-                                                     "yt_id":  "nwjZuqTRgIg"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "o_vennila",
-                      "canonical_title":  "O Vennila",
-                      "approx_duration_sec":  297,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "O Vennila",
-                                                     "id":  "O2ODiG0Z",
-                                                     "duration_sec":  297,
-                                                     "singers":  "Unni Krishnan",
-                                                     "album":  "Kadhal Desam",
-                                                     "yt_id":  "cBD-gYUPHho"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "O Vennela",
-                                                      "id":  "vZywdKDV",
-                                                      "duration_sec":  294,
-                                                      "singers":  "P. Unnikrishnan",
-                                                      "album":  "Prema Desam",
-                                                      "yt_id":  "wFjl8Fz-jTE"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "vennela_vennela",
-                      "canonical_title":  "Vennela Vennela",
-                      "approx_duration_sec":  393,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Vennela Vennela",
-                                                      "id":  "T6CDQHXm",
-                                                      "duration_sec":  393,
-                                                      "singers":  "Mano, P. Unnikrishnan",
-                                                      "album":  "Prema Desam",
-                                                      "yt_id":  "p3Bt53dkzb4"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "college_style",
-                      "canonical_title":  "College Style",
-                      "approx_duration_sec":  325,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "College Style",
-                                                      "id":  "atP-pqSU",
-                                                      "duration_sec":  325,
-                                                      "singers":  "KK, Hariharan",
-                                                      "album":  "Prema Desam",
-                                                      "yt_id":  "XLYlT3hOGWs"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "prema_prema",
-                      "canonical_title":  "Prema Prema",
-                      "approx_duration_sec":  340,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Prema Prema",
-                                                      "id":  "_21camG5",
-                                                      "duration_sec":  340,
-                                                      "singers":  "S.P. Balasubrahmanyam, O.S. Arun",
-                                                      "album":  "Prema Desam",
-                                                      "yt_id":  "Jo-Wb7gpQOY"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Kadhal Desam (Premikula Raju)",
+    "movie_slug": "kadhal_desam",
+    "year": 1996,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "ennai_kaanavillaiye",
+            "canonical_title": "Ennai Kaanavillaiye",
+            "approx_duration_sec": 346,
+            "versions": {
+                "tamil": {
+                    "title": "Ennai Kaanavillaiye",
+                    "id": "6YFP-r1-",
+                    "duration_sec": 346,
+                    "singers": "S P Balasubrahmanyam, O S Arun, Rafee",
+                    "album": "Kadhal Desam",
+                    "yt_id": "aH2VAnvUaaU"
+                }
+            }
+        },
+        {
+            "slug": "hello_doctor",
+            "canonical_title": "Hello Doctor",
+            "approx_duration_sec": 387,
+            "versions": {
+                "tamil": {
+                    "title": "Hello Doctor",
+                    "id": "0V6c8sCJ",
+                    "duration_sec": 387,
+                    "singers": "A R Rahman, Storms, Noel James, Anupama",
+                    "album": "Kadhal Desam",
+                    "yt_id": "HWYfJkvR9fs"
+                },
+                "telugu": {
+                    "title": "Hello Doctor",
+                    "id": "AA3AstSV",
+                    "duration_sec": 374,
+                    "singers": "KK, Srinivas, Noel James",
+                    "album": "Prema Desam",
+                    "yt_id": "wwXjRV4V-1U"
+                }
+            }
+        },
+        {
+            "slug": "kalluri_salai",
+            "canonical_title": "Kalluri Salai",
+            "approx_duration_sec": 358,
+            "versions": {
+                "tamil": {
+                    "title": "Kalluri Salai",
+                    "id": "qGG--CY7",
+                    "duration_sec": 358,
+                    "singers": "A R Rahman, Hariharan, Aslam Mustafa",
+                    "album": "Kadhal Desam",
+                    "yt_id": "H-CMK5toIm0"
+                }
+            }
+        },
+        {
+            "slug": "mustafa_mustafa",
+            "canonical_title": "Mustafa Mustafa",
+            "approx_duration_sec": 368,
+            "versions": {
+                "tamil": {
+                    "title": "Mustafa Mustafa",
+                    "id": "7GkuVl_Z",
+                    "duration_sec": 368,
+                    "singers": "A R Rahman",
+                    "album": "Kadhal Desam",
+                    "yt_id": "WtnvetwiU_4"
+                },
+                "telugu": {
+                    "title": "Mustafa Mustafa",
+                    "id": "vIH8V1ZZ",
+                    "duration_sec": 365,
+                    "singers": "A.R. Rahman",
+                    "album": "Prema Desam",
+                    "yt_id": "PBEAxWdD1ko"
+                }
+            }
+        },
+        {
+            "slug": "thendrale",
+            "canonical_title": "Thendrale",
+            "approx_duration_sec": 400,
+            "versions": {
+                "tamil": {
+                    "title": "Thendrale",
+                    "id": "RwWU9TRS",
+                    "duration_sec": 400,
+                    "singers": "Mano, Unni Krishnan, Dominique Cerejo",
+                    "album": "Kadhal Desam",
+                    "yt_id": "nwjZuqTRgIg"
+                }
+            }
+        },
+        {
+            "slug": "o_vennila",
+            "canonical_title": "O Vennila",
+            "approx_duration_sec": 297,
+            "versions": {
+                "tamil": {
+                    "title": "O Vennila",
+                    "id": "O2ODiG0Z",
+                    "duration_sec": 297,
+                    "singers": "Unni Krishnan",
+                    "album": "Kadhal Desam",
+                    "yt_id": "cBD-gYUPHho"
+                },
+                "telugu": {
+                    "title": "O Vennela",
+                    "id": "vZywdKDV",
+                    "duration_sec": 294,
+                    "singers": "P. Unnikrishnan",
+                    "album": "Prema Desam",
+                    "yt_id": "wFjl8Fz-jTE"
+                }
+            }
+        },
+        {
+            "slug": "vennela_vennela",
+            "canonical_title": "Vennela Vennela",
+            "approx_duration_sec": 393,
+            "versions": {
+                "telugu": {
+                    "title": "Vennela Vennela",
+                    "id": "T6CDQHXm",
+                    "duration_sec": 393,
+                    "singers": "Mano, P. Unnikrishnan",
+                    "album": "Prema Desam",
+                    "yt_id": "p3Bt53dkzb4"
+                }
+            }
+        },
+        {
+            "slug": "college_style",
+            "canonical_title": "College Style",
+            "approx_duration_sec": 325,
+            "versions": {
+                "telugu": {
+                    "title": "College Style",
+                    "id": "atP-pqSU",
+                    "duration_sec": 325,
+                    "singers": "KK, Hariharan",
+                    "album": "Prema Desam",
+                    "yt_id": "XLYlT3hOGWs"
+                }
+            }
+        },
+        {
+            "slug": "prema_prema",
+            "canonical_title": "Prema Prema",
+            "approx_duration_sec": 340,
+            "versions": {
+                "telugu": {
+                    "title": "Prema Prema",
+                    "id": "_21camG5",
+                    "duration_sec": 340,
+                    "singers": "S.P. Balasubrahmanyam, O.S. Arun",
+                    "album": "Prema Desam",
+                    "yt_id": "Jo-Wb7gpQOY"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/ba3F4I5akJkloSV6vKYUX9TmqvB.jpg",
+        "tv_position": "center"
+    }
 }

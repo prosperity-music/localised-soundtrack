@@ -1,150 +1,155 @@
-﻿{
-    "movie":  "Boys",
-    "movie_slug":  "boys",
-    "year":  2003,
-    "music_director":  "A. R. Rahman",
-    "languages":  [
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "boom_boom",
-                      "canonical_title":  "Boom Boom",
-                      "approx_duration_sec":  300,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Boom Boom",
-                                                     "id":  "D-xs_rZD",
-                                                     "duration_sec":  300,
-                                                     "singers":  "A.R. Rahman, Sadhana Sargam, Adnan Sami, Siddharth, Genelia D\u0027Souza",
-                                                     "album":  "Boys",
-                                                     "yt_id":  "ZekRhol6LRE"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Boom Boom",
-                                                      "id":  "g611jcVz",
-                                                      "duration_sec":  302,
-                                                      "singers":  "A.R. Rahman, Udit Narayan, Sadhana Sargam",
-                                                      "album":  "Boys",
-                                                      "yt_id":  "2DW3qEI5zNc"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "dating",
-                      "canonical_title":  "Dating",
-                      "approx_duration_sec":  305,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Dating",
-                                                     "id":  "uixgi8X_",
-                                                     "duration_sec":  305,
-                                                     "singers":  "A.R. Rahman, Vasundhara Das, Blazze, Siddharth, Genelia D\u0027Souza",
-                                                     "album":  "Boys",
-                                                     "yt_id":  "OfHNOuKuRdE"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Dating",
-                                                      "id":  "z95XY9Qk",
-                                                      "duration_sec":  299,
-                                                      "singers":  "A.R. Rahman, Vasundhara Das, Plasi",
-                                                      "album":  "Boys",
-                                                      "yt_id":  "lqGhgEFdp5k"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "girl_friend",
-                      "canonical_title":  "Girl Friend",
-                      "approx_duration_sec":  304,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Girl Friend",
-                                                     "id":  "ZuD4M8e6",
-                                                     "duration_sec":  304,
-                                                     "singers":  "A.R. Rahman, Tippu, Karthik, Timmy, Siddharth, Genelia D\u0027Souza",
-                                                     "album":  "Boys",
-                                                     "yt_id":  "Z4k4etptJQU"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Girl Friend",
-                                                      "id":  "xJ62iw-Z",
-                                                      "duration_sec":  307,
-                                                      "singers":  "A.R. Rahman, Karthik, Tippu, Timmy",
-                                                      "album":  "Boys",
-                                                      "yt_id":  "sEFZJXFqLvs"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "maro_maro",
-                      "canonical_title":  "Maro Maro",
-                      "approx_duration_sec":  343,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Maro Maro",
-                                                     "id":  "saqT_wTP",
-                                                     "duration_sec":  343,
-                                                     "singers":  "A.R. Rahman, Kunal, Karthik, Anupama, Sunitha Sarathy, George, Siddharth, Genelia D\u0027Souza",
-                                                     "album":  "Boys",
-                                                     "yt_id":  "5w93BBx5Pf8"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Maro Maro",
-                                                      "id":  "iSxYB6ie",
-                                                      "duration_sec":  344,
-                                                      "singers":  "A.R. Rahman, Kunal Ganjawala, Karthik, Sunitha",
-                                                      "album":  "Boys",
-                                                      "yt_id":  "jup2oRICDAE"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "ale_ale",
-                      "canonical_title":  "Ale Ale",
-                      "approx_duration_sec":  387,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Ale Ale",
-                                                     "id":  "lPeXLSod",
-                                                     "duration_sec":  387,
-                                                     "singers":  "A.R. Rahman, Karthik, Chitra Sivaraman, Siddharth, Genelia D\u0027Souza",
-                                                     "album":  "Boys",
-                                                     "yt_id":  "TqLpay2yyIQ"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Ale Ale",
-                                                      "id":  "mU2-uoYD",
-                                                      "duration_sec":  386,
-                                                      "singers":  "Karthik, Chitra Sivaraman",
-                                                      "album":  "Boys",
-                                                      "yt_id":  "16cDboSAdGk"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "secret_of_success",
-                      "canonical_title":  "Secret Of Success",
-                      "approx_duration_sec":  369,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Secret Of Success",
-                                                     "id":  "aLBoLST3",
-                                                     "duration_sec":  369,
-                                                     "singers":  "A.R. Rahman, Vasundhara Das, Clinton Cerejo, Blazze, Lucky Ali, Siddharth, Genelia D\u0027Souza",
-                                                     "album":  "Boys",
-                                                     "yt_id":  "8jpDr7HLcQU"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Sarigama",
-                                                      "id":  "B984wIm_",
-                                                      "duration_sec":  369,
-                                                      "singers":  "A.R. Rahman, Lucky Ali, Vasundhara Das, Plasi",
-                                                      "album":  "Boys",
-                                                      "yt_id":  "UdrDhk5Ljco"
-                                                  }
-                                   }
-                  }
-              ]
+{
+    "movie": "Boys",
+    "movie_slug": "boys",
+    "year": 2003,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "boom_boom",
+            "canonical_title": "Boom Boom",
+            "approx_duration_sec": 300,
+            "versions": {
+                "tamil": {
+                    "title": "Boom Boom",
+                    "id": "D-xs_rZD",
+                    "duration_sec": 300,
+                    "singers": "A.R. Rahman, Sadhana Sargam, Adnan Sami, Siddharth, Genelia D'Souza",
+                    "album": "Boys",
+                    "yt_id": "ZekRhol6LRE"
+                },
+                "telugu": {
+                    "title": "Boom Boom",
+                    "id": "g611jcVz",
+                    "duration_sec": 302,
+                    "singers": "A.R. Rahman, Udit Narayan, Sadhana Sargam",
+                    "album": "Boys",
+                    "yt_id": "2DW3qEI5zNc"
+                }
+            }
+        },
+        {
+            "slug": "dating",
+            "canonical_title": "Dating",
+            "approx_duration_sec": 305,
+            "versions": {
+                "tamil": {
+                    "title": "Dating",
+                    "id": "uixgi8X_",
+                    "duration_sec": 305,
+                    "singers": "A.R. Rahman, Vasundhara Das, Blazze, Siddharth, Genelia D'Souza",
+                    "album": "Boys",
+                    "yt_id": "OfHNOuKuRdE"
+                },
+                "telugu": {
+                    "title": "Dating",
+                    "id": "z95XY9Qk",
+                    "duration_sec": 299,
+                    "singers": "A.R. Rahman, Vasundhara Das, Plasi",
+                    "album": "Boys",
+                    "yt_id": "lqGhgEFdp5k"
+                }
+            }
+        },
+        {
+            "slug": "girl_friend",
+            "canonical_title": "Girl Friend",
+            "approx_duration_sec": 304,
+            "versions": {
+                "tamil": {
+                    "title": "Girl Friend",
+                    "id": "ZuD4M8e6",
+                    "duration_sec": 304,
+                    "singers": "A.R. Rahman, Tippu, Karthik, Timmy, Siddharth, Genelia D'Souza",
+                    "album": "Boys",
+                    "yt_id": "Z4k4etptJQU"
+                },
+                "telugu": {
+                    "title": "Girl Friend",
+                    "id": "xJ62iw-Z",
+                    "duration_sec": 307,
+                    "singers": "A.R. Rahman, Karthik, Tippu, Timmy",
+                    "album": "Boys",
+                    "yt_id": "sEFZJXFqLvs"
+                }
+            }
+        },
+        {
+            "slug": "maro_maro",
+            "canonical_title": "Maro Maro",
+            "approx_duration_sec": 343,
+            "versions": {
+                "tamil": {
+                    "title": "Maro Maro",
+                    "id": "saqT_wTP",
+                    "duration_sec": 343,
+                    "singers": "A.R. Rahman, Kunal, Karthik, Anupama, Sunitha Sarathy, George, Siddharth, Genelia D'Souza",
+                    "album": "Boys",
+                    "yt_id": "5w93BBx5Pf8"
+                },
+                "telugu": {
+                    "title": "Maro Maro",
+                    "id": "iSxYB6ie",
+                    "duration_sec": 344,
+                    "singers": "A.R. Rahman, Kunal Ganjawala, Karthik, Sunitha",
+                    "album": "Boys",
+                    "yt_id": "jup2oRICDAE"
+                }
+            }
+        },
+        {
+            "slug": "ale_ale",
+            "canonical_title": "Ale Ale",
+            "approx_duration_sec": 387,
+            "versions": {
+                "tamil": {
+                    "title": "Ale Ale",
+                    "id": "lPeXLSod",
+                    "duration_sec": 387,
+                    "singers": "A.R. Rahman, Karthik, Chitra Sivaraman, Siddharth, Genelia D'Souza",
+                    "album": "Boys",
+                    "yt_id": "TqLpay2yyIQ"
+                },
+                "telugu": {
+                    "title": "Ale Ale",
+                    "id": "mU2-uoYD",
+                    "duration_sec": 386,
+                    "singers": "Karthik, Chitra Sivaraman",
+                    "album": "Boys",
+                    "yt_id": "16cDboSAdGk"
+                }
+            }
+        },
+        {
+            "slug": "secret_of_success",
+            "canonical_title": "Secret Of Success",
+            "approx_duration_sec": 369,
+            "versions": {
+                "tamil": {
+                    "title": "Secret Of Success",
+                    "id": "aLBoLST3",
+                    "duration_sec": 369,
+                    "singers": "A.R. Rahman, Vasundhara Das, Clinton Cerejo, Blazze, Lucky Ali, Siddharth, Genelia D'Souza",
+                    "album": "Boys",
+                    "yt_id": "8jpDr7HLcQU"
+                },
+                "telugu": {
+                    "title": "Sarigama",
+                    "id": "B984wIm_",
+                    "duration_sec": 369,
+                    "singers": "A.R. Rahman, Lucky Ali, Vasundhara Das, Plasi",
+                    "album": "Boys",
+                    "yt_id": "UdrDhk5Ljco"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/9q5w2Q0BfKXgVPUPM85MVXWj1vE.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/oQBEA5Slv40HHHM5WA1ey8D7nnl.jpg"
+    }
 }

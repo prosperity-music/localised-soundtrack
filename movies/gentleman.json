@@ -1,0 +1,149 @@
+{
+    "movie": "Gentleman",
+    "movie_slug": "gentleman",
+    "year": 1993,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "tamil",
+        "telugu",
+        "hindi"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/5tmkPoo7UsN6SOpjK3IS72JLrQt.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/dCQ5YBMRGhTuDvbpeOx5NWGqt5J.jpg"
+    },
+    "songs": [
+        {
+            "slug": "ottagtha_katikko",
+            "canonical_title": "Ottagtha Katikko",
+            "approx_duration_sec": 314,
+            "versions": {
+                "tamil": {
+                    "title": "Ottagtha Katikko",
+                    "id": "Vrg3VbdM",
+                    "duration_sec": 314,
+                    "singers": "S.P. Balasubrahmanyam, S. Janaki",
+                    "album": "Gentleman",
+                    "yt_id": "COUg_KSHxtc"
+                },
+                "telugu": {
+                    "title": "Kontegadni Kattuko",
+                    "id": "5kx4pwB4",
+                    "duration_sec": 312,
+                    "singers": "S.P. Balasubrahmanyam, S. Janaki",
+                    "album": "Gentleman",
+                    "yt_id": "6ENiPG3lhio"
+                },
+                "hindi": {
+                    "title": "Chik Pika Rika Boom Bole",
+                    "id": "CJHpXvaJ",
+                    "duration_sec": 326,
+                    "singers": "Suresh Peters",
+                    "album": "The Gentleman",
+                    "yt_id": "Pdd7Ga44aPc"
+                }
+            }
+        },
+        {
+            "slug": "en_veettu_thottathil",
+            "canonical_title": "En Veettu Thottathil",
+            "approx_duration_sec": 243,
+            "versions": {
+                "tamil": {
+                    "title": "En Veettu Thottathil",
+                    "id": "QA32EczQ",
+                    "duration_sec": 243,
+                    "singers": "S.P. Balasubrahmanyam, Sujatha Mohan",
+                    "album": "Gentleman",
+                    "yt_id": "BthWzOAihkk"
+                },
+                "telugu": {
+                    "title": "Naa Intimundunna",
+                    "id": "fJRcos68",
+                    "duration_sec": 243,
+                    "singers": "S.P. Balasubrahmanyam, Sujatha Mohan",
+                    "album": "Gentleman",
+                    "yt_id": "v-QrEWJrjzE"
+                }
+            }
+        },
+        {
+            "slug": "chikkubukku_chikkubukku_railea",
+            "canonical_title": "Chikkubukku Chikkubukku Railea",
+            "approx_duration_sec": 321,
+            "versions": {
+                "tamil": {
+                    "title": "Chikkubukku Chikkubukku Railea",
+                    "id": "VVSfeKcd",
+                    "duration_sec": 321,
+                    "singers": "Sure Peters, Nil",
+                    "album": "Gentleman",
+                    "yt_id": "LOEqPkq8_vw"
+                },
+                "telugu": {
+                    "title": "Chiku Buku Raile",
+                    "id": "-VK2HtKD",
+                    "duration_sec": 320,
+                    "singers": "Suresh Peters, Mst.G.V.Prakash Kumar",
+                    "album": "Gentleman",
+                    "yt_id": "W9sIKRhHqGo"
+                }
+            }
+        },
+        {
+            "slug": "paarkadhe_paarkadhe",
+            "canonical_title": "Paarkadhe Paarkadhe",
+            "approx_duration_sec": 267,
+            "versions": {
+                "tamil": {
+                    "title": "Paarkadhe Paarkadhe",
+                    "id": "oF6BQMWb",
+                    "duration_sec": 267,
+                    "singers": "Min Mini",
+                    "album": "Gentleman",
+                    "yt_id": "onFDJgYy9BQ"
+                },
+                "telugu": {
+                    "title": "Mavele Mavele",
+                    "id": "P4ABuNUm",
+                    "duration_sec": 266,
+                    "singers": "Minmini",
+                    "album": "Gentleman",
+                    "yt_id": "-qPtuCfu95Q"
+                }
+            }
+        },
+        {
+            "slug": "usilambatti_pen_kutti_muthu",
+            "canonical_title": "Usilambatti Pen Kutti Muthu",
+            "approx_duration_sec": 280,
+            "versions": {
+                "tamil": {
+                    "title": "Usilambatti Pen Kutti Muthu",
+                    "id": "lvM2oFX9",
+                    "duration_sec": 280,
+                    "singers": "Shahul Hameed, Swarnalatha",
+                    "album": "Gentleman",
+                    "yt_id": "3EK9NKtGZ8k"
+                },
+                "telugu": {
+                    "title": "Mudinepalli",
+                    "id": "BCdAASI8",
+                    "duration_sec": 282,
+                    "singers": "Sahul Hameed, Swarnalatha, Malgudi Shubha",
+                    "album": "Gentleman",
+                    "yt_id": "QLlXLpin8n8"
+                },
+                "hindi": {
+                    "title": "Aashiqui Mein Had Se",
+                    "id": "-u7x_CRO",
+                    "duration_sec": 285,
+                    "singers": "Vinod Rathod, Sadhana Sargam",
+                    "album": "The Gentleman",
+                    "yt_id": "R_3pbXYDxIw"
+                }
+            }
+        }
+    ]
+}

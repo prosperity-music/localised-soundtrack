@@ -1,362 +1,379 @@
 {
-    "movie":  "RRR",
-    "movie_slug":  "rrr",
-    "year":  2022,
-    "music_director":  "M. M. Keeravani",
-    "languages":  [
-                      "hindi",
-                      "kannada",
-                      "malayalam",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "dosti",
-                      "canonical_title":  "Dosti",
-                      "approx_duration_sec":  340,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Dosti",
-                                                     "id":  "-NxrT3GL",
-                                                     "duration_sec":  340,
-                                                     "singers":  "Amit Trivedi",
-                                                     "album":  "RRR",
-                                                     "yt_id":  "_XSrkAJ_V8g",
-                                                     "alt_ids":  [
-                                                                     "jRCEM74-"
-                                                                 ]
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Dosti",
-                                                       "id":  "CroVxW9J",
-                                                       "duration_sec":  340,
-                                                       "singers":  "Yazin Nizar",
-                                                       "album":  "RRR - Kannada",
-                                                       "yt_id":  "jLwrjjachWI"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Priyam",
-                                                         "id":  "VmwseDQb",
-                                                         "duration_sec":  340,
-                                                         "singers":  "Vijay Yesudas",
-                                                         "album":  "RRR - Malayalam",
-                                                         "yt_id":  "WpC2QWLdae8"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Natpu",
-                                                     "id":  "aDocDH2I",
-                                                     "duration_sec":  340,
-                                                     "singers":  "Anirudh Ravichander",
-                                                     "album":  "RRR - Tamil",
-                                                     "yt_id":  "ZLDMDAQSP44"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Dosti",
-                                                      "id":  "OrwH7d7i",
-                                                      "duration_sec":  340,
-                                                      "singers":  "Hemachandra",
-                                                      "album":  "RRR - Telugu",
-                                                      "yt_id":  "XZK8QBWpRN0"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "naacho_naacho",
-                      "canonical_title":  "Naacho Naacho",
-                      "approx_duration_sec":  214,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Naacho Naacho",
-                                                     "id":  "Bi08z-lZ",
-                                                     "duration_sec":  214,
-                                                     "singers":  "Vishal Mishra, Rahul Sipligunj",
-                                                     "album":  "RRR",
-                                                     "yt_id":  "sAzlWScHTc4",
-                                                     "alt_ids":  [
-                                                                     "-Gya64cM"
-                                                                 ]
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Halli Naatu",
-                                                       "id":  "cKHHwHUS",
-                                                       "duration_sec":  214,
-                                                       "singers":  "Rahul Sipligunj, Kaala Bhairava",
-                                                       "album":  "RRR - Kannada",
-                                                       "yt_id":  "EmhVB4ZhOo0"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Karinthol",
-                                                         "id":  "j2mBTgHy",
-                                                         "duration_sec":  214,
-                                                         "singers":  "KS Harisankar, Yazin Nizar",
-                                                         "album":  "RRR - Malayalam",
-                                                         "yt_id":  "pBVtSwb5G7M"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Naattu Koothu",
-                                                     "id":  "Lihwbw5R",
-                                                     "duration_sec":  214,
-                                                     "singers":  "Rahul Sipligunj, Yazin Nizar",
-                                                     "album":  "RRR - Tamil",
-                                                     "yt_id":  "gpRlVjW8J8w"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Naatu Naatu",
-                                                      "id":  "-JkPBIE7",
-                                                      "duration_sec":  214,
-                                                      "singers":  "Rahul Sipligunj, Kaala Bhairava",
-                                                      "album":  "RRR - Telugu",
-                                                      "yt_id":  "AbaAxgufFA8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "janani",
-                      "canonical_title":  "Janani",
-                      "approx_duration_sec":  188,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Janani",
-                                                     "id":  "80DKZ0eN",
-                                                     "duration_sec":  188,
-                                                     "singers":  "M.M. Kreem",
-                                                     "album":  "RRR",
-                                                     "yt_id":  "hq6LAYAOXqk",
-                                                     "alt_ids":  [
-                                                                     "VfiPLho5"
-                                                                 ]
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Janani",
-                                                       "id":  "8Nbb1pvf",
-                                                       "duration_sec":  188,
-                                                       "singers":  "M.M. Keeravaani",
-                                                       "album":  "RRR - Kannada",
-                                                       "yt_id":  "ZP88JIFu1C0"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Janani",
-                                                         "id":  "Zj_1Sneq",
-                                                         "duration_sec":  188,
-                                                         "singers":  "Maragathamani",
-                                                         "album":  "RRR - Malayalam",
-                                                         "yt_id":  "9euB950FLlE"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Uyire",
-                                                     "id":  "q1O6VRFM",
-                                                     "duration_sec":  188,
-                                                     "singers":  "Maragathamani",
-                                                     "album":  "RRR - Tamil",
-                                                     "yt_id":  "aBpwqDKDdA8"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Janani",
-                                                      "id":  "4o_WblGC",
-                                                      "duration_sec":  188,
-                                                      "singers":  "M.M. Keeravaani",
-                                                      "album":  "RRR - Telugu",
-                                                      "yt_id":  "WEBvHPvf0hM"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "komuram_bheemudo",
-                      "canonical_title":  "Komuram Bheemudo",
-                      "approx_duration_sec":  254,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Komuram Bheemudo",
-                                                     "id":  "T353e60y",
-                                                     "duration_sec":  254,
-                                                     "singers":  "Kaala Bhairava",
-                                                     "album":  "RRR",
-                                                     "yt_id":  "ouKbrNiaPxo",
-                                                     "alt_ids":  [
-                                                                     "VgLtGw5u"
-                                                                 ]
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Komuram Bheemudho",
-                                                       "id":  "eilUWvaz",
-                                                       "duration_sec":  254,
-                                                       "singers":  "Kaala Bhairava",
-                                                       "album":  "RRR - Kannada",
-                                                       "yt_id":  "6lhLoDNDUek"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Komuram Bheemano",
-                                                         "id":  "wHgbpYqn",
-                                                         "duration_sec":  254,
-                                                         "singers":  "Kaala Bhairava",
-                                                         "album":  "RRR - Malayalam",
-                                                         "yt_id":  "G2nV7Z3PMiU"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Komuram Beemano",
-                                                     "id":  "dspPl_F3",
-                                                     "duration_sec":  254,
-                                                     "singers":  "Kaala Bhairava",
-                                                     "album":  "RRR - Tamil",
-                                                     "yt_id":  "s8hnee6ITPY"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Komuram Bheemudo",
-                                                      "id":  "lPFUlQgU",
-                                                      "duration_sec":  254,
-                                                      "singers":  "Kaala Bhairava",
-                                                      "album":  "RRR - Telugu",
-                                                      "yt_id":  "qiuqCBCgNRU"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "raamam_raaghavam",
-                      "canonical_title":  "Raamam Raaghavam",
-                      "approx_duration_sec":  231,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Raamam Raaghavam",
-                                                     "id":  "sk08hcdh",
-                                                     "duration_sec":  231,
-                                                     "singers":  "Vijay Prakash, Chandana Bala Kalyan, Charu Hariharan",
-                                                     "album":  "RRR",
-                                                     "yt_id":  "vcVfr77_-2g",
-                                                     "alt_ids":  [
-                                                                     "9JzF9StB"
-                                                                 ]
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Raamam Raaghavam",
-                                                       "id":  "L2CqzDKE",
-                                                       "duration_sec":  231,
-                                                       "singers":  "Vijay Prakash, Chandana Bala Kalyan, Charu Hariharan",
-                                                       "album":  "RRR - Kannada",
-                                                       "yt_id":  "yQCq4eDxikc"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Raamam Raaghavam",
-                                                         "id":  "n-hDMtqY",
-                                                         "duration_sec":  231,
-                                                         "singers":  "Vijay Prakash, Chandana Bala Kalyan, Charu Hariharan",
-                                                         "album":  "RRR - Malayalam",
-                                                         "yt_id":  "mgK-IBYGk5o"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Raamam Raaghavam",
-                                                     "id":  "GEYUZHvy",
-                                                     "duration_sec":  231,
-                                                     "singers":  "Vijay Prakash, Chandana Bala Kalyan, Charu Hariharan",
-                                                     "album":  "RRR - Tamil",
-                                                     "yt_id":  "RHimYV6AWMI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Raamam Raaghavam",
-                                                      "id":  "QzN0JtIH",
-                                                      "duration_sec":  231,
-                                                      "singers":  "Vijay Prakash, Chandana Bala Kalyan, Charu Hariharan",
-                                                      "album":  "RRR - Telugu",
-                                                      "yt_id":  "iwzqORhR2ZI"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "sholay",
-                      "canonical_title":  "Sholay",
-                      "approx_duration_sec":  256,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Sholay",
-                                                     "id":  "VZAh-9LH",
-                                                     "duration_sec":  256,
-                                                     "singers":  "Vishal Mishra, Benny Dayal, Sahithi Chaganti, Harika Narayan",
-                                                     "album":  "RRR",
-                                                     "yt_id":  "r1Q5c61vhag",
-                                                     "alt_ids":  [
-                                                                     "0FzpBTZq"
-                                                                 ]
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Etthuva Jenda",
-                                                       "id":  "li_Bped9",
-                                                       "duration_sec":  256,
-                                                       "singers":  "Prudhvi Chandra, Hymath Mohammed, Sahithi Chaganti, Harika Narayan",
-                                                       "album":  "RRR - Kannada",
-                                                       "yt_id":  "Z2kFnYtHSCo"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Etthuka Jenda",
-                                                         "id":  "KD1yyuZB",
-                                                         "duration_sec":  256,
-                                                         "singers":  "Vijay Yesudas, Harishankar, Sahithi Chaganti, Harika Narayan",
-                                                         "album":  "RRR - Malayalam",
-                                                         "yt_id":  "IvfhpMYxbJM"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Koelae",
-                                                     "id":  "cyFqMtD-",
-                                                     "duration_sec":  256,
-                                                     "singers":  "Vishal Mishra, Benny Dayal, Sahithi Chaganti, Harika Narayan",
-                                                     "album":  "RRR - Tamil",
-                                                     "yt_id":  "_P_yRiL2Mi4"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Etthara Jenda",
-                                                      "id":  "I5qUtDwm",
-                                                      "duration_sec":  262,
-                                                      "singers":  "Vishal Mishra, Prudhvi Chandra, M M Keeravaani, Sahithi Chaganti, Harika Narayan",
-                                                      "album":  "RRR - Telugu",
-                                                      "yt_id":  "Pua-VYYZm9k"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "ambar_se_toda",
-                      "canonical_title":  "Ambar Se Toda",
-                      "approx_duration_sec":  284,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Ambar Se Toda",
-                                                     "id":  "pjqZDerT",
-                                                     "duration_sec":  284,
-                                                     "singers":  "Raag Patel",
-                                                     "album":  "RRR",
-                                                     "yt_id":  "3tI2MH2Ozv4"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Kombe Uyyale",
-                                                       "id":  "i0gxXxQM",
-                                                       "duration_sec":  284,
-                                                       "singers":  "Prakruthi Reddy",
-                                                       "album":  "RRR - Kannada",
-                                                       "yt_id":  "tP1JgVGfQ7M"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Komba Ninn Kaada",
-                                                         "id":  "-fSpgqF5",
-                                                         "duration_sec":  284,
-                                                         "singers":  "Nayana Nair",
-                                                         "album":  "RRR - Malayalam",
-                                                         "yt_id":  "dsx8e3h5aFY"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Kombaa Un Kaadaa",
-                                                     "id":  "6CiPlrpc",
-                                                     "duration_sec":  284,
-                                                     "singers":  "Prakruthi Reddy",
-                                                     "album":  "RRR - Tamil",
-                                                     "yt_id":  "drD2hmYcWAM"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Komma Uyyala",
-                                                      "id":  "dvZH3epn",
-                                                      "duration_sec":  284,
-                                                      "singers":  "Prakruthi Reddy",
-                                                      "album":  "RRR - Telugu",
-                                                      "yt_id":  "JYlabfvX-1c"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "RRR",
+    "movie_slug": "rrr",
+    "year": 2022,
+    "music_director": "M. M. Keeravani",
+    "languages": [
+        "hindi",
+        "kannada",
+        "malayalam",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "dosti",
+            "canonical_title": "Dosti",
+            "approx_duration_sec": 340,
+            "versions": {
+                "hindi": {
+                    "title": "Dosti",
+                    "id": "-NxrT3GL",
+                    "duration_sec": 340,
+                    "singers": "Amit Trivedi",
+                    "album": "RRR",
+                    "yt_id": "_XSrkAJ_V8g",
+                    "alt_ids": [
+                        "jRCEM74-"
+                    ]
+                },
+                "kannada": {
+                    "title": "Dosti",
+                    "id": "CroVxW9J",
+                    "duration_sec": 340,
+                    "singers": "Yazin Nizar",
+                    "album": "RRR - Kannada",
+                    "yt_id": "jLwrjjachWI"
+                },
+                "malayalam": {
+                    "title": "Priyam",
+                    "id": "VmwseDQb",
+                    "duration_sec": 340,
+                    "singers": "Vijay Yesudas",
+                    "album": "RRR - Malayalam",
+                    "yt_id": "WpC2QWLdae8"
+                },
+                "tamil": {
+                    "title": "Natpu",
+                    "id": "aDocDH2I",
+                    "duration_sec": 340,
+                    "singers": "Anirudh Ravichander",
+                    "album": "RRR - Tamil",
+                    "yt_id": "ZLDMDAQSP44"
+                },
+                "telugu": {
+                    "title": "Dosti",
+                    "id": "OrwH7d7i",
+                    "duration_sec": 340,
+                    "singers": "Hemachandra",
+                    "album": "RRR - Telugu",
+                    "yt_id": "XZK8QBWpRN0"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/77GGKq6Ixq6ZiqBM6XcPZgQmiN2.jpg",
+            "tv_position": "left"
+        },
+        {
+            "slug": "naacho_naacho",
+            "canonical_title": "Naacho Naacho",
+            "approx_duration_sec": 214,
+            "versions": {
+                "hindi": {
+                    "title": "Naacho Naacho",
+                    "id": "Bi08z-lZ",
+                    "duration_sec": 214,
+                    "singers": "Vishal Mishra, Rahul Sipligunj",
+                    "album": "RRR",
+                    "yt_id": "sAzlWScHTc4",
+                    "alt_ids": [
+                        "-Gya64cM"
+                    ]
+                },
+                "kannada": {
+                    "title": "Halli Naatu",
+                    "id": "cKHHwHUS",
+                    "duration_sec": 214,
+                    "singers": "Rahul Sipligunj, Kaala Bhairava",
+                    "album": "RRR - Kannada",
+                    "yt_id": "EmhVB4ZhOo0"
+                },
+                "malayalam": {
+                    "title": "Karinthol",
+                    "id": "j2mBTgHy",
+                    "duration_sec": 214,
+                    "singers": "KS Harisankar, Yazin Nizar",
+                    "album": "RRR - Malayalam",
+                    "yt_id": "pBVtSwb5G7M"
+                },
+                "tamil": {
+                    "title": "Naattu Koothu",
+                    "id": "Lihwbw5R",
+                    "duration_sec": 214,
+                    "singers": "Rahul Sipligunj, Yazin Nizar",
+                    "album": "RRR - Tamil",
+                    "yt_id": "gpRlVjW8J8w"
+                },
+                "telugu": {
+                    "title": "Naatu Naatu",
+                    "id": "-JkPBIE7",
+                    "duration_sec": 214,
+                    "singers": "Rahul Sipligunj, Kaala Bhairava",
+                    "album": "RRR - Telugu",
+                    "yt_id": "AbaAxgufFA8"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/8fL0eHKfkLANrq3zwN8IIRnxAzp.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "janani",
+            "canonical_title": "Janani",
+            "approx_duration_sec": 188,
+            "versions": {
+                "hindi": {
+                    "title": "Janani",
+                    "id": "80DKZ0eN",
+                    "duration_sec": 188,
+                    "singers": "M.M. Kreem",
+                    "album": "RRR",
+                    "yt_id": "hq6LAYAOXqk",
+                    "alt_ids": [
+                        "VfiPLho5"
+                    ]
+                },
+                "kannada": {
+                    "title": "Janani",
+                    "id": "8Nbb1pvf",
+                    "duration_sec": 188,
+                    "singers": "M.M. Keeravaani",
+                    "album": "RRR - Kannada",
+                    "yt_id": "ZP88JIFu1C0"
+                },
+                "malayalam": {
+                    "title": "Janani",
+                    "id": "Zj_1Sneq",
+                    "duration_sec": 188,
+                    "singers": "Maragathamani",
+                    "album": "RRR - Malayalam",
+                    "yt_id": "9euB950FLlE"
+                },
+                "tamil": {
+                    "title": "Uyire",
+                    "id": "q1O6VRFM",
+                    "duration_sec": 188,
+                    "singers": "Maragathamani",
+                    "album": "RRR - Tamil",
+                    "yt_id": "aBpwqDKDdA8"
+                },
+                "telugu": {
+                    "title": "Janani",
+                    "id": "4o_WblGC",
+                    "duration_sec": 188,
+                    "singers": "M.M. Keeravaani",
+                    "album": "RRR - Telugu",
+                    "yt_id": "WEBvHPvf0hM"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/i0Y0wP8H6SRgjr6QmuwbtQbS24D.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "komuram_bheemudo",
+            "canonical_title": "Komuram Bheemudo",
+            "approx_duration_sec": 254,
+            "versions": {
+                "hindi": {
+                    "title": "Komuram Bheemudo",
+                    "id": "T353e60y",
+                    "duration_sec": 254,
+                    "singers": "Kaala Bhairava",
+                    "album": "RRR",
+                    "yt_id": "ouKbrNiaPxo",
+                    "alt_ids": [
+                        "VgLtGw5u"
+                    ]
+                },
+                "kannada": {
+                    "title": "Komuram Bheemudho",
+                    "id": "eilUWvaz",
+                    "duration_sec": 254,
+                    "singers": "Kaala Bhairava",
+                    "album": "RRR - Kannada",
+                    "yt_id": "6lhLoDNDUek"
+                },
+                "malayalam": {
+                    "title": "Komuram Bheemano",
+                    "id": "wHgbpYqn",
+                    "duration_sec": 254,
+                    "singers": "Kaala Bhairava",
+                    "album": "RRR - Malayalam",
+                    "yt_id": "G2nV7Z3PMiU"
+                },
+                "tamil": {
+                    "title": "Komuram Beemano",
+                    "id": "dspPl_F3",
+                    "duration_sec": 254,
+                    "singers": "Kaala Bhairava",
+                    "album": "RRR - Tamil",
+                    "yt_id": "s8hnee6ITPY"
+                },
+                "telugu": {
+                    "title": "Komuram Bheemudo",
+                    "id": "lPFUlQgU",
+                    "duration_sec": 254,
+                    "singers": "Kaala Bhairava",
+                    "album": "RRR - Telugu",
+                    "yt_id": "qiuqCBCgNRU"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/hEOVH1myW9cAiXETTjNgV9DB8Ht.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "raamam_raaghavam",
+            "canonical_title": "Raamam Raaghavam",
+            "approx_duration_sec": 231,
+            "versions": {
+                "hindi": {
+                    "title": "Raamam Raaghavam",
+                    "id": "sk08hcdh",
+                    "duration_sec": 231,
+                    "singers": "Vijay Prakash, Chandana Bala Kalyan, Charu Hariharan",
+                    "album": "RRR",
+                    "yt_id": "vcVfr77_-2g",
+                    "alt_ids": [
+                        "9JzF9StB"
+                    ]
+                },
+                "kannada": {
+                    "title": "Raamam Raaghavam",
+                    "id": "L2CqzDKE",
+                    "duration_sec": 231,
+                    "singers": "Vijay Prakash, Chandana Bala Kalyan, Charu Hariharan",
+                    "album": "RRR - Kannada",
+                    "yt_id": "yQCq4eDxikc"
+                },
+                "malayalam": {
+                    "title": "Raamam Raaghavam",
+                    "id": "n-hDMtqY",
+                    "duration_sec": 231,
+                    "singers": "Vijay Prakash, Chandana Bala Kalyan, Charu Hariharan",
+                    "album": "RRR - Malayalam",
+                    "yt_id": "mgK-IBYGk5o"
+                },
+                "tamil": {
+                    "title": "Raamam Raaghavam",
+                    "id": "GEYUZHvy",
+                    "duration_sec": 231,
+                    "singers": "Vijay Prakash, Chandana Bala Kalyan, Charu Hariharan",
+                    "album": "RRR - Tamil",
+                    "yt_id": "RHimYV6AWMI"
+                },
+                "telugu": {
+                    "title": "Raamam Raaghavam",
+                    "id": "QzN0JtIH",
+                    "duration_sec": 231,
+                    "singers": "Vijay Prakash, Chandana Bala Kalyan, Charu Hariharan",
+                    "album": "RRR - Telugu",
+                    "yt_id": "iwzqORhR2ZI"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/c7rehb6CYQbiqOHhdQB6YfNhLT9.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "sholay",
+            "canonical_title": "Sholay",
+            "approx_duration_sec": 256,
+            "versions": {
+                "hindi": {
+                    "title": "Sholay",
+                    "id": "VZAh-9LH",
+                    "duration_sec": 256,
+                    "singers": "Vishal Mishra, Benny Dayal, Sahithi Chaganti, Harika Narayan",
+                    "album": "RRR",
+                    "yt_id": "r1Q5c61vhag",
+                    "alt_ids": [
+                        "0FzpBTZq"
+                    ]
+                },
+                "kannada": {
+                    "title": "Etthuva Jenda",
+                    "id": "li_Bped9",
+                    "duration_sec": 256,
+                    "singers": "Prudhvi Chandra, Hymath Mohammed, Sahithi Chaganti, Harika Narayan",
+                    "album": "RRR - Kannada",
+                    "yt_id": "Z2kFnYtHSCo"
+                },
+                "malayalam": {
+                    "title": "Etthuka Jenda",
+                    "id": "KD1yyuZB",
+                    "duration_sec": 256,
+                    "singers": "Vijay Yesudas, Harishankar, Sahithi Chaganti, Harika Narayan",
+                    "album": "RRR - Malayalam",
+                    "yt_id": "IvfhpMYxbJM"
+                },
+                "tamil": {
+                    "title": "Koelae",
+                    "id": "cyFqMtD-",
+                    "duration_sec": 256,
+                    "singers": "Vishal Mishra, Benny Dayal, Sahithi Chaganti, Harika Narayan",
+                    "album": "RRR - Tamil",
+                    "yt_id": "_P_yRiL2Mi4"
+                },
+                "telugu": {
+                    "title": "Etthara Jenda",
+                    "id": "I5qUtDwm",
+                    "duration_sec": 262,
+                    "singers": "Vishal Mishra, Prudhvi Chandra, M M Keeravaani, Sahithi Chaganti, Harika Narayan",
+                    "album": "RRR - Telugu",
+                    "yt_id": "Pua-VYYZm9k"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/zhQgG2LYeh04KBuxjzrsk5EILAi.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "ambar_se_toda",
+            "canonical_title": "Ambar Se Toda",
+            "approx_duration_sec": 284,
+            "versions": {
+                "hindi": {
+                    "title": "Ambar Se Toda",
+                    "id": "pjqZDerT",
+                    "duration_sec": 284,
+                    "singers": "Raag Patel",
+                    "album": "RRR",
+                    "yt_id": "3tI2MH2Ozv4"
+                },
+                "kannada": {
+                    "title": "Kombe Uyyale",
+                    "id": "i0gxXxQM",
+                    "duration_sec": 284,
+                    "singers": "Prakruthi Reddy",
+                    "album": "RRR - Kannada",
+                    "yt_id": "tP1JgVGfQ7M"
+                },
+                "malayalam": {
+                    "title": "Komba Ninn Kaada",
+                    "id": "-fSpgqF5",
+                    "duration_sec": 284,
+                    "singers": "Nayana Nair",
+                    "album": "RRR - Malayalam",
+                    "yt_id": "dsx8e3h5aFY"
+                },
+                "tamil": {
+                    "title": "Kombaa Un Kaadaa",
+                    "id": "6CiPlrpc",
+                    "duration_sec": 284,
+                    "singers": "Prakruthi Reddy",
+                    "album": "RRR - Tamil",
+                    "yt_id": "drD2hmYcWAM"
+                },
+                "telugu": {
+                    "title": "Komma Uyyala",
+                    "id": "dvZH3epn",
+                    "duration_sec": 284,
+                    "singers": "Prakruthi Reddy",
+                    "album": "RRR - Telugu",
+                    "yt_id": "JYlabfvX-1c"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/d3l7kgFJyLTTQSrR4ysCk5yeVyW.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/sDrQxxudgQeNEPd2m1TGoloaoRr.jpg"
+    }
 }

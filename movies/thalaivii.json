@@ -8,6 +8,11 @@
                       "tamil",
                       "telugu"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/A9coA95WsZpEiYvE48DFitwtkvq.jpg",
+                    "tv_position":  "left",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/uukJCbDHjF6vGRiQfB5Ohmo0KkG.jpg"
+                },
     "songs":  [
                   {
                       "slug":  "chali_chali",

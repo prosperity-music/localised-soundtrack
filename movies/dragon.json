@@ -1,0 +1,173 @@
+{
+    "movie": "Dragon",
+    "movie_slug": "dragon",
+    "year": 2025,
+    "music_director": "Leon James",
+    "languages": [
+        "tamil",
+        "telugu",
+        "hindi",
+        "kannada"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/8y8pxJwYEK1WvQAfoZTwC601eD8.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/vKNJPuejtE6Xrp6RK6LKsQcbL8L.jpg"
+    },
+    "songs": [
+        {
+            "slug": "yendi_vittu_pona",
+            "canonical_title": "Yendi Vittu Pona",
+            "approx_duration_sec": 258,
+            "versions": {
+                "tamil": {
+                    "title": "Yendi Vittu Pona",
+                    "id": "8DAPDTmI",
+                    "duration_sec": 258,
+                    "singers": "Silambarasan TR, Leon James, Ko Sesha",
+                    "album": "Dragon (Original Motion Picture Soundtrack)",
+                    "yt_id": "V8Yv8F6KiG0"
+                },
+                "telugu": {
+                    "title": "Yendhukae Nannodhilaavu",
+                    "id": "UF8oDcLa",
+                    "duration_sec": 258,
+                    "singers": "Deepak Blue",
+                    "album": "Return of The Dragon (Original Motion Picture Soundtrack)",
+                    "yt_id": "zExfWZ10bzY"
+                }
+            }
+        },
+        {
+            "slug": "rise_of_dragon",
+            "canonical_title": "Rise Of Dragon",
+            "approx_duration_sec": 210,
+            "versions": {
+                "tamil": {
+                    "title": "Rise Of Dragon",
+                    "id": "6mDRQ4ls",
+                    "duration_sec": 210,
+                    "singers": "Anirudh Ravichander, Leon James, El Fé Choir, Nadisha Thomas, Vignesh Shivan",
+                    "album": "Dragon (Original Motion Picture Soundtrack)",
+                    "yt_id": "BAOdoV7jQVo"
+                },
+                "telugu": {
+                    "title": "Rise Of Dragon",
+                    "id": "8uoqV0iD",
+                    "duration_sec": 210,
+                    "singers": "Leon James, Nadisha Thomas, El Fé Choir",
+                    "album": "Return of The Dragon (Original Motion Picture Soundtrack)",
+                    "yt_id": "WoVPz5QGQtU"
+                },
+                "hindi": {
+                    "title": "Dragon - The Devil Was Born",
+                    "id": "cH4uxp-Y",
+                    "duration_sec": 202,
+                    "singers": "Ravi Basrur",
+                    "album": "Dragon - The Devil Was Born (Hindi)",
+                    "yt_id": "B1G8xZ38-p0"
+                },
+                "kannada": {
+                    "title": "Dragon - The Devil Was Born",
+                    "id": "_QhY6AIX",
+                    "duration_sec": 202,
+                    "singers": "Ravi Basrur",
+                    "album": "Dragon - The Devil Was Born (Kannada)",
+                    "yt_id": "B1G8xZ38-p0"
+                }
+            }
+        },
+        {
+            "slug": "vazhithunaiye",
+            "canonical_title": "Vazhithunaiye",
+            "approx_duration_sec": 218,
+            "versions": {
+                "tamil": {
+                    "title": "Vazhithunaiye",
+                    "id": "gauKpPS3",
+                    "duration_sec": 218,
+                    "singers": "Sid Sriram, Leon James, Sanjana Kalmanje, Vignesh Shivan",
+                    "album": "Dragon (Original Motion Picture Soundtrack)",
+                    "yt_id": "U1JLtpJTe84"
+                },
+                "telugu": {
+                    "title": "Madhuvaramae",
+                    "id": "Fhr5zehj",
+                    "duration_sec": 218,
+                    "singers": "Sarath Santhosh, Srinisha Jayaseelan",
+                    "album": "Return of The Dragon (Original Motion Picture Soundtrack)",
+                    "yt_id": "-NkhGU1RG4A"
+                }
+            }
+        },
+        {
+            "slug": "maatikkinaaru_orutharu",
+            "canonical_title": "Maatikkinaaru Orutharu",
+            "approx_duration_sec": 200,
+            "versions": {
+                "tamil": {
+                    "title": "Maatikkinaaru Orutharu",
+                    "id": "olhLNwju",
+                    "duration_sec": 200,
+                    "singers": "Gana Apellow, Leon James",
+                    "album": "Dragon (Original Motion Picture Soundtrack)",
+                    "yt_id": "hWiaPGhKjUE"
+                },
+                "telugu": {
+                    "title": "Mantetthipoyae Weather'u",
+                    "id": "xLXfuDz_",
+                    "duration_sec": 200,
+                    "singers": "Santhosh Hariharan",
+                    "album": "Return of The Dragon (Original Motion Picture Soundtrack)",
+                    "yt_id": "WzYXmyOQSEA"
+                }
+            }
+        },
+        {
+            "slug": "maname_maname",
+            "canonical_title": "Maname Maname",
+            "approx_duration_sec": 250,
+            "versions": {
+                "tamil": {
+                    "title": "Maname Maname",
+                    "id": "dod_oIVj",
+                    "duration_sec": 250,
+                    "singers": "Leon James, Pradeep Kumar, Ko Sesha",
+                    "album": "Dragon (Original Motion Picture Soundtrack)",
+                    "yt_id": "XZQccwC0k4o"
+                },
+                "telugu": {
+                    "title": "Manasa Manasa",
+                    "id": "jk37gXOp",
+                    "duration_sec": 251,
+                    "singers": "PVNS Rohit",
+                    "album": "Return of The Dragon (Original Motion Picture Soundtrack)",
+                    "yt_id": "APaD5YUspfU"
+                }
+            }
+        },
+        {
+            "slug": "iraivaa",
+            "canonical_title": "Iraivaa",
+            "approx_duration_sec": 199,
+            "versions": {
+                "tamil": {
+                    "title": "Iraivaa",
+                    "id": "D5AEA9oC",
+                    "duration_sec": 199,
+                    "singers": "Yuvan Shankar Raja, Leon James, Ko Sesha",
+                    "album": "Dragon (Original Motion Picture Soundtrack)",
+                    "yt_id": "CEhVifRTPr0"
+                },
+                "telugu": {
+                    "title": "Gathama Gathama",
+                    "id": "3XPGUgGl",
+                    "duration_sec": 200,
+                    "singers": "Ravi G",
+                    "album": "Return of The Dragon (Original Motion Picture Soundtrack)",
+                    "yt_id": "3f1SmUCW2So"
+                }
+            }
+        }
+    ]
+}

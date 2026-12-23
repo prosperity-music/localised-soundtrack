@@ -1,203 +1,212 @@
-﻿{
-    "movie":  "Alaipayuthey (Sakhi)",
-    "movie_slug":  "alaipayuthey",
-    "year":  2000,
-    "music_director":  "A. R. Rahman",
-    "languages":  [
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "endrendrum_punnagai",
-                      "canonical_title":  "Endrendrum Punnagai",
-                      "approx_duration_sec":  241,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Endrendrum Punnagai",
-                                                     "id":  "TQoUo4qS",
-                                                     "duration_sec":  241,
-                                                     "singers":  "A.R. Rahman",
-                                                     "album":  "Alaipayuthey",
-                                                     "yt_id":  "bIRe8UWT9cI"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "snehidhane_new_version",
-                      "canonical_title":  "Snehidhane New Version",
-                      "approx_duration_sec":  365,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Snehidhane New Version",
-                                                     "id":  "Cy2Z4BGD",
-                                                     "duration_sec":  365,
-                                                     "singers":  "A.R. Rahman",
-                                                     "album":  "Alaipayuthey",
-                                                     "yt_id":  "lCpOeAeLFFQ"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Snehithudaa - Duet",
-                                                      "id":  "duM4bLuW",
-                                                      "duration_sec":  367,
-                                                      "singers":  "Sadhana Sargam, Sreenivas",
-                                                      "album":  "Sakhi",
-                                                      "yt_id":  "xnQIOV8t4Ig"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "yaro_yarodi",
-                      "canonical_title":  "Yaro Yarodi",
-                      "approx_duration_sec":  347,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Yaro Yarodi",
-                                                     "id":  "0i8f9k7s",
-                                                     "duration_sec":  347,
-                                                     "singers":  "A.R. Rahman",
-                                                     "album":  "Alaipayuthey",
-                                                     "yt_id":  "040tI-SCyuc"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Yede Yedeydey - Duet",
-                                                      "id":  "MiqvKtFt",
-                                                      "duration_sec":  349,
-                                                      "singers":  "Sujatha Mohan, Vaishali, Subha, Richa Sarma",
-                                                      "album":  "Sakhi",
-                                                      "yt_id":  "OZfoneJSYwE"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "alai_payuthey",
-                      "canonical_title":  "Alai Payuthey",
-                      "approx_duration_sec":  221,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Alai Payuthey",
-                                                     "id":  "1mujHRy2",
-                                                     "duration_sec":  221,
-                                                     "singers":  "A.R. Rahman",
-                                                     "album":  "Alaipayuthey",
-                                                     "yt_id":  "3KCMqHjNBUY"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Alai Pongeraa",
-                                                      "id":  "YnGOW3qe",
-                                                      "duration_sec":  224,
-                                                      "singers":  "Kalyani Menon, Harini, Kalpana",
-                                                      "album":  "Sakhi",
-                                                      "yt_id":  "1656sJtr3S8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "evano_oruvan",
-                      "canonical_title":  "Evano Oruvan",
-                      "approx_duration_sec":  355,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Evano Oruvan",
-                                                     "id":  "DtmxUXYb",
-                                                     "duration_sec":  355,
-                                                     "singers":  "A.R. Rahman",
-                                                     "album":  "Alaipayuthey",
-                                                     "yt_id":  "eR2dQk83cxQ"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Pachchadanamey - Duet",
-                                                      "id":  "mndkAZHB",
-                                                      "duration_sec":  358,
-                                                      "singers":  "Hariharan, Clinton Cerejo",
-                                                      "album":  "Sakhi",
-                                                      "yt_id":  "x37OconJK_k"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "pachai_nirame",
-                      "canonical_title":  "Pachai Nirame",
-                      "approx_duration_sec":  358,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Pachai Nirame",
-                                                     "id":  "PZFR_-3c",
-                                                     "duration_sec":  358,
-                                                     "singers":  "A.R. Rahman",
-                                                     "album":  "Alaipayuthey",
-                                                     "yt_id":  "DEylgG7BcFE"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kalalai Poyenu",
-                                                      "id":  "-lrEE7gy",
-                                                      "duration_sec":  359,
-                                                      "singers":  "Swarnalatha",
-                                                      "album":  "Sakhi",
-                                                      "yt_id":  "aTwKS1-9PRI"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "september_madham",
-                      "canonical_title":  "September Madham",
-                      "approx_duration_sec":  307,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "September Madham",
-                                                     "id":  "zA0vt3oG",
-                                                     "duration_sec":  307,
-                                                     "singers":  "A.R. Rahman",
-                                                     "album":  "Alaipayuthey",
-                                                     "yt_id":  "Zwn179txFbQ"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Septembar Maasam - Duet",
-                                                      "id":  "3sImtLNj",
-                                                      "duration_sec":  311,
-                                                      "singers":  "S. Janaki, Shankar Mahadevan",
-                                                      "album":  "Sakhi",
-                                                      "yt_id":  "c7lSRwSCa5o"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kadhal_sadugudu",
-                      "canonical_title":  "Kadhal Sadugudu",
-                      "approx_duration_sec":  275,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kadhal Sadugudu",
-                                                     "id":  "blx0H5JU",
-                                                     "duration_sec":  275,
-                                                     "singers":  "A.R. Rahman",
-                                                     "album":  "Alaipayuthey",
-                                                     "yt_id":  "xtvqr99KzxM"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kailove Chedugudu - Duet",
-                                                      "id":  "Vl4-OJfi",
-                                                      "duration_sec":  278,
-                                                      "singers":  "Naveen, Charan, S.P. Balasubrahmanyam",
-                                                      "album":  "Sakhi",
-                                                      "yt_id":  "9dQqmFje6hs"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "snehidhane",
-                      "canonical_title":  "Snehidhane",
-                      "approx_duration_sec":  293,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Snehidhane",
-                                                     "id":  "cyTFo8f9",
-                                                     "duration_sec":  293,
-                                                     "singers":  "A.R. Rahman",
-                                                     "album":  "Alaipayuthey",
-                                                     "yt_id":  "lCpOeAeLFFQ"
-                                                 }
-                                   }
-                  }
-              ]
+{
+    "movie": "Alaipayuthey (Sakhi)",
+    "movie_slug": "alaipayuthey",
+    "year": 2000,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "endrendrum_punnagai",
+            "canonical_title": "Endrendrum Punnagai",
+            "approx_duration_sec": 241,
+            "versions": {
+                "tamil": {
+                    "title": "Endrendrum Punnagai",
+                    "id": "TQoUo4qS",
+                    "duration_sec": 241,
+                    "singers": "A.R. Rahman",
+                    "album": "Alaipayuthey",
+                    "yt_id": "bIRe8UWT9cI"
+                }
+            }
+        },
+        {
+            "slug": "snehidhane_new_version",
+            "canonical_title": "Snehidhane New Version",
+            "approx_duration_sec": 365,
+            "versions": {
+                "tamil": {
+                    "title": "Snehidhane New Version",
+                    "id": "Cy2Z4BGD",
+                    "duration_sec": 365,
+                    "singers": "A.R. Rahman",
+                    "album": "Alaipayuthey",
+                    "yt_id": "lCpOeAeLFFQ"
+                },
+                "telugu": {
+                    "title": "Snehithudaa - Duet",
+                    "id": "duM4bLuW",
+                    "duration_sec": 367,
+                    "singers": "Sadhana Sargam, Sreenivas",
+                    "album": "Sakhi",
+                    "yt_id": "xnQIOV8t4Ig"
+                }
+            }
+        },
+        {
+            "slug": "yaro_yarodi",
+            "canonical_title": "Yaro Yarodi",
+            "approx_duration_sec": 347,
+            "versions": {
+                "tamil": {
+                    "title": "Yaro Yarodi",
+                    "id": "0i8f9k7s",
+                    "duration_sec": 347,
+                    "singers": "A.R. Rahman",
+                    "album": "Alaipayuthey",
+                    "yt_id": "040tI-SCyuc"
+                },
+                "telugu": {
+                    "title": "Yede Yedeydey - Duet",
+                    "id": "MiqvKtFt",
+                    "duration_sec": 349,
+                    "singers": "Sujatha Mohan, Vaishali, Subha, Richa Sarma",
+                    "album": "Sakhi",
+                    "yt_id": "OZfoneJSYwE"
+                }
+            }
+        },
+        {
+            "slug": "alai_payuthey",
+            "canonical_title": "Alai Payuthey",
+            "approx_duration_sec": 221,
+            "versions": {
+                "tamil": {
+                    "title": "Alai Payuthey",
+                    "id": "1mujHRy2",
+                    "duration_sec": 221,
+                    "singers": "A.R. Rahman",
+                    "album": "Alaipayuthey",
+                    "yt_id": "3KCMqHjNBUY"
+                },
+                "telugu": {
+                    "title": "Alai Pongeraa",
+                    "id": "YnGOW3qe",
+                    "duration_sec": 224,
+                    "singers": "Kalyani Menon, Harini, Kalpana",
+                    "album": "Sakhi",
+                    "yt_id": "1656sJtr3S8"
+                }
+            }
+        },
+        {
+            "slug": "evano_oruvan",
+            "canonical_title": "Evano Oruvan",
+            "approx_duration_sec": 355,
+            "versions": {
+                "tamil": {
+                    "title": "Evano Oruvan",
+                    "id": "DtmxUXYb",
+                    "duration_sec": 355,
+                    "singers": "A.R. Rahman",
+                    "album": "Alaipayuthey",
+                    "yt_id": "eR2dQk83cxQ"
+                },
+                "telugu": {
+                    "title": "Pachchadanamey - Duet",
+                    "id": "mndkAZHB",
+                    "duration_sec": 358,
+                    "singers": "Hariharan, Clinton Cerejo",
+                    "album": "Sakhi",
+                    "yt_id": "x37OconJK_k"
+                }
+            }
+        },
+        {
+            "slug": "pachai_nirame",
+            "canonical_title": "Pachai Nirame",
+            "approx_duration_sec": 358,
+            "versions": {
+                "tamil": {
+                    "title": "Pachai Nirame",
+                    "id": "PZFR_-3c",
+                    "duration_sec": 358,
+                    "singers": "A.R. Rahman",
+                    "album": "Alaipayuthey",
+                    "yt_id": "DEylgG7BcFE"
+                },
+                "telugu": {
+                    "title": "Kalalai Poyenu",
+                    "id": "-lrEE7gy",
+                    "duration_sec": 359,
+                    "singers": "Swarnalatha",
+                    "album": "Sakhi",
+                    "yt_id": "aTwKS1-9PRI"
+                }
+            }
+        },
+        {
+            "slug": "september_madham",
+            "canonical_title": "September Madham",
+            "approx_duration_sec": 307,
+            "versions": {
+                "tamil": {
+                    "title": "September Madham",
+                    "id": "zA0vt3oG",
+                    "duration_sec": 307,
+                    "singers": "A.R. Rahman",
+                    "album": "Alaipayuthey",
+                    "yt_id": "Zwn179txFbQ"
+                },
+                "telugu": {
+                    "title": "Septembar Maasam - Duet",
+                    "id": "3sImtLNj",
+                    "duration_sec": 311,
+                    "singers": "S. Janaki, Shankar Mahadevan",
+                    "album": "Sakhi",
+                    "yt_id": "c7lSRwSCa5o"
+                }
+            }
+        },
+        {
+            "slug": "kadhal_sadugudu",
+            "canonical_title": "Kadhal Sadugudu",
+            "approx_duration_sec": 275,
+            "versions": {
+                "tamil": {
+                    "title": "Kadhal Sadugudu",
+                    "id": "blx0H5JU",
+                    "duration_sec": 275,
+                    "singers": "A.R. Rahman",
+                    "album": "Alaipayuthey",
+                    "yt_id": "xtvqr99KzxM"
+                },
+                "telugu": {
+                    "title": "Kailove Chedugudu - Duet",
+                    "id": "Vl4-OJfi",
+                    "duration_sec": 278,
+                    "singers": "Naveen, Charan, S.P. Balasubrahmanyam",
+                    "album": "Sakhi",
+                    "yt_id": "9dQqmFje6hs"
+                }
+            }
+        },
+        {
+            "slug": "snehidhane",
+            "canonical_title": "Snehidhane",
+            "approx_duration_sec": 293,
+            "versions": {
+                "tamil": {
+                    "title": "Snehidhane",
+                    "id": "cyTFo8f9",
+                    "duration_sec": 293,
+                    "singers": "A.R. Rahman",
+                    "album": "Alaipayuthey",
+                    "yt_id": "lCpOeAeLFFQ"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/waEYmE1VqRqcy1OhbjGLBrNCGrh.jpg",
+        "tv_position": "right",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/80EZYrENbbEBQwaVs7T6PTr7R8W.jpg",
+        "phone_covers_by_lang": {
+            "telugu": "https://image.tmdb.org/t/p/original/vruJ86LBShSGlsMqRsgRek2DXXw.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/80EZYrENbbEBQwaVs7T6PTr7R8W.jpg"
+        }
+    }
 }

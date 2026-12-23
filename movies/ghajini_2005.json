@@ -1,0 +1,132 @@
+{
+    "movie": "Ghajini (2005)",
+    "movie_slug": "ghajini_2005",
+    "year": 2005,
+    "music_director": "Harris Jayaraj",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/b0Prc4rfqYHwYCPfgQnAj0AUAnC.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/fWCiwGeABg5APrLGHV2IgxoP20N.jpg"
+    },
+    "songs": [
+        {
+            "slug": "oru_maalai",
+            "canonical_title": "Oru Maalai",
+            "approx_duration_sec": 355,
+            "versions": {
+                "tamil": {
+                    "title": "Oru Maalai",
+                    "id": "f5OUYxJH",
+                    "duration_sec": 355,
+                    "singers": "Karthik",
+                    "album": "Ghajini",
+                    "yt_id": "7cO_n-T8RjE"
+                },
+                "telugu": {
+                    "title": "Oka Maru Kalisina Andam",
+                    "id": "WEQu2WTS",
+                    "duration_sec": 353,
+                    "singers": "Karthik, Harris Jayaraj",
+                    "album": "Ghajini",
+                    "yt_id": "oCl23ws1KtU"
+                }
+            }
+        },
+        {
+            "slug": "x_machi",
+            "canonical_title": "X Machi",
+            "approx_duration_sec": 253,
+            "versions": {
+                "tamil": {
+                    "title": "X Machi",
+                    "id": "yAc6R25Y",
+                    "duration_sec": 253,
+                    "singers": "Mathangi, Naghul",
+                    "album": "Ghajini",
+                    "yt_id": "urMaU_5E8eU"
+                },
+                "telugu": {
+                    "title": "X Pichi Y Pichi",
+                    "id": "-UpIAKsq",
+                    "duration_sec": 249,
+                    "singers": "Mathangi, Nakkhul, Harris Jayaraj",
+                    "album": "Ghajini",
+                    "yt_id": "06eRt3zAWhE"
+                }
+            }
+        },
+        {
+            "slug": "suttum_vizhi",
+            "canonical_title": "Suttum Vizhi",
+            "approx_duration_sec": 319,
+            "versions": {
+                "tamil": {
+                    "title": "Suttum Vizhi",
+                    "id": "UV_FhZsD",
+                    "duration_sec": 319,
+                    "singers": "Bombay Jayashri, Sriram Parthasarathi",
+                    "album": "Ghajini",
+                    "yt_id": "0VBDXF-nQEk"
+                },
+                "telugu": {
+                    "title": "Hrudayam Ekkadunnadi",
+                    "id": "wqaXpZ0L",
+                    "duration_sec": 316,
+                    "singers": "Harish Raghavendra, Bombay Jayashri, Harris Jayaraj",
+                    "album": "Ghajini",
+                    "yt_id": "zYSa88KMcXA"
+                }
+            }
+        },
+        {
+            "slug": "rahathulla",
+            "canonical_title": "Rahathulla",
+            "approx_duration_sec": 291,
+            "versions": {
+                "tamil": {
+                    "title": "Rahathulla",
+                    "id": "0baPdgGb",
+                    "duration_sec": 291,
+                    "singers": "Anubama",
+                    "album": "Ghajini",
+                    "yt_id": "AB7XKPKMEw0"
+                },
+                "telugu": {
+                    "title": "Rahtulla Rahtulla",
+                    "id": "wqN0eZU9",
+                    "duration_sec": 289,
+                    "singers": "Annupamaa, Harris Jayaraj",
+                    "album": "Ghajini",
+                    "yt_id": "HiDLQ9Dy6nU"
+                }
+            }
+        },
+        {
+            "slug": "rangola",
+            "canonical_title": "Rangola",
+            "approx_duration_sec": 267,
+            "versions": {
+                "tamil": {
+                    "title": "Rangola",
+                    "id": "MnTZ2gYK",
+                    "duration_sec": 267,
+                    "singers": "Sujata, Shankar Mahadevan",
+                    "album": "Ghajini",
+                    "yt_id": "iP86tGd_LBo"
+                },
+                "telugu": {
+                    "title": "Rangola Ola",
+                    "id": "LavzWCAq",
+                    "duration_sec": 262,
+                    "singers": "Tippu, Sujatha Mohan, Ranjith, Suchitra, Harris Jayaraj",
+                    "album": "Ghajini",
+                    "yt_id": "W7cN5zbgF0w"
+                }
+            }
+        }
+    ]
+}

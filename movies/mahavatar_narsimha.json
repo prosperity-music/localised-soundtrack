@@ -1,0 +1,349 @@
+{
+    "movie": "Mahavatar Narsimha",
+    "movie_slug": "mahavatar_narsimha",
+    "year": 2025,
+    "music_director": "Sam C.S.",
+    "languages": [
+        "hindi",
+        "kannada",
+        "tamil",
+        "telugu",
+        "malayalam"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/xFjk2l1SGgvrMYlFIHGiP7BfvEY.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/wfGTnnP35bWCd8iOtmKa2Hy7MAQ.jpg"
+    },
+    "songs": [
+        {
+            "slug": "namaste_narsimha_orchestral_version",
+            "canonical_title": "Namaste Narsimha - Orchestral Version",
+            "approx_duration_sec": 201,
+            "versions": {
+                "hindi": {
+                    "title": "Namaste Narsimha - Orchestral Version",
+                    "id": "SiK51yOy",
+                    "duration_sec": 201,
+                    "singers": "Sam C.S., Aparna Harikumar",
+                    "album": "Mahavatar Narsimha (Hindi) (Original Motion Picture Soundtrack)",
+                    "yt_id": "dYGgaSI3AM4"
+                },
+                "kannada": {
+                    "title": "Namaste Narsimha - Orchestral Version",
+                    "id": "83LPDpwp",
+                    "duration_sec": 201,
+                    "singers": "VyasDeva, Jayadeva Goswami (Traditional), Sam C.S., Aparna Harikumar",
+                    "album": "Mahavatar Narsimha (Kannada) (Original Motion Picture Soundtrack)",
+                    "yt_id": "dYGgaSI3AM4"
+                },
+                "tamil": {
+                    "title": "Namaste Narsimha - Orchestral Version",
+                    "id": "9jAoA1CT",
+                    "duration_sec": 201,
+                    "singers": "VyasDeva, Jayadeva Goswami (Traditional), Sam C.S., Aparna Harikumar",
+                    "album": "Mahavatar Narsimha (Tamil) (Original Motion Picture Soundtrack)",
+                    "yt_id": "dYGgaSI3AM4"
+                },
+                "telugu": {
+                    "title": "Namaste Narsimha - Orchestral Version",
+                    "id": "IBCESjce",
+                    "duration_sec": 201,
+                    "singers": "VyasDeva, ayadeva Goswami (Traditional), Sam C.S., Aparna Harikumar",
+                    "album": "Mahavatar Narsimha (Telugu) (Original Motion Picture Soundtrack)",
+                    "yt_id": "dYGgaSI3AM4"
+                },
+                "malayalam": {
+                    "title": "Namaste Narsimha - Orchestral Version",
+                    "id": "E30zH0I0",
+                    "duration_sec": 201,
+                    "singers": "VyasDeva, Sam C.S., Aparna Harikumar, Jayadeva Goswami (Traditional)",
+                    "album": "Mahavatar Narsimha (Malayalam) (Original Motion Picture Soundtrack)",
+                    "yt_id": "dYGgaSI3AM4"
+                }
+            }
+        },
+        {
+            "slug": "roar_of_narsimha",
+            "canonical_title": "Roar Of Narsimha",
+            "approx_duration_sec": 128,
+            "versions": {
+                "hindi": {
+                    "title": "Roar Of Narsimha",
+                    "id": "qMDGY17Q",
+                    "duration_sec": 128,
+                    "singers": "The Shloka, Sam C.S.",
+                    "album": "Mahavatar Narsimha (Hindi) (Original Motion Picture Soundtrack)",
+                    "yt_id": "cEp7pHLl3nc"
+                },
+                "kannada": {
+                    "title": "Roar Of Narsimha",
+                    "id": "NKqhGYR-",
+                    "duration_sec": 128,
+                    "singers": "Sam C.S., Aniruddha Sastry, The Shloka",
+                    "album": "Mahavatar Narsimha (Kannada) (Original Motion Picture Soundtrack)",
+                    "yt_id": "M5E-Uc8eKKk"
+                },
+                "tamil": {
+                    "title": "Roar Of Narsimha",
+                    "id": "JfdjfcZV",
+                    "duration_sec": 128,
+                    "singers": "The Shloka, D. Mohan Kumar, Sam C.S., Aniruddha Sastry",
+                    "album": "Mahavatar Narsimha (Tamil) (Original Motion Picture Soundtrack)",
+                    "yt_id": "Fau-lx9KUKA"
+                },
+                "telugu": {
+                    "title": "Roar Of Narsimha",
+                    "id": "njcRspgD",
+                    "duration_sec": 128,
+                    "singers": "Sam C.S., The Shloka, Aniruddha Sastry, Rakendu Mouli",
+                    "album": "Mahavatar Narsimha (Telugu) (Original Motion Picture Soundtrack)",
+                    "yt_id": "mvbdjcgEoCU"
+                },
+                "malayalam": {
+                    "title": "Roar Of Narsimha",
+                    "id": "ZZ0k0QIX",
+                    "duration_sec": 128,
+                    "singers": "The Shloka, Manu Vardhan, Sam C.S., Aniruddha Sastry",
+                    "album": "Mahavatar Narsimha (Malayalam) (Original Motion Picture Soundtrack)",
+                    "yt_id": "M5E-Uc8eKKk"
+                }
+            }
+        },
+        {
+            "slug": "om_namo_bhagavate_vasudevaya",
+            "canonical_title": "Om Namo Bhagavate Vasudevaya",
+            "approx_duration_sec": 216,
+            "versions": {
+                "hindi": {
+                    "title": "Om Namo Bhagavate Vasudevaya",
+                    "id": "jx0eZK3f",
+                    "duration_sec": 216,
+                    "singers": "Sanjith Hegde, Saurabh Mittal, Vijay Prakash, Twinkle Mittal, Sam C.S.",
+                    "album": "Mahavatar Narsimha (Hindi) (Original Motion Picture Soundtrack)",
+                    "yt_id": "-TK66ZcVfLg"
+                },
+                "kannada": {
+                    "title": "Om Namo Bhagavate Vasudevaya",
+                    "id": "r0pxTJLq",
+                    "duration_sec": 216,
+                    "singers": "Sanjith Hegde, Saurabh Mittal, Vijay Prakash, Twinkle Mittal, Aniruddha Sastry, Sam C.S.",
+                    "album": "Mahavatar Narsimha (Kannada) (Original Motion Picture Soundtrack)",
+                    "yt_id": "zsfMidgGvzA"
+                },
+                "tamil": {
+                    "title": "Om Namo Bhagavate Vasudevaya",
+                    "id": "rCBDvd7b",
+                    "duration_sec": 216,
+                    "singers": "D. Mohan Kumar, Saurabh Mittal, Twinkle Mittal, Sam C.S., Vijay Prakash",
+                    "album": "Mahavatar Narsimha (Tamil) (Original Motion Picture Soundtrack)",
+                    "yt_id": "JDwmC5bNtAg"
+                },
+                "telugu": {
+                    "title": "Om Namo Bhagavate Vasudevaya",
+                    "id": "AHotQGhq",
+                    "duration_sec": 216,
+                    "singers": "Vijay Prakash, Saurabh Mittal, Twinkle Mittal, Rakendu Mouli, Sam C.S.",
+                    "album": "Mahavatar Narsimha (Telugu) (Original Motion Picture Soundtrack)",
+                    "yt_id": "JDwmC5bNtAg"
+                },
+                "malayalam": {
+                    "title": "Om Namo Bhagavate Vasudevaya",
+                    "id": "qG1W5zUR",
+                    "duration_sec": 216,
+                    "singers": "Manu Vardhan, Saurabh Mittal, Twinkle Mittal, Sam C.S., Aniruddha Sastry, Vijay Prakash",
+                    "album": "Mahavatar Narsimha (Malayalam) (Original Motion Picture Soundtrack)",
+                    "yt_id": "zsfMidgGvzA"
+                }
+            }
+        },
+        {
+            "slug": "hari_ki_gatha",
+            "canonical_title": "Hari Ki Gatha",
+            "approx_duration_sec": 252,
+            "versions": {
+                "hindi": {
+                    "title": "Hari Ki Gatha",
+                    "id": "aDWJtEqT",
+                    "duration_sec": 252,
+                    "singers": "The Shloka, Sam C.S., R.P. Krishaang, V. Shivathmika, Rihana",
+                    "album": "Mahavatar Narsimha (Hindi) (Original Motion Picture Soundtrack)",
+                    "yt_id": "_tQVk0eo3AU"
+                },
+                "kannada": {
+                    "title": "Hariya Kathe",
+                    "id": "JldSCGvJ",
+                    "duration_sec": 252,
+                    "singers": "The Shloka, Aniruddha Sastry, Sam C.S., R.P. Krishaang, V. Shivathmika, Rihana",
+                    "album": "Mahavatar Narsimha (Kannada) (Original Motion Picture Soundtrack)",
+                    "yt_id": "MqOmx5rUyu0"
+                },
+                "tamil": {
+                    "title": "Solven Kelu Hariyin Leelai",
+                    "id": "k8nmKXIa",
+                    "duration_sec": 252,
+                    "singers": "The Shloka, D. Mohan Kumar, Sam C.S., R.P. Krishaang, V. Shivathmika, Rihana",
+                    "album": "Mahavatar Narsimha (Tamil) (Original Motion Picture Soundtrack)",
+                    "yt_id": "s6UumP4a384"
+                },
+                "telugu": {
+                    "title": "Vinan Dila Hari Kadhalni",
+                    "id": "4am8ojtb",
+                    "duration_sec": 252,
+                    "singers": "The Shloka, Rakendu Mouli, Sam C.S., R.P. Krishaang, V. Shivathmika, Rihana",
+                    "album": "Mahavatar Narsimha (Telugu) (Original Motion Picture Soundtrack)",
+                    "yt_id": "BT4lrAgYPuc"
+                },
+                "malayalam": {
+                    "title": "Hariyude Katha",
+                    "id": "zpvDbSN0",
+                    "duration_sec": 252,
+                    "singers": "The Shloka, Manu Vardhan, Sam C.S., R.P. Krishaang, V. Shivathmika, Rihana",
+                    "album": "Mahavatar Narsimha (Malayalam) (Original Motion Picture Soundtrack)",
+                    "yt_id": "7hcwEkkaOr8"
+                }
+            }
+        },
+        {
+            "slug": "jag_mein_tera_naam_ho",
+            "canonical_title": "Jag Mein Tera Naam Ho",
+            "approx_duration_sec": 240,
+            "versions": {
+                "hindi": {
+                    "title": "Jag Mein Tera Naam Ho",
+                    "id": "H5C35Rzc",
+                    "duration_sec": 240,
+                    "singers": "The Shloka, Sam C.S., Chinmayi",
+                    "album": "Mahavatar Narsimha (Hindi) (Original Motion Picture Soundtrack)",
+                    "yt_id": "5SqL3hkM-mc"
+                },
+                "kannada": {
+                    "title": "Nannaliruva Praana Nee",
+                    "id": "A4XWK142",
+                    "duration_sec": 243,
+                    "singers": "The Shloka, Aniruddha Sastry, Sam C.S., Chinmayi",
+                    "album": "Mahavatar Narsimha (Kannada) (Original Motion Picture Soundtrack)",
+                    "yt_id": "2WsYPV9ZKzM"
+                },
+                "tamil": {
+                    "title": "Annai Anbu Seyane",
+                    "id": "aw64d0nh",
+                    "duration_sec": 243,
+                    "singers": "The Shloka, D. Mohan Kumar, Sam C.S., GAYATHRY RAJIV",
+                    "album": "Mahavatar Narsimha (Tamil) (Original Motion Picture Soundtrack)",
+                    "yt_id": "uS7pAtAA8VA"
+                },
+                "telugu": {
+                    "title": "Thanuvu Mosina Praanamaa",
+                    "id": "Vfdof6el",
+                    "duration_sec": 243,
+                    "singers": "Chinmayi Sripada, The Shloka, Rakendu Mouli, Sam C.S.",
+                    "album": "Mahavatar Narsimha (Telugu) (Original Motion Picture Soundtrack)",
+                    "yt_id": "q_h66d0DHlY"
+                },
+                "malayalam": {
+                    "title": "Lokhamengum Ningalude Peru Nilanilkatte",
+                    "id": "P5qb7rRQ",
+                    "duration_sec": 243,
+                    "singers": "The Shloka, Manu Vardhan, Sam C.S., GAYATHRY RAJIV",
+                    "album": "Mahavatar Narsimha (Malayalam) (Original Motion Picture Soundtrack)",
+                    "yt_id": "J1EsH26oJDQ"
+                }
+            }
+        },
+        {
+            "slug": "asura_theme",
+            "canonical_title": "Asura Theme",
+            "approx_duration_sec": 138,
+            "versions": {
+                "hindi": {
+                    "title": "Asura Theme",
+                    "id": "Igk84FL0",
+                    "duration_sec": 138,
+                    "singers": "The Shloka, Sam C.S.",
+                    "album": "Mahavatar Narsimha (Hindi) (Original Motion Picture Soundtrack)",
+                    "yt_id": "aUehIs_dwNs"
+                },
+                "kannada": {
+                    "title": "Asura Theme",
+                    "id": "InEtwcZe",
+                    "duration_sec": 140,
+                    "singers": "Aniruddha Sastry, The Shloka, Sam C.S.",
+                    "album": "Mahavatar Narsimha (Kannada) (Original Motion Picture Soundtrack)",
+                    "yt_id": "aUehIs_dwNs"
+                },
+                "tamil": {
+                    "title": "Asura Theme",
+                    "id": "79GJhZ8L",
+                    "duration_sec": 140,
+                    "singers": "The Shloka, D. Mohan Kumar, Sam C.S., Aniruddha Sastry",
+                    "album": "Mahavatar Narsimha (Tamil) (Original Motion Picture Soundtrack)",
+                    "yt_id": "aUehIs_dwNs"
+                },
+                "telugu": {
+                    "title": "Asura Theme",
+                    "id": "E7lXjIXX",
+                    "duration_sec": 140,
+                    "singers": "The Shloka, Rakendu Mouli, Sam C.S., Aniruddha Sastry",
+                    "album": "Mahavatar Narsimha (Telugu) (Original Motion Picture Soundtrack)",
+                    "yt_id": "aUehIs_dwNs"
+                },
+                "malayalam": {
+                    "title": "Asura Theme",
+                    "id": "VB0qC5XO",
+                    "duration_sec": 140,
+                    "singers": "The Shloka, Manu Vardhan, Sam C.S., Aniruddha Sastry",
+                    "album": "Mahavatar Narsimha (Malayalam) (Original Motion Picture Soundtrack)",
+                    "yt_id": "aUehIs_dwNs"
+                }
+            }
+        },
+        {
+            "slug": "namaste_narsimha_aarti_version",
+            "canonical_title": "Namaste Narsimha - Aarti Version",
+            "approx_duration_sec": 198,
+            "versions": {
+                "hindi": {
+                    "title": "Namaste Narsimha - Aarti Version",
+                    "id": "X2LgL6UO",
+                    "duration_sec": 198,
+                    "singers": "Sam C.S., Aparna Harikumar",
+                    "album": "Mahavatar Narsimha (Hindi) (Original Motion Picture Soundtrack)",
+                    "yt_id": "KS36woIog3w"
+                },
+                "kannada": {
+                    "title": "Namaste Narsimha - Aarti Version",
+                    "id": "0hv2zTHl",
+                    "duration_sec": 198,
+                    "singers": "VyasDeva, Jayadeva Goswami (Traditional), Sam C.S., Aparna Harikumar",
+                    "album": "Mahavatar Narsimha (Kannada) (Original Motion Picture Soundtrack)",
+                    "yt_id": "KS36woIog3w"
+                },
+                "tamil": {
+                    "title": "Namaste Narsimha - Aarti Version",
+                    "id": "ZW66WqA5",
+                    "duration_sec": 198,
+                    "singers": "VyasDeva, Jayadeva Goswami (Traditional), Sam C.S., Aparna Harikumar",
+                    "album": "Mahavatar Narsimha (Tamil) (Original Motion Picture Soundtrack)",
+                    "yt_id": "KS36woIog3w"
+                },
+                "telugu": {
+                    "title": "Namaste Narsimha - Aarti Version",
+                    "id": "AtNTzpWO",
+                    "duration_sec": 198,
+                    "singers": "VyasDeva, ayadeva Goswami (Traditional), Sam C.S., Aparna Harikumar",
+                    "album": "Mahavatar Narsimha (Telugu) (Original Motion Picture Soundtrack)",
+                    "yt_id": "KS36woIog3w"
+                },
+                "malayalam": {
+                    "title": "Namaste Narsimha - Aarti Version",
+                    "id": "OAdIsfjx",
+                    "duration_sec": 198,
+                    "singers": "VyasDeva, Sam C.S., Aparna Harikumar, Jayadeva Goswami (Traditional)",
+                    "album": "Mahavatar Narsimha (Malayalam) (Original Motion Picture Soundtrack)",
+                    "yt_id": "KS36woIog3w"
+                }
+            }
+        }
+    ]
+}

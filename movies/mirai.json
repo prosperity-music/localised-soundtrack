@@ -1,232 +1,237 @@
 {
-    "movie":  "Mirai",
-    "movie_slug":  "mirai",
-    "year":  2025,
-    "music_director":  "Gowra Hari",
-    "languages":  [
-                      "telugu",
-                      "hindi",
-                      "tamil",
-                      "kannada",
-                      "malayalam"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "vibe_undi_telugu",
-                      "canonical_title":  "Vibe Undi (From \"Mirai\") [Telugu]",
-                      "approx_duration_sec":  202,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Vibe Undi (From \"Mirai\") [Telugu]",
-                                                      "id":  "ClWk-SLl",
-                                                      "duration_sec":  202,
-                                                      "singers":  "GowraHari, Armaan Malik, Krishna Kanth",
-                                                      "album":  "Vibe Undi (From \"Mirai\") [Telugu]",
-                                                      "yt_id":  "sUuLY8-LjKM",
-                                                      "alt_yt_ids":  [
-                                                                         "5TdfVtjELzY"
-                                                                     ]
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Vibe Hai Baby (From \"Mirai\") [Hindi]",
-                                                     "id":  "EYk35Ymd",
-                                                     "duration_sec":  202,
-                                                     "singers":  "GowraHari, Armaan Malik, Riturraj Tripathii",
-                                                     "album":  "Vibe Hai Baby (From \"Mirai\") [Hindi]",
-                                                     "yt_id":  "lO3cQAEiNhw",
-                                                     "alt_yt_ids":  [
-                                                                        "SFsWtcpH_lc"
-                                                                    ]
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Vibe Irukku Baby (From \"Mirai\") [Tamil]",
-                                                     "id":  "-8SE-xaM",
-                                                     "duration_sec":  206,
-                                                     "singers":  "D.Mohan Kumar, GowraHari, Saicharan Bhaskaruni",
-                                                     "album":  "Vibe Irukku Baby (From \"Mirai\") [Tamil]",
-                                                     "yt_id":  "Vu_6HHT3aq0"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Vibe Aithe Baby (From \"Mirai\") [Kannada]",
-                                                       "id":  "tFpEPlKX",
-                                                       "duration_sec":  202,
-                                                       "singers":  "GowraHari, Armaan Malik, Varadaraj Chikkaballapura",
-                                                       "album":  "Vibe Aithe Baby (From \"Mirai\") [Kannada]",
-                                                       "yt_id":  "AdYVlW9qJ9Y"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Vibe Undu Baby (From \"Mirai\") [Malayalam]",
-                                                         "id":  "u98vIvyA",
-                                                         "duration_sec":  205,
-                                                         "singers":  "GowraHari, Saicharan Bhaskaruni, Manu Vardhan",
-                                                         "album":  "Vibe Undu Baby (From \"Mirai\") [Malayalam]",
-                                                         "yt_id":  "Ie4tyDHB4Yo",
-                                                         "alt_yt_ids":  [
-                                                                            "ncd3neZHomc"
-                                                                        ]
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "jaithraya_telugu",
-                      "canonical_title":  "Jaithraya (From \"Mirai\") [Telugu]",
-                      "approx_duration_sec":  175,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Jaithraya (From \"Mirai\") [Telugu]",
-                                                      "id":  "6rGwjFgK",
-                                                      "duration_sec":  175,
-                                                      "singers":  "GowraHari, Shankar Mahadevan, Chandra Bose",
-                                                      "album":  "Jaithraya (From \"Mirai\") [Telugu]",
-                                                      "yt_id":  "WF0Bhvln3ms",
-                                                      "alt_yt_ids":  [
-                                                                         "fI6QneQDVgM"
-                                                                     ]
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Jaithraya (From \"Mirai\") [Hindi]",
-                                                     "id":  "OTRKnzvy",
-                                                     "duration_sec":  175,
-                                                     "singers":  "GowraHari, Shankar Mahadevan, Riturraj Tripathii",
-                                                     "album":  "Jaithraya (From \"Mirai\") [Hindi]",
-                                                     "yt_id":  "v_-F5iq92iY"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Jaithraya (From \"Mirai\") [Tamil]",
-                                                     "id":  "_m7-9qax",
-                                                     "duration_sec":  177,
-                                                     "singers":  "GowraHari, Ram Thirupalli, Sabitha Selvakumar, Sunandhan",
-                                                     "album":  "Jaithraya (From \"Mirai\") [Tamil]",
-                                                     "yt_id":  "EDiUYC68NJU"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Jaithraya (From \"Mirai\") [Kannada]",
-                                                       "id":  "7RiBeX_z",
-                                                       "duration_sec":  175,
-                                                       "singers":  "GowraHari, Shankar Mahadevan, Varadaraj Chikkaballapura",
-                                                       "album":  "Jaithraya (From \"Mirai\") [Kannada]",
-                                                       "yt_id":  "lws6Thkq8to"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Jaithraya (From \"Mirai\") [Malayalam]",
-                                                         "id":  "YH1DMrG_",
-                                                         "duration_sec":  177,
-                                                         "singers":  "GowraHari, Manu Vardhan, Nimmi Chakkingal, Shivani",
-                                                         "album":  "Jaithraya (From \"Mirai\") [Malayalam]",
-                                                         "yt_id":  "upmvmCtF7E0",
-                                                         "alt_yt_ids":  [
-                                                                            "DOoszVonxAY"
-                                                                        ]
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "the_mother_song_telugu",
-                      "canonical_title":  "The Mother Song (From \"Mirai\") [Telugu]",
-                      "approx_duration_sec":  130,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "The Mother Song (From \"Mirai\") [Telugu]",
-                                                      "id":  "3_IGa98p",
-                                                      "duration_sec":  130,
-                                                      "singers":  "GowraHari, Harini Ivaturi, Saicharan Bhaskaruni, Harshavardhan Chavali, Chaitu Satsangi",
-                                                      "album":  "The Mother Song (From \"Mirai\") [Telugu]",
-                                                      "yt_id":  "P_pO9f_g2Vw"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "The Mother Song (From \"Mirai\") [Hindi]",
-                                                     "id":  "WH86pUxs",
-                                                     "duration_sec":  131,
-                                                     "singers":  "GowraHari, Harini Ivaturi, Saicharan Bhaskaruni, Harshavardhan Chavali, Chaitu Satsangi, Riturraj Tripathii",
-                                                     "album":  "The Mother Song (From \"Mirai\") [Hindi]",
-                                                     "yt_id":  "v_-F5iq92iY"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "The Mother Song (From \"Mirai\") [Tamil]",
-                                                     "id":  "N0J93s0e",
-                                                     "duration_sec":  130,
-                                                     "singers":  "D.Mohan Kumar, GowraHari, Sabitha Selvakumar, Ram Thirupalli, Sunandhan, Prathiban",
-                                                     "album":  "The Mother Song (From \"Mirai\") [Tamil]",
-                                                     "yt_id":  "4kkgYkGifuQ",
-                                                     "alt_yt_ids":  [
-                                                                        "tbN-ETTCKkQ"
-                                                                    ]
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "The Mother Song (From \"Mirai\") [Kannada]",
-                                                       "id":  "e_8SIfLO",
-                                                       "duration_sec":  130,
-                                                       "singers":  "GowraHari, Harini Ivaturi, Saicharan Bhaskaruni, Harshavardhan Chavali, Chaitu Satsangi, Varadaraj Chikkaballapura",
-                                                       "album":  "The Mother Song (From \"Mirai\") [Kannada]",
-                                                       "yt_id":  "77F-Mcy1doU",
-                                                       "alt_yt_ids":  [
-                                                                          "ACO1JdOpvGo"
-                                                                      ]
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "The Mother Song (From \"Mirai\") [Malayalam]",
-                                                         "id":  "adWl3coQ",
-                                                         "duration_sec":  130,
-                                                         "singers":  "GowraHari, Ranjith Kuthanur, Nimmi Chakkingal, Manuvardhan",
-                                                         "album":  "The Mother Song (From \"Mirai\") [Malayalam]",
-                                                         "yt_id":  "cyjqIwmGx-4"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "rudhira_magadha",
-                      "canonical_title":  "Rudhira Magadha (From \"Mirai\")",
-                      "approx_duration_sec":  58,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Rudhira Magadha (From \"Mirai\")",
-                                                      "id":  "ZUDg0Cff",
-                                                      "duration_sec":  58,
-                                                      "singers":  "GowraHari, Saicharan Bhaskaruni, Harshavardhan Chavali, Chaitu Satsangi",
-                                                      "album":  "Rudhira Magadha (From \"Mirai\")",
-                                                      "yt_id":  "gXaCI0dJDj8",
-                                                      "alt_yt_ids":  [
-                                                                         "XXxpHzwPlQY"
-                                                                     ]
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "sri_rama_sambhavam",
-                      "canonical_title":  "Sri Rama Sambhavam (From \"Mirai\")",
-                      "approx_duration_sec":  145,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Sri Rama Sambhavam (From \"Mirai\")",
-                                                      "id":  "KuPmd1iK",
-                                                      "duration_sec":  145,
-                                                      "singers":  "GowraHari, Saicharan Bhaskaruni",
-                                                      "album":  "Sri Rama Sambhavam (From \"Mirai\")",
-                                                      "yt_id":  "iddCsp34hb8",
-                                                      "alt_yt_ids":  [
-                                                                         "SDqtCTgkzss",
-                                                                         "Cfq5pEASK4w"
-                                                                     ]
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "the_black_sword_anthem",
-                      "canonical_title":  "The Black Sword Anthem (From \"Mirai\")",
-                      "approx_duration_sec":  84,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "The Black Sword Anthem (From \"Mirai\")",
-                                                      "id":  "2olgTJK5",
-                                                      "duration_sec":  84,
-                                                      "singers":  "GowraHari, Saicharan Bhaskaruni",
-                                                      "album":  "The Black Sword Anthem (From \"Mirai\")",
-                                                      "yt_id":  "di4jqEc3vVs",
-                                                      "alt_yt_ids":  [
-                                                                         "iyEopJnB8WQ"
-                                                                     ]
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Mirai",
+    "movie_slug": "mirai",
+    "year": 2025,
+    "music_director": "Gowra Hari",
+    "languages": [
+        "telugu",
+        "hindi",
+        "tamil",
+        "kannada",
+        "malayalam"
+    ],
+    "songs": [
+        {
+            "slug": "vibe_undi_telugu",
+            "canonical_title": "Vibe Undi (From \"Mirai\") [Telugu]",
+            "approx_duration_sec": 202,
+            "versions": {
+                "telugu": {
+                    "title": "Vibe Undi (From \"Mirai\") [Telugu]",
+                    "id": "ClWk-SLl",
+                    "duration_sec": 202,
+                    "singers": "GowraHari, Armaan Malik, Krishna Kanth",
+                    "album": "Vibe Undi (From \"Mirai\") [Telugu]",
+                    "yt_id": "sUuLY8-LjKM",
+                    "alt_yt_ids": [
+                        "5TdfVtjELzY"
+                    ]
+                },
+                "hindi": {
+                    "title": "Vibe Hai Baby (From \"Mirai\") [Hindi]",
+                    "id": "EYk35Ymd",
+                    "duration_sec": 202,
+                    "singers": "GowraHari, Armaan Malik, Riturraj Tripathii",
+                    "album": "Vibe Hai Baby (From \"Mirai\") [Hindi]",
+                    "yt_id": "lO3cQAEiNhw",
+                    "alt_yt_ids": [
+                        "SFsWtcpH_lc"
+                    ]
+                },
+                "tamil": {
+                    "title": "Vibe Irukku Baby (From \"Mirai\") [Tamil]",
+                    "id": "-8SE-xaM",
+                    "duration_sec": 206,
+                    "singers": "D.Mohan Kumar, GowraHari, Saicharan Bhaskaruni",
+                    "album": "Vibe Irukku Baby (From \"Mirai\") [Tamil]",
+                    "yt_id": "Vu_6HHT3aq0"
+                },
+                "kannada": {
+                    "title": "Vibe Aithe Baby (From \"Mirai\") [Kannada]",
+                    "id": "tFpEPlKX",
+                    "duration_sec": 202,
+                    "singers": "GowraHari, Armaan Malik, Varadaraj Chikkaballapura",
+                    "album": "Vibe Aithe Baby (From \"Mirai\") [Kannada]",
+                    "yt_id": "AdYVlW9qJ9Y"
+                },
+                "malayalam": {
+                    "title": "Vibe Undu Baby (From \"Mirai\") [Malayalam]",
+                    "id": "u98vIvyA",
+                    "duration_sec": 205,
+                    "singers": "GowraHari, Saicharan Bhaskaruni, Manu Vardhan",
+                    "album": "Vibe Undu Baby (From \"Mirai\") [Malayalam]",
+                    "yt_id": "Ie4tyDHB4Yo",
+                    "alt_yt_ids": [
+                        "ncd3neZHomc"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "jaithraya_telugu",
+            "canonical_title": "Jaithraya (From \"Mirai\") [Telugu]",
+            "approx_duration_sec": 175,
+            "versions": {
+                "telugu": {
+                    "title": "Jaithraya (From \"Mirai\") [Telugu]",
+                    "id": "6rGwjFgK",
+                    "duration_sec": 175,
+                    "singers": "GowraHari, Shankar Mahadevan, Chandra Bose",
+                    "album": "Jaithraya (From \"Mirai\") [Telugu]",
+                    "yt_id": "WF0Bhvln3ms",
+                    "alt_yt_ids": [
+                        "fI6QneQDVgM"
+                    ]
+                },
+                "hindi": {
+                    "title": "Jaithraya (From \"Mirai\") [Hindi]",
+                    "id": "OTRKnzvy",
+                    "duration_sec": 175,
+                    "singers": "GowraHari, Shankar Mahadevan, Riturraj Tripathii",
+                    "album": "Jaithraya (From \"Mirai\") [Hindi]",
+                    "yt_id": "v_-F5iq92iY"
+                },
+                "tamil": {
+                    "title": "Jaithraya (From \"Mirai\") [Tamil]",
+                    "id": "_m7-9qax",
+                    "duration_sec": 177,
+                    "singers": "GowraHari, Ram Thirupalli, Sabitha Selvakumar, Sunandhan",
+                    "album": "Jaithraya (From \"Mirai\") [Tamil]",
+                    "yt_id": "EDiUYC68NJU"
+                },
+                "kannada": {
+                    "title": "Jaithraya (From \"Mirai\") [Kannada]",
+                    "id": "7RiBeX_z",
+                    "duration_sec": 175,
+                    "singers": "GowraHari, Shankar Mahadevan, Varadaraj Chikkaballapura",
+                    "album": "Jaithraya (From \"Mirai\") [Kannada]",
+                    "yt_id": "lws6Thkq8to"
+                },
+                "malayalam": {
+                    "title": "Jaithraya (From \"Mirai\") [Malayalam]",
+                    "id": "YH1DMrG_",
+                    "duration_sec": 177,
+                    "singers": "GowraHari, Manu Vardhan, Nimmi Chakkingal, Shivani",
+                    "album": "Jaithraya (From \"Mirai\") [Malayalam]",
+                    "yt_id": "upmvmCtF7E0",
+                    "alt_yt_ids": [
+                        "DOoszVonxAY"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "the_mother_song_telugu",
+            "canonical_title": "The Mother Song (From \"Mirai\") [Telugu]",
+            "approx_duration_sec": 130,
+            "versions": {
+                "telugu": {
+                    "title": "The Mother Song (From \"Mirai\") [Telugu]",
+                    "id": "3_IGa98p",
+                    "duration_sec": 130,
+                    "singers": "GowraHari, Harini Ivaturi, Saicharan Bhaskaruni, Harshavardhan Chavali, Chaitu Satsangi",
+                    "album": "The Mother Song (From \"Mirai\") [Telugu]",
+                    "yt_id": "P_pO9f_g2Vw"
+                },
+                "hindi": {
+                    "title": "The Mother Song (From \"Mirai\") [Hindi]",
+                    "id": "WH86pUxs",
+                    "duration_sec": 131,
+                    "singers": "GowraHari, Harini Ivaturi, Saicharan Bhaskaruni, Harshavardhan Chavali, Chaitu Satsangi, Riturraj Tripathii",
+                    "album": "The Mother Song (From \"Mirai\") [Hindi]",
+                    "yt_id": "v_-F5iq92iY"
+                },
+                "tamil": {
+                    "title": "The Mother Song (From \"Mirai\") [Tamil]",
+                    "id": "N0J93s0e",
+                    "duration_sec": 130,
+                    "singers": "D.Mohan Kumar, GowraHari, Sabitha Selvakumar, Ram Thirupalli, Sunandhan, Prathiban",
+                    "album": "The Mother Song (From \"Mirai\") [Tamil]",
+                    "yt_id": "4kkgYkGifuQ",
+                    "alt_yt_ids": [
+                        "tbN-ETTCKkQ"
+                    ]
+                },
+                "kannada": {
+                    "title": "The Mother Song (From \"Mirai\") [Kannada]",
+                    "id": "e_8SIfLO",
+                    "duration_sec": 130,
+                    "singers": "GowraHari, Harini Ivaturi, Saicharan Bhaskaruni, Harshavardhan Chavali, Chaitu Satsangi, Varadaraj Chikkaballapura",
+                    "album": "The Mother Song (From \"Mirai\") [Kannada]",
+                    "yt_id": "77F-Mcy1doU",
+                    "alt_yt_ids": [
+                        "ACO1JdOpvGo"
+                    ]
+                },
+                "malayalam": {
+                    "title": "The Mother Song (From \"Mirai\") [Malayalam]",
+                    "id": "adWl3coQ",
+                    "duration_sec": 130,
+                    "singers": "GowraHari, Ranjith Kuthanur, Nimmi Chakkingal, Manuvardhan",
+                    "album": "The Mother Song (From \"Mirai\") [Malayalam]",
+                    "yt_id": "cyjqIwmGx-4"
+                }
+            }
+        },
+        {
+            "slug": "rudhira_magadha",
+            "canonical_title": "Rudhira Magadha (From \"Mirai\")",
+            "approx_duration_sec": 58,
+            "versions": {
+                "telugu": {
+                    "title": "Rudhira Magadha (From \"Mirai\")",
+                    "id": "ZUDg0Cff",
+                    "duration_sec": 58,
+                    "singers": "GowraHari, Saicharan Bhaskaruni, Harshavardhan Chavali, Chaitu Satsangi",
+                    "album": "Rudhira Magadha (From \"Mirai\")",
+                    "yt_id": "gXaCI0dJDj8",
+                    "alt_yt_ids": [
+                        "XXxpHzwPlQY"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "sri_rama_sambhavam",
+            "canonical_title": "Sri Rama Sambhavam (From \"Mirai\")",
+            "approx_duration_sec": 145,
+            "versions": {
+                "telugu": {
+                    "title": "Sri Rama Sambhavam (From \"Mirai\")",
+                    "id": "KuPmd1iK",
+                    "duration_sec": 145,
+                    "singers": "GowraHari, Saicharan Bhaskaruni",
+                    "album": "Sri Rama Sambhavam (From \"Mirai\")",
+                    "yt_id": "iddCsp34hb8",
+                    "alt_yt_ids": [
+                        "SDqtCTgkzss",
+                        "Cfq5pEASK4w"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "the_black_sword_anthem",
+            "canonical_title": "The Black Sword Anthem (From \"Mirai\")",
+            "approx_duration_sec": 84,
+            "versions": {
+                "telugu": {
+                    "title": "The Black Sword Anthem (From \"Mirai\")",
+                    "id": "2olgTJK5",
+                    "duration_sec": 84,
+                    "singers": "GowraHari, Saicharan Bhaskaruni",
+                    "album": "The Black Sword Anthem (From \"Mirai\")",
+                    "yt_id": "di4jqEc3vVs",
+                    "alt_yt_ids": [
+                        "iyEopJnB8WQ"
+                    ]
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/1Xw1Gh4XTWwrkIIISOGFBMPvO8.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/28mjgY8UHW96JtOmpgc9lZt5ZFq.jpg"
+    }
 }

@@ -1,0 +1,132 @@
+{
+    "movie": "Oopiri / Thozha",
+    "movie_slug": "oopiri",
+    "year": 2016,
+    "music_director": "Gopi Sunder",
+    "languages": [
+        "telugu",
+        "tamil"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/cEtdt05J72tt5GgRgFAlpgznFMz.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/iXsJEdk1P3V2cm2TSRBuG8ZS1pz.jpg"
+    },
+    "songs": [
+        {
+            "slug": "baby_aagodhu",
+            "canonical_title": "Baby Aagodhu",
+            "approx_duration_sec": 155,
+            "versions": {
+                "telugu": {
+                    "title": "Baby Aagodhu",
+                    "id": "gyfJ_vTV",
+                    "duration_sec": 155,
+                    "singers": "Shankar Mahadevan, Gopi Sunder",
+                    "album": "Oopiri",
+                    "yt_id": "Kuv3QalBFVk"
+                },
+                "tamil": {
+                    "title": "Baby Odadhay",
+                    "id": "HQpFMGKV",
+                    "duration_sec": 155,
+                    "singers": "Shankar Mahadevan, Gopi Sunder",
+                    "album": "Thozha",
+                    "yt_id": "BIByHfIb6VY"
+                }
+            }
+        },
+        {
+            "slug": "ayyo_ayyo",
+            "canonical_title": "Ayyo Ayyo",
+            "approx_duration_sec": 226,
+            "versions": {
+                "telugu": {
+                    "title": "Ayyo Ayyo",
+                    "id": "4w-QFI5Y",
+                    "duration_sec": 226,
+                    "singers": "Ranjith, Suchitra, Gopi Sunder",
+                    "album": "Oopiri",
+                    "yt_id": "nJh5AL9cVz0"
+                },
+                "tamil": {
+                    "title": "Eiffel Melay",
+                    "id": "b26rQAcj",
+                    "duration_sec": 227,
+                    "singers": "Ranjith, Suchitra, Gopi Sunder",
+                    "album": "Thozha",
+                    "yt_id": "zwIPEPlW5Q8"
+                }
+            }
+        },
+        {
+            "slug": "nuvemichavo",
+            "canonical_title": "Nuvemichavo",
+            "approx_duration_sec": 125,
+            "versions": {
+                "telugu": {
+                    "title": "Nuvemichavo",
+                    "id": "Vqfyad24",
+                    "duration_sec": 125,
+                    "singers": "Vijay Prakash, Gopi Sunder",
+                    "album": "Oopiri",
+                    "yt_id": "wvEbHsrwKpU"
+                },
+                "tamil": {
+                    "title": "Enadhuyirae",
+                    "id": "PUXjS3S_",
+                    "duration_sec": 125,
+                    "singers": "Vijay Prakash, Gopi Sunder",
+                    "album": "Thozha",
+                    "yt_id": "rcdMauXs_0w"
+                }
+            }
+        },
+        {
+            "slug": "podham",
+            "canonical_title": "Podham",
+            "approx_duration_sec": 283,
+            "versions": {
+                "telugu": {
+                    "title": "Podham",
+                    "id": "TBSo88ei",
+                    "duration_sec": 283,
+                    "singers": "Haricharan, Gopi Sunder",
+                    "album": "Oopiri",
+                    "yt_id": "OVz4LKfltzI"
+                },
+                "tamil": {
+                    "title": "Pudhidhaa",
+                    "id": "p2hSMTKN",
+                    "duration_sec": 283,
+                    "singers": "Karthik, Gopi Sunder",
+                    "album": "Thozha",
+                    "yt_id": "pYBk3IGaIOg"
+                }
+            }
+        },
+        {
+            "slug": "eppudu",
+            "canonical_title": "Eppudu",
+            "approx_duration_sec": 285,
+            "versions": {
+                "telugu": {
+                    "title": "Eppudu",
+                    "id": "uMkKsry2",
+                    "duration_sec": 285,
+                    "singers": "Karthik, Gopi Sunder",
+                    "album": "Oopiri",
+                    "yt_id": "Ni8REMwOEJc"
+                },
+                "tamil": {
+                    "title": "Thozhaa",
+                    "id": "gLOCOhKj",
+                    "duration_sec": 284,
+                    "singers": "Anirudh Ravichander, Haricharan, Gopi Sunder",
+                    "album": "Thozha",
+                    "yt_id": "JS4WziQgkHg"
+                }
+            }
+        }
+    ]
+}

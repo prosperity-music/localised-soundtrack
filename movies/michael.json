@@ -1,127 +1,139 @@
-﻿{
-    "movie":  "Michael",
-    "movie_slug":  "michael",
-    "year":  2023,
-    "music_director":  "Sam C. S.",
-    "languages":  [
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "nee_podhum_enaku",
-                      "canonical_title":  "Nee Podhum Enaku",
-                      "approx_duration_sec":  226,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Nee Podhum Enaku",
-                                                     "id":  "zYTX0KO9",
-                                                     "duration_sec":  226,
-                                                     "singers":  "Pradeep Kumar",
-                                                     "album":  "Michael (Tamil)",
-                                                     "yt_id":  "0fy1ocH0wHY"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Neevuntey Chaalu",
-                                                      "id":  "x181ewwD",
-                                                      "duration_sec":  228,
-                                                      "singers":  "Sid Sriram",
-                                                      "album":  "Michael (Telugu)",
-                                                      "yt_id":  "Mj0VKYuDp20"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "michael_theme_song_tamil",
-                      "canonical_title":  "Michael - Theme Song (Tamil)",
-                      "approx_duration_sec":  128,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Michael - Theme Song (Tamil)",
-                                                     "id":  "4D6T28TL",
-                                                     "duration_sec":  128,
-                                                     "singers":  "Sam C.S.",
-                                                     "album":  "Michael (Tamil)",
-                                                     "yt_id":  "cliV1cF2Rvk"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Michael - Theme Song (Telugu)",
-                                                      "id":  "g5AiTdp8",
-                                                      "duration_sec":  129,
-                                                      "singers":  "Sam C.S.",
-                                                      "album":  "Michael (Telugu)",
-                                                      "yt_id":  "GQaEtT7y77o"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "pammare",
-                      "canonical_title":  "Pammare",
-                      "approx_duration_sec":  184,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Pammare",
-                                                     "id":  "x6HBWOcH",
-                                                     "duration_sec":  184,
-                                                     "singers":  "Manasi Mm",
-                                                     "album":  "Michael (Tamil)",
-                                                     "yt_id":  "pgc65hbOChE"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Pammare",
-                                                      "id":  "R1eWcamp",
-                                                      "duration_sec":  184,
-                                                      "singers":  "Mangli",
-                                                      "album":  "Michael (Telugu)",
-                                                      "yt_id":  "g5N8EvH3tMA"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "por_por",
-                      "canonical_title":  "Por Por",
-                      "approx_duration_sec":  144,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Por Por",
-                                                     "id":  "7I3NK0tQ",
-                                                     "duration_sec":  144,
-                                                     "singers":  "Sam C.S.",
-                                                     "album":  "Michael (Tamil)",
-                                                     "yt_id":  "AuHsnjVa_2E"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Poru Poru",
-                                                      "id":  "naeaK3as",
-                                                      "duration_sec":  144,
-                                                      "singers":  "Sarath Santosh",
-                                                      "album":  "Michael (Telugu)",
-                                                      "yt_id":  "a38-aHj-INM"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "guardian_angel",
-                      "canonical_title":  "Guardian Angel",
-                      "approx_duration_sec":  211,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Guardian Angel",
-                                                     "id":  "4Z20efGD",
-                                                     "duration_sec":  211,
-                                                     "singers":  "Sharanya Gopinath",
-                                                     "album":  "Michael (Tamil)",
-                                                     "yt_id":  "sk-FJ-9NPPI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Guardian Angel",
-                                                      "id":  "TX-35myV",
-                                                      "duration_sec":  211,
-                                                      "singers":  "Sharanya Gopinath",
-                                                      "album":  "Michael (Telugu)",
-                                                      "yt_id":  "rxZhcNiaAaQ"
-                                                  }
-                                   }
-                  }
-              ]
+{
+    "movie": "Michael",
+    "movie_slug": "michael",
+    "year": 2023,
+    "music_director": "Sam C. S.",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "nee_podhum_enaku",
+            "canonical_title": "Nee Podhum Enaku",
+            "approx_duration_sec": 226,
+            "versions": {
+                "tamil": {
+                    "title": "Nee Podhum Enaku",
+                    "id": "zYTX0KO9",
+                    "duration_sec": 226,
+                    "singers": "Pradeep Kumar",
+                    "album": "Michael (Tamil)",
+                    "yt_id": "0fy1ocH0wHY"
+                },
+                "telugu": {
+                    "title": "Neevuntey Chaalu",
+                    "id": "x181ewwD",
+                    "duration_sec": 228,
+                    "singers": "Sid Sriram",
+                    "album": "Michael (Telugu)",
+                    "yt_id": "Mj0VKYuDp20"
+                }
+            }
+        },
+        {
+            "slug": "michael_theme_song_tamil",
+            "canonical_title": "Michael - Theme Song (Tamil)",
+            "approx_duration_sec": 128,
+            "versions": {
+                "tamil": {
+                    "title": "Michael - Theme Song (Tamil)",
+                    "id": "4D6T28TL",
+                    "duration_sec": 128,
+                    "singers": "Sam C.S.",
+                    "album": "Michael (Tamil)",
+                    "yt_id": "cliV1cF2Rvk"
+                },
+                "telugu": {
+                    "title": "Michael - Theme Song (Telugu)",
+                    "id": "g5AiTdp8",
+                    "duration_sec": 129,
+                    "singers": "Sam C.S.",
+                    "album": "Michael (Telugu)",
+                    "yt_id": "GQaEtT7y77o"
+                }
+            }
+        },
+        {
+            "slug": "pammare",
+            "canonical_title": "Pammare",
+            "approx_duration_sec": 184,
+            "versions": {
+                "tamil": {
+                    "title": "Pammare",
+                    "id": "x6HBWOcH",
+                    "duration_sec": 184,
+                    "singers": "Manasi Mm",
+                    "album": "Michael (Tamil)",
+                    "yt_id": "pgc65hbOChE"
+                },
+                "telugu": {
+                    "title": "Pammare",
+                    "id": "R1eWcamp",
+                    "duration_sec": 184,
+                    "singers": "Mangli",
+                    "album": "Michael (Telugu)",
+                    "yt_id": "g5N8EvH3tMA"
+                }
+            }
+        },
+        {
+            "slug": "por_por",
+            "canonical_title": "Por Por",
+            "approx_duration_sec": 144,
+            "versions": {
+                "tamil": {
+                    "title": "Por Por",
+                    "id": "7I3NK0tQ",
+                    "duration_sec": 144,
+                    "singers": "Sam C.S.",
+                    "album": "Michael (Tamil)",
+                    "yt_id": "AuHsnjVa_2E"
+                },
+                "telugu": {
+                    "title": "Poru Poru",
+                    "id": "naeaK3as",
+                    "duration_sec": 144,
+                    "singers": "Sarath Santosh",
+                    "album": "Michael (Telugu)",
+                    "yt_id": "a38-aHj-INM"
+                }
+            }
+        },
+        {
+            "slug": "guardian_angel",
+            "canonical_title": "Guardian Angel",
+            "approx_duration_sec": 211,
+            "versions": {
+                "tamil": {
+                    "title": "Guardian Angel",
+                    "id": "4Z20efGD",
+                    "duration_sec": 211,
+                    "singers": "Sharanya Gopinath",
+                    "album": "Michael (Tamil)",
+                    "yt_id": "sk-FJ-9NPPI"
+                },
+                "telugu": {
+                    "title": "Guardian Angel",
+                    "id": "TX-35myV",
+                    "duration_sec": 211,
+                    "singers": "Sharanya Gopinath",
+                    "album": "Michael (Telugu)",
+                    "yt_id": "rxZhcNiaAaQ"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/hc29Vk3n0cODX2e047WuK7yoafT.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/1kT1Kf2HtB1p14zybU0aYhEo0ts.jpg",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/jDnWn0Er1PCwInMar69RKN7Y5MM.jpg",
+            "kannada": "https://image.tmdb.org/t/p/original/aKPHch4lFZ27U54wtQlO1wsu5qW.jpg",
+            "malayalam": "https://image.tmdb.org/t/p/original/61xDuOxULT7F46mLtVt9UEu9x6.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/1kT1Kf2HtB1p14zybU0aYhEo0ts.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/qxrroe4zjiah9sJKZIxMBu0HMNx.jpg"
+        }
+    }
 }

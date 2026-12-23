@@ -1,0 +1,409 @@
+{
+    "movie": "Sita Ramam",
+    "movie_slug": "sita_ramam",
+    "year": 2022,
+    "music_director": "Vishal Chandrashekhar",
+    "languages": [
+        "telugu",
+        "tamil",
+        "malayalam",
+        "hindi"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/k38sLjhQsdLRJZCu3hIL7RcGo3A.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/t1O94ZBzsQXJihtVkrsStRLyUDR.jpg"
+    },
+    "songs": [
+        {
+            "slug": "oh_sita_hey_rama",
+            "canonical_title": "Oh Sita Hey Rama",
+            "approx_duration_sec": 246,
+            "versions": {
+                "telugu": {
+                    "title": "Oh Sita Hey Rama",
+                    "id": "k3GY2U1T",
+                    "duration_sec": 246,
+                    "singers": "Vishal Chandrashekhar, S.P. Charan, Ramya Behara, Anantha Sriram",
+                    "album": "Sita Ramam (Telugu) (Extended Version)",
+                    "yt_id": "KMiBHXUvPPQ"
+                },
+                "tamil": {
+                    "title": "Hey Sita Hey Rama",
+                    "id": "H3RZ4BjC",
+                    "duration_sec": 246,
+                    "singers": "Vishal Chandrashekhar, S.P. Charan, Sinduri",
+                    "album": "Sita Ramam (Tamil) (Extended Version)",
+                    "yt_id": "5XDBVX9cAAw"
+                },
+                "malayalam": {
+                    "title": "Pen Poove Thenvande",
+                    "id": "pi3IDAOI",
+                    "duration_sec": 246,
+                    "singers": "Vishal Chandrashekhar, Sharreth, Nithya Mammen",
+                    "album": "Sita Ramam (Malayalam) (Extended Version)",
+                    "yt_id": "9UyqFfrZp5c"
+                },
+                "hindi": {
+                    "title": "O Sita",
+                    "id": "63D-ekov",
+                    "duration_sec": 240,
+                    "singers": "Vishal Chandrashekhar, Hrishikesh Ranade, Anwesshaa Dattagupta",
+                    "album": "Sita Ramam (Hindi)",
+                    "yt_id": "v5k8ogylBgw"
+                }
+            }
+        },
+        {
+            "slug": "inthandham",
+            "canonical_title": "Inthandham",
+            "approx_duration_sec": 218,
+            "versions": {
+                "telugu": {
+                    "title": "Inthandham",
+                    "id": "rZNwAY0s",
+                    "duration_sec": 218,
+                    "singers": "Vishal Chandrashekhar, S.P. Charan, Krishna Kanth",
+                    "album": "Sita Ramam (Telugu) (Extended Version)",
+                    "yt_id": "9g2tgsYDUnE"
+                },
+                "tamil": {
+                    "title": "Kurumugil",
+                    "id": "OV69JO3U",
+                    "duration_sec": 218,
+                    "singers": "Vishal Chandrashekhar, Sai Vignesh, Madhan Karky",
+                    "album": "Sita Ramam (Tamil) (Extended Version)",
+                    "yt_id": "FLvxuM1_rDk"
+                },
+                "malayalam": {
+                    "title": "Aaromal",
+                    "id": "OVrqdlI-",
+                    "duration_sec": 218,
+                    "singers": "Vishal Chandrashekhar, Sooraj Santhosh",
+                    "album": "Sita Ramam (Malayalam) (Extended Version)",
+                    "yt_id": "UFpx4ha6hTE"
+                },
+                "hindi": {
+                    "title": "Sita Ramam (Theme)",
+                    "id": "tg0DDrlm",
+                    "duration_sec": 214,
+                    "singers": "Vishal Chandrashekhar",
+                    "album": "Sita Ramam (Hindi)",
+                    "yt_id": "uND-5Ywm3PQ"
+                }
+            }
+        },
+        {
+            "slug": "kaanunna_kalyanam",
+            "canonical_title": "Kaanunna Kalyanam",
+            "approx_duration_sec": 232,
+            "versions": {
+                "telugu": {
+                    "title": "Kaanunna Kalyanam",
+                    "id": "J9hkXgxX",
+                    "duration_sec": 232,
+                    "singers": "Vishal Chandrashekhar, Anurag Kulkarni, Sinduri Vishal, Sirivennela Seetharama Sastry",
+                    "album": "Sita Ramam (Telugu) (Extended Version)",
+                    "yt_id": "Q-XhCXUFA98"
+                },
+                "tamil": {
+                    "title": "Kannukkulle",
+                    "id": "AApzWq74",
+                    "duration_sec": 232,
+                    "singers": "Vishal Chandrashekhar, Haricharan, Sinduri Vishal",
+                    "album": "Sita Ramam (Tamil) (Extended Version)",
+                    "yt_id": "cEffKL-Cs4Q"
+                },
+                "malayalam": {
+                    "title": "Kannil Kannil",
+                    "id": "v2foD-u6",
+                    "duration_sec": 232,
+                    "singers": "Vishal Chandrashekhar, KS Harisankar, Sinduri Vishal",
+                    "album": "Sita Ramam (Malayalam) (Extended Version)",
+                    "yt_id": "rXrzsXsMD9s"
+                },
+                "hindi": {
+                    "title": "Dil Ka Pata",
+                    "id": "rsOxw2i2",
+                    "duration_sec": 229,
+                    "singers": "Vishal Chandrashekhar, Abhay Jodhpurkar, Sinduri Vishal",
+                    "album": "Sita Ramam (Hindi)",
+                    "yt_id": "cEkuUr0rbKw"
+                }
+            }
+        },
+        {
+            "slug": "oh_prema",
+            "canonical_title": "Oh Prema",
+            "approx_duration_sec": 208,
+            "versions": {
+                "telugu": {
+                    "title": "Oh Prema",
+                    "id": "XaFPcIJT",
+                    "duration_sec": 208,
+                    "singers": "Vishal Chandrashekhar, Kapil Kapilan, Chinmayi, Krishna Kanth",
+                    "album": "Sita Ramam (Telugu) (Extended Version)",
+                    "yt_id": "oxeBWr7smuM"
+                },
+                "tamil": {
+                    "title": "Piriyadhey",
+                    "id": "aqQ8yFdR",
+                    "duration_sec": 208,
+                    "singers": "Vishal Chandrashekhar, Chinmayi, Kapil Kapilan, Madhan Karky",
+                    "album": "Sita Ramam (Tamil) (Extended Version)",
+                    "yt_id": "7YigFqeMCIQ"
+                },
+                "malayalam": {
+                    "title": "Thirike Vaa",
+                    "id": "khAVi4uh",
+                    "duration_sec": 208,
+                    "singers": "Vishal Chandrashekhar, Kapil Kapilan, Anne Amie",
+                    "album": "Sita Ramam (Malayalam) (Extended Version)",
+                    "yt_id": "PBI99QLvYYA"
+                },
+                "hindi": {
+                    "title": "Dil Se Dil",
+                    "id": "O-OElbo6",
+                    "duration_sec": 212,
+                    "singers": "Vishal Chandrashekhar, Shashwat Singh, Manndar Cholkar",
+                    "album": "Sita Ramam (Hindi)",
+                    "yt_id": "XqeEeTe0ROI"
+                }
+            }
+        },
+        {
+            "slug": "eppudo_ninnu",
+            "canonical_title": "Eppudo Ninnu",
+            "approx_duration_sec": 169,
+            "versions": {
+                "telugu": {
+                    "title": "Eppudo Ninnu",
+                    "id": "HEwKUE_A",
+                    "duration_sec": 169,
+                    "singers": "Vishal Chandrashekhar, Yazin Nizar",
+                    "album": "Sita Ramam (Telugu) (Extended Version)",
+                    "yt_id": "3Ayxo71lnTw"
+                },
+                "tamil": {
+                    "title": "Uraiyum Theeyil",
+                    "id": "Sd3wiQZ6",
+                    "duration_sec": 169,
+                    "singers": "Vishal Chandrashekhar, Yazin Nizar, Madhan Karky",
+                    "album": "Sita Ramam (Tamil) (Extended Version)",
+                    "yt_id": "4BGGcFrsZDU"
+                },
+                "malayalam": {
+                    "title": "Ariyum Thorum",
+                    "id": "Nd2o4SYH",
+                    "duration_sec": 169,
+                    "singers": "Vishal Chandrashekhar, Yazin Nizar",
+                    "album": "Sita Ramam (Malayalam) (Extended Version)",
+                    "yt_id": "jxWzt3ptcg4"
+                },
+                "hindi": {
+                    "title": "Chitthi",
+                    "id": "IYzTB6u_",
+                    "duration_sec": 169,
+                    "singers": "Vishal Chandrashekhar, Yazin Nizar, Varun Grover",
+                    "album": "Sita Ramam (Hindi)",
+                    "yt_id": "Pz3dAMo6ibU"
+                }
+            }
+        },
+        {
+            "slug": "nene_aa_nene",
+            "canonical_title": "Nene Aa Nene",
+            "approx_duration_sec": 235,
+            "versions": {
+                "telugu": {
+                    "title": "Nene Aa Nene",
+                    "id": "eKCVxMCx",
+                    "duration_sec": 235,
+                    "singers": "Vishal Chandrashekhar, Hariharan, K. S. Chithra, Sinduri Vishal",
+                    "album": "Sita Ramam (Telugu) (Extended Version)",
+                    "yt_id": "SwNgkITpos8"
+                },
+                "tamil": {
+                    "title": "Thoodha",
+                    "id": "4lDwZdsF",
+                    "duration_sec": 235,
+                    "singers": "Vishal Chandrashekhar, Hariharan, K. S. Chithra, Sinduri Vishal, Madhan Karky",
+                    "album": "Sita Ramam (Tamil) (Extended Version)",
+                    "yt_id": "a9aQVlL5AJg"
+                },
+                "malayalam": {
+                    "title": "Njanaai",
+                    "id": "4f_Ub43K",
+                    "duration_sec": 235,
+                    "singers": "Vishal Chandrashekhar, Yazin Nizar, K. S. Chithra, Sinduri Vishal",
+                    "album": "Sita Ramam (Malayalam) (Extended Version)",
+                    "yt_id": "h2BFzhUC3XQ"
+                },
+                "hindi": {
+                    "title": "Aise Dhale Raat Re",
+                    "id": "XQ5tXJ6k",
+                    "duration_sec": 235,
+                    "singers": "Vishal Chandrashekhar, Shivam Pathak, Sinduri Vishal, Aanandi Joshi",
+                    "album": "Sita Ramam (Hindi)",
+                    "yt_id": "HJ2lw4xTBdM"
+                }
+            }
+        },
+        {
+            "slug": "yevarini_adaganu",
+            "canonical_title": "Yevarini Adaganu",
+            "approx_duration_sec": 147,
+            "versions": {
+                "telugu": {
+                    "title": "Yevarini Adaganu",
+                    "id": "94Gf4MT2",
+                    "duration_sec": 147,
+                    "singers": "Vishal Chandrashekhar, Yazin Nizar, Krishna Kanth",
+                    "album": "Sita Ramam (Telugu) (Extended Version)",
+                    "yt_id": "tt5AZpVY27I"
+                },
+                "tamil": {
+                    "title": "Kurunchiragu",
+                    "id": "F6s5jTJp",
+                    "duration_sec": 147,
+                    "singers": "Vishal Chandrashekhar, Aravind Annest, Madhan Karky",
+                    "album": "Sita Ramam (Tamil) (Extended Version)",
+                    "yt_id": "v1YBW2kEGgA"
+                },
+                "malayalam": {
+                    "title": "Oru Karayarike",
+                    "id": "IaP8JGBm",
+                    "duration_sec": 147,
+                    "singers": "Vishal Chandrashekhar, Shibi Srinivasan",
+                    "album": "Sita Ramam (Malayalam) (Extended Version)",
+                    "yt_id": "H9XwknLSTwo"
+                },
+                "hindi": {
+                    "title": "Jane Kis Mod Pe",
+                    "id": "O_xDeMrD",
+                    "duration_sec": 147,
+                    "singers": "Vishal Chandrashekhar, Rahul Mukherjee, Manndar Cholkar",
+                    "album": "Sita Ramam (Hindi)",
+                    "yt_id": "Jm3yipMg3L0"
+                }
+            }
+        },
+        {
+            "slug": "tharali_tharali",
+            "canonical_title": "Tharali Tharali",
+            "approx_duration_sec": 80,
+            "versions": {
+                "telugu": {
+                    "title": "Tharali Tharali",
+                    "id": "T-U3hBgg",
+                    "duration_sec": 80,
+                    "singers": "Vishal Chandrashekhar, Sunitha Upadrasta",
+                    "album": "Sita Ramam (Telugu) (Extended Version)",
+                    "yt_id": "ypQe_fr2ij4"
+                },
+                "tamil": {
+                    "title": "Azhagin Azhagu",
+                    "id": "Vu6wWUu5",
+                    "duration_sec": 80,
+                    "singers": "Vishal Chandrashekhar, Sinduri Vishal, Madhan Karky",
+                    "album": "Sita Ramam (Tamil) (Extended Version)",
+                    "yt_id": "mQq848eoPrs"
+                },
+                "malayalam": {
+                    "title": "Naa Dhir Dhi",
+                    "id": "2owaKdIA",
+                    "duration_sec": 80,
+                    "singers": "Vishal Chandrashekhar, Sinduri Vishal",
+                    "album": "Sita Ramam (Malayalam) (Extended Version)",
+                    "yt_id": "apUUv9npWzA"
+                },
+                "hindi": {
+                    "title": "Aaja Sajna",
+                    "id": "gA9DGKO0",
+                    "duration_sec": 80,
+                    "singers": "Vishal Chandrashekhar, Aanandi Joshi",
+                    "album": "Sita Ramam (Hindi)",
+                    "yt_id": "1pDzHmqXynQ"
+                }
+            }
+        },
+        {
+            "slug": "ninnati_theepi",
+            "canonical_title": "Ninnati Theepi",
+            "approx_duration_sec": 165,
+            "versions": {
+                "telugu": {
+                    "title": "Ninnati Theepi",
+                    "id": "6u0BmhaT",
+                    "duration_sec": 165,
+                    "singers": "Vishal Chandrashekhar, Sunitha Upadrasta",
+                    "album": "Sita Ramam (Telugu) (Extended Version)",
+                    "yt_id": "pGkuFhFdEcw"
+                },
+                "tamil": {
+                    "title": "Kaalangal Thaandi",
+                    "id": "4c14WUfV",
+                    "duration_sec": 165,
+                    "singers": "Vishal Chandrashekhar, Sinduri Vishal, Madhan Karky",
+                    "album": "Sita Ramam (Tamil) (Extended Version)",
+                    "yt_id": "Px9xg1stEGA"
+                },
+                "malayalam": {
+                    "title": "Oru Yugam",
+                    "id": "wUoZ5NfF",
+                    "duration_sec": 165,
+                    "singers": "Vishal Chandrashekhar, Sinduri Vishal",
+                    "album": "Sita Ramam (Malayalam) (Extended Version)",
+                    "yt_id": "5yovN51kGX4"
+                },
+                "hindi": {
+                    "title": "Khwab Tere",
+                    "id": "XY2naxrh",
+                    "duration_sec": 165,
+                    "singers": "Vishal Chandrashekhar, Aanandi Joshi, Neha Shitole",
+                    "album": "Sita Ramam (Hindi)",
+                    "yt_id": "sOivIhCNEfM"
+                }
+            }
+        },
+        {
+            "slug": "sita_ramam_theme_telugu",
+            "canonical_title": "Sita Ramam Theme (Telugu)",
+            "approx_duration_sec": 214,
+            "versions": {
+                "telugu": {
+                    "title": "Sita Ramam Theme (Telugu)",
+                    "id": "kM3591Fm",
+                    "duration_sec": 214,
+                    "singers": "Vishal Chandrashekhar",
+                    "album": "Sita Ramam (Telugu) (Extended Version)",
+                    "yt_id": "Vl4nOu8gsiY"
+                },
+                "tamil": {
+                    "title": "Sita Ramam Theme (Tamil)",
+                    "id": "LR89oNn3",
+                    "duration_sec": 214,
+                    "singers": "Vishal Chandrashekhar",
+                    "album": "Sita Ramam (Tamil) (Extended Version)",
+                    "yt_id": "xM8dvOloLAw"
+                },
+                "malayalam": {
+                    "title": "Sita Ramam Theme (Malayalam)",
+                    "id": "NKmmOoog",
+                    "duration_sec": 214,
+                    "singers": "Vishal Chandrashekhar",
+                    "album": "Sita Ramam (Malayalam) (Extended Version)",
+                    "yt_id": "MJsa92m94t0"
+                },
+                "hindi": {
+                    "title": "Ishq Karu",
+                    "id": "lCh8ssBG",
+                    "duration_sec": 202,
+                    "singers": "Vishal Chandrashekhar, Shashwat Singh, Arunita Kanjilal",
+                    "album": "Sita Ramam (Hindi)",
+                    "yt_id": "t1laeFCmqNY"
+                }
+            }
+        }
+    ]
+}

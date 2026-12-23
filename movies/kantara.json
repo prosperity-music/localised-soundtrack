@@ -1,278 +1,290 @@
 {
-    "movie":  "Kantara",
-    "movie_slug":  "kantara",
-    "year":  2022,
-    "music_director":  "B. Ajaneesh Loknath",
-    "languages":  [
-                      "kannada",
-                      "hindi",
-                      "telugu",
-                      "tamil",
-                      "malayalam"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "singara_siriye",
-                      "canonical_title":  "Singara Siriye (From \"Kantara\")",
-                      "approx_duration_sec":  281,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Singara Siriye (From \"Kantara\")",
-                                                       "id":  "ocwaoLH_",
-                                                       "duration_sec":  281,
-                                                       "singers":  "B. Ajaneesh Loknath, Pramod Maravanthe, Vijay Prakash, Ananya Bhat, Nagraj Panar Valtur",
-                                                       "album":  "Kantara",
-                                                       "yt_id":  "Rc_ejolwlD8"
-                                                   },
-                                       "telugu":  {
-                                                      "title":  "Andhaala Nadhive",
-                                                      "id":  "8P-s6Od-",
-                                                      "duration_sec":  281,
-                                                      "singers":  "B. Ajaneesh Loknath, Haricharan, Chinmayi Sripada, Bhaskarabhatla",
-                                                      "album":  "Kantara  - Telugu",
-                                                      "yt_id":  "c496HgVtIjE"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "He Semmandha Azhage",
-                                                     "id":  "4jr1DfAF",
-                                                     "duration_sec":  284,
-                                                     "singers":  "B. Ajaneesh Loknath, Chinmayi Sripada, Haricharan, Pazhani Bharathi",
-                                                     "album":  "Kantara - Tamil",
-                                                     "yt_id":  "ufvHrdzR2wQ"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Chinkaarakkiliye",
-                                                         "id":  "pS6a823M",
-                                                         "duration_sec":  282,
-                                                         "singers":  "B. Ajaneesh Loknath, Bhadra Rajin, Haricharan, Santhosh Varma",
-                                                         "album":  "Kantara",
-                                                         "yt_id":  "dOvxMken_tY"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "rebel_song",
-                      "canonical_title":  "Rebel Song",
-                      "approx_duration_sec":  199,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Rebel Song",
-                                                       "id":  "Nw8x3H8C",
-                                                       "duration_sec":  199,
-                                                       "singers":  "Rishab Shetty, Shashiraj Kavoor, B. Ajaneesh Loknath, Mime Ramdas",
-                                                       "album":  "Kantara",
-                                                       "yt_id":  "f6wMp4Xeg8w"
-                                                   },
-                                       "hindi":  {
-                                                     "title":  "Vaa Poruluya",
-                                                     "id":  "bkw7aOwf",
-                                                     "duration_sec":  199,
-                                                     "singers":  "B. Ajaneesh Loknath, Mime Ramdas, Shashiraj Kavoor",
-                                                     "album":  "Kantara  - Hindi",
-                                                     "yt_id":  "G_fgOJPGncU"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Vaa Poruluya",
-                                                     "id":  "vmHgok53",
-                                                     "duration_sec":  199,
-                                                     "singers":  "B. Ajaneesh Loknath, Mime Ramdas, Shashiraj Kavoor",
-                                                     "album":  "Kantara - Tamil",
-                                                     "yt_id":  "YrIAk0cjAiQ"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Vaa Poruluya",
-                                                         "id":  "_yfvVf2Q",
-                                                         "duration_sec":  199,
-                                                         "singers":  "B. Ajaneesh Loknath, Mime Ramdas, Shashiraj Kavoor",
-                                                         "album":  "Kantara",
-                                                         "yt_id":  "NMDDpD80twE"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "karma_song",
-                      "canonical_title":  "Karma Song",
-                      "approx_duration_sec":  182,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Karma Song",
-                                                       "id":  "Baw_F2D_",
-                                                       "duration_sec":  182,
-                                                       "singers":  "Trilok Trivikrama, B. Ajaneesh Loknath, Venkatesh D C",
-                                                       "album":  "Kantara",
-                                                       "yt_id":  "VL_R0n294c8"
-                                                   },
-                                       "hindi":  {
-                                                     "title":  "Qismat Jo",
-                                                     "id":  "6-4Il4pp",
-                                                     "duration_sec":  182,
-                                                     "singers":  "B. Ajaneesh Loknath, Venky DC, Arafat Mohamood",
-                                                     "album":  "Kantara  - Hindi",
-                                                     "yt_id":  "AESAiO7mYgs"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Manidhanin Payanathil",
-                                                     "id":  "p48NXZ7V",
-                                                     "duration_sec":  186,
-                                                     "singers":  "B. Ajaneesh Loknath, Venky DC, Pazhani Bharathi",
-                                                     "album":  "Kantara - Tamil",
-                                                     "yt_id":  "KqMmduHuOV0"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Karishila Kollave",
-                                                         "id":  "vrN5-0rM",
-                                                         "duration_sec":  185,
-                                                         "singers":  "B. Ajaneesh Loknath, Steven, Santhosh Varma",
-                                                         "album":  "Kantara",
-                                                         "yt_id":  "dTnLoSYcxvI"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "varaha_roopam_daiva_va_rishtam",
-                      "canonical_title":  "Varaha Roopam Daiva Va Rishtam",
-                      "approx_duration_sec":  276,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Varaha Roopam Daiva Va Rishtam",
-                                                       "id":  "N3ZXcAxB",
-                                                       "duration_sec":  276,
-                                                       "singers":  "Sai Vignesh, B. Ajaneesh Loknath, Shashiraj Kavoor",
-                                                       "album":  "Kantara"
-                                                   },
-                                       "hindi":  {
-                                                     "title":  "Varaha Roopam Daiva Va Rishtam",
-                                                     "id":  "KsiTYR-9",
-                                                     "duration_sec":  276,
-                                                     "singers":  "B. Ajaneesh Loknath, Sai Vignesh, Shashiraj Kavoor",
-                                                     "album":  "Kantara  - Hindi",
-                                                     "yt_id":  "AGGqBS5zcoY"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Varaha Roopam Daiva Va Rishtam",
-                                                      "id":  "iJSyt_03",
-                                                      "duration_sec":  272,
-                                                      "singers":  "B. Ajaneesh Loknath, Sai Vignesh, Shashiraj Kavoor",
-                                                      "album":  "Kantara  - Telugu",
-                                                      "yt_id":  "YgmhfZrZeqg"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Varaha Roopam Daiva Va Rishtam",
-                                                     "id":  "SaoM722T",
-                                                     "duration_sec":  276,
-                                                     "singers":  "B. Ajaneesh Loknath, Sai Vignesh, Shashiraj Kavoor",
-                                                     "album":  "Kantara - Tamil",
-                                                     "yt_id":  "egkU-6Jvj68"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Varaha Roopam Daiva Va Rishtam",
-                                                         "id":  "Y6sca69r",
-                                                         "duration_sec":  276,
-                                                         "singers":  "B. Ajaneesh Loknath, Sai Vignesh, Shashiraj Kavoor",
-                                                         "album":  "Kantara",
-                                                         "yt_id":  "LV2vhDy4CQc"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "vaa_poruluya",
-                      "canonical_title":  "Vaa Poruluya",
-                      "approx_duration_sec":  199,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Vaa Poruluya",
-                                                       "id":  "sAAKOnRN",
-                                                       "duration_sec":  199,
-                                                       "singers":  "Shashiraj Kavoor, B. Ajaneesh Loknath, Mime Ramdas",
-                                                       "album":  "Kantara",
-                                                       "yt_id":  "QAnTaU1-YsY"
-                                                   },
-                                       "hindi":  {
-                                                     "title":  "Le Le Le Le Lega",
-                                                     "id":  "OmuMHIp6",
-                                                     "duration_sec":  201,
-                                                     "singers":  "B. Ajaneesh Loknath, Shatadru Kabir, Arafat Mohamood",
-                                                     "album":  "Kantara  - Hindi",
-                                                     "yt_id":  "pqrKwtaMn8c"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Vaa Poruluya",
-                                                      "id":  "3krkdyvh",
-                                                      "duration_sec":  192,
-                                                      "singers":  "B. Ajaneesh Loknath, Mime Ramdas, Shashiraj Kavoor",
-                                                      "album":  "Kantara  - Telugu",
-                                                      "yt_id":  "umYJFvKe24E"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Aanamale Kaatukulla",
-                                                     "id":  "YBx9Wm6H",
-                                                     "duration_sec":  202,
-                                                     "singers":  "B. Ajaneesh Loknath, Gold Devaraj, Pazhani Bharathi",
-                                                     "album":  "Kantara - Tamil",
-                                                     "yt_id":  "1IVtVY23u_I"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Le le le le (Folk)",
-                                                         "id":  "cJwtbuwF",
-                                                         "duration_sec":  197,
-                                                         "singers":  "Athul Narukara, B. Ajaneesh Loknath, Santhosh Varma",
-                                                         "album":  "Kantara",
-                                                         "yt_id":  "-SkGthmHSQE"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "vaa_poruluya_tulu_version",
-                      "canonical_title":  "Vaa Poruluya (Tulu Version)",
-                      "approx_duration_sec":  194,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Vaa Poruluya (Tulu Version)",
-                                                       "id":  "zpt0YTDV",
-                                                       "duration_sec":  194,
-                                                       "singers":  "Shashiraj Kavoor, B. Ajaneesh Loknath, Mime Ramdas",
-                                                       "album":  "Kantara",
-                                                       "yt_id":  "QAnTaU1-YsY"
-                                                   },
-                                       "telugu":  {
-                                                      "title":  "Kaakulainaa Dhooraleni",
-                                                      "id":  "3VRov15p",
-                                                      "duration_sec":  191,
-                                                      "singers":  "B. Ajaneesh Loknath, Hemanth Kumar, Bhaskarabhatla",
-                                                      "album":  "Kantara  - Telugu",
-                                                      "yt_id":  "xCdgNojqGq4"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "khawbon_mein",
-                      "canonical_title":  "Khawbon Mein",
-                      "approx_duration_sec":  298,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Khawbon Mein",
-                                                     "id":  "Ra6iPaVr",
-                                                     "duration_sec":  298,
-                                                     "singers":  "B. Ajaneesh Loknath, Chinmayi Sripada, Nakash Azeez, Arafat Mohamood",
-                                                     "album":  "Kantara  - Hindi",
-                                                     "yt_id":  "zvhJqx9V-K4"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "karme_rayiga",
-                      "canonical_title":  "Karme Rayiga",
-                      "approx_duration_sec":  177,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Karme Rayiga",
-                                                      "id":  "xcQbZXib",
-                                                      "duration_sec":  177,
-                                                      "singers":  "B. Ajaneesh Loknath, Sri Krishna, Gosala Ramababu",
-                                                      "album":  "Kantara  - Telugu",
-                                                      "yt_id":  "E3kKyKi_AG4"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Kantara",
+    "movie_slug": "kantara",
+    "year": 2022,
+    "music_director": "B. Ajaneesh Loknath",
+    "languages": [
+        "kannada",
+        "hindi",
+        "telugu",
+        "tamil",
+        "malayalam"
+    ],
+    "songs": [
+        {
+            "slug": "singara_siriye",
+            "canonical_title": "Singara Siriye (From \"Kantara\")",
+            "approx_duration_sec": 281,
+            "versions": {
+                "kannada": {
+                    "title": "Singara Siriye (From \"Kantara\")",
+                    "id": "ocwaoLH_",
+                    "duration_sec": 281,
+                    "singers": "B. Ajaneesh Loknath, Pramod Maravanthe, Vijay Prakash, Ananya Bhat, Nagraj Panar Valtur",
+                    "album": "Kantara",
+                    "yt_id": "Rc_ejolwlD8"
+                },
+                "telugu": {
+                    "title": "Andhaala Nadhive",
+                    "id": "8P-s6Od-",
+                    "duration_sec": 281,
+                    "singers": "B. Ajaneesh Loknath, Haricharan, Chinmayi Sripada, Bhaskarabhatla",
+                    "album": "Kantara  - Telugu",
+                    "yt_id": "c496HgVtIjE"
+                },
+                "tamil": {
+                    "title": "He Semmandha Azhage",
+                    "id": "4jr1DfAF",
+                    "duration_sec": 284,
+                    "singers": "B. Ajaneesh Loknath, Chinmayi Sripada, Haricharan, Pazhani Bharathi",
+                    "album": "Kantara - Tamil",
+                    "yt_id": "ufvHrdzR2wQ"
+                },
+                "malayalam": {
+                    "title": "Chinkaarakkiliye",
+                    "id": "pS6a823M",
+                    "duration_sec": 282,
+                    "singers": "B. Ajaneesh Loknath, Bhadra Rajin, Haricharan, Santhosh Varma",
+                    "album": "Kantara",
+                    "yt_id": "dOvxMken_tY"
+                }
+            }
+        },
+        {
+            "slug": "rebel_song",
+            "canonical_title": "Rebel Song",
+            "approx_duration_sec": 199,
+            "versions": {
+                "kannada": {
+                    "title": "Rebel Song",
+                    "id": "Nw8x3H8C",
+                    "duration_sec": 199,
+                    "singers": "Rishab Shetty, Shashiraj Kavoor, B. Ajaneesh Loknath, Mime Ramdas",
+                    "album": "Kantara",
+                    "yt_id": "f6wMp4Xeg8w"
+                },
+                "hindi": {
+                    "title": "Vaa Poruluya",
+                    "id": "bkw7aOwf",
+                    "duration_sec": 199,
+                    "singers": "B. Ajaneesh Loknath, Mime Ramdas, Shashiraj Kavoor",
+                    "album": "Kantara  - Hindi",
+                    "yt_id": "G_fgOJPGncU"
+                },
+                "tamil": {
+                    "title": "Vaa Poruluya",
+                    "id": "vmHgok53",
+                    "duration_sec": 199,
+                    "singers": "B. Ajaneesh Loknath, Mime Ramdas, Shashiraj Kavoor",
+                    "album": "Kantara - Tamil",
+                    "yt_id": "YrIAk0cjAiQ"
+                },
+                "malayalam": {
+                    "title": "Vaa Poruluya",
+                    "id": "_yfvVf2Q",
+                    "duration_sec": 199,
+                    "singers": "B. Ajaneesh Loknath, Mime Ramdas, Shashiraj Kavoor",
+                    "album": "Kantara",
+                    "yt_id": "NMDDpD80twE"
+                }
+            }
+        },
+        {
+            "slug": "karma_song",
+            "canonical_title": "Karma Song",
+            "approx_duration_sec": 182,
+            "versions": {
+                "kannada": {
+                    "title": "Karma Song",
+                    "id": "Baw_F2D_",
+                    "duration_sec": 182,
+                    "singers": "Trilok Trivikrama, B. Ajaneesh Loknath, Venkatesh D C",
+                    "album": "Kantara",
+                    "yt_id": "VL_R0n294c8"
+                },
+                "hindi": {
+                    "title": "Qismat Jo",
+                    "id": "6-4Il4pp",
+                    "duration_sec": 182,
+                    "singers": "B. Ajaneesh Loknath, Venky DC, Arafat Mohamood",
+                    "album": "Kantara  - Hindi",
+                    "yt_id": "AESAiO7mYgs"
+                },
+                "tamil": {
+                    "title": "Manidhanin Payanathil",
+                    "id": "p48NXZ7V",
+                    "duration_sec": 186,
+                    "singers": "B. Ajaneesh Loknath, Venky DC, Pazhani Bharathi",
+                    "album": "Kantara - Tamil",
+                    "yt_id": "KqMmduHuOV0"
+                },
+                "malayalam": {
+                    "title": "Karishila Kollave",
+                    "id": "vrN5-0rM",
+                    "duration_sec": 185,
+                    "singers": "B. Ajaneesh Loknath, Steven, Santhosh Varma",
+                    "album": "Kantara",
+                    "yt_id": "dTnLoSYcxvI"
+                }
+            }
+        },
+        {
+            "slug": "varaha_roopam_daiva_va_rishtam",
+            "canonical_title": "Varaha Roopam Daiva Va Rishtam",
+            "approx_duration_sec": 276,
+            "versions": {
+                "kannada": {
+                    "title": "Varaha Roopam Daiva Va Rishtam",
+                    "id": "N3ZXcAxB",
+                    "duration_sec": 276,
+                    "singers": "Sai Vignesh, B. Ajaneesh Loknath, Shashiraj Kavoor",
+                    "album": "Kantara"
+                },
+                "hindi": {
+                    "title": "Varaha Roopam Daiva Va Rishtam",
+                    "id": "KsiTYR-9",
+                    "duration_sec": 276,
+                    "singers": "B. Ajaneesh Loknath, Sai Vignesh, Shashiraj Kavoor",
+                    "album": "Kantara  - Hindi",
+                    "yt_id": "AGGqBS5zcoY"
+                },
+                "telugu": {
+                    "title": "Varaha Roopam Daiva Va Rishtam",
+                    "id": "iJSyt_03",
+                    "duration_sec": 272,
+                    "singers": "B. Ajaneesh Loknath, Sai Vignesh, Shashiraj Kavoor",
+                    "album": "Kantara  - Telugu",
+                    "yt_id": "YgmhfZrZeqg"
+                },
+                "tamil": {
+                    "title": "Varaha Roopam Daiva Va Rishtam",
+                    "id": "SaoM722T",
+                    "duration_sec": 276,
+                    "singers": "B. Ajaneesh Loknath, Sai Vignesh, Shashiraj Kavoor",
+                    "album": "Kantara - Tamil",
+                    "yt_id": "egkU-6Jvj68"
+                },
+                "malayalam": {
+                    "title": "Varaha Roopam Daiva Va Rishtam",
+                    "id": "Y6sca69r",
+                    "duration_sec": 276,
+                    "singers": "B. Ajaneesh Loknath, Sai Vignesh, Shashiraj Kavoor",
+                    "album": "Kantara",
+                    "yt_id": "LV2vhDy4CQc"
+                }
+            }
+        },
+        {
+            "slug": "vaa_poruluya",
+            "canonical_title": "Vaa Poruluya",
+            "approx_duration_sec": 199,
+            "versions": {
+                "kannada": {
+                    "title": "Vaa Poruluya",
+                    "id": "sAAKOnRN",
+                    "duration_sec": 199,
+                    "singers": "Shashiraj Kavoor, B. Ajaneesh Loknath, Mime Ramdas",
+                    "album": "Kantara",
+                    "yt_id": "QAnTaU1-YsY"
+                },
+                "hindi": {
+                    "title": "Le Le Le Le Lega",
+                    "id": "OmuMHIp6",
+                    "duration_sec": 201,
+                    "singers": "B. Ajaneesh Loknath, Shatadru Kabir, Arafat Mohamood",
+                    "album": "Kantara  - Hindi",
+                    "yt_id": "pqrKwtaMn8c"
+                },
+                "telugu": {
+                    "title": "Vaa Poruluya",
+                    "id": "3krkdyvh",
+                    "duration_sec": 192,
+                    "singers": "B. Ajaneesh Loknath, Mime Ramdas, Shashiraj Kavoor",
+                    "album": "Kantara  - Telugu",
+                    "yt_id": "umYJFvKe24E"
+                },
+                "tamil": {
+                    "title": "Aanamale Kaatukulla",
+                    "id": "YBx9Wm6H",
+                    "duration_sec": 202,
+                    "singers": "B. Ajaneesh Loknath, Gold Devaraj, Pazhani Bharathi",
+                    "album": "Kantara - Tamil",
+                    "yt_id": "1IVtVY23u_I"
+                },
+                "malayalam": {
+                    "title": "Le le le le (Folk)",
+                    "id": "cJwtbuwF",
+                    "duration_sec": 197,
+                    "singers": "Athul Narukara, B. Ajaneesh Loknath, Santhosh Varma",
+                    "album": "Kantara",
+                    "yt_id": "-SkGthmHSQE"
+                }
+            }
+        },
+        {
+            "slug": "vaa_poruluya_tulu_version",
+            "canonical_title": "Vaa Poruluya (Tulu Version)",
+            "approx_duration_sec": 194,
+            "versions": {
+                "kannada": {
+                    "title": "Vaa Poruluya (Tulu Version)",
+                    "id": "zpt0YTDV",
+                    "duration_sec": 194,
+                    "singers": "Shashiraj Kavoor, B. Ajaneesh Loknath, Mime Ramdas",
+                    "album": "Kantara",
+                    "yt_id": "QAnTaU1-YsY"
+                },
+                "telugu": {
+                    "title": "Kaakulainaa Dhooraleni",
+                    "id": "3VRov15p",
+                    "duration_sec": 191,
+                    "singers": "B. Ajaneesh Loknath, Hemanth Kumar, Bhaskarabhatla",
+                    "album": "Kantara  - Telugu",
+                    "yt_id": "xCdgNojqGq4"
+                }
+            }
+        },
+        {
+            "slug": "khawbon_mein",
+            "canonical_title": "Khawbon Mein",
+            "approx_duration_sec": 298,
+            "versions": {
+                "hindi": {
+                    "title": "Khawbon Mein",
+                    "id": "Ra6iPaVr",
+                    "duration_sec": 298,
+                    "singers": "B. Ajaneesh Loknath, Chinmayi Sripada, Nakash Azeez, Arafat Mohamood",
+                    "album": "Kantara  - Hindi",
+                    "yt_id": "zvhJqx9V-K4"
+                }
+            }
+        },
+        {
+            "slug": "karme_rayiga",
+            "canonical_title": "Karme Rayiga",
+            "approx_duration_sec": 177,
+            "versions": {
+                "telugu": {
+                    "title": "Karme Rayiga",
+                    "id": "xcQbZXib",
+                    "duration_sec": 177,
+                    "singers": "B. Ajaneesh Loknath, Sri Krishna, Gosala Ramababu",
+                    "album": "Kantara  - Telugu",
+                    "yt_id": "E3kKyKi_AG4"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/kXElm7wt2kAXEVwJqW4cFhP43nW.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/2Msf7IWChbahirCG5gqgKGPcNgL.jpg",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/9kZSZlmj0nxxYvrBhKcs615xUIL.jpg",
+            "kannada": "https://image.tmdb.org/t/p/original/2Msf7IWChbahirCG5gqgKGPcNgL.jpg",
+            "malayalam": "https://image.tmdb.org/t/p/original/oNsM4plnEPwKOtIgPhfsHzSCyZZ.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/h8amRD1zQRjnz0szKwnKE0uOmwb.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/hzQkjPFgyvj4d7SGsJeZrsfn47Y.jpg"
+        }
+    }
 }

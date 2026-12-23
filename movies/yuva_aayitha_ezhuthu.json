@@ -8,6 +8,11 @@
                       "tamil",
                       "telugu"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/cWtejSPmLXq0C5CqIdCHtvIMRfr.jpg",
+                    "tv_position":  "center",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/jDAl94DKPV51K1V4l3mWUxulIIg.jpg"
+                },
     "songs":  [
                   {
                       "slug":  "baadal",

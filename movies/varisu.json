@@ -1,197 +1,210 @@
-﻿{
-    "movie":  "Varisu",
-    "movie_slug":  "varisu",
-    "year":  2023,
-    "music_director":  "S. Thaman",
-    "languages":  [
-                      "tamil",
-                      "telugu",
-                      "hindi"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "ranjithame",
-                      "canonical_title":  "Ranjithame",
-                      "approx_duration_sec":  287,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Ranjithame",
-                                                     "id":  "dI35QrYI",
-                                                     "duration_sec":  287,
-                                                     "singers":  "Vijay, M.M. Manasi",
-                                                     "album":  "Varisu",
-                                                     "yt_id":  "zuVV9Y55gvc"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Ranjithame",
-                                                      "id":  "R4RHJ7S-",
-                                                      "duration_sec":  286,
-                                                      "singers":  "Anurag Kulkarni, M.M. Manasi",
-                                                      "album":  "Vaarasudu",
-                                                      "yt_id":  "RoBavDxV-Y8"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Ranjithame",
-                                                     "id":  "8Ge7Z-uQ",
-                                                     "duration_sec":  286,
-                                                     "singers":  "Rahul Nambiar, M.M. Manasi",
-                                                     "album":  "Varisu",
-                                                     "yt_id":  "WV9R_KNM-S0"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "thee_thalapathy",
-                      "canonical_title":  "Thee Thalapathy",
-                      "approx_duration_sec":  258,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Thee Thalapathy",
-                                                     "id":  "PRVqLP3U",
-                                                     "duration_sec":  258,
-                                                     "singers":  "Silambarasan Tr",
-                                                     "album":  "Varisu",
-                                                     "yt_id":  "eqBrHvdGbOY"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "soul_of_varisu",
-                      "canonical_title":  "Soul Of Varisu",
-                      "approx_duration_sec":  127,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Soul Of Varisu",
-                                                     "id":  "gB3Ddodb",
-                                                     "duration_sec":  127,
-                                                     "singers":  "K. S. Chithra",
-                                                     "album":  "Varisu",
-                                                     "yt_id":  "Dy4MFwwkz2I"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Soul Of Vaarasudu",
-                                                      "id":  "7BUHQDj_",
-                                                      "duration_sec":  127,
-                                                      "singers":  "K. S. Chithra",
-                                                      "album":  "Vaarasudu",
-                                                      "yt_id":  "z_FJcgmM0go"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Mother Song",
-                                                     "id":  "ABu7mNQt",
-                                                     "duration_sec":  127,
-                                                     "singers":  "Rita",
-                                                     "album":  "Varisu",
-                                                     "yt_id":  "0ShQ-PPBTag"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "jimikki_ponnu",
-                      "canonical_title":  "Jimikki Ponnu",
-                      "approx_duration_sec":  224,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Jimikki Ponnu",
-                                                     "id":  "S7tLvvrU",
-                                                     "duration_sec":  224,
-                                                     "singers":  "Anirudh Ravichander, Jonita Gandhi",
-                                                     "album":  "Varisu",
-                                                     "yt_id":  "6NGgVDfMBXU"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Chemiki Kannu",
-                                                      "id":  "hgbd7kyI",
-                                                      "duration_sec":  225,
-                                                      "singers":  "Thaman S, K. Pranati",
-                                                      "album":  "Vaarasudu",
-                                                      "yt_id":  "jtdnl7bGJhE"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Jimki Song",
-                                                     "id":  "rnM9S9e6",
-                                                     "duration_sec":  225,
-                                                     "singers":  "Santosh Hariharan, Lavita Lobo",
-                                                     "album":  "Varisu",
-                                                     "yt_id":  "MEIe8bb9j2s"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "vaa_thalaivaa",
-                      "canonical_title":  "Vaa Thalaivaa",
-                      "approx_duration_sec":  270,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Vaa Thalaivaa",
-                                                     "id":  "V0YAB4sP",
-                                                     "duration_sec":  270,
-                                                     "singers":  "Shankar Mahadevan, Karthik, Thaman S, Deepak Blue, Arvindh Srinivasan",
-                                                     "album":  "Varisu",
-                                                     "yt_id":  "f_xKR988BMI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Le Padara",
-                                                      "id":  "79YpdURp",
-                                                      "duration_sec":  270,
-                                                      "singers":  "M.M. Sreelekha, Deepak Blue, Aravind Srinivas",
-                                                      "album":  "Vaarasudu",
-                                                      "yt_id":  "2mE9z1Zvitk"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Vaa Thalaiva",
-                                                     "id":  "mN55nl0k",
-                                                     "duration_sec":  270,
-                                                     "singers":  "Deepak Blue, Aravind Srinivas",
-                                                     "album":  "Varisu",
-                                                     "yt_id":  "f-7a7F-YlSg"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "sye_dhalapathi",
-                      "canonical_title":  "Sye Dhalapathi",
-                      "approx_duration_sec":  244,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Sye Dhalapathi",
-                                                      "id":  "8zL2zTiX",
-                                                      "duration_sec":  244,
-                                                      "singers":  "Rahul Nambiar, Deepak Blue, Harika Narayan",
-                                                      "album":  "Vaarasudu",
-                                                      "yt_id":  "bxZyWEd0FqQ"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "celebration_of_vaarasudu",
-                      "canonical_title":  "Celebration Of Vaarasudu",
-                      "approx_duration_sec":  168,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Celebration Of Vaarasudu",
-                                                      "id":  "vpyo-qid",
-                                                      "duration_sec":  168,
-                                                      "singers":  "Thaman S",
-                                                      "album":  "Vaarasudu",
-                                                      "yt_id":  "A02eBMAPh34"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "thee_thalapathy_song",
-                      "canonical_title":  "Thee Thalapathy Song",
-                      "approx_duration_sec":  244,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Thee Thalapathy Song",
-                                                     "id":  "XhNFOfu4",
-                                                     "duration_sec":  244,
-                                                     "singers":  "Deepak Blue, Rahul Nambiar",
-                                                     "album":  "Varisu",
-                                                     "yt_id":  "7ueR0EfhPuU"
-                                                 }
-                                   }
-                  }
-              ]
+{
+    "movie": "Varisu",
+    "movie_slug": "varisu",
+    "year": 2023,
+    "music_director": "S. Thaman",
+    "languages": [
+        "tamil",
+        "telugu",
+        "hindi"
+    ],
+    "songs": [
+        {
+            "slug": "ranjithame",
+            "canonical_title": "Ranjithame",
+            "approx_duration_sec": 287,
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/woTNYAVTwe3siRn6j9s6vdPHnq1.jpg",
+            "tv_position": "center",
+            "versions": {
+                "tamil": {
+                    "title": "Ranjithame",
+                    "id": "dI35QrYI",
+                    "duration_sec": 287,
+                    "singers": "Vijay, M.M. Manasi",
+                    "album": "Varisu",
+                    "yt_id": "zuVV9Y55gvc"
+                },
+                "telugu": {
+                    "title": "Ranjithame",
+                    "id": "R4RHJ7S-",
+                    "duration_sec": 286,
+                    "singers": "Anurag Kulkarni, M.M. Manasi",
+                    "album": "Vaarasudu",
+                    "yt_id": "RoBavDxV-Y8"
+                },
+                "hindi": {
+                    "title": "Ranjithame",
+                    "id": "8Ge7Z-uQ",
+                    "duration_sec": 286,
+                    "singers": "Rahul Nambiar, M.M. Manasi",
+                    "album": "Varisu",
+                    "yt_id": "WV9R_KNM-S0"
+                }
+            }
+        },
+        {
+            "slug": "thee_thalapathy",
+            "canonical_title": "Thee Thalapathy",
+            "approx_duration_sec": 258,
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/m8ynNk1Ju112Xq6ouaSMXwF13bu.jpg",
+            "tv_position": "right",
+            "versions": {
+                "tamil": {
+                    "title": "Thee Thalapathy",
+                    "id": "PRVqLP3U",
+                    "duration_sec": 258,
+                    "singers": "Silambarasan Tr",
+                    "album": "Varisu",
+                    "yt_id": "eqBrHvdGbOY"
+                }
+            }
+        },
+        {
+            "slug": "soul_of_varisu",
+            "canonical_title": "Soul Of Varisu",
+            "approx_duration_sec": 127,
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/fjd6RKx4Zh8UKQfjpSSkM53eJw6.jpg",
+            "tv_position": "center",
+            "versions": {
+                "tamil": {
+                    "title": "Soul Of Varisu",
+                    "id": "gB3Ddodb",
+                    "duration_sec": 127,
+                    "singers": "K. S. Chithra",
+                    "album": "Varisu",
+                    "yt_id": "Dy4MFwwkz2I"
+                },
+                "telugu": {
+                    "title": "Soul Of Vaarasudu",
+                    "id": "7BUHQDj_",
+                    "duration_sec": 127,
+                    "singers": "K. S. Chithra",
+                    "album": "Vaarasudu",
+                    "yt_id": "z_FJcgmM0go"
+                },
+                "hindi": {
+                    "title": "Mother Song",
+                    "id": "ABu7mNQt",
+                    "duration_sec": 127,
+                    "singers": "Rita",
+                    "album": "Varisu",
+                    "yt_id": "0ShQ-PPBTag"
+                }
+            }
+        },
+        {
+            "slug": "jimikki_ponnu",
+            "canonical_title": "Jimikki Ponnu",
+            "approx_duration_sec": 224,
+            "versions": {
+                "tamil": {
+                    "title": "Jimikki Ponnu",
+                    "id": "S7tLvvrU",
+                    "duration_sec": 224,
+                    "singers": "Anirudh Ravichander, Jonita Gandhi",
+                    "album": "Varisu",
+                    "yt_id": "6NGgVDfMBXU"
+                },
+                "telugu": {
+                    "title": "Chemiki Kannu",
+                    "id": "hgbd7kyI",
+                    "duration_sec": 225,
+                    "singers": "Thaman S, K. Pranati",
+                    "album": "Vaarasudu",
+                    "yt_id": "jtdnl7bGJhE"
+                },
+                "hindi": {
+                    "title": "Jimki Song",
+                    "id": "rnM9S9e6",
+                    "duration_sec": 225,
+                    "singers": "Santosh Hariharan, Lavita Lobo",
+                    "album": "Varisu",
+                    "yt_id": "MEIe8bb9j2s"
+                }
+            }
+        },
+        {
+            "slug": "vaa_thalaivaa",
+            "canonical_title": "Vaa Thalaivaa",
+            "approx_duration_sec": 270,
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/nHXI4fqbAVzPeufOcqKCI4Pr79E.jpg",
+            "tv_position": "center",
+            "versions": {
+                "tamil": {
+                    "title": "Vaa Thalaivaa",
+                    "id": "V0YAB4sP",
+                    "duration_sec": 270,
+                    "singers": "Shankar Mahadevan, Karthik, Thaman S, Deepak Blue, Arvindh Srinivasan",
+                    "album": "Varisu",
+                    "yt_id": "f_xKR988BMI"
+                },
+                "telugu": {
+                    "title": "Le Padara",
+                    "id": "79YpdURp",
+                    "duration_sec": 270,
+                    "singers": "M.M. Sreelekha, Deepak Blue, Aravind Srinivas",
+                    "album": "Vaarasudu",
+                    "yt_id": "2mE9z1Zvitk"
+                },
+                "hindi": {
+                    "title": "Vaa Thalaiva",
+                    "id": "mN55nl0k",
+                    "duration_sec": 270,
+                    "singers": "Deepak Blue, Aravind Srinivas",
+                    "album": "Varisu",
+                    "yt_id": "f-7a7F-YlSg"
+                }
+            }
+        },
+        {
+            "slug": "sye_dhalapathi",
+            "canonical_title": "Sye Dhalapathi",
+            "approx_duration_sec": 244,
+            "versions": {
+                "telugu": {
+                    "title": "Sye Dhalapathi",
+                    "id": "8zL2zTiX",
+                    "duration_sec": 244,
+                    "singers": "Rahul Nambiar, Deepak Blue, Harika Narayan",
+                    "album": "Vaarasudu",
+                    "yt_id": "bxZyWEd0FqQ"
+                }
+            }
+        },
+        {
+            "slug": "celebration_of_vaarasudu",
+            "canonical_title": "Celebration Of Vaarasudu",
+            "approx_duration_sec": 168,
+            "versions": {
+                "telugu": {
+                    "title": "Celebration Of Vaarasudu",
+                    "id": "vpyo-qid",
+                    "duration_sec": 168,
+                    "singers": "Thaman S",
+                    "album": "Vaarasudu",
+                    "yt_id": "A02eBMAPh34"
+                }
+            }
+        },
+        {
+            "slug": "thee_thalapathy_song",
+            "canonical_title": "Thee Thalapathy Song",
+            "approx_duration_sec": 244,
+            "versions": {
+                "hindi": {
+                    "title": "Thee Thalapathy Song",
+                    "id": "XhNFOfu4",
+                    "duration_sec": 244,
+                    "singers": "Deepak Blue, Rahul Nambiar",
+                    "album": "Varisu",
+                    "yt_id": "7ueR0EfhPuU"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/tP2hmzo2k2nfDaagJYWykmAVLhQ.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/5twiRyB4IZiiprOXUEzBSZYzbo8.jpg"
+    }
 }

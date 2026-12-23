@@ -1,511 +1,516 @@
-﻿{
-    "movie":  "Rocketry: The Nambi Effect",
-    "movie_slug":  "rocketry_the_nambi_effect",
-    "year":  2022,
-    "music_director":  "Sam C. S.",
-    "languages":  [
-                      "hindi",
-                      "kannada",
-                      "malayalam",
-                      "english",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "rocketry_s_shri_venkatesa_suprabatham",
-                      "canonical_title":  "Rocketry\u0027s Shri Venkatesa Suprabatham",
-                      "approx_duration_sec":  1658,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Rocketry\u0027s Shri Venkatesa Suprabatham",
-                                                     "id":  "07CTxwmE",
-                                                     "duration_sec":  1658,
-                                                     "singers":  "Vikram Pitty, Vignesh R, L Venkataramanan, Nikhil Shankar, Sai Vignesh",
-                                                     "album":  "Rocketry The Nambi Effect (Hindi)",
-                                                     "yt_id":  "IeJkwTPNPNM"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Rocketry\u0027s Shri Venkatesa Suprabatham",
-                                                       "id":  "QtDI7M5S",
-                                                       "duration_sec":  1658,
-                                                       "singers":  "Vikram Pitty, Vignesh R, L Venkataramanan, Nikhil Shankar, Sai Vignesh",
-                                                       "album":  "Rocketry The Nambi Effect (Kannada)",
-                                                       "yt_id":  "qgyzVoKXs3U"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Rocketry\u0027s Shri Venkatesa Suprabatham",
-                                                         "id":  "T_akNCwF",
-                                                         "duration_sec":  1658,
-                                                         "singers":  "Vikram Pitty, Vignesh R, L Venkataramanan, Nikhil Shankar, Sai Vignesh",
-                                                         "album":  "Rocketry The Nambi Effect (Malayalam)",
-                                                         "yt_id":  "AwG4qObijKM"
-                                                     },
-                                       "english":  {
-                                                       "title":  "Rocketry\u0027s Shri Venkatesa Suprabatham",
-                                                       "id":  "JCxHx_-g",
-                                                       "duration_sec":  1658,
-                                                       "singers":  "Vikram Pitty, Vignesh R, L Venkataramanan, Nikhil Shankar, Sai Vignesh",
-                                                       "album":  "Rocketry The Nambi Effect (English)",
-                                                       "yt_id":  "whvvn21NyfI"
-                                                   },
-                                       "tamil":  {
-                                                     "title":  "Rocketry\u0027s Shri Venkatesa Suprabatham",
-                                                     "id":  "_0J0ohDQ",
-                                                     "duration_sec":  1658,
-                                                     "singers":  "Vikram Pitty, Vignesh R, L Venkataramanan, Nikhil Shankar, Sai Vignesh",
-                                                     "album":  "Rocketry The Nambi Effect (Tamil)",
-                                                     "yt_id":  "XVV-HPXF_WM"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Rocketry\u0027s Shri Venkatesa Suprabatham",
-                                                      "id":  "lISwohuf",
-                                                      "duration_sec":  1658,
-                                                      "singers":  "Vikram Pitty, Vignesh R, L Venkataramanan, Nikhil Shankar, Sai Vignesh",
-                                                      "album":  "Rocketry The Nambi Effect (Telugu)",
-                                                      "yt_id":  "taZFTvnogbw"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "cry_of_venus_instrumental",
-                      "canonical_title":  "Cry of Venus (Instrumental)",
-                      "approx_duration_sec":  169,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Cry of Venus (Instrumental)",
-                                                     "id":  "Fl8uQpho",
-                                                     "duration_sec":  169,
-                                                     "singers":  "Sam C.S.",
-                                                     "album":  "Rocketry The Nambi Effect (Hindi)",
-                                                     "yt_id":  "agMFMMPP1lc"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Cry of Venus (Instrumental)",
-                                                       "id":  "FFEiqZw-",
-                                                       "duration_sec":  169,
-                                                       "singers":  "Sam C.S.",
-                                                       "album":  "Rocketry The Nambi Effect (Kannada)",
-                                                       "yt_id":  "-iRPcZLHsLQ"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Cry of Venus (Instrumental)",
-                                                         "id":  "oLq24Wo6",
-                                                         "duration_sec":  169,
-                                                         "singers":  "Sam C.S.",
-                                                         "album":  "Rocketry The Nambi Effect (Malayalam)",
-                                                         "yt_id":  "qNHNCpJE8Wg"
-                                                     },
-                                       "english":  {
-                                                       "title":  "Cry of Venus (Instrumental)",
-                                                       "id":  "t2xH5oHX",
-                                                       "duration_sec":  169,
-                                                       "singers":  "Sam C.S.",
-                                                       "album":  "Rocketry The Nambi Effect (English)",
-                                                       "yt_id":  "jmxcOGJ1Bk4"
-                                                   },
-                                       "tamil":  {
-                                                     "title":  "Cry of Venus (Instrumental)",
-                                                     "id":  "MShLNKZy",
-                                                     "duration_sec":  169,
-                                                     "singers":  "Sam C.S.",
-                                                     "album":  "Rocketry The Nambi Effect (Tamil)",
-                                                     "yt_id":  "kJkYO58Q0y8"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Cry of Venus (Instrumental)",
-                                                      "id":  "XwDAUsC1",
-                                                      "duration_sec":  169,
-                                                      "singers":  "Sam C.S.",
-                                                      "album":  "Rocketry The Nambi Effect (Telugu)",
-                                                      "yt_id":  "5EcclQfdUD0"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "behne_do",
-                      "canonical_title":  "Behne Do",
-                      "approx_duration_sec":  244,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Behne Do",
-                                                     "id":  "epWTdnvi",
-                                                     "duration_sec":  244,
-                                                     "singers":  "Aditya Rao",
-                                                     "album":  "Rocketry The Nambi Effect (Hindi)",
-                                                     "yt_id":  "xJCcOlLmOiw"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Bayalali",
-                                                       "id":  "zjLd8CpS",
-                                                       "duration_sec":  244,
-                                                       "singers":  "Aditya Rao",
-                                                       "album":  "Rocketry The Nambi Effect (Kannada)",
-                                                       "yt_id":  "Mqu7AkWz2gI"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Vedanaa",
-                                                         "id":  "XIFFa6df",
-                                                         "duration_sec":  244,
-                                                         "singers":  "Aditya Rao",
-                                                         "album":  "Rocketry The Nambi Effect (Malayalam)",
-                                                         "yt_id":  "qy0Qwk5_4xA"
-                                                     },
-                                       "english":  {
-                                                       "title":  "And it Hurts",
-                                                       "id":  "C5Pme3ZA",
-                                                       "duration_sec":  244,
-                                                       "singers":  "Trell Davy",
-                                                       "album":  "Rocketry The Nambi Effect (English)",
-                                                       "yt_id":  "mDKUizS2mZ0"
-                                                   },
-                                       "tamil":  {
-                                                     "title":  "Peruvali",
-                                                     "id":  "WxxFE8QQ",
-                                                     "duration_sec":  244,
-                                                     "singers":  "Aditya Rao",
-                                                     "album":  "Rocketry The Nambi Effect (Tamil)",
-                                                     "yt_id":  "ox3puJTEMUs"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Alajadi",
-                                                      "id":  "Oc1nwwGw",
-                                                      "duration_sec":  244,
-                                                      "singers":  "Aditya Rao",
-                                                      "album":  "Rocketry The Nambi Effect (Telugu)",
-                                                      "yt_id":  "VbMS3y_tIJw"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "celestial_dance_instrumental",
-                      "canonical_title":  "Celestial Dance (Instrumental)",
-                      "approx_duration_sec":  290,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Celestial Dance (Instrumental)",
-                                                     "id":  "JaCTgvVU",
-                                                     "duration_sec":  290,
-                                                     "singers":  "Sam C.S.",
-                                                     "album":  "Rocketry The Nambi Effect (Hindi)",
-                                                     "yt_id":  "IMPOy6PX5Uk"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Celestial Dance (Instrumental)",
-                                                       "id":  "B4L8Wl5g",
-                                                       "duration_sec":  290,
-                                                       "singers":  "Sam C.S.",
-                                                       "album":  "Rocketry The Nambi Effect (Kannada)",
-                                                       "yt_id":  "Vkn7BPSu-Bw"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Celestial Dance (Instrumental)",
-                                                         "id":  "cwQrpP2G",
-                                                         "duration_sec":  290,
-                                                         "singers":  "Sam C.S.",
-                                                         "album":  "Rocketry The Nambi Effect (Malayalam)",
-                                                         "yt_id":  "HsRzVU5WQSw"
-                                                     },
-                                       "english":  {
-                                                       "title":  "Celestial Dance (Instrumental)",
-                                                       "id":  "_-s-_HhD",
-                                                       "duration_sec":  290,
-                                                       "singers":  "Sam C.S.",
-                                                       "album":  "Rocketry The Nambi Effect (English)",
-                                                       "yt_id":  "j_ZTUz7m4wc"
-                                                   },
-                                       "tamil":  {
-                                                     "title":  "Celestial Dance (Instrumental)",
-                                                     "id":  "3Ydq2va3",
-                                                     "duration_sec":  290,
-                                                     "singers":  "Sam C.S.",
-                                                     "album":  "Rocketry The Nambi Effect (Tamil)",
-                                                     "yt_id":  "TxaR5kGnhag"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Celestial Dance (Instrumental)",
-                                                      "id":  "1u9Msd1X",
-                                                      "duration_sec":  290,
-                                                      "singers":  "Sam C.S.",
-                                                      "album":  "Rocketry The Nambi Effect (Telugu)",
-                                                      "yt_id":  "RuIiCP9N-xg"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "aasmaan",
-                      "canonical_title":  "Aasmaan",
-                      "approx_duration_sec":  226,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Aasmaan",
-                                                     "id":  "_87Sf30W",
-                                                     "duration_sec":  226,
-                                                     "singers":  "Aditya Rao",
-                                                     "album":  "Rocketry The Nambi Effect (Hindi)",
-                                                     "yt_id":  "g5IluJm53ks"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Nanna Kanmani",
-                                                       "id":  "2m0Ttici",
-                                                       "duration_sec":  226,
-                                                       "singers":  "Aditya Rao",
-                                                       "album":  "Rocketry The Nambi Effect (Kannada)",
-                                                       "yt_id":  "DGSMUOQQ7hw"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "En Kanmani",
-                                                         "id":  "D5-Yh-GZ",
-                                                         "duration_sec":  227,
-                                                         "singers":  "Aditya Rao",
-                                                         "album":  "Rocketry The Nambi Effect (Malayalam)",
-                                                         "yt_id":  "e_k0C8FmIJg"
-                                                     },
-                                       "english":  {
-                                                       "title":  "Through Thick \u0026 Thin",
-                                                       "id":  "u4Mr8VUT",
-                                                       "duration_sec":  225,
-                                                       "singers":  "Billy Dwason",
-                                                       "album":  "Rocketry The Nambi Effect (English)",
-                                                       "yt_id":  "0JWHvM4fd7Y"
-                                                   },
-                                       "tamil":  {
-                                                     "title":  "En Kanmani",
-                                                     "id":  "st_MwCKc",
-                                                     "duration_sec":  227,
-                                                     "singers":  "Aditya Rao",
-                                                     "album":  "Rocketry The Nambi Effect (Tamil)",
-                                                     "yt_id":  "6eCbkLV4D5c"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Naa Janmaki",
-                                                      "id":  "zs-Xv2Ry",
-                                                      "duration_sec":  227,
-                                                      "singers":  "Aditya Rao",
-                                                      "album":  "Rocketry The Nambi Effect (Telugu)",
-                                                      "yt_id":  "GP1Z9v4BGmw"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "monarchs_instrumental",
-                      "canonical_title":  "Monarchs (Instrumental)",
-                      "approx_duration_sec":  301,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Monarchs (Instrumental)",
-                                                     "id":  "3GFnChGd",
-                                                     "duration_sec":  301,
-                                                     "singers":  "Sam C.S.",
-                                                     "album":  "Rocketry The Nambi Effect (Hindi)",
-                                                     "yt_id":  "HGovDW9MHgc"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Monarchs (Instrumental)",
-                                                       "id":  "qPV6FWf8",
-                                                       "duration_sec":  301,
-                                                       "singers":  "Sam C.S.",
-                                                       "album":  "Rocketry The Nambi Effect (Kannada)",
-                                                       "yt_id":  "Oq29qMW6aQ8"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Monarchs (Instrumental)",
-                                                         "id":  "lnfwp7On",
-                                                         "duration_sec":  301,
-                                                         "singers":  "Sam C.S.",
-                                                         "album":  "Rocketry The Nambi Effect (Malayalam)",
-                                                         "yt_id":  "_2h12jNtopE"
-                                                     },
-                                       "english":  {
-                                                       "title":  "Monarchs (Instrumental)",
-                                                       "id":  "tVMyEAYd",
-                                                       "duration_sec":  301,
-                                                       "singers":  "Sam C.S.",
-                                                       "album":  "Rocketry The Nambi Effect (English)",
-                                                       "yt_id":  "5646XjGv8OE"
-                                                   },
-                                       "tamil":  {
-                                                     "title":  "Monarchs (Instrumental)",
-                                                     "id":  "zADrk0xJ",
-                                                     "duration_sec":  301,
-                                                     "singers":  "Sam C.S.",
-                                                     "album":  "Rocketry The Nambi Effect (Tamil)",
-                                                     "yt_id":  "tHXxo7tIBEo"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Monarchs (Instrumental)",
-                                                      "id":  "Q7tqx9sO",
-                                                      "duration_sec":  301,
-                                                      "singers":  "Sam C.S.",
-                                                      "album":  "Rocketry The Nambi Effect (Telugu)",
-                                                      "yt_id":  "9cBCual63LE"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "raging_rivers_instrumental",
-                      "canonical_title":  "Raging Rivers (Instrumental)",
-                      "approx_duration_sec":  169,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Raging Rivers (Instrumental)",
-                                                     "id":  "_nPSUq6D",
-                                                     "duration_sec":  169,
-                                                     "singers":  "Sam C.S.",
-                                                     "album":  "Rocketry The Nambi Effect (Hindi)",
-                                                     "yt_id":  "l0WUkPQZCL8"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Raging Rivers (Instrumental)",
-                                                       "id":  "VwrkajVV",
-                                                       "duration_sec":  169,
-                                                       "singers":  "Sam C.S.",
-                                                       "album":  "Rocketry The Nambi Effect (Kannada)",
-                                                       "yt_id":  "Ot7URDz7teE"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Raging Rivers (Instrumental)",
-                                                         "id":  "18732z_r",
-                                                         "duration_sec":  169,
-                                                         "singers":  "Sam C.S.",
-                                                         "album":  "Rocketry The Nambi Effect (Malayalam)",
-                                                         "yt_id":  "juWl1ZDUHzM"
-                                                     },
-                                       "english":  {
-                                                       "title":  "Raging Rivers (Instrumental)",
-                                                       "id":  "guuGaAiJ",
-                                                       "duration_sec":  169,
-                                                       "singers":  "Sam C.S.",
-                                                       "album":  "Rocketry The Nambi Effect (English)",
-                                                       "yt_id":  "vrRz8LTosE4"
-                                                   },
-                                       "tamil":  {
-                                                     "title":  "Raging Rivers (Instrumental)",
-                                                     "id":  "3BGsSa1a",
-                                                     "duration_sec":  169,
-                                                     "singers":  "Sam C.S.",
-                                                     "album":  "Rocketry The Nambi Effect (Tamil)",
-                                                     "yt_id":  "IleO_hTHPp8"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Raging Rivers (Instrumental)",
-                                                      "id":  "4IWJqmzf",
-                                                      "duration_sec":  169,
-                                                      "singers":  "Sam C.S.",
-                                                      "album":  "Rocketry The Nambi Effect (Telugu)",
-                                                      "yt_id":  "1hKFe3IPsTc"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "cosmic_medley_instrumental",
-                      "canonical_title":  "Cosmic Medley (Instrumental)",
-                      "approx_duration_sec":  214,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Cosmic Medley (Instrumental)",
-                                                     "id":  "G3hTy7yH",
-                                                     "duration_sec":  214,
-                                                     "singers":  "Sam C.S.",
-                                                     "album":  "Rocketry The Nambi Effect (Hindi)",
-                                                     "yt_id":  "mvYkxirCwaA"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Cosmic Medley (Instrumental)",
-                                                       "id":  "zwDjKJC1",
-                                                       "duration_sec":  214,
-                                                       "singers":  "Sam C.S.",
-                                                       "album":  "Rocketry The Nambi Effect (Kannada)",
-                                                       "yt_id":  "zRGmyXlb_KU"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Cosmic Medley (Instrumental)",
-                                                         "id":  "Hx6lv5uG",
-                                                         "duration_sec":  214,
-                                                         "singers":  "Sam C.S.",
-                                                         "album":  "Rocketry The Nambi Effect (Malayalam)",
-                                                         "yt_id":  "X1BGfEjUsjk"
-                                                     },
-                                       "english":  {
-                                                       "title":  "Cosmic Medley (Instrumental)",
-                                                       "id":  "r6ThkLcE",
-                                                       "duration_sec":  214,
-                                                       "singers":  "Sam C.S.",
-                                                       "album":  "Rocketry The Nambi Effect (English)",
-                                                       "yt_id":  "rLvmdi4zXWQ"
-                                                   },
-                                       "tamil":  {
-                                                     "title":  "Cosmic Medley (Instrumental)",
-                                                     "id":  "05ewrDrE",
-                                                     "duration_sec":  214,
-                                                     "singers":  "Sam C.S.",
-                                                     "album":  "Rocketry The Nambi Effect (Tamil)",
-                                                     "yt_id":  "EPnvqOKyBPo"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Cosmic Medley (Instrumental)",
-                                                      "id":  "ugOHn7wW",
-                                                      "duration_sec":  214,
-                                                      "singers":  "Sam C.S.",
-                                                      "album":  "Rocketry The Nambi Effect (Telugu)",
-                                                      "yt_id":  "0XK7uxE2W-w"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "reunion_instrumental",
-                      "canonical_title":  "Reunion (Instrumental)",
-                      "approx_duration_sec":  328,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Reunion (Instrumental)",
-                                                     "id":  "WYyl4_Cn",
-                                                     "duration_sec":  328,
-                                                     "singers":  "Sam C.S.",
-                                                     "album":  "Rocketry The Nambi Effect (Hindi)",
-                                                     "yt_id":  "essQek1RqRg"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Reunion (Instrumental)",
-                                                       "id":  "K2lOCbZZ",
-                                                       "duration_sec":  328,
-                                                       "singers":  "Sam C.S.",
-                                                       "album":  "Rocketry The Nambi Effect (Kannada)",
-                                                       "yt_id":  "MGY2OWxi7w8"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Reunion (Instrumental)",
-                                                         "id":  "Y97gHvxS",
-                                                         "duration_sec":  328,
-                                                         "singers":  "Sam C.S.",
-                                                         "album":  "Rocketry The Nambi Effect (Malayalam)",
-                                                         "yt_id":  "Y0bdPPfnyr8"
-                                                     },
-                                       "english":  {
-                                                       "title":  "Reunion (Instrumental)",
-                                                       "id":  "PxNJxVlw",
-                                                       "duration_sec":  328,
-                                                       "singers":  "Sam C.S.",
-                                                       "album":  "Rocketry The Nambi Effect (English)",
-                                                       "yt_id":  "L7Lo9uR8OUA"
-                                                   },
-                                       "tamil":  {
-                                                     "title":  "Reunion (Instrumental)",
-                                                     "id":  "nl7YnMAw",
-                                                     "duration_sec":  328,
-                                                     "singers":  "Sam C.S.",
-                                                     "album":  "Rocketry The Nambi Effect (Tamil)",
-                                                     "yt_id":  "8Yi8u6TvODE"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Reunion (Instrumental)",
-                                                      "id":  "qVlNPEmz",
-                                                      "duration_sec":  328,
-                                                      "singers":  "Sam C.S.",
-                                                      "album":  "Rocketry The Nambi Effect (Telugu)",
-                                                      "yt_id":  "zIeRVQb0-O4"
-                                                  }
-                                   }
-                  }
-              ]
+{
+    "movie": "Rocketry: The Nambi Effect",
+    "movie_slug": "rocketry_the_nambi_effect",
+    "year": 2022,
+    "music_director": "Sam C. S.",
+    "languages": [
+        "hindi",
+        "kannada",
+        "malayalam",
+        "english",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "rocketry_s_shri_venkatesa_suprabatham",
+            "canonical_title": "Rocketry's Shri Venkatesa Suprabatham",
+            "approx_duration_sec": 1658,
+            "versions": {
+                "hindi": {
+                    "title": "Rocketry's Shri Venkatesa Suprabatham",
+                    "id": "07CTxwmE",
+                    "duration_sec": 1658,
+                    "singers": "Vikram Pitty, Vignesh R, L Venkataramanan, Nikhil Shankar, Sai Vignesh",
+                    "album": "Rocketry The Nambi Effect (Hindi)",
+                    "yt_id": "IeJkwTPNPNM"
+                },
+                "kannada": {
+                    "title": "Rocketry's Shri Venkatesa Suprabatham",
+                    "id": "QtDI7M5S",
+                    "duration_sec": 1658,
+                    "singers": "Vikram Pitty, Vignesh R, L Venkataramanan, Nikhil Shankar, Sai Vignesh",
+                    "album": "Rocketry The Nambi Effect (Kannada)",
+                    "yt_id": "qgyzVoKXs3U"
+                },
+                "malayalam": {
+                    "title": "Rocketry's Shri Venkatesa Suprabatham",
+                    "id": "T_akNCwF",
+                    "duration_sec": 1658,
+                    "singers": "Vikram Pitty, Vignesh R, L Venkataramanan, Nikhil Shankar, Sai Vignesh",
+                    "album": "Rocketry The Nambi Effect (Malayalam)",
+                    "yt_id": "AwG4qObijKM"
+                },
+                "english": {
+                    "title": "Rocketry's Shri Venkatesa Suprabatham",
+                    "id": "JCxHx_-g",
+                    "duration_sec": 1658,
+                    "singers": "Vikram Pitty, Vignesh R, L Venkataramanan, Nikhil Shankar, Sai Vignesh",
+                    "album": "Rocketry The Nambi Effect (English)",
+                    "yt_id": "whvvn21NyfI"
+                },
+                "tamil": {
+                    "title": "Rocketry's Shri Venkatesa Suprabatham",
+                    "id": "_0J0ohDQ",
+                    "duration_sec": 1658,
+                    "singers": "Vikram Pitty, Vignesh R, L Venkataramanan, Nikhil Shankar, Sai Vignesh",
+                    "album": "Rocketry The Nambi Effect (Tamil)",
+                    "yt_id": "XVV-HPXF_WM"
+                },
+                "telugu": {
+                    "title": "Rocketry's Shri Venkatesa Suprabatham",
+                    "id": "lISwohuf",
+                    "duration_sec": 1658,
+                    "singers": "Vikram Pitty, Vignesh R, L Venkataramanan, Nikhil Shankar, Sai Vignesh",
+                    "album": "Rocketry The Nambi Effect (Telugu)",
+                    "yt_id": "taZFTvnogbw"
+                }
+            }
+        },
+        {
+            "slug": "cry_of_venus_instrumental",
+            "canonical_title": "Cry of Venus (Instrumental)",
+            "approx_duration_sec": 169,
+            "versions": {
+                "hindi": {
+                    "title": "Cry of Venus (Instrumental)",
+                    "id": "Fl8uQpho",
+                    "duration_sec": 169,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Hindi)",
+                    "yt_id": "agMFMMPP1lc"
+                },
+                "kannada": {
+                    "title": "Cry of Venus (Instrumental)",
+                    "id": "FFEiqZw-",
+                    "duration_sec": 169,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Kannada)",
+                    "yt_id": "-iRPcZLHsLQ"
+                },
+                "malayalam": {
+                    "title": "Cry of Venus (Instrumental)",
+                    "id": "oLq24Wo6",
+                    "duration_sec": 169,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Malayalam)",
+                    "yt_id": "qNHNCpJE8Wg"
+                },
+                "english": {
+                    "title": "Cry of Venus (Instrumental)",
+                    "id": "t2xH5oHX",
+                    "duration_sec": 169,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (English)",
+                    "yt_id": "jmxcOGJ1Bk4"
+                },
+                "tamil": {
+                    "title": "Cry of Venus (Instrumental)",
+                    "id": "MShLNKZy",
+                    "duration_sec": 169,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Tamil)",
+                    "yt_id": "kJkYO58Q0y8"
+                },
+                "telugu": {
+                    "title": "Cry of Venus (Instrumental)",
+                    "id": "XwDAUsC1",
+                    "duration_sec": 169,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Telugu)",
+                    "yt_id": "5EcclQfdUD0"
+                }
+            }
+        },
+        {
+            "slug": "behne_do",
+            "canonical_title": "Behne Do",
+            "approx_duration_sec": 244,
+            "versions": {
+                "hindi": {
+                    "title": "Behne Do",
+                    "id": "epWTdnvi",
+                    "duration_sec": 244,
+                    "singers": "Aditya Rao",
+                    "album": "Rocketry The Nambi Effect (Hindi)",
+                    "yt_id": "xJCcOlLmOiw"
+                },
+                "kannada": {
+                    "title": "Bayalali",
+                    "id": "zjLd8CpS",
+                    "duration_sec": 244,
+                    "singers": "Aditya Rao",
+                    "album": "Rocketry The Nambi Effect (Kannada)",
+                    "yt_id": "Mqu7AkWz2gI"
+                },
+                "malayalam": {
+                    "title": "Vedanaa",
+                    "id": "XIFFa6df",
+                    "duration_sec": 244,
+                    "singers": "Aditya Rao",
+                    "album": "Rocketry The Nambi Effect (Malayalam)",
+                    "yt_id": "qy0Qwk5_4xA"
+                },
+                "english": {
+                    "title": "And it Hurts",
+                    "id": "C5Pme3ZA",
+                    "duration_sec": 244,
+                    "singers": "Trell Davy",
+                    "album": "Rocketry The Nambi Effect (English)",
+                    "yt_id": "mDKUizS2mZ0"
+                },
+                "tamil": {
+                    "title": "Peruvali",
+                    "id": "WxxFE8QQ",
+                    "duration_sec": 244,
+                    "singers": "Aditya Rao",
+                    "album": "Rocketry The Nambi Effect (Tamil)",
+                    "yt_id": "ox3puJTEMUs"
+                },
+                "telugu": {
+                    "title": "Alajadi",
+                    "id": "Oc1nwwGw",
+                    "duration_sec": 244,
+                    "singers": "Aditya Rao",
+                    "album": "Rocketry The Nambi Effect (Telugu)",
+                    "yt_id": "VbMS3y_tIJw"
+                }
+            }
+        },
+        {
+            "slug": "celestial_dance_instrumental",
+            "canonical_title": "Celestial Dance (Instrumental)",
+            "approx_duration_sec": 290,
+            "versions": {
+                "hindi": {
+                    "title": "Celestial Dance (Instrumental)",
+                    "id": "JaCTgvVU",
+                    "duration_sec": 290,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Hindi)",
+                    "yt_id": "IMPOy6PX5Uk"
+                },
+                "kannada": {
+                    "title": "Celestial Dance (Instrumental)",
+                    "id": "B4L8Wl5g",
+                    "duration_sec": 290,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Kannada)",
+                    "yt_id": "Vkn7BPSu-Bw"
+                },
+                "malayalam": {
+                    "title": "Celestial Dance (Instrumental)",
+                    "id": "cwQrpP2G",
+                    "duration_sec": 290,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Malayalam)",
+                    "yt_id": "HsRzVU5WQSw"
+                },
+                "english": {
+                    "title": "Celestial Dance (Instrumental)",
+                    "id": "_-s-_HhD",
+                    "duration_sec": 290,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (English)",
+                    "yt_id": "j_ZTUz7m4wc"
+                },
+                "tamil": {
+                    "title": "Celestial Dance (Instrumental)",
+                    "id": "3Ydq2va3",
+                    "duration_sec": 290,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Tamil)",
+                    "yt_id": "TxaR5kGnhag"
+                },
+                "telugu": {
+                    "title": "Celestial Dance (Instrumental)",
+                    "id": "1u9Msd1X",
+                    "duration_sec": 290,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Telugu)",
+                    "yt_id": "RuIiCP9N-xg"
+                }
+            }
+        },
+        {
+            "slug": "aasmaan",
+            "canonical_title": "Aasmaan",
+            "approx_duration_sec": 226,
+            "versions": {
+                "hindi": {
+                    "title": "Aasmaan",
+                    "id": "_87Sf30W",
+                    "duration_sec": 226,
+                    "singers": "Aditya Rao",
+                    "album": "Rocketry The Nambi Effect (Hindi)",
+                    "yt_id": "g5IluJm53ks"
+                },
+                "kannada": {
+                    "title": "Nanna Kanmani",
+                    "id": "2m0Ttici",
+                    "duration_sec": 226,
+                    "singers": "Aditya Rao",
+                    "album": "Rocketry The Nambi Effect (Kannada)",
+                    "yt_id": "DGSMUOQQ7hw"
+                },
+                "malayalam": {
+                    "title": "En Kanmani",
+                    "id": "D5-Yh-GZ",
+                    "duration_sec": 227,
+                    "singers": "Aditya Rao",
+                    "album": "Rocketry The Nambi Effect (Malayalam)",
+                    "yt_id": "e_k0C8FmIJg"
+                },
+                "english": {
+                    "title": "Through Thick & Thin",
+                    "id": "u4Mr8VUT",
+                    "duration_sec": 225,
+                    "singers": "Billy Dwason",
+                    "album": "Rocketry The Nambi Effect (English)",
+                    "yt_id": "0JWHvM4fd7Y"
+                },
+                "tamil": {
+                    "title": "En Kanmani",
+                    "id": "st_MwCKc",
+                    "duration_sec": 227,
+                    "singers": "Aditya Rao",
+                    "album": "Rocketry The Nambi Effect (Tamil)",
+                    "yt_id": "6eCbkLV4D5c"
+                },
+                "telugu": {
+                    "title": "Naa Janmaki",
+                    "id": "zs-Xv2Ry",
+                    "duration_sec": 227,
+                    "singers": "Aditya Rao",
+                    "album": "Rocketry The Nambi Effect (Telugu)",
+                    "yt_id": "GP1Z9v4BGmw"
+                }
+            }
+        },
+        {
+            "slug": "monarchs_instrumental",
+            "canonical_title": "Monarchs (Instrumental)",
+            "approx_duration_sec": 301,
+            "versions": {
+                "hindi": {
+                    "title": "Monarchs (Instrumental)",
+                    "id": "3GFnChGd",
+                    "duration_sec": 301,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Hindi)",
+                    "yt_id": "HGovDW9MHgc"
+                },
+                "kannada": {
+                    "title": "Monarchs (Instrumental)",
+                    "id": "qPV6FWf8",
+                    "duration_sec": 301,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Kannada)",
+                    "yt_id": "Oq29qMW6aQ8"
+                },
+                "malayalam": {
+                    "title": "Monarchs (Instrumental)",
+                    "id": "lnfwp7On",
+                    "duration_sec": 301,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Malayalam)",
+                    "yt_id": "_2h12jNtopE"
+                },
+                "english": {
+                    "title": "Monarchs (Instrumental)",
+                    "id": "tVMyEAYd",
+                    "duration_sec": 301,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (English)",
+                    "yt_id": "5646XjGv8OE"
+                },
+                "tamil": {
+                    "title": "Monarchs (Instrumental)",
+                    "id": "zADrk0xJ",
+                    "duration_sec": 301,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Tamil)",
+                    "yt_id": "tHXxo7tIBEo"
+                },
+                "telugu": {
+                    "title": "Monarchs (Instrumental)",
+                    "id": "Q7tqx9sO",
+                    "duration_sec": 301,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Telugu)",
+                    "yt_id": "9cBCual63LE"
+                }
+            }
+        },
+        {
+            "slug": "raging_rivers_instrumental",
+            "canonical_title": "Raging Rivers (Instrumental)",
+            "approx_duration_sec": 169,
+            "versions": {
+                "hindi": {
+                    "title": "Raging Rivers (Instrumental)",
+                    "id": "_nPSUq6D",
+                    "duration_sec": 169,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Hindi)",
+                    "yt_id": "l0WUkPQZCL8"
+                },
+                "kannada": {
+                    "title": "Raging Rivers (Instrumental)",
+                    "id": "VwrkajVV",
+                    "duration_sec": 169,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Kannada)",
+                    "yt_id": "Ot7URDz7teE"
+                },
+                "malayalam": {
+                    "title": "Raging Rivers (Instrumental)",
+                    "id": "18732z_r",
+                    "duration_sec": 169,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Malayalam)",
+                    "yt_id": "juWl1ZDUHzM"
+                },
+                "english": {
+                    "title": "Raging Rivers (Instrumental)",
+                    "id": "guuGaAiJ",
+                    "duration_sec": 169,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (English)",
+                    "yt_id": "vrRz8LTosE4"
+                },
+                "tamil": {
+                    "title": "Raging Rivers (Instrumental)",
+                    "id": "3BGsSa1a",
+                    "duration_sec": 169,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Tamil)",
+                    "yt_id": "IleO_hTHPp8"
+                },
+                "telugu": {
+                    "title": "Raging Rivers (Instrumental)",
+                    "id": "4IWJqmzf",
+                    "duration_sec": 169,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Telugu)",
+                    "yt_id": "1hKFe3IPsTc"
+                }
+            }
+        },
+        {
+            "slug": "cosmic_medley_instrumental",
+            "canonical_title": "Cosmic Medley (Instrumental)",
+            "approx_duration_sec": 214,
+            "versions": {
+                "hindi": {
+                    "title": "Cosmic Medley (Instrumental)",
+                    "id": "G3hTy7yH",
+                    "duration_sec": 214,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Hindi)",
+                    "yt_id": "mvYkxirCwaA"
+                },
+                "kannada": {
+                    "title": "Cosmic Medley (Instrumental)",
+                    "id": "zwDjKJC1",
+                    "duration_sec": 214,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Kannada)",
+                    "yt_id": "zRGmyXlb_KU"
+                },
+                "malayalam": {
+                    "title": "Cosmic Medley (Instrumental)",
+                    "id": "Hx6lv5uG",
+                    "duration_sec": 214,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Malayalam)",
+                    "yt_id": "X1BGfEjUsjk"
+                },
+                "english": {
+                    "title": "Cosmic Medley (Instrumental)",
+                    "id": "r6ThkLcE",
+                    "duration_sec": 214,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (English)",
+                    "yt_id": "rLvmdi4zXWQ"
+                },
+                "tamil": {
+                    "title": "Cosmic Medley (Instrumental)",
+                    "id": "05ewrDrE",
+                    "duration_sec": 214,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Tamil)",
+                    "yt_id": "EPnvqOKyBPo"
+                },
+                "telugu": {
+                    "title": "Cosmic Medley (Instrumental)",
+                    "id": "ugOHn7wW",
+                    "duration_sec": 214,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Telugu)",
+                    "yt_id": "0XK7uxE2W-w"
+                }
+            }
+        },
+        {
+            "slug": "reunion_instrumental",
+            "canonical_title": "Reunion (Instrumental)",
+            "approx_duration_sec": 328,
+            "versions": {
+                "hindi": {
+                    "title": "Reunion (Instrumental)",
+                    "id": "WYyl4_Cn",
+                    "duration_sec": 328,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Hindi)",
+                    "yt_id": "essQek1RqRg"
+                },
+                "kannada": {
+                    "title": "Reunion (Instrumental)",
+                    "id": "K2lOCbZZ",
+                    "duration_sec": 328,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Kannada)",
+                    "yt_id": "MGY2OWxi7w8"
+                },
+                "malayalam": {
+                    "title": "Reunion (Instrumental)",
+                    "id": "Y97gHvxS",
+                    "duration_sec": 328,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Malayalam)",
+                    "yt_id": "Y0bdPPfnyr8"
+                },
+                "english": {
+                    "title": "Reunion (Instrumental)",
+                    "id": "PxNJxVlw",
+                    "duration_sec": 328,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (English)",
+                    "yt_id": "L7Lo9uR8OUA"
+                },
+                "tamil": {
+                    "title": "Reunion (Instrumental)",
+                    "id": "nl7YnMAw",
+                    "duration_sec": 328,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Tamil)",
+                    "yt_id": "8Yi8u6TvODE"
+                },
+                "telugu": {
+                    "title": "Reunion (Instrumental)",
+                    "id": "qVlNPEmz",
+                    "duration_sec": 328,
+                    "singers": "Sam C.S.",
+                    "album": "Rocketry The Nambi Effect (Telugu)",
+                    "yt_id": "zIeRVQb0-O4"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/kSECdW9l8CPe7FefppaRHEm4b5A.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/o7A1agEoXvwyyOmIbHnUhfnC34j.jpg"
+    }
 }

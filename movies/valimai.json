@@ -9,6 +9,17 @@
                       "hindi",
                       "kannada"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/6GMd5TlWQdsMA71NGzpx4WgTCBk.jpg",
+                    "tv_position":  "right",
+                    "phone_covers_by_lang":  {
+                                                 "hindi":  "https://image.tmdb.org/t/p/original/v72mzSFL7mSTOmJGbsOlX7PY4Qs.jpg",
+                                                 "kannada":  "https://image.tmdb.org/t/p/original/7I8Ko55OQ7DhuVoHBB8o1JuwNtG.jpg",
+                                                 "malayalam":  "https://image.tmdb.org/t/p/original/bJux0vGEPvjfs0CCcwkVNXctcQb.jpg",
+                                                 "tamil":  "https://image.tmdb.org/t/p/original/exrod1SyFbB8XHG3LOw8BccqXHK.jpg",
+                                                 "telugu":  "https://image.tmdb.org/t/p/original/fKhjP4D6kFHQ4dAxpbOAPOQfXTZ.jpg"
+                                             }
+                },
     "songs":  [
                   {
                       "slug":  "naanga_vera_maari",

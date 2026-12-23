@@ -1,227 +1,232 @@
-﻿{
-    "movie":  "I",
-    "movie_slug":  "i",
-    "year":  2015,
-    "music_director":  "A. R. Rahman",
-    "languages":  [
-                      "tamil",
-                      "telugu",
-                      "hindi"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "mersalaayitten",
-                      "canonical_title":  "Mersalaayitten",
-                      "approx_duration_sec":  306,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Mersalaayitten",
-                                                     "id":  "A3wgmkxR",
-                                                     "duration_sec":  306,
-                                                     "singers":  "Kabilan, A.R. Rahman, Anirudh Ravichander, Neeti Mohan",
-                                                     "album":  "I"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Pareshanayya",
-                                                      "id":  "YozdxlQd",
-                                                      "duration_sec":  305,
-                                                      "singers":  "A.R. Rahman, Vijay Prakash, Neeti Mohan",
-                                                      "album":  "I - Manoharudu",
-                                                      "yt_id":  "H7App-e1SpA"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Tu Chale",
-                                                     "id":  "d_lt3OGL",
-                                                     "duration_sec":  309,
-                                                     "singers":  "A.R. Rahman, Arijit Singh, Shreya Ghoshal",
-                                                     "album":  "I",
-                                                     "yt_id":  "iMuZRXsE7KI"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "ennodu_nee_irundhaal",
-                      "canonical_title":  "Ennodu Nee Irundhaal",
-                      "approx_duration_sec":  354,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Ennodu Nee Irundhaal",
-                                                     "id":  "VF4bXxJA",
-                                                     "duration_sec":  354,
-                                                     "singers":  "Kabilan, A.R. Rahman, Sid Sriram, Sunitha Sarathy",
-                                                     "album":  "I",
-                                                     "yt_id":  "THHyfxCGs8A"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Nuvvunte Naa Jathagaa",
-                                                      "id":  "SJf5HEs4",
-                                                      "duration_sec":  352,
-                                                      "singers":  "A.R. Rahman, Sid Sriram, Issrath Quadhri, Ramajogayya Sastry",
-                                                      "album":  "I - Manoharudu",
-                                                      "yt_id":  "Zc7SeDL-0uE"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Tum Todo Na (Male Version)",
-                                                     "id":  "JIfoUpQz",
-                                                     "duration_sec":  350,
-                                                     "singers":  "A.R. Rahman, Ash King, Sunidhi Chauhan",
-                                                     "album":  "I"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "ladio",
-                      "canonical_title":  "Ladio",
-                      "approx_duration_sec":  284,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Ladio",
-                                                     "id":  "MVVLEXUq",
-                                                     "duration_sec":  284,
-                                                     "singers":  "Madhan Karky, A.R. Rahman, Nikhita Gandhi",
-                                                     "album":  "I"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Ladiyo",
-                                                      "id":  "vUR6uIgA",
-                                                      "duration_sec":  283,
-                                                      "singers":  "A.R. Rahman, Nikhita Gandhi",
-                                                      "album":  "I - Manoharudu",
-                                                      "yt_id":  "ZHiT2bb83NE"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "pookkalae_sattru_oyivedungal",
-                      "canonical_title":  "Pookkalae Sattru Oyivedungal",
-                      "approx_duration_sec":  308,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Pookkalae Sattru Oyivedungal",
-                                                     "id":  "xPfYbSX7",
-                                                     "duration_sec":  308,
-                                                     "singers":  "Madhan Karky, A.R. Rahman, Haricharan, Shreya Ghoshal",
-                                                     "album":  "I"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Poolane Kunukeyamantaa",
-                                                      "id":  "ktoxjjsQ",
-                                                      "duration_sec":  308,
-                                                      "singers":  "A.R. Rahman, Haricharan, Shreya Ghoshal, Anantha Sriram",
-                                                      "album":  "I - Manoharudu",
-                                                      "yt_id":  "cjoz0FZ-wWs"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "aila_aila",
-                      "canonical_title":  "Aila Aila",
-                      "approx_duration_sec":  336,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Aila Aila",
-                                                     "id":  "DKrH3--M",
-                                                     "duration_sec":  336,
-                                                     "singers":  "Madhan Karky, A.R. Rahman, Aditya Rao, Natalie Ram",
-                                                     "album":  "I"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Ayila Ayila",
-                                                      "id":  "YCqponl2",
-                                                      "duration_sec":  336,
-                                                      "singers":  "A.R. Rahman, Haricharan, Natalie Ram",
-                                                      "album":  "I - Manoharudu",
-                                                      "yt_id":  "kd6nTOkw4lY"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "ennodu_nee_irundhaal_reprise",
-                      "canonical_title":  "Ennodu Nee Irundhaal (Reprise)",
-                      "approx_duration_sec":  254,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Ennodu Nee Irundhaal (Reprise)",
-                                                     "id":  "cxzpfGr_",
-                                                     "duration_sec":  254,
-                                                     "singers":  "A.R. Rahman, Chinmayi, Sid Sriram",
-                                                     "album":  "I"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Nuvvunte Naa Jathagaa (Reprise)",
-                                                      "id":  "k_VNMU5o",
-                                                      "duration_sec":  255,
-                                                      "singers":  "A.R. Rahman, Issrath Quadhri, Sid Sriram",
-                                                      "album":  "I - Manoharudu",
-                                                      "yt_id":  "JEMw4gpkjgo"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Tum Todo Na (Female Version)",
-                                                     "id":  "zG6JX-Sa",
-                                                     "duration_sec":  253,
-                                                     "singers":  "A.R. Rahman, Bela Shende, Ash King",
-                                                     "album":  "I"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "mersalaayitten_remix",
-                      "canonical_title":  "Mersalaayitten (Remix)",
-                      "approx_duration_sec":  201,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Mersalaayitten (Remix)",
-                                                     "id":  "usssDkpU",
-                                                     "duration_sec":  201,
-                                                     "singers":  "A.R. Rahman, Anirudh Ravichander, Neeti Mohan",
-                                                     "album":  "I"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Pareshanayya (Remix)",
-                                                      "id":  "hhdj4o26",
-                                                      "duration_sec":  203,
-                                                      "singers":  "A.R. Rahman, Vijay Prakash, Neeti Mohan",
-                                                      "album":  "I - Manoharudu",
-                                                      "yt_id":  "kBM7TwpGRxc"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Issak Taari (Remix Version)",
-                                                     "id":  "wHWOir5s",
-                                                     "duration_sec":  205,
-                                                     "singers":  "A.R. Rahman, Nakash Aziz, Neeti Mohan",
-                                                     "album":  "I"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "issak_taari",
-                      "canonical_title":  "Issak Taari",
-                      "approx_duration_sec":  301,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Issak Taari",
-                                                     "id":  "guTDHbQu",
-                                                     "duration_sec":  301,
-                                                     "singers":  "A.R. Rahman, Nakash Aziz, Neeti Mohan",
-                                                     "album":  "I",
-                                                     "yt_id":  "YWZR2hcCo1A"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "lady_o",
-                      "canonical_title":  "Lady O",
-                      "approx_duration_sec":  279,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Lady O",
-                                                     "id":  "ktoapywP",
-                                                     "duration_sec":  279,
-                                                     "singers":  "A.R. Rahman, Nikhita Gandhi",
-                                                     "album":  "I",
-                                                     "yt_id":  "S8FZ0sxsLpI"
-                                                 }
-                                   }
-                  }
-              ]
+{
+    "movie": "I",
+    "movie_slug": "i",
+    "year": 2015,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "tamil",
+        "telugu",
+        "hindi"
+    ],
+    "songs": [
+        {
+            "slug": "mersalaayitten",
+            "canonical_title": "Mersalaayitten",
+            "approx_duration_sec": 306,
+            "versions": {
+                "tamil": {
+                    "title": "Mersalaayitten",
+                    "id": "A3wgmkxR",
+                    "duration_sec": 306,
+                    "singers": "Kabilan, A.R. Rahman, Anirudh Ravichander, Neeti Mohan",
+                    "album": "I"
+                },
+                "telugu": {
+                    "title": "Pareshanayya",
+                    "id": "YozdxlQd",
+                    "duration_sec": 305,
+                    "singers": "A.R. Rahman, Vijay Prakash, Neeti Mohan",
+                    "album": "I - Manoharudu",
+                    "yt_id": "H7App-e1SpA"
+                },
+                "hindi": {
+                    "title": "Tu Chale",
+                    "id": "d_lt3OGL",
+                    "duration_sec": 309,
+                    "singers": "A.R. Rahman, Arijit Singh, Shreya Ghoshal",
+                    "album": "I",
+                    "yt_id": "iMuZRXsE7KI"
+                }
+            }
+        },
+        {
+            "slug": "ennodu_nee_irundhaal",
+            "canonical_title": "Ennodu Nee Irundhaal",
+            "approx_duration_sec": 354,
+            "versions": {
+                "tamil": {
+                    "title": "Ennodu Nee Irundhaal",
+                    "id": "VF4bXxJA",
+                    "duration_sec": 354,
+                    "singers": "Kabilan, A.R. Rahman, Sid Sriram, Sunitha Sarathy",
+                    "album": "I",
+                    "yt_id": "THHyfxCGs8A"
+                },
+                "telugu": {
+                    "title": "Nuvvunte Naa Jathagaa",
+                    "id": "SJf5HEs4",
+                    "duration_sec": 352,
+                    "singers": "A.R. Rahman, Sid Sriram, Issrath Quadhri, Ramajogayya Sastry",
+                    "album": "I - Manoharudu",
+                    "yt_id": "Zc7SeDL-0uE"
+                },
+                "hindi": {
+                    "title": "Tum Todo Na (Male Version)",
+                    "id": "JIfoUpQz",
+                    "duration_sec": 350,
+                    "singers": "A.R. Rahman, Ash King, Sunidhi Chauhan",
+                    "album": "I"
+                }
+            }
+        },
+        {
+            "slug": "ladio",
+            "canonical_title": "Ladio",
+            "approx_duration_sec": 284,
+            "versions": {
+                "tamil": {
+                    "title": "Ladio",
+                    "id": "MVVLEXUq",
+                    "duration_sec": 284,
+                    "singers": "Madhan Karky, A.R. Rahman, Nikhita Gandhi",
+                    "album": "I"
+                },
+                "telugu": {
+                    "title": "Ladiyo",
+                    "id": "vUR6uIgA",
+                    "duration_sec": 283,
+                    "singers": "A.R. Rahman, Nikhita Gandhi",
+                    "album": "I - Manoharudu",
+                    "yt_id": "ZHiT2bb83NE"
+                }
+            }
+        },
+        {
+            "slug": "pookkalae_sattru_oyivedungal",
+            "canonical_title": "Pookkalae Sattru Oyivedungal",
+            "approx_duration_sec": 308,
+            "versions": {
+                "tamil": {
+                    "title": "Pookkalae Sattru Oyivedungal",
+                    "id": "xPfYbSX7",
+                    "duration_sec": 308,
+                    "singers": "Madhan Karky, A.R. Rahman, Haricharan, Shreya Ghoshal",
+                    "album": "I"
+                },
+                "telugu": {
+                    "title": "Poolane Kunukeyamantaa",
+                    "id": "ktoxjjsQ",
+                    "duration_sec": 308,
+                    "singers": "A.R. Rahman, Haricharan, Shreya Ghoshal, Anantha Sriram",
+                    "album": "I - Manoharudu",
+                    "yt_id": "cjoz0FZ-wWs"
+                }
+            }
+        },
+        {
+            "slug": "aila_aila",
+            "canonical_title": "Aila Aila",
+            "approx_duration_sec": 336,
+            "versions": {
+                "tamil": {
+                    "title": "Aila Aila",
+                    "id": "DKrH3--M",
+                    "duration_sec": 336,
+                    "singers": "Madhan Karky, A.R. Rahman, Aditya Rao, Natalie Ram",
+                    "album": "I"
+                },
+                "telugu": {
+                    "title": "Ayila Ayila",
+                    "id": "YCqponl2",
+                    "duration_sec": 336,
+                    "singers": "A.R. Rahman, Haricharan, Natalie Ram",
+                    "album": "I - Manoharudu",
+                    "yt_id": "kd6nTOkw4lY"
+                }
+            }
+        },
+        {
+            "slug": "ennodu_nee_irundhaal_reprise",
+            "canonical_title": "Ennodu Nee Irundhaal (Reprise)",
+            "approx_duration_sec": 254,
+            "versions": {
+                "tamil": {
+                    "title": "Ennodu Nee Irundhaal (Reprise)",
+                    "id": "cxzpfGr_",
+                    "duration_sec": 254,
+                    "singers": "A.R. Rahman, Chinmayi, Sid Sriram",
+                    "album": "I"
+                },
+                "telugu": {
+                    "title": "Nuvvunte Naa Jathagaa (Reprise)",
+                    "id": "k_VNMU5o",
+                    "duration_sec": 255,
+                    "singers": "A.R. Rahman, Issrath Quadhri, Sid Sriram",
+                    "album": "I - Manoharudu",
+                    "yt_id": "JEMw4gpkjgo"
+                },
+                "hindi": {
+                    "title": "Tum Todo Na (Female Version)",
+                    "id": "zG6JX-Sa",
+                    "duration_sec": 253,
+                    "singers": "A.R. Rahman, Bela Shende, Ash King",
+                    "album": "I"
+                }
+            }
+        },
+        {
+            "slug": "mersalaayitten_remix",
+            "canonical_title": "Mersalaayitten (Remix)",
+            "approx_duration_sec": 201,
+            "versions": {
+                "tamil": {
+                    "title": "Mersalaayitten (Remix)",
+                    "id": "usssDkpU",
+                    "duration_sec": 201,
+                    "singers": "A.R. Rahman, Anirudh Ravichander, Neeti Mohan",
+                    "album": "I"
+                },
+                "telugu": {
+                    "title": "Pareshanayya (Remix)",
+                    "id": "hhdj4o26",
+                    "duration_sec": 203,
+                    "singers": "A.R. Rahman, Vijay Prakash, Neeti Mohan",
+                    "album": "I - Manoharudu",
+                    "yt_id": "kBM7TwpGRxc"
+                },
+                "hindi": {
+                    "title": "Issak Taari (Remix Version)",
+                    "id": "wHWOir5s",
+                    "duration_sec": 205,
+                    "singers": "A.R. Rahman, Nakash Aziz, Neeti Mohan",
+                    "album": "I"
+                }
+            }
+        },
+        {
+            "slug": "issak_taari",
+            "canonical_title": "Issak Taari",
+            "approx_duration_sec": 301,
+            "versions": {
+                "hindi": {
+                    "title": "Issak Taari",
+                    "id": "guTDHbQu",
+                    "duration_sec": 301,
+                    "singers": "A.R. Rahman, Nakash Aziz, Neeti Mohan",
+                    "album": "I",
+                    "yt_id": "YWZR2hcCo1A"
+                }
+            }
+        },
+        {
+            "slug": "lady_o",
+            "canonical_title": "Lady O",
+            "approx_duration_sec": 279,
+            "versions": {
+                "hindi": {
+                    "title": "Lady O",
+                    "id": "ktoapywP",
+                    "duration_sec": 279,
+                    "singers": "A.R. Rahman, Nikhita Gandhi",
+                    "album": "I",
+                    "yt_id": "S8FZ0sxsLpI"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/t5TR3aeVPeCFq8VqykuHm0gl2Rs.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/pZioBfNL0BHl8JZ6P9ddqBNnFuj.jpg"
+    }
 }

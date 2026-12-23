@@ -8,6 +8,11 @@
                       "hindi",
                       "telugu"
                   ],
+    "artwork":  {
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/igWtprRqAQfJWoaUkjF0rm1nA66.jpg",
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/q2FgbHb1oHLojNdKDGP4D3FNgDE.jpg",
+                    "tv_position":  "center"
+                },
     "songs":  [
                   {
                       "slug":  "endhira_logathu_sundariye",

@@ -1,340 +1,345 @@
 {
-    "movie":  "Pathala Bhairavi",
-    "movie_slug":  "pathala_bhairavi",
-    "year":  1951,
-    "music_director":  "Ghantasala",
-    "languages":  [
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "amaidhi_iladhen_manamae",
-                      "canonical_title":  "Amaidhi Iladhen Manamae",
-                      "approx_duration_sec":  182,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Amaidhi Iladhen Manamae",
-                                                     "id":  "VcDn8mdO",
-                                                     "duration_sec":  182,
-                                                     "singers":  "Ghantasala, P. Leela",
-                                                     "album":  "Pathala Bhairavi",
-                                                     "yt_id":  "ZDnu5nkc40M"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Amaidhi Iladhen Manamae",
-                                                      "id":  "3G-3g9kx",
-                                                      "duration_sec":  182,
-                                                      "singers":  "Ghantasala, P. Leela",
-                                                      "album":  "Pathala Bhairavi"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "ennadhaan_un_premaiyo",
-                      "canonical_title":  "Ennadhaan Un Premaiyo",
-                      "approx_duration_sec":  205,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Ennadhaan Un Premaiyo",
-                                                     "id":  "Eu2EAukT",
-                                                     "duration_sec":  205,
-                                                     "singers":  "Ghantasala, P. Leela",
-                                                     "album":  "Pathala Bhairavi",
-                                                     "yt_id":  "SSg-cK_s1M0"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Ennadhaan Un Premaiyo",
-                                                      "id":  "VO8FxPGg",
-                                                      "duration_sec":  205,
-                                                      "singers":  "Ghantasala, P. Leela",
-                                                      "album":  "Pathala Bhairavi"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kaninthalukku",
-                      "canonical_title":  "Kaninthalukku",
-                      "approx_duration_sec":  168,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kaninthalukku",
-                                                     "id":  "Wj7_-Kqf",
-                                                     "duration_sec":  168,
-                                                     "singers":  "Ghantasala, P. Leela",
-                                                     "album":  "Pathala Bhairavi",
-                                                     "yt_id":  "dyWyPwFP5is"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kaninthalukku",
-                                                      "id":  "VTvG6597",
-                                                      "duration_sec":  168,
-                                                      "singers":  "Ghantasala, P. Leela",
-                                                      "album":  "Pathala Bhairavi"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "ennathaan_un_premaiyo",
-                      "canonical_title":  "Ennathaan Un Premaiyo",
-                      "approx_duration_sec":  203,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Ennathaan Un Premaiyo",
-                                                     "id":  "Nrstqyd0",
-                                                     "duration_sec":  203,
-                                                     "singers":  "P. Leela, Ghantasala",
-                                                     "album":  "Pathala Bhairavi",
-                                                     "yt_id":  "GiUXx33hbqU"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Ennathaan Un Premaiyo",
-                                                      "id":  "6zncmQlw",
-                                                      "duration_sec":  203,
-                                                      "singers":  "P. Leela, Ghantasala",
-                                                      "album":  "Pathala Bhairavi",
-                                                      "yt_id":  "CGIoGAf5Yww"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "mathavel_thanaiye",
-                      "canonical_title":  "Mathavel Thanaiye",
-                      "approx_duration_sec":  210,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Mathavel Thanaiye",
-                                                     "id":  "9YPltdTi",
-                                                     "duration_sec":  210,
-                                                     "singers":  "Jikki",
-                                                     "album":  "Pathala Bhairavi",
-                                                     "yt_id":  "-sUdDfHS49k"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Mathavel Thanaiye",
-                                                      "id":  "qnrP25n8",
-                                                      "duration_sec":  210,
-                                                      "singers":  "Jikki",
-                                                      "album":  "Pathala Bhairavi"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "prema_paasathaal",
-                      "canonical_title":  "Prema Paasathaal",
-                      "approx_duration_sec":  171,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Prema Paasathaal",
-                                                     "id":  "vrcrTFSH",
-                                                     "duration_sec":  171,
-                                                     "singers":  "Ghantasala",
-                                                     "album":  "Pathala Bhairavi",
-                                                     "yt_id":  "lQMT_1t2C4I"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Prema Paasathaal",
-                                                      "id":  "i8QWbzu5",
-                                                      "duration_sec":  171,
-                                                      "singers":  "Ghantasala",
-                                                      "album":  "Pathala Bhairavi"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "uyirudan_unaikkaanbeno",
-                      "canonical_title":  "Uyirudan Unaikkaanbeno",
-                      "approx_duration_sec":  165,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Uyirudan Unaikkaanbeno",
-                                                     "id":  "eevewABi",
-                                                     "duration_sec":  165,
-                                                     "singers":  "Ghantasala",
-                                                     "album":  "Pathala Bhairavi",
-                                                     "yt_id":  "TYJ_GJ953aY"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Uyirudan Unaikkaanbeno",
-                                                      "id":  "muFqJoPd",
-                                                      "duration_sec":  165,
-                                                      "singers":  "Ghantasala",
-                                                      "album":  "Pathala Bhairavi"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "aanathame_tharum",
-                      "canonical_title":  "Aanathame Tharum",
-                      "approx_duration_sec":  167,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Aanathame Tharum",
-                                                     "id":  "ePGjgCzQ",
-                                                     "duration_sec":  167,
-                                                     "singers":  "Jikki, P. Leela",
-                                                     "album":  "Pathala Bhairavi",
-                                                     "yt_id":  "2XhdTPaE2W0"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Aanathame Tharum",
-                                                      "id":  "VrHfKXN2",
-                                                      "duration_sec":  167,
-                                                      "singers":  "Jikki, P. Leela",
-                                                      "album":  "Pathala Bhairavi"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "amaithiyillathen_maname",
-                      "canonical_title":  "Amaithiyillathen Maname",
-                      "approx_duration_sec":  173,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Amaithiyillathen Maname",
-                                                     "id":  "KETNGci1",
-                                                     "duration_sec":  173,
-                                                     "singers":  "V. Rama Krishna, P. Leela",
-                                                     "album":  "Pathala Bhairavi",
-                                                     "yt_id":  "BWQhRkCrnk0"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "amaithiyillathen_maname_2",
-                      "canonical_title":  "Amaithiyillathen Maname",
-                      "approx_duration_sec":  173,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Amaithiyillathen Maname",
-                                                     "id":  "x_E6rLtQ",
-                                                     "duration_sec":  173,
-                                                     "singers":  "P. Leela, P. Ramakrishna",
-                                                     "album":  "Pathala Bhairavi",
-                                                     "yt_id":  "8OugUC0z1ys"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kaniyae_naane",
-                      "canonical_title":  "Kaniyae Naane",
-                      "approx_duration_sec":  154,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kaniyae Naane",
-                                                     "id":  "oywGGmM7",
-                                                     "duration_sec":  154,
-                                                     "singers":  "Relaangi",
-                                                     "album":  "Pathala Bhairavi",
-                                                     "yt_id":  "ik-xptlBBFs"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kaniye Naane",
-                                                      "id":  "KWxI3ZKa",
-                                                      "duration_sec":  153,
-                                                      "singers":  "Relangi",
-                                                      "album":  "Pathala Bhairavi",
-                                                      "yt_id":  "FHsbkeLO8MM"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "yennathaan_un_premaiyo",
-                      "canonical_title":  "Yennathaan Un Premaiyo",
-                      "approx_duration_sec":  209,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Yennathaan Un Premaiyo",
-                                                     "id":  "t7LfC6lx",
-                                                     "duration_sec":  209,
-                                                     "singers":  "P. Leela, Ghantasala",
-                                                     "album":  "Pathala Bhairavi",
-                                                     "yt_id":  "GiUXx33hbqU"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Yenthaghaatu Premayo",
-                                                      "id":  "kjpHImBR",
-                                                      "duration_sec":  207,
-                                                      "singers":  "Ghantasala, P. Leela",
-                                                      "album":  "Pathala Bhairavi",
-                                                      "yt_id":  "XEOzGCK9C5I"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "dance_sequence_and_naan_maatten",
-                      "canonical_title":  "Dance Sequence And Naan Maatten",
-                      "approx_duration_sec":  499,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Dance Sequence And Naan Maatten",
-                                                     "id":  "pT1EMUOA",
-                                                     "duration_sec":  499,
-                                                     "singers":  "P.Nageswara Rao, T.G.Kamala Devi",
-                                                     "album":  "Pathala Bhairavi",
-                                                     "yt_id":  "GF-sdUB4DNY"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "ithihasam_ketteera",
-                      "canonical_title":  "Ithihasam Ketteera",
-                      "approx_duration_sec":  208,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Ithihasam Ketteera",
-                                                     "id":  "cfFpJ9Iz",
-                                                     "duration_sec":  208,
-                                                     "singers":  "A.Kamaladevi",
-                                                     "album":  "Pathala Bhairavi",
-                                                     "yt_id":  "80H17XHKWHA"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kanugonagalano_leno",
-                      "canonical_title":  "Kanugonagalano Leno",
-                      "approx_duration_sec":  164,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Kanugonagalano Leno",
-                                                      "id":  "i_GHQmOz",
-                                                      "duration_sec":  164,
-                                                      "singers":  "Ghantasala",
-                                                      "album":  "Pathala Bhairavi",
-                                                      "yt_id":  "NGYcosLvMRI"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "hayiga",
-                      "canonical_title":  "Hayiga",
-                      "approx_duration_sec":  155,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Hayiga",
-                                                      "id":  "9X2v3EBZ",
-                                                      "duration_sec":  155,
-                                                      "singers":  "Ghantasala, P. Leela",
-                                                      "album":  "Pathala Bhairavi",
-                                                      "yt_id":  "N4vJwya1Miw"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kalavaramaye",
-                      "canonical_title":  "Kalavaramaye",
-                      "approx_duration_sec":  66,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Kalavaramaye",
-                                                      "id":  "8ktFgvOA",
-                                                      "duration_sec":  66,
-                                                      "singers":  "Ghantasala, Vijayalakshmi Sarma",
-                                                      "album":  "Pathala Bhairavi",
-                                                      "yt_id":  "OTumg1arbgk"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Pathala Bhairavi",
+    "movie_slug": "pathala_bhairavi",
+    "year": 1951,
+    "music_director": "Ghantasala",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "amaidhi_iladhen_manamae",
+            "canonical_title": "Amaidhi Iladhen Manamae",
+            "approx_duration_sec": 182,
+            "versions": {
+                "tamil": {
+                    "title": "Amaidhi Iladhen Manamae",
+                    "id": "VcDn8mdO",
+                    "duration_sec": 182,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Pathala Bhairavi",
+                    "yt_id": "ZDnu5nkc40M"
+                },
+                "telugu": {
+                    "title": "Amaidhi Iladhen Manamae",
+                    "id": "3G-3g9kx",
+                    "duration_sec": 182,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Pathala Bhairavi"
+                }
+            }
+        },
+        {
+            "slug": "ennadhaan_un_premaiyo",
+            "canonical_title": "Ennadhaan Un Premaiyo",
+            "approx_duration_sec": 205,
+            "versions": {
+                "tamil": {
+                    "title": "Ennadhaan Un Premaiyo",
+                    "id": "Eu2EAukT",
+                    "duration_sec": 205,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Pathala Bhairavi",
+                    "yt_id": "SSg-cK_s1M0"
+                },
+                "telugu": {
+                    "title": "Ennadhaan Un Premaiyo",
+                    "id": "VO8FxPGg",
+                    "duration_sec": 205,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Pathala Bhairavi"
+                }
+            }
+        },
+        {
+            "slug": "kaninthalukku",
+            "canonical_title": "Kaninthalukku",
+            "approx_duration_sec": 168,
+            "versions": {
+                "tamil": {
+                    "title": "Kaninthalukku",
+                    "id": "Wj7_-Kqf",
+                    "duration_sec": 168,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Pathala Bhairavi",
+                    "yt_id": "dyWyPwFP5is"
+                },
+                "telugu": {
+                    "title": "Kaninthalukku",
+                    "id": "VTvG6597",
+                    "duration_sec": 168,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Pathala Bhairavi"
+                }
+            }
+        },
+        {
+            "slug": "ennathaan_un_premaiyo",
+            "canonical_title": "Ennathaan Un Premaiyo",
+            "approx_duration_sec": 203,
+            "versions": {
+                "tamil": {
+                    "title": "Ennathaan Un Premaiyo",
+                    "id": "Nrstqyd0",
+                    "duration_sec": 203,
+                    "singers": "P. Leela, Ghantasala",
+                    "album": "Pathala Bhairavi",
+                    "yt_id": "GiUXx33hbqU"
+                },
+                "telugu": {
+                    "title": "Ennathaan Un Premaiyo",
+                    "id": "6zncmQlw",
+                    "duration_sec": 203,
+                    "singers": "P. Leela, Ghantasala",
+                    "album": "Pathala Bhairavi",
+                    "yt_id": "CGIoGAf5Yww"
+                }
+            }
+        },
+        {
+            "slug": "mathavel_thanaiye",
+            "canonical_title": "Mathavel Thanaiye",
+            "approx_duration_sec": 210,
+            "versions": {
+                "tamil": {
+                    "title": "Mathavel Thanaiye",
+                    "id": "9YPltdTi",
+                    "duration_sec": 210,
+                    "singers": "Jikki",
+                    "album": "Pathala Bhairavi",
+                    "yt_id": "-sUdDfHS49k"
+                },
+                "telugu": {
+                    "title": "Mathavel Thanaiye",
+                    "id": "qnrP25n8",
+                    "duration_sec": 210,
+                    "singers": "Jikki",
+                    "album": "Pathala Bhairavi"
+                }
+            }
+        },
+        {
+            "slug": "prema_paasathaal",
+            "canonical_title": "Prema Paasathaal",
+            "approx_duration_sec": 171,
+            "versions": {
+                "tamil": {
+                    "title": "Prema Paasathaal",
+                    "id": "vrcrTFSH",
+                    "duration_sec": 171,
+                    "singers": "Ghantasala",
+                    "album": "Pathala Bhairavi",
+                    "yt_id": "lQMT_1t2C4I"
+                },
+                "telugu": {
+                    "title": "Prema Paasathaal",
+                    "id": "i8QWbzu5",
+                    "duration_sec": 171,
+                    "singers": "Ghantasala",
+                    "album": "Pathala Bhairavi"
+                }
+            }
+        },
+        {
+            "slug": "uyirudan_unaikkaanbeno",
+            "canonical_title": "Uyirudan Unaikkaanbeno",
+            "approx_duration_sec": 165,
+            "versions": {
+                "tamil": {
+                    "title": "Uyirudan Unaikkaanbeno",
+                    "id": "eevewABi",
+                    "duration_sec": 165,
+                    "singers": "Ghantasala",
+                    "album": "Pathala Bhairavi",
+                    "yt_id": "TYJ_GJ953aY"
+                },
+                "telugu": {
+                    "title": "Uyirudan Unaikkaanbeno",
+                    "id": "muFqJoPd",
+                    "duration_sec": 165,
+                    "singers": "Ghantasala",
+                    "album": "Pathala Bhairavi"
+                }
+            }
+        },
+        {
+            "slug": "aanathame_tharum",
+            "canonical_title": "Aanathame Tharum",
+            "approx_duration_sec": 167,
+            "versions": {
+                "tamil": {
+                    "title": "Aanathame Tharum",
+                    "id": "ePGjgCzQ",
+                    "duration_sec": 167,
+                    "singers": "Jikki, P. Leela",
+                    "album": "Pathala Bhairavi",
+                    "yt_id": "2XhdTPaE2W0"
+                },
+                "telugu": {
+                    "title": "Aanathame Tharum",
+                    "id": "VrHfKXN2",
+                    "duration_sec": 167,
+                    "singers": "Jikki, P. Leela",
+                    "album": "Pathala Bhairavi"
+                }
+            }
+        },
+        {
+            "slug": "amaithiyillathen_maname",
+            "canonical_title": "Amaithiyillathen Maname",
+            "approx_duration_sec": 173,
+            "versions": {
+                "tamil": {
+                    "title": "Amaithiyillathen Maname",
+                    "id": "KETNGci1",
+                    "duration_sec": 173,
+                    "singers": "V. Rama Krishna, P. Leela",
+                    "album": "Pathala Bhairavi",
+                    "yt_id": "BWQhRkCrnk0"
+                }
+            }
+        },
+        {
+            "slug": "amaithiyillathen_maname_2",
+            "canonical_title": "Amaithiyillathen Maname",
+            "approx_duration_sec": 173,
+            "versions": {
+                "tamil": {
+                    "title": "Amaithiyillathen Maname",
+                    "id": "x_E6rLtQ",
+                    "duration_sec": 173,
+                    "singers": "P. Leela, P. Ramakrishna",
+                    "album": "Pathala Bhairavi",
+                    "yt_id": "8OugUC0z1ys"
+                }
+            }
+        },
+        {
+            "slug": "kaniyae_naane",
+            "canonical_title": "Kaniyae Naane",
+            "approx_duration_sec": 154,
+            "versions": {
+                "tamil": {
+                    "title": "Kaniyae Naane",
+                    "id": "oywGGmM7",
+                    "duration_sec": 154,
+                    "singers": "Relaangi",
+                    "album": "Pathala Bhairavi",
+                    "yt_id": "ik-xptlBBFs"
+                },
+                "telugu": {
+                    "title": "Kaniye Naane",
+                    "id": "KWxI3ZKa",
+                    "duration_sec": 153,
+                    "singers": "Relangi",
+                    "album": "Pathala Bhairavi",
+                    "yt_id": "FHsbkeLO8MM"
+                }
+            }
+        },
+        {
+            "slug": "yennathaan_un_premaiyo",
+            "canonical_title": "Yennathaan Un Premaiyo",
+            "approx_duration_sec": 209,
+            "versions": {
+                "tamil": {
+                    "title": "Yennathaan Un Premaiyo",
+                    "id": "t7LfC6lx",
+                    "duration_sec": 209,
+                    "singers": "P. Leela, Ghantasala",
+                    "album": "Pathala Bhairavi",
+                    "yt_id": "GiUXx33hbqU"
+                },
+                "telugu": {
+                    "title": "Yenthaghaatu Premayo",
+                    "id": "kjpHImBR",
+                    "duration_sec": 207,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Pathala Bhairavi",
+                    "yt_id": "XEOzGCK9C5I"
+                }
+            }
+        },
+        {
+            "slug": "dance_sequence_and_naan_maatten",
+            "canonical_title": "Dance Sequence And Naan Maatten",
+            "approx_duration_sec": 499,
+            "versions": {
+                "tamil": {
+                    "title": "Dance Sequence And Naan Maatten",
+                    "id": "pT1EMUOA",
+                    "duration_sec": 499,
+                    "singers": "P.Nageswara Rao, T.G.Kamala Devi",
+                    "album": "Pathala Bhairavi",
+                    "yt_id": "GF-sdUB4DNY"
+                }
+            }
+        },
+        {
+            "slug": "ithihasam_ketteera",
+            "canonical_title": "Ithihasam Ketteera",
+            "approx_duration_sec": 208,
+            "versions": {
+                "tamil": {
+                    "title": "Ithihasam Ketteera",
+                    "id": "cfFpJ9Iz",
+                    "duration_sec": 208,
+                    "singers": "A.Kamaladevi",
+                    "album": "Pathala Bhairavi",
+                    "yt_id": "80H17XHKWHA"
+                }
+            }
+        },
+        {
+            "slug": "kanugonagalano_leno",
+            "canonical_title": "Kanugonagalano Leno",
+            "approx_duration_sec": 164,
+            "versions": {
+                "telugu": {
+                    "title": "Kanugonagalano Leno",
+                    "id": "i_GHQmOz",
+                    "duration_sec": 164,
+                    "singers": "Ghantasala",
+                    "album": "Pathala Bhairavi",
+                    "yt_id": "NGYcosLvMRI"
+                }
+            }
+        },
+        {
+            "slug": "hayiga",
+            "canonical_title": "Hayiga",
+            "approx_duration_sec": 155,
+            "versions": {
+                "telugu": {
+                    "title": "Hayiga",
+                    "id": "9X2v3EBZ",
+                    "duration_sec": 155,
+                    "singers": "Ghantasala, P. Leela",
+                    "album": "Pathala Bhairavi",
+                    "yt_id": "N4vJwya1Miw"
+                }
+            }
+        },
+        {
+            "slug": "kalavaramaye",
+            "canonical_title": "Kalavaramaye",
+            "approx_duration_sec": 66,
+            "versions": {
+                "telugu": {
+                    "title": "Kalavaramaye",
+                    "id": "8ktFgvOA",
+                    "duration_sec": 66,
+                    "singers": "Ghantasala, Vijayalakshmi Sarma",
+                    "album": "Pathala Bhairavi",
+                    "yt_id": "OTumg1arbgk"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/m2JyIc8hCeu6Ufn0pu2OX22rly7.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/44PGGIZ4A3B7abBkMUnaygGBWtG.jpg"
+    }
 }

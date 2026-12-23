@@ -1,4 +1,4 @@
-﻿{
+{
     "movie": "Marakkar: Lion of the Arabian Sea",
     "movie_slug": "marakkar_lion_of_the_arabian_sea",
     "year": 2021,
@@ -323,5 +323,10 @@
                 }
             }
         }
-    ]
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/nfeCknQNa44Mw1Vp9MSJXU1Va4r.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/dKylmkXLLgPYER5wq9ChsFFCSbG.jpg"
+    }
 }

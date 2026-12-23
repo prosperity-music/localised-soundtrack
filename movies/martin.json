@@ -1,124 +1,129 @@
 {
-    "movie":  "Martin",
-    "movie_slug":  "martin",
-    "year":  2024,
-    "music_director":  "Mani Sharma / Ravi Basrur",
-    "languages":  [
-                      "kannada",
-                      "hindi",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "jeeva_neene",
-                      "canonical_title":  "Jeeva Neene",
-                      "approx_duration_sec":  235,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Jeeva Neene",
-                                                       "id":  "8ND6VwPn",
-                                                       "duration_sec":  235,
-                                                       "singers":  "Mani Sharma, Sonu Nigam, Shruthika Samudhrala",
-                                                       "album":  "Martin (Kannada)",
-                                                       "yt_id":  "AbdsDpDEUTI"
-                                                   },
-                                       "hindi":  {
-                                                     "title":  "Jeeva Neene",
-                                                     "id":  "",
-                                                     "duration_sec":  235,
-                                                     "singers":  "Mani Sharma, Sonu Nigam, Shruthika Samudhrala",
-                                                     "album":  "Martin",
-                                                     "yt_id":  "l49Y_z8IDIo"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Jeeva Neene",
-                                                      "id":  "",
-                                                      "duration_sec":  235,
-                                                      "singers":  "Mani Sharma, Sonu Nigam, Shruthika Samudhrala",
-                                                      "album":  "Martin",
-                                                      "yt_id":  "ByjTQzzKD6c"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "anthem_of_martin",
-                      "canonical_title":  "Anthem Of Martin",
-                      "approx_duration_sec":  239,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Anthem Of Martin",
-                                                       "id":  "jPHrTaBr",
-                                                       "duration_sec":  239,
-                                                       "singers":  "A.P. Arjun, Mani Sharma, Roll Rida, Prudhvi Chandra",
-                                                       "album":  "Martin (Kannada)",
-                                                       "yt_id":  "HL7i06ifrIc"
-                                                   },
-                                       "hindi":  {
-                                                     "title":  "Anthem Of Martin (From \"Martin\") (Hindi)",
-                                                     "id":  "yzHrDwjT",
-                                                     "duration_sec":  239,
-                                                     "singers":  "Mani Sharma, Shabbir Kumar, Roll Rida, Prudhvi Chandra",
-                                                     "album":  "Anthem Of Martin (From \"Martin\") (Hindi)",
-                                                     "yt_id":  "hKFoaMW7oSE"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Anthem Of Martin (From \"Martin\") (Telugu)",
-                                                      "id":  "oofxf6NV",
-                                                      "duration_sec":  239,
-                                                      "singers":  "Mani Sharma, Prudhvi Chandra, Roll Rida",
-                                                      "album":  "Anthem Of Martin (From \"Martin\") (Telugu)",
-                                                      "yt_id":  "zCDbOc994s0"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "jasmine_song",
-                      "canonical_title":  "Jasmine Song",
-                      "approx_duration_sec":  189,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Jasmine Song",
-                                                       "id":  "ww0Knk0y",
-                                                       "duration_sec":  189,
-                                                       "singers":  "Pramod Maravanthe, Mani Sharma, Harika Narayan",
-                                                       "album":  "Martin (Kannada)",
-                                                       "yt_id":  "IfWl2UaSOdg"
-                                                   },
-                                       "hindi":  {
-                                                     "title":  "Jasmine Song (From \"Martin\") (Hindi)",
-                                                     "id":  "PiOZ2YzJ",
-                                                     "duration_sec":  189,
-                                                     "singers":  "Munavvar Sadat, Mani Sharma, Harika Narayan",
-                                                     "album":  "Jasmine Song (From \"Martin\") (Hindi)",
-                                                     "yt_id":  "F9AzhZbtLAg"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Jasmine Song (From \"Martin\") (Telugu)",
-                                                      "id":  "c46oveGX",
-                                                      "duration_sec":  189,
-                                                      "singers":  "Kasarla Shyam, Mani Sharma, Harika Narayan",
-                                                      "album":  "Jasmine Song (From \"Martin\") (Telugu)",
-                                                      "yt_id":  "NgUYs4AVj0A",
-                                                      "alt_yt_ids":  [
-                                                                         "F9AzhZbtLAg"
-                                                                     ]
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "newyorkalli_trendu_naanu",
-                      "canonical_title":  "Newyorkalli Trendu Naanu",
-                      "approx_duration_sec":  229,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Newyorkalli Trendu Naanu",
-                                                       "id":  "ULUzvm2Q",
-                                                       "duration_sec":  229,
-                                                       "singers":  "Chandan Shetty, Mani Sharma, Aniruddha Sastry, Divya Ramachandra",
-                                                       "album":  "Martin (Kannada)",
-                                                       "yt_id":  "4UinB7qrTVc"
-                                                   }
-                                   }
-                  }
-              ]
+    "movie": "Martin",
+    "movie_slug": "martin",
+    "year": 2024,
+    "music_director": "Mani Sharma / Ravi Basrur",
+    "languages": [
+        "kannada",
+        "hindi",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "jeeva_neene",
+            "canonical_title": "Jeeva Neene",
+            "approx_duration_sec": 235,
+            "versions": {
+                "kannada": {
+                    "title": "Jeeva Neene",
+                    "id": "8ND6VwPn",
+                    "duration_sec": 235,
+                    "singers": "Mani Sharma, Sonu Nigam, Shruthika Samudhrala",
+                    "album": "Martin (Kannada)",
+                    "yt_id": "AbdsDpDEUTI"
+                },
+                "hindi": {
+                    "title": "Jeeva Neene",
+                    "id": "",
+                    "duration_sec": 235,
+                    "singers": "Mani Sharma, Sonu Nigam, Shruthika Samudhrala",
+                    "album": "Martin",
+                    "yt_id": "l49Y_z8IDIo"
+                },
+                "telugu": {
+                    "title": "Jeeva Neene",
+                    "id": "",
+                    "duration_sec": 235,
+                    "singers": "Mani Sharma, Sonu Nigam, Shruthika Samudhrala",
+                    "album": "Martin",
+                    "yt_id": "ByjTQzzKD6c"
+                }
+            }
+        },
+        {
+            "slug": "anthem_of_martin",
+            "canonical_title": "Anthem Of Martin",
+            "approx_duration_sec": 239,
+            "versions": {
+                "kannada": {
+                    "title": "Anthem Of Martin",
+                    "id": "jPHrTaBr",
+                    "duration_sec": 239,
+                    "singers": "A.P. Arjun, Mani Sharma, Roll Rida, Prudhvi Chandra",
+                    "album": "Martin (Kannada)",
+                    "yt_id": "HL7i06ifrIc"
+                },
+                "hindi": {
+                    "title": "Anthem Of Martin (From \"Martin\") (Hindi)",
+                    "id": "yzHrDwjT",
+                    "duration_sec": 239,
+                    "singers": "Mani Sharma, Shabbir Kumar, Roll Rida, Prudhvi Chandra",
+                    "album": "Anthem Of Martin (From \"Martin\") (Hindi)",
+                    "yt_id": "hKFoaMW7oSE"
+                },
+                "telugu": {
+                    "title": "Anthem Of Martin (From \"Martin\") (Telugu)",
+                    "id": "oofxf6NV",
+                    "duration_sec": 239,
+                    "singers": "Mani Sharma, Prudhvi Chandra, Roll Rida",
+                    "album": "Anthem Of Martin (From \"Martin\") (Telugu)",
+                    "yt_id": "zCDbOc994s0"
+                }
+            }
+        },
+        {
+            "slug": "jasmine_song",
+            "canonical_title": "Jasmine Song",
+            "approx_duration_sec": 189,
+            "versions": {
+                "kannada": {
+                    "title": "Jasmine Song",
+                    "id": "ww0Knk0y",
+                    "duration_sec": 189,
+                    "singers": "Pramod Maravanthe, Mani Sharma, Harika Narayan",
+                    "album": "Martin (Kannada)",
+                    "yt_id": "IfWl2UaSOdg"
+                },
+                "hindi": {
+                    "title": "Jasmine Song (From \"Martin\") (Hindi)",
+                    "id": "PiOZ2YzJ",
+                    "duration_sec": 189,
+                    "singers": "Munavvar Sadat, Mani Sharma, Harika Narayan",
+                    "album": "Jasmine Song (From \"Martin\") (Hindi)",
+                    "yt_id": "F9AzhZbtLAg"
+                },
+                "telugu": {
+                    "title": "Jasmine Song (From \"Martin\") (Telugu)",
+                    "id": "c46oveGX",
+                    "duration_sec": 189,
+                    "singers": "Kasarla Shyam, Mani Sharma, Harika Narayan",
+                    "album": "Jasmine Song (From \"Martin\") (Telugu)",
+                    "yt_id": "NgUYs4AVj0A",
+                    "alt_yt_ids": [
+                        "F9AzhZbtLAg"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "newyorkalli_trendu_naanu",
+            "canonical_title": "Newyorkalli Trendu Naanu",
+            "approx_duration_sec": 229,
+            "versions": {
+                "kannada": {
+                    "title": "Newyorkalli Trendu Naanu",
+                    "id": "ULUzvm2Q",
+                    "duration_sec": 229,
+                    "singers": "Chandan Shetty, Mani Sharma, Aniruddha Sastry, Divya Ramachandra",
+                    "album": "Martin (Kannada)",
+                    "yt_id": "4UinB7qrTVc"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/mVtc8uLWtqwqorHl8UkhtxWNUJo.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/rmCJCFrEwPC0u0Y1smihwDo4Cf1.jpg"
+    }
 }

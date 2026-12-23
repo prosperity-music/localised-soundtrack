@@ -1,183 +1,204 @@
 {
-    "movie":  "Vikram",
-    "movie_slug":  "vikram",
-    "year":  2022,
-    "music_director":  "Anirudh Ravichander",
-    "languages":  [
-                      "tamil",
-                      "telugu",
-                      "hindi"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "pathala_pathala",
-                      "canonical_title":  "Pathala Pathala",
-                      "approx_duration_sec":  211,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Pathala Pathala",
-                                                     "id":  "QZ0saCaM",
-                                                     "duration_sec":  211,
-                                                     "singers":  "Kamal Haasan, Anirudh Ravichander",
-                                                     "album":  "Vikram",
-                                                     "yt_id":  "bi6D_TEMEqM"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Mathuga Mathuga",
-                                                      "id":  "S_ZKBhk7",
-                                                      "duration_sec":  211,
-                                                      "singers":  "Kamal Haasan, Anirudh Ravichander",
-                                                      "album":  "Vikram Hitlist",
-                                                      "yt_id":  "XkRCPdDRt3M"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Badle Badle",
-                                                     "id":  "mrEK3r9f",
-                                                     "duration_sec":  211,
-                                                     "singers":  "Kamal Haasan, Anirudh Ravichander, Raqueeb Alam",
-                                                     "album":  "Vikram Hitlist (Hindi)",
-                                                     "yt_id":  "jnM3GDSmujI"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "vikram_title_track",
-                      "canonical_title":  "Vikram (Title Track)",
-                      "approx_duration_sec":  227,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Vikram (Title Track)",
-                                                     "id":  "6UacoKQ4",
-                                                     "duration_sec":  227,
-                                                     "singers":  "Anirudh Ravichander, Vishnu Edavan",
-                                                     "album":  "Vikram",
-                                                     "yt_id":  "5XthUghC2Po"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Vikram Title Track (Telugu)",
-                                                      "id":  "2tSfxpxj",
-                                                      "duration_sec":  218,
-                                                      "singers":  "Anirudh Ravichander, Prudhvi Chandra",
-                                                      "album":  "Vikram Hitlist",
-                                                      "yt_id":  "tO0bLi6-6hU"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Vikram Title Track (Hindi)",
-                                                     "id":  "wZ0EQ7UV",
-                                                     "duration_sec":  218,
-                                                     "singers":  "Anirudh Ravichander, Raqueeb Alam, Siddharth Mahadevan",
-                                                     "album":  "Vikram Hitlist (Hindi)",
-                                                     "yt_id":  "ofdqpkGuqTQ"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "wasted",
-                      "canonical_title":  "Wasted",
-                      "approx_duration_sec":  182,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Wasted",
-                                                     "id":  "7WYqS-F-",
-                                                     "duration_sec":  182,
-                                                     "singers":  "Anirudh Ravichander",
-                                                     "album":  "Vikram",
-                                                     "yt_id":  "PajKz1oIiOQ"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Wasted",
-                                                      "id":  "pju3so5d",
-                                                      "duration_sec":  182,
-                                                      "singers":  "Anirudh Ravichander",
-                                                      "album":  "Vikram Hitlist",
-                                                      "yt_id":  "l_ddxKWNZqI"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Wasted",
-                                                     "id":  "53W5_jM-",
-                                                     "duration_sec":  182,
-                                                     "singers":  "Anirudh Ravichander, Heizenberg",
-                                                     "album":  "Vikram Hitlist (Hindi)",
-                                                     "yt_id":  "twXlYKUJtx8"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "porkanda_singam",
-                      "canonical_title":  "Porkanda Singam",
-                      "approx_duration_sec":  198,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Porkanda Singam",
-                                                     "id":  "3GvVRRSu",
-                                                     "duration_sec":  198,
-                                                     "singers":  "Anirudh Ravichander, Ravi G, Vishnu Edavan",
-                                                     "album":  "Vikram",
-                                                     "yt_id":  "KgQbeOoo-nE"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Porata Simham",
-                                                      "id":  "IJnqL2hE",
-                                                      "duration_sec":  198,
-                                                      "singers":  "Anirudh Ravichander, Ravi G",
-                                                      "album":  "Vikram Hitlist",
-                                                      "yt_id":  "3Zo5XJ75Yl4"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Ek Sher Ho Tum",
-                                                     "id":  "j1m7krNs",
-                                                     "duration_sec":  198,
-                                                     "singers":  "Anirudh Ravichander, Jubin Nautiyal, Raqueeb Alam",
-                                                     "album":  "Vikram Hitlist (Hindi)",
-                                                     "yt_id":  "Z4wMbI3qA4c"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "once_upon_a_time",
-                      "canonical_title":  "Once Upon a Time",
-                      "approx_duration_sec":  143,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Once Upon a Time",
-                                                     "id":  "HjIFboBj",
-                                                     "duration_sec":  143,
-                                                     "singers":  "Anirudh Ravichander, Heisenberg",
-                                                     "album":  "Vikram",
-                                                     "yt_id":  "Rr6jwLeXN7I"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Once Upon a Time",
-                                                      "id":  "064wPVEu",
-                                                      "duration_sec":  143,
-                                                      "singers":  "Anirudh Ravichander, Heisenberg",
-                                                      "album":  "Vikram Hitlist",
-                                                      "yt_id":  "GIZJwBzq-A4"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Once Upon A Time",
-                                                     "id":  "94aXyl7V",
-                                                     "duration_sec":  143,
-                                                     "singers":  "Anirudh Ravichander, Heizenberg",
-                                                     "album":  "Vikram Hitlist (Hindi)",
-                                                     "yt_id":  "Wu89nSOBf3I"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "badle_badle_rap_extended_version",
-                      "canonical_title":  "Badle Badle (Rap Extended Version)",
-                      "approx_duration_sec":  255,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Badle Badle (Rap Extended Version)",
-                                                     "id":  "6d3APGEo",
-                                                     "duration_sec":  255,
-                                                     "singers":  "Kamal Haasan, Anirudh Ravichander, Raftaar",
-                                                     "album":  "Vikram Hitlist (Hindi)",
-                                                     "yt_id":  "jnM3GDSmujI"
-                                                 }
-                                   }
-                  }
-              ]
+    "movie": "Vikram",
+    "movie_slug": "vikram",
+    "year": 2022,
+    "music_director": "Anirudh Ravichander",
+    "languages": [
+        "tamil",
+        "telugu",
+        "hindi"
+    ],
+    "songs": [
+        {
+            "slug": "pathala_pathala",
+            "canonical_title": "Pathala Pathala",
+            "approx_duration_sec": 211,
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/mUfPuChxUeVnH7O6ij5uJthIVHU.jpg",
+            "tv_position": "center",
+            "versions": {
+                "tamil": {
+                    "title": "Pathala Pathala",
+                    "id": "QZ0saCaM",
+                    "duration_sec": 211,
+                    "singers": "Kamal Haasan, Anirudh Ravichander",
+                    "album": "Vikram",
+                    "yt_id": "bi6D_TEMEqM"
+                },
+                "telugu": {
+                    "title": "Mathuga Mathuga",
+                    "id": "S_ZKBhk7",
+                    "duration_sec": 211,
+                    "singers": "Kamal Haasan, Anirudh Ravichander",
+                    "album": "Vikram Hitlist",
+                    "yt_id": "XkRCPdDRt3M"
+                },
+                "hindi": {
+                    "title": "Badle Badle",
+                    "id": "mrEK3r9f",
+                    "duration_sec": 211,
+                    "singers": "Kamal Haasan, Anirudh Ravichander, Raqueeb Alam",
+                    "album": "Vikram Hitlist (Hindi)",
+                    "yt_id": "jnM3GDSmujI"
+                }
+            }
+        },
+        {
+            "slug": "vikram_title_track",
+            "canonical_title": "Vikram (Title Track)",
+            "approx_duration_sec": 227,
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/wNDAgzYTv1BhFTLTbzZDfl5yDwG.jpg",
+            "tv_position": "left",
+            "versions": {
+                "tamil": {
+                    "title": "Vikram (Title Track)",
+                    "id": "6UacoKQ4",
+                    "duration_sec": 227,
+                    "singers": "Anirudh Ravichander, Vishnu Edavan",
+                    "album": "Vikram",
+                    "yt_id": "5XthUghC2Po"
+                },
+                "telugu": {
+                    "title": "Vikram Title Track (Telugu)",
+                    "id": "2tSfxpxj",
+                    "duration_sec": 218,
+                    "singers": "Anirudh Ravichander, Prudhvi Chandra",
+                    "album": "Vikram Hitlist",
+                    "yt_id": "tO0bLi6-6hU"
+                },
+                "hindi": {
+                    "title": "Vikram Title Track (Hindi)",
+                    "id": "wZ0EQ7UV",
+                    "duration_sec": 218,
+                    "singers": "Anirudh Ravichander, Raqueeb Alam, Siddharth Mahadevan",
+                    "album": "Vikram Hitlist (Hindi)",
+                    "yt_id": "ofdqpkGuqTQ"
+                }
+            }
+        },
+        {
+            "slug": "wasted",
+            "canonical_title": "Wasted",
+            "approx_duration_sec": 182,
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/zvJz2wJd6WUFa7TeWLwSERRym75.jpg",
+            "tv_position": "right",
+            "versions": {
+                "tamil": {
+                    "title": "Wasted",
+                    "id": "7WYqS-F-",
+                    "duration_sec": 182,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Vikram",
+                    "yt_id": "PajKz1oIiOQ"
+                },
+                "telugu": {
+                    "title": "Wasted",
+                    "id": "pju3so5d",
+                    "duration_sec": 182,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Vikram Hitlist",
+                    "yt_id": "l_ddxKWNZqI"
+                },
+                "hindi": {
+                    "title": "Wasted",
+                    "id": "53W5_jM-",
+                    "duration_sec": 182,
+                    "singers": "Anirudh Ravichander, Heizenberg",
+                    "album": "Vikram Hitlist (Hindi)",
+                    "yt_id": "twXlYKUJtx8"
+                }
+            }
+        },
+        {
+            "slug": "porkanda_singam",
+            "canonical_title": "Porkanda Singam",
+            "approx_duration_sec": 198,
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/jUMIXdpFnLnRin3qhCCRbLWFnFf.jpg",
+            "tv_position": "right",
+            "versions": {
+                "tamil": {
+                    "title": "Porkanda Singam",
+                    "id": "3GvVRRSu",
+                    "duration_sec": 198,
+                    "singers": "Anirudh Ravichander, Ravi G, Vishnu Edavan",
+                    "album": "Vikram",
+                    "yt_id": "KgQbeOoo-nE"
+                },
+                "telugu": {
+                    "title": "Porata Simham",
+                    "id": "IJnqL2hE",
+                    "duration_sec": 198,
+                    "singers": "Anirudh Ravichander, Ravi G",
+                    "album": "Vikram Hitlist",
+                    "yt_id": "3Zo5XJ75Yl4"
+                },
+                "hindi": {
+                    "title": "Ek Sher Ho Tum",
+                    "id": "j1m7krNs",
+                    "duration_sec": 198,
+                    "singers": "Anirudh Ravichander, Jubin Nautiyal, Raqueeb Alam",
+                    "album": "Vikram Hitlist (Hindi)",
+                    "yt_id": "Z4wMbI3qA4c"
+                }
+            }
+        },
+        {
+            "slug": "once_upon_a_time",
+            "canonical_title": "Once Upon a Time",
+            "approx_duration_sec": 143,
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/3BWdTNZJ6bDc2dosXUE0ta94PdW.jpg",
+            "tv_position": "left",
+            "versions": {
+                "tamil": {
+                    "title": "Once Upon a Time",
+                    "id": "HjIFboBj",
+                    "duration_sec": 143,
+                    "singers": "Anirudh Ravichander, Heisenberg",
+                    "album": "Vikram",
+                    "yt_id": "Rr6jwLeXN7I"
+                },
+                "telugu": {
+                    "title": "Once Upon a Time",
+                    "id": "064wPVEu",
+                    "duration_sec": 143,
+                    "singers": "Anirudh Ravichander, Heisenberg",
+                    "album": "Vikram Hitlist",
+                    "yt_id": "GIZJwBzq-A4"
+                },
+                "hindi": {
+                    "title": "Once Upon A Time",
+                    "id": "94aXyl7V",
+                    "duration_sec": 143,
+                    "singers": "Anirudh Ravichander, Heizenberg",
+                    "album": "Vikram Hitlist (Hindi)",
+                    "yt_id": "Wu89nSOBf3I"
+                }
+            }
+        },
+        {
+            "slug": "badle_badle_rap_extended_version",
+            "canonical_title": "Badle Badle (Rap Extended Version)",
+            "approx_duration_sec": 255,
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/UQhyKKieQs8PBGSp0Fb3M57JpA.jpg",
+            "tv_position": "right",
+            "versions": {
+                "hindi": {
+                    "title": "Badle Badle (Rap Extended Version)",
+                    "id": "6d3APGEo",
+                    "duration_sec": 255,
+                    "singers": "Kamal Haasan, Anirudh Ravichander, Raftaar",
+                    "album": "Vikram Hitlist (Hindi)",
+                    "yt_id": "jnM3GDSmujI"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/ihjsoa6p8VEr0vIF95SZ0JBEbZ6.jpg",
+            "kannada": "https://image.tmdb.org/t/p/original/dpmlkXb9bjszQtY9OVOesSQSR5K.jpg",
+            "malayalam": "https://image.tmdb.org/t/p/original/z7kuTYeGexJW78uvxTFKeiAVBCc.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/ejlEnPeXjOTOKKvS2h0tyipG9fw.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/mMW0CXg8Cdi3xG5Ti7eVy2cj1cD.jpg"
+        }
+    }
 }

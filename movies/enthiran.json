@@ -1,242 +1,266 @@
 {
-    "movie":  "Enthiran (Robot)",
-    "movie_slug":  "enthiran",
-    "year":  2010,
-    "music_director":  "A. R. Rahman",
-    "languages":  [
-                      "tamil",
-                      "hindi",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "puthiya_manidha",
-                      "canonical_title":  "Puthiya Manidha",
-                      "approx_duration_sec":  370,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Puthiya Manidha",
-                                                     "id":  "34BMKQZo",
-                                                     "duration_sec":  370,
-                                                     "singers":  "A.R. Rahman, S.P. Balasubrahmanyam, Khatija Rahman",
-                                                     "album":  "Enthiran",
-                                                     "yt_id":  "IdveDKCYtI8",
-                                                     "alt_yt_ids":  [
-                                                                        "ru96FlB_OWQ"
-                                                                    ]
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "O Naye Insaan",
-                                                     "id":  "w01es7aD",
-                                                     "duration_sec":  373,
-                                                     "singers":  "A.R. Rahman, Srinivas D, Khatija Rahman",
-                                                     "album":  "Robot",
-                                                     "yt_id":  "-gP46-Z64Zc"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "O Maramanishi",
-                                                      "id":  "SzErh4Ha",
-                                                      "duration_sec":  371,
-                                                      "singers":  "D.Srinivas",
-                                                      "album":  "Robot",
-                                                      "yt_id":  "3C6_AkgvMa8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kadhal_anukkal",
-                      "canonical_title":  "Kadhal Anukkal",
-                      "approx_duration_sec":  344,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kadhal Anukkal",
-                                                     "id":  "WhEx1Dvs",
-                                                     "duration_sec":  344,
-                                                     "singers":  "A.R. Rahman, Vijay Prakash, Shreya Ghoshal",
-                                                     "album":  "Enthiran",
-                                                     "yt_id":  "BeEzpm8y4H4"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Pagal Anukan",
-                                                     "id":  "CSAaU6YQ",
-                                                     "duration_sec":  346,
-                                                     "singers":  "A.R. Rahman, Mohit Chauhan, Shreya Ghoshal",
-                                                     "album":  "Robot",
-                                                     "yt_id":  "0qNbSyP_PKY"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Neelo Valapu",
-                                                      "id":  "st2-XdL6",
-                                                      "duration_sec":  344,
-                                                      "singers":  "Vijay Prakash",
-                                                      "album":  "Robot",
-                                                      "yt_id":  "QUam5-5rnPs"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "irumbile_oru_idhaiyam",
-                      "canonical_title":  "Irumbile Oru Idhaiyam",
-                      "approx_duration_sec":  314,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Irumbile Oru Idhaiyam",
-                                                     "id":  "Mnvoxjs_",
-                                                     "duration_sec":  314,
-                                                     "singers":  "A.R. Rahman, Lady Kash \u0027N\u0027 Krissy",
-                                                     "album":  "Enthiran",
-                                                     "yt_id":  "tR3PbDt5Q4Q",
-                                                     "alt_yt_ids":  [
-                                                                        "eU7xNtonBd0"
-                                                                    ]
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Naina Miley",
-                                                     "id":  "BnviLdHG",
-                                                     "duration_sec":  316,
-                                                     "singers":  "A.R. Rahman, Suzanne D\u0027Mello, Kash, Krissy",
-                                                     "album":  "Robot",
-                                                     "yt_id":  "aCdHw9HStLI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Inumulo Oh Hrudayam",
-                                                      "id":  "hjM5YpMl",
-                                                      "duration_sec":  314,
-                                                      "singers":  "Lady Kash \u0027N\u0027 Krissy",
-                                                      "album":  "Robot",
-                                                      "yt_id":  "GkKu4xXxGbs",
-                                                      "alt_yt_ids":  [
-                                                                         "rn6GmQStrTA"
-                                                                     ]
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "chitti_dance_showcase",
-                      "canonical_title":  "Chitti Dance Showcase",
-                      "approx_duration_sec":  163,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Chitti Dance Showcase",
-                                                     "id":  "BqSAvLhn",
-                                                     "duration_sec":  163,
-                                                     "singers":  "A.R. Rahman, Pradeep Vijay, Pravin Mani, Yogi B.",
-                                                     "album":  "Enthiran",
-                                                     "yt_id":  "oQLIg8VdkRc",
-                                                     "alt_yt_ids":  [
-                                                                        "rV_QiIgVOKo"
-                                                                    ]
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Chitti Dance Showcase",
-                                                     "id":  "LZPl2pfc",
-                                                     "duration_sec":  166,
-                                                     "singers":  "A.R. Rahman, Pradeep Vijay, Pravin Mani, Rags, Yogi B.",
-                                                     "album":  "Robot",
-                                                     "yt_id":  "2JnNQFe5Mj8"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Chitti Dance Showcase",
-                                                      "id":  "kPGN6a98",
-                                                      "duration_sec":  164,
-                                                      "singers":  "Yogi B",
-                                                      "album":  "Robot",
-                                                      "yt_id":  "G1nXc0jK5tM"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "arima_arima",
-                      "canonical_title":  "Arima Arima",
-                      "approx_duration_sec":  318,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Arima Arima",
-                                                     "id":  "ueV4Xv8b",
-                                                     "duration_sec":  318,
-                                                     "singers":  "A.R. Rahman, Hariharan, Sadhana Sargam",
-                                                     "album":  "Enthiran",
-                                                     "yt_id":  "ZztlcejWob8"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Arima Arima",
-                                                     "id":  "YXso43Yd",
-                                                     "duration_sec":  320,
-                                                     "singers":  "A.R. Rahman, Hariharan, Sadhana Sargam, Benny Dayal, Naresh Iyer",
-                                                     "album":  "Robot",
-                                                     "yt_id":  "1X9NixSrdlA"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Arima Arima",
-                                                      "id":  "ff4sInXa",
-                                                      "duration_sec":  319,
-                                                      "singers":  "Sadhana Sargam",
-                                                      "album":  "Robot",
-                                                      "yt_id":  "4nyhiF9nJRM"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kilimanjaro",
-                      "canonical_title":  "Kilimanjaro",
-                      "approx_duration_sec":  331,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kilimanjaro",
-                                                     "id":  "cp6JnpmL",
-                                                     "duration_sec":  331,
-                                                     "singers":  "A.R. Rahman, Javed Ali, Chinmayi Sripada",
-                                                     "album":  "Enthiran",
-                                                     "yt_id":  "OmRb3c7YT38"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Kilimanjaro",
-                                                     "id":  "mSP7wz50",
-                                                     "duration_sec":  330,
-                                                     "singers":  "A.R. Rahman, Javed Ali, Chinmayi Sripada, Clinton Cerejo",
-                                                     "album":  "Robot",
-                                                     "yt_id":  "WYUtR8W_HMw"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kilimanjaro",
-                                                      "id":  "nycAfor-",
-                                                      "duration_sec":  330,
-                                                      "singers":  "Javed Ali",
-                                                      "album":  "Robot",
-                                                      "yt_id":  "Q16njV-S0X0"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "boom_boom_robot_da",
-                      "canonical_title":  "Boom Boom Robot Da",
-                      "approx_duration_sec":  267,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Boom Boom Robot Da",
-                                                     "id":  "Ps9P4Yj0",
-                                                     "duration_sec":  267,
-                                                     "singers":  "A.R. Rahman, Yogi B., Keerthi Sagathia, Swetha Mohan, Tanvi Shah",
-                                                     "album":  "Enthiran",
-                                                     "yt_id":  "70QTYmOJrow"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Boom Boom Robo Da",
-                                                     "id":  "vFPSCrAt",
-                                                     "duration_sec":  266,
-                                                     "singers":  "A.R. Rahman, Rags, Yogi B., Madhushree, Kirthi Sagathia",
-                                                     "album":  "Robot",
-                                                     "yt_id":  "jv1QlXw4-Sg"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Boom Boom Robo Ra",
-                                                      "id":  "bY-ovP17",
-                                                      "duration_sec":  265,
-                                                      "singers":  "Yogi B",
-                                                      "album":  "Robot",
-                                                      "yt_id":  "TcOWwPxrjKQ"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Enthiran (Robot)",
+    "movie_slug": "enthiran",
+    "year": 2010,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "tamil",
+        "hindi",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "puthiya_manidha",
+            "canonical_title": "Puthiya Manidha",
+            "approx_duration_sec": 370,
+            "versions": {
+                "tamil": {
+                    "title": "Puthiya Manidha",
+                    "id": "34BMKQZo",
+                    "duration_sec": 370,
+                    "singers": "A.R. Rahman, S.P. Balasubrahmanyam, Khatija Rahman",
+                    "album": "Enthiran",
+                    "yt_id": "IdveDKCYtI8",
+                    "alt_yt_ids": [
+                        "ru96FlB_OWQ"
+                    ]
+                },
+                "hindi": {
+                    "title": "O Naye Insaan",
+                    "id": "w01es7aD",
+                    "duration_sec": 373,
+                    "singers": "A.R. Rahman, Srinivas D, Khatija Rahman",
+                    "album": "Robot",
+                    "yt_id": "-gP46-Z64Zc"
+                },
+                "telugu": {
+                    "title": "O Maramanishi",
+                    "id": "SzErh4Ha",
+                    "duration_sec": 371,
+                    "singers": "D.Srinivas",
+                    "album": "Robot",
+                    "yt_id": "3C6_AkgvMa8"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/3vhq6TXSJy4pcM156hlXDv5hQAI.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "kadhal_anukkal",
+            "canonical_title": "Kadhal Anukkal",
+            "approx_duration_sec": 344,
+            "versions": {
+                "tamil": {
+                    "title": "Kadhal Anukkal",
+                    "id": "WhEx1Dvs",
+                    "duration_sec": 344,
+                    "singers": "A.R. Rahman, Vijay Prakash, Shreya Ghoshal",
+                    "album": "Enthiran",
+                    "yt_id": "BeEzpm8y4H4"
+                },
+                "hindi": {
+                    "title": "Pagal Anukan",
+                    "id": "CSAaU6YQ",
+                    "duration_sec": 346,
+                    "singers": "A.R. Rahman, Mohit Chauhan, Shreya Ghoshal",
+                    "album": "Robot",
+                    "yt_id": "0qNbSyP_PKY"
+                },
+                "telugu": {
+                    "title": "Neelo Valapu",
+                    "id": "st2-XdL6",
+                    "duration_sec": 344,
+                    "singers": "Vijay Prakash",
+                    "album": "Robot",
+                    "yt_id": "QUam5-5rnPs"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/1CCaainr5PEteuwNUbGlPdxYqhb.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "irumbile_oru_idhaiyam",
+            "canonical_title": "Irumbile Oru Idhaiyam",
+            "approx_duration_sec": 314,
+            "versions": {
+                "tamil": {
+                    "title": "Irumbile Oru Idhaiyam",
+                    "id": "Mnvoxjs_",
+                    "duration_sec": 314,
+                    "singers": "A.R. Rahman, Lady Kash 'N' Krissy",
+                    "album": "Enthiran",
+                    "yt_id": "tR3PbDt5Q4Q",
+                    "alt_yt_ids": [
+                        "eU7xNtonBd0"
+                    ]
+                },
+                "hindi": {
+                    "title": "Naina Miley",
+                    "id": "BnviLdHG",
+                    "duration_sec": 316,
+                    "singers": "A.R. Rahman, Suzanne D'Mello, Kash, Krissy",
+                    "album": "Robot",
+                    "yt_id": "aCdHw9HStLI"
+                },
+                "telugu": {
+                    "title": "Inumulo Oh Hrudayam",
+                    "id": "hjM5YpMl",
+                    "duration_sec": 314,
+                    "singers": "Lady Kash 'N' Krissy",
+                    "album": "Robot",
+                    "yt_id": "GkKu4xXxGbs",
+                    "alt_yt_ids": [
+                        "rn6GmQStrTA"
+                    ]
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/juSILHimTx8uA79Lm55SPWX80fV.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "chitti_dance_showcase",
+            "canonical_title": "Chitti Dance Showcase",
+            "approx_duration_sec": 163,
+            "versions": {
+                "tamil": {
+                    "title": "Chitti Dance Showcase",
+                    "id": "BqSAvLhn",
+                    "duration_sec": 163,
+                    "singers": "A.R. Rahman, Pradeep Vijay, Pravin Mani, Yogi B.",
+                    "album": "Enthiran",
+                    "yt_id": "oQLIg8VdkRc",
+                    "alt_yt_ids": [
+                        "rV_QiIgVOKo"
+                    ]
+                },
+                "hindi": {
+                    "title": "Chitti Dance Showcase",
+                    "id": "LZPl2pfc",
+                    "duration_sec": 166,
+                    "singers": "A.R. Rahman, Pradeep Vijay, Pravin Mani, Rags, Yogi B.",
+                    "album": "Robot",
+                    "yt_id": "2JnNQFe5Mj8"
+                },
+                "telugu": {
+                    "title": "Chitti Dance Showcase",
+                    "id": "kPGN6a98",
+                    "duration_sec": 164,
+                    "singers": "Yogi B",
+                    "album": "Robot",
+                    "yt_id": "G1nXc0jK5tM"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/4Tn0nhoydbxMlHQQRylbUkt1QMQ.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "arima_arima",
+            "canonical_title": "Arima Arima",
+            "approx_duration_sec": 318,
+            "versions": {
+                "tamil": {
+                    "title": "Arima Arima",
+                    "id": "ueV4Xv8b",
+                    "duration_sec": 318,
+                    "singers": "A.R. Rahman, Hariharan, Sadhana Sargam",
+                    "album": "Enthiran",
+                    "yt_id": "ZztlcejWob8"
+                },
+                "hindi": {
+                    "title": "Arima Arima",
+                    "id": "YXso43Yd",
+                    "duration_sec": 320,
+                    "singers": "A.R. Rahman, Hariharan, Sadhana Sargam, Benny Dayal, Naresh Iyer",
+                    "album": "Robot",
+                    "yt_id": "1X9NixSrdlA"
+                },
+                "telugu": {
+                    "title": "Arima Arima",
+                    "id": "ff4sInXa",
+                    "duration_sec": 319,
+                    "singers": "Sadhana Sargam",
+                    "album": "Robot",
+                    "yt_id": "4nyhiF9nJRM"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/i1sKGttxypARsAHmRZY7Y6NzYnv.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "kilimanjaro",
+            "canonical_title": "Kilimanjaro",
+            "approx_duration_sec": 331,
+            "versions": {
+                "tamil": {
+                    "title": "Kilimanjaro",
+                    "id": "cp6JnpmL",
+                    "duration_sec": 331,
+                    "singers": "A.R. Rahman, Javed Ali, Chinmayi Sripada",
+                    "album": "Enthiran",
+                    "yt_id": "OmRb3c7YT38"
+                },
+                "hindi": {
+                    "title": "Kilimanjaro",
+                    "id": "mSP7wz50",
+                    "duration_sec": 330,
+                    "singers": "A.R. Rahman, Javed Ali, Chinmayi Sripada, Clinton Cerejo",
+                    "album": "Robot",
+                    "yt_id": "WYUtR8W_HMw"
+                },
+                "telugu": {
+                    "title": "Kilimanjaro",
+                    "id": "nycAfor-",
+                    "duration_sec": 330,
+                    "singers": "Javed Ali",
+                    "album": "Robot",
+                    "yt_id": "Q16njV-S0X0"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/62Mf5e0DPa7nQNqmwmuktACu2Bl.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "boom_boom_robot_da",
+            "canonical_title": "Boom Boom Robot Da",
+            "approx_duration_sec": 267,
+            "versions": {
+                "tamil": {
+                    "title": "Boom Boom Robot Da",
+                    "id": "Ps9P4Yj0",
+                    "duration_sec": 267,
+                    "singers": "A.R. Rahman, Yogi B., Keerthi Sagathia, Swetha Mohan, Tanvi Shah",
+                    "album": "Enthiran",
+                    "yt_id": "70QTYmOJrow"
+                },
+                "hindi": {
+                    "title": "Boom Boom Robo Da",
+                    "id": "vFPSCrAt",
+                    "duration_sec": 266,
+                    "singers": "A.R. Rahman, Rags, Yogi B., Madhushree, Kirthi Sagathia",
+                    "album": "Robot",
+                    "yt_id": "jv1QlXw4-Sg"
+                },
+                "telugu": {
+                    "title": "Boom Boom Robo Ra",
+                    "id": "bY-ovP17",
+                    "duration_sec": 265,
+                    "singers": "Yogi B",
+                    "album": "Robot",
+                    "yt_id": "TcOWwPxrjKQ"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/8yH9BymHHNu3QS5zJetbQjzWBk3.jpg",
+            "tv_position": "center"
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/62Mf5e0DPa7nQNqmwmuktACu2Bl.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/r8bpAG5OdCZLLNCnjANtaCBUsIu.jpg",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/4sMunSZzt7y67VJlmusofnH2srA.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/r8bpAG5OdCZLLNCnjANtaCBUsIu.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/6gyBDTOEsyxoDjK0Si5vmVXCzkv.jpg"
+        }
+    }
 }

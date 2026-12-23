@@ -1,0 +1,214 @@
+{
+  "movie": "Jai Bhim",
+  "movie_slug": "jai_bhim",
+  "year": 2021,
+  "music_director": "Sean Roldan",
+  "languages": [
+    "tamil",
+    "telugu",
+    "kannada",
+    "malayalam"
+  ],
+  "artwork": {
+    "tv_wide_url": "https://image.tmdb.org/t/p/original/dHG4WgCwfXXkmBfumfV4h9JRnxI.jpg",
+    "tv_position": "center",
+    "phone_cover_url": "https://image.tmdb.org/t/p/original/ehybiOtBUtrMkmtB39zQEtq1Jie.jpg"
+  },
+  "songs": [
+    {
+      "slug": "power",
+      "canonical_title": "Power",
+      "approx_duration_sec": 218,
+      "versions": {
+        "tamil": {
+          "title": "Power",
+          "id": "e5iSpCCI",
+          "duration_sec": 218,
+          "singers": "Sean Roldan, Arivu",
+          "album": "Jai Bhim",
+          "yt_id": "Wa5bSq8RhRY"
+        },
+        "telugu": {
+          "title": "Power",
+          "id": "rYunHqEF",
+          "duration_sec": 216,
+          "singers": "Sean Roldan, Rahul Nambiar, Arivu",
+          "album": "Jai Bhim (Telugu)",
+          "yt_id": "nZwZx1q5HUQ"
+        },
+        "kannada": {
+          "title": "Power (Kannada)",
+          "id": "-m7aC7bz",
+          "duration_sec": 216,
+          "singers": "Sean Roldan, Sarath Santosh, Arivu, Santhosh Vishwaratna",
+          "album": "Jai Bhim (Kannada)",
+          "yt_id": "Wa5bSq8RhRY"
+        },
+        "malayalam": {
+          "title": "Power (Malayalam)",
+          "id": "YF4rsmSf",
+          "duration_sec": 216,
+          "singers": "Sean Roldan, Sarath Santosh, Arivu, Deepak",
+          "album": "Jai Bhim (Malayalam)",
+          "yt_id": "lx3Q5lFe8lo"
+        }
+      }
+    },
+    {
+      "slug": "vettakaara_kootam",
+      "canonical_title": "Vettakaara Kootam",
+      "approx_duration_sec": 205,
+      "versions": {
+        "tamil": {
+          "title": "Vettakaara Kootam",
+          "id": "sgPdKODd",
+          "duration_sec": 205,
+          "singers": "Sean Roldan, Anthony Daasan, Niranjana Ramanan, Yugabharathi",
+          "album": "Jai Bhim",
+          "yt_id": "3gmXEDAbK34"
+        },
+        "telugu": {
+          "title": "Adavi Thalli Biddalu",
+          "id": "gg_ADZaH",
+          "duration_sec": 205,
+          "singers": "Sean Roldan, Manoj Krishna, Niranjana Ramanan, Sarath Santosh",
+          "album": "Jai Bhim (Telugu)",
+          "yt_id": "cLPHJFIff9I"
+        },
+        "kannada": {
+          "title": "Kaadu Betagaara",
+          "id": "jEYZiwdu",
+          "duration_sec": 205,
+          "singers": "Sean Roldan, Manoj Krishna, Niranjana Ramanan, Santhosh Vishwaratna",
+          "album": "Jai Bhim (Kannada)",
+          "yt_id": "zHJFnKleBzs"
+        },
+        "malayalam": {
+          "title": "Vettakaaru Kootam",
+          "id": "cSsndqGh",
+          "duration_sec": 205,
+          "singers": "Sean Roldan, Gowtham Bharadwaj, Niranjana Ramanan, Shibukallar",
+          "album": "Jai Bhim (Malayalam)",
+          "yt_id": "mslP-LJ3usQ"
+        }
+      }
+    },
+    {
+      "slug": "polladha_ulagathiley",
+      "canonical_title": "Polladha Ulagathiley",
+      "approx_duration_sec": 307,
+      "versions": {
+        "tamil": {
+          "title": "Polladha Ulagathiley",
+          "id": "rsc1HHrK",
+          "duration_sec": 307,
+          "singers": "Sean Roldan, Yugabharathi",
+          "album": "Jai Bhim",
+          "yt_id": "Qm30rgF83c0"
+        },
+        "telugu": {
+          "title": "Needa Kaasintha",
+          "id": "hd81Iz-M",
+          "duration_sec": 302,
+          "singers": "Sean Roldan, Manoj Krishna, Sarath Santosh",
+          "album": "Jai Bhim (Telugu)",
+          "yt_id": "5NyiRU0GeAY"
+        },
+        "kannada": {
+          "title": "Ee Bangaara Ilayolage",
+          "id": "L2OFw2Kf",
+          "duration_sec": 302,
+          "singers": "Sean Roldan, Manoj Krishna, Santhosh Vishwaratna",
+          "album": "Jai Bhim (Kannada)",
+          "yt_id": "G_b1UOrpQwk"
+        },
+        "malayalam": {
+          "title": "Nanmai Illadhor Ulagathillai",
+          "id": "tDdVzIJh",
+          "duration_sec": 302,
+          "singers": "Sean Roldan, Manoj Krishna, Deepak",
+          "album": "Jai Bhim (Malayalam)",
+          "yt_id": "hrTUfBXsnMA"
+        }
+      }
+    },
+    {
+      "slug": "sendumalli",
+      "canonical_title": "Sendumalli",
+      "approx_duration_sec": 250,
+      "versions": {
+        "tamil": {
+          "title": "Sendumalli",
+          "id": "f40CQjvm",
+          "duration_sec": 250,
+          "singers": "Sean Roldan, Ananthu, Kalyani Nair, Yugabharathi",
+          "album": "Jai Bhim",
+          "yt_id": "H8J72_ZX8vI"
+        },
+        "telugu": {
+          "title": "Bondumallela",
+          "id": "ID11p9_1",
+          "duration_sec": 249,
+          "singers": "Sean Roldan, Ananthu, Kalyani Nair, Narasimhan Vuruputoor",
+          "album": "Jai Bhim (Telugu)",
+          "yt_id": "yrtBuwyGCmM"
+        },
+        "kannada": {
+          "title": "Selayuttidey",
+          "id": "_r9Od-6t",
+          "duration_sec": 249,
+          "singers": "Sean Roldan, Malavika Rajhesh, Manoj Krishna, Santhosh Vishwaratna",
+          "album": "Jai Bhim (Kannada)",
+          "yt_id": "zHJFnKleBzs"
+        },
+        "malayalam": {
+          "title": "Chendumalli",
+          "id": "xwJRqBpH",
+          "duration_sec": 249,
+          "singers": "Sean Roldan, Sarath Santosh, Aparna Harikumar, Shibukallar",
+          "album": "Jai Bhim (Malayalam)",
+          "yt_id": "A3tIdBzrYIQ"
+        }
+      }
+    },
+    {
+      "slug": "thala_kodhum",
+      "canonical_title": "Thala Kodhum",
+      "approx_duration_sec": 229,
+      "versions": {
+        "tamil": {
+          "title": "Thala Kodhum",
+          "id": "DQu067Mb",
+          "duration_sec": 229,
+          "singers": "Sean Roldan, Pradeep Kumar, Raju Murugan",
+          "album": "Jai Bhim",
+          "yt_id": "8EtTuY08NlY"
+        },
+        "telugu": {
+          "title": "Chirugaali",
+          "id": "kdX9UTa1",
+          "duration_sec": 229,
+          "singers": "Sean Roldan, Sreekanth Hariharan, Narasimhan Vuruputoor",
+          "album": "Jai Bhim (Telugu)",
+          "yt_id": "-1XkuGySuTE"
+        },
+        "kannada": {
+          "title": "Badhukondu Bayalaata",
+          "id": "IFuyq7BR",
+          "duration_sec": 229,
+          "singers": "Sean Roldan, Sreekanth Hariharan, Santhosh Vishwaratna",
+          "album": "Jai Bhim (Kannada)",
+          "yt_id": "GfP9FkOBg3A"
+        },
+        "malayalam": {
+          "title": "Mudimaadum Ilankaattu",
+          "id": "3ZoDXhCu",
+          "duration_sec": 229,
+          "singers": "Sean Roldan, Sreekanth Hariharan, Deepak",
+          "album": "Jai Bhim (Malayalam)",
+          "yt_id": "SNGLTHBdZuo"
+        }
+      }
+    }
+  ]
+}

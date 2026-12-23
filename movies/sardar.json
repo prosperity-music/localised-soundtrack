@@ -1,104 +1,109 @@
 {
-    "movie":  "Sardar",
-    "movie_slug":  "sardar",
-    "year":  2022,
-    "music_director":  "G. V. Prakash Kumar",
-    "languages":  [
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "yaerumayileri",
-                      "canonical_title":  "Yaerumayileri",
-                      "approx_duration_sec":  251,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Yaerumayileri",
-                                                     "id":  "0Cpvh-jp",
-                                                     "duration_sec":  251,
-                                                     "singers":  "Karthi, G.V. Prakash Kumar",
-                                                     "album":  "Sardar",
-                                                     "yt_id":  "_qdwl3ErV0I"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Senaathipathi Nene",
-                                                      "id":  "ZG6_eBwN",
-                                                      "duration_sec":  251,
-                                                      "singers":  "G.V. Prakash Kumar, Anurag Kulkarni",
-                                                      "album":  "Sardar (Telugu)",
-                                                      "yt_id":  "7gk6tR4X-XA"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "mere_jaan",
-                      "canonical_title":  "Mere Jaan",
-                      "approx_duration_sec":  259,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Mere Jaan",
-                                                     "id":  "qWEAczkX",
-                                                     "duration_sec":  259,
-                                                     "singers":  "G.V. Prakash Kumar, Nakash Aziz",
-                                                     "album":  "Sardar",
-                                                     "yt_id":  "ML7BoWMFF3g"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Mere Jaan (Telugu)",
-                                                      "id":  "df32XCIK",
-                                                      "duration_sec":  259,
-                                                      "singers":  "G.V. Prakash Kumar, Nakash Aziz",
-                                                      "album":  "Sardar (Telugu)",
-                                                      "yt_id":  "DGvdDqXcmKc"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "soraka_poove",
-                      "canonical_title":  "Soraka Poove",
-                      "approx_duration_sec":  232,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Soraka Poove",
-                                                     "id":  "0GmVFkBx",
-                                                     "duration_sec":  232,
-                                                     "singers":  "G.V. Prakash Kumar, Adithya RK, Bhadra Rajin",
-                                                     "album":  "Sardar",
-                                                     "yt_id":  "NS1YZlFQNns"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Perati Thotalona",
-                                                      "id":  "zYHTi7SD",
-                                                      "duration_sec":  231,
-                                                      "singers":  "G.V. Prakash Kumar, Adithya RK, Bhadra Rajin",
-                                                      "album":  "Sardar (Telugu)",
-                                                      "yt_id":  "z0FoM29W48E"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "inky_pinky_ponky",
-                      "canonical_title":  "Inky Pinky Ponky",
-                      "approx_duration_sec":  206,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Inky Pinky Ponky",
-                                                     "id":  "kt8Rz95B",
-                                                     "duration_sec":  206,
-                                                     "singers":  "G.V. Prakash Kumar, Santhosh Hariharan, Arivu",
-                                                     "album":  "Sardar",
-                                                     "yt_id":  "kkVGVxupZ0I"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Thoofaney Veedamma",
-                                                      "id":  "Daqj5_Nr",
-                                                      "duration_sec":  206,
-                                                      "singers":  "G.V. Prakash Kumar, Anurag Kulkarni",
-                                                      "album":  "Sardar (Telugu)",
-                                                      "yt_id":  "C0-ko0UsCjw"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Sardar",
+    "movie_slug": "sardar",
+    "year": 2022,
+    "music_director": "G. V. Prakash Kumar",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "yaerumayileri",
+            "canonical_title": "Yaerumayileri",
+            "approx_duration_sec": 251,
+            "versions": {
+                "tamil": {
+                    "title": "Yaerumayileri",
+                    "id": "0Cpvh-jp",
+                    "duration_sec": 251,
+                    "singers": "Karthi, G.V. Prakash Kumar",
+                    "album": "Sardar",
+                    "yt_id": "_qdwl3ErV0I"
+                },
+                "telugu": {
+                    "title": "Senaathipathi Nene",
+                    "id": "ZG6_eBwN",
+                    "duration_sec": 251,
+                    "singers": "G.V. Prakash Kumar, Anurag Kulkarni",
+                    "album": "Sardar (Telugu)",
+                    "yt_id": "7gk6tR4X-XA"
+                }
+            }
+        },
+        {
+            "slug": "mere_jaan",
+            "canonical_title": "Mere Jaan",
+            "approx_duration_sec": 259,
+            "versions": {
+                "tamil": {
+                    "title": "Mere Jaan",
+                    "id": "qWEAczkX",
+                    "duration_sec": 259,
+                    "singers": "G.V. Prakash Kumar, Nakash Aziz",
+                    "album": "Sardar",
+                    "yt_id": "ML7BoWMFF3g"
+                },
+                "telugu": {
+                    "title": "Mere Jaan (Telugu)",
+                    "id": "df32XCIK",
+                    "duration_sec": 259,
+                    "singers": "G.V. Prakash Kumar, Nakash Aziz",
+                    "album": "Sardar (Telugu)",
+                    "yt_id": "DGvdDqXcmKc"
+                }
+            }
+        },
+        {
+            "slug": "soraka_poove",
+            "canonical_title": "Soraka Poove",
+            "approx_duration_sec": 232,
+            "versions": {
+                "tamil": {
+                    "title": "Soraka Poove",
+                    "id": "0GmVFkBx",
+                    "duration_sec": 232,
+                    "singers": "G.V. Prakash Kumar, Adithya RK, Bhadra Rajin",
+                    "album": "Sardar",
+                    "yt_id": "NS1YZlFQNns"
+                },
+                "telugu": {
+                    "title": "Perati Thotalona",
+                    "id": "zYHTi7SD",
+                    "duration_sec": 231,
+                    "singers": "G.V. Prakash Kumar, Adithya RK, Bhadra Rajin",
+                    "album": "Sardar (Telugu)",
+                    "yt_id": "z0FoM29W48E"
+                }
+            }
+        },
+        {
+            "slug": "inky_pinky_ponky",
+            "canonical_title": "Inky Pinky Ponky",
+            "approx_duration_sec": 206,
+            "versions": {
+                "tamil": {
+                    "title": "Inky Pinky Ponky",
+                    "id": "kt8Rz95B",
+                    "duration_sec": 206,
+                    "singers": "G.V. Prakash Kumar, Santhosh Hariharan, Arivu",
+                    "album": "Sardar",
+                    "yt_id": "kkVGVxupZ0I"
+                },
+                "telugu": {
+                    "title": "Thoofaney Veedamma",
+                    "id": "Daqj5_Nr",
+                    "duration_sec": 206,
+                    "singers": "G.V. Prakash Kumar, Anurag Kulkarni",
+                    "album": "Sardar (Telugu)",
+                    "yt_id": "C0-ko0UsCjw"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/4MvZvZb5l5MwJgSkTf3dW0bpKXN.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/4uyI0nOaIvKw1EN7EbtVpUzod3s.jpg"
+    }
 }

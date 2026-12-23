@@ -7,6 +7,11 @@
                       "kannada",
                       "malayalam"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/3ZW8D196Ckh683dqKZMEH2Vnb8B.jpg",
+                    "tv_position":  "center",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/tWoeysV4ro6wn4TE0QgqMuo6Val.jpg"
+                },
     "songs":  [
                   {
                       "slug":  "troll_song",

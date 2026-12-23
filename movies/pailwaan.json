@@ -1,438 +1,443 @@
 {
-    "movie":  "Pailwaan",
-    "movie_slug":  "pailwaan",
-    "year":  2019,
-    "music_director":  "Arjun Janya",
-    "languages":  [
-                      "kannada",
-                      "malayalam",
-                      "hindi",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "banda_nodu_pailwaan_theme_song",
-                      "canonical_title":  "Banda Nodu Pailwaan - Theme Song",
-                      "approx_duration_sec":  193,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Banda Nodu Pailwaan - Theme Song",
-                                                       "id":  "ZqaaojfD",
-                                                       "duration_sec":  193,
-                                                       "singers":  "Vyasa Raj",
-                                                       "album":  "Pailwaan",
-                                                       "yt_id":  "MxK4lQ_-hKE"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Vanne Vanne Pailwaan - Theme Song",
-                                                         "id":  "z7gqdLMz",
-                                                         "duration_sec":  193,
-                                                         "singers":  "Naveen Madhav",
-                                                         "album":  "Pailwaan",
-                                                         "yt_id":  "o5e8mhbmABE"
-                                                     },
-                                       "hindi":  {
-                                                     "title":  "Dekho Aaya Pehlwaan - Theme Song",
-                                                     "id":  "lGHMHgcX",
-                                                     "duration_sec":  193,
-                                                     "singers":  "Dev Negi, Vyasa Raj",
-                                                     "album":  "Pehlwaan",
-                                                     "yt_id":  "s_s4DieBBos"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Varran Paaru Bailwaan - Theme Song",
-                                                     "id":  "-ehfEqA1",
-                                                     "duration_sec":  193,
-                                                     "singers":  "Vyasa Raj",
-                                                     "album":  "Bailwaan",
-                                                     "yt_id":  "MxK4lQ_-hKE"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Vachaadayyo Pahalwan - Theme Song",
-                                                      "id":  "sLZhRPiA",
-                                                      "duration_sec":  193,
-                                                      "singers":  "Vyasa Raj",
-                                                      "album":  "Pahalwan",
-                                                      "yt_id":  "MxK4lQ_-hKE"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kannmaniye",
-                      "canonical_title":  "Kannmaniye",
-                      "approx_duration_sec":  215,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Kannmaniye",
-                                                       "id":  "eaGMGFOY",
-                                                       "duration_sec":  215,
-                                                       "singers":  "Sanjith Hegde",
-                                                       "album":  "Pailwaan",
-                                                       "yt_id":  "qEJxvGmx1pA"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Kanninmaniye",
-                                                         "id":  "VsW_RF9g",
-                                                         "duration_sec":  215,
-                                                         "singers":  "Sanjith Hegde",
-                                                         "album":  "Pailwaan",
-                                                         "yt_id":  "4EUE5qrW3w8"
-                                                     },
-                                       "hindi":  {
-                                                     "title":  "Dil Jaaniye",
-                                                     "id":  "nR-O4lXk",
-                                                     "duration_sec":  215,
-                                                     "singers":  "Sanjith Hegde",
-                                                     "album":  "Pehlwaan",
-                                                     "yt_id":  "D9bfemz9hr8"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Kannu Maniye",
-                                                     "id":  "0nbaBmb9",
-                                                     "duration_sec":  215,
-                                                     "singers":  "Sanjith Hegde",
-                                                     "album":  "Bailwaan",
-                                                     "yt_id":  "36e998u6rSI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kanne Pichuka",
-                                                      "id":  "PG2B4_Bv",
-                                                      "duration_sec":  215,
-                                                      "singers":  "Sanjith Hegde",
-                                                      "album":  "Pahalwan",
-                                                      "yt_id":  "Ndx7HIF6zYI"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "baaro_pailwaan",
-                      "canonical_title":  "Baaro Pailwaan",
-                      "approx_duration_sec":  240,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Baaro Pailwaan",
-                                                       "id":  "8gOgV4Rf",
-                                                       "duration_sec":  240,
-                                                       "singers":  "Vijay Prakash, Kailash Kher, Chandan Shetty",
-                                                       "album":  "Pailwaan",
-                                                       "yt_id":  "AlNey9Nki-w"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Va Va Pailwaan",
-                                                         "id":  "8Xf2Iy9w",
-                                                         "duration_sec":  240,
-                                                         "singers":  "Deepesh, Mc Vicky",
-                                                         "album":  "Pailwaan",
-                                                         "yt_id":  "atv4CxYZpdg"
-                                                     },
-                                       "hindi":  {
-                                                     "title":  "Jai Ho Pehlwaan",
-                                                     "id":  "Y6Pt-fXK",
-                                                     "duration_sec":  240,
-                                                     "singers":  "Swaroop Khan, Vyasa Raj, Mc Vicky",
-                                                     "album":  "Pehlwaan",
-                                                     "yt_id":  "Fbb-jazgHGQ"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Jai Ho Pailwaan",
-                                                     "id":  "aexP2N3d",
-                                                     "duration_sec":  240,
-                                                     "singers":  "Deepak Blue, Mukesh, Mc Vicky",
-                                                     "album":  "Bailwaan",
-                                                     "yt_id":  "zryGfMV0vhY"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Jai Ho Pahalwan",
-                                                      "id":  "kwlIiIsU",
-                                                      "duration_sec":  240,
-                                                      "singers":  "Saicharan Bhaskaruni, Saketh Komanduri",
-                                                      "album":  "Pahalwan",
-                                                      "yt_id":  "tj0viWRbZi0"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "dorassani",
-                      "canonical_title":  "Dorassani",
-                      "approx_duration_sec":  258,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Dorassani",
-                                                       "id":  "sLwFhM0-",
-                                                       "duration_sec":  258,
-                                                       "singers":  "Vijay Prakash",
-                                                       "album":  "Pailwaan",
-                                                       "yt_id":  "OOoi72xbrwE"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Ellamalle",
-                                                         "id":  "OIjgRucx",
-                                                         "duration_sec":  258,
-                                                         "singers":  "Sarath Santhosh",
-                                                         "album":  "Pailwaan",
-                                                         "yt_id":  "UbtPDtBaQgg"
-                                                     },
-                                       "hindi":  {
-                                                     "title":  "Challa Yaar",
-                                                     "id":  "7SgE-siV",
-                                                     "duration_sec":  258,
-                                                     "singers":  "Vijay Prakash",
-                                                     "album":  "Pehlwaan",
-                                                     "yt_id":  "1uQrpM4gBNI"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Enna Panna",
-                                                     "id":  "yySHOe0J",
-                                                     "duration_sec":  258,
-                                                     "singers":  "Vijay Prakash",
-                                                     "album":  "Bailwaan",
-                                                     "yt_id":  "mxGx3C04j6I"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Fire-U-Brandu",
-                                                      "id":  "DHYmfVbq",
-                                                      "duration_sec":  258,
-                                                      "singers":  "Revanth",
-                                                      "album":  "Pahalwan",
-                                                      "yt_id":  "3V7bFZMACrI"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "dhruvataare",
-                      "canonical_title":  "Dhruvataare",
-                      "approx_duration_sec":  288,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Dhruvataare",
-                                                       "id":  "7hQMKGXH",
-                                                       "duration_sec":  288,
-                                                       "singers":  "Armaan Malik",
-                                                       "album":  "Pailwaan",
-                                                       "yt_id":  "qacPWxaI-wc"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Dhruvataare",
-                                                         "id":  "LfI5yLPt",
-                                                         "duration_sec":  290,
-                                                         "singers":  "Naresh Iyer",
-                                                         "album":  "Pailwaan",
-                                                         "yt_id":  "HMDx1NKzQD4"
-                                                     },
-                                       "hindi":  {
-                                                     "title":  "Sayyare",
-                                                     "id":  "bGHph1lm",
-                                                     "duration_sec":  289,
-                                                     "singers":  "Armaan Malik",
-                                                     "album":  "Pehlwaan",
-                                                     "yt_id":  "ZNySp9hdD7g"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Vin Meeney",
-                                                     "id":  "6DiggteO",
-                                                     "duration_sec":  289,
-                                                     "singers":  "Naresh Iyer",
-                                                     "album":  "Bailwaan",
-                                                     "yt_id":  "tdFiBWts-PM"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Dhruvataara",
-                                                      "id":  "ogFTnoiy",
-                                                      "duration_sec":  288,
-                                                      "singers":  "Anurag Kulkarni",
-                                                      "album":  "Pahalwan",
-                                                      "yt_id":  "VHZS4fGUJl4"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "dheerane",
-                      "canonical_title":  "Dheerane",
-                      "approx_duration_sec":  264,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Dheerane",
-                                                       "id":  "WvWxumE0",
-                                                       "duration_sec":  264,
-                                                       "singers":  "Vijay Prakash, Siddharth Basrur",
-                                                       "album":  "Pailwaan",
-                                                       "yt_id":  "8wYnIjsf5SI"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Veerane",
-                                                         "id":  "i05JMKbK",
-                                                         "duration_sec":  264,
-                                                         "singers":  "Kapil",
-                                                         "album":  "Pailwaan",
-                                                         "yt_id":  "49YSRSfb1Ns"
-                                                     },
-                                       "hindi":  {
-                                                     "title":  "Lakshya Ko",
-                                                     "id":  "bN3AZQij",
-                                                     "duration_sec":  264,
-                                                     "singers":  "Vijay Prakash, Siddharth Basrur, Jasraj Joshi",
-                                                     "album":  "Pehlwaan",
-                                                     "yt_id":  "5AyRJMcT2Ik"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Poridu",
-                                                     "id":  "xboqcOVX",
-                                                     "duration_sec":  264,
-                                                     "singers":  "Vijay Prakash, Siddharth Basrur",
-                                                     "album":  "Bailwaan",
-                                                     "yt_id":  "2ANV_I7Witc"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Yodhudaa",
-                                                      "id":  "MIz9WEXP",
-                                                      "duration_sec":  264,
-                                                      "singers":  "Vijay Prakash, Siddharth Basrur",
-                                                      "album":  "Pahalwan",
-                                                      "yt_id":  "X5PbfYNh2vs"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "naanu_neenu",
-                      "canonical_title":  "Naanu Neenu",
-                      "approx_duration_sec":  190,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Naanu Neenu",
-                                                       "id":  "5LPZ1vAv",
-                                                       "duration_sec":  190,
-                                                       "singers":  "Naresh Iyer, Sruthy Sasidharan, Rahul Nambiar",
-                                                       "album":  "Pailwaan",
-                                                       "yt_id":  "IqgSXxc0A00"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Njanum Neeyum",
-                                                         "id":  "FY8X2YVV",
-                                                         "duration_sec":  192,
-                                                         "singers":  "Jithin, Sruthy Sasidharan, Rahul Nambiar",
-                                                         "album":  "Pailwaan",
-                                                         "yt_id":  "A9Bo8qsnbW4"
-                                                     },
-                                       "hindi":  {
-                                                     "title":  "Teri Meri",
-                                                     "id":  "xU5iObow",
-                                                     "duration_sec":  190,
-                                                     "singers":  "Hriday Gattani, Aditi Paul, Rahul Nambiar",
-                                                     "album":  "Pehlwaan",
-                                                     "yt_id":  "VUtVK2HY540"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Vaanam Vittu",
-                                                     "id":  "ONd2HJXa",
-                                                     "duration_sec":  190,
-                                                     "singers":  "Naresh Iyer, Sruthy Sasidharan, Rahul Nambiar",
-                                                     "album":  "Bailwaan",
-                                                     "yt_id":  "64xty1d8HrI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Prema Kaalam",
-                                                      "id":  "23kyS-AT",
-                                                      "duration_sec":  192,
-                                                      "singers":  "Srikrishna, Ramya Behara, Rahul Nambiar",
-                                                      "album":  "Pahalwan",
-                                                      "yt_id":  "e3-MTVf8A6s"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "mangalyam_theme",
-                      "canonical_title":  "Mangalyam Theme",
-                      "approx_duration_sec":  137,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Mangalyam Theme",
-                                                       "id":  "ZnWZY-bK",
-                                                       "duration_sec":  137,
-                                                       "singers":  "Arjun Janya",
-                                                       "album":  "Pailwaan",
-                                                       "yt_id":  "7mQcKeidHds"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Mangalyam Theme",
-                                                         "id":  "794QSejx",
-                                                         "duration_sec":  137,
-                                                         "singers":  "Arjun Janya",
-                                                         "album":  "Pailwaan",
-                                                         "yt_id":  "7mQcKeidHds"
-                                                     },
-                                       "hindi":  {
-                                                     "title":  "Mangalyam Theme",
-                                                     "id":  "rH2xamlM",
-                                                     "duration_sec":  138,
-                                                     "singers":  "Arjun Janya",
-                                                     "album":  "Pehlwaan",
-                                                     "yt_id":  "7mQcKeidHds"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Mangalyam Theme",
-                                                     "id":  "5G9_kjQA",
-                                                     "duration_sec":  137,
-                                                     "singers":  "Arjun Janya",
-                                                     "album":  "Bailwaan",
-                                                     "yt_id":  "7mQcKeidHds"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Mangalyam Theme",
-                                                      "id":  "_qfV1Sjp",
-                                                      "duration_sec":  137,
-                                                      "singers":  "Arjun Janya",
-                                                      "album":  "Pahalwan",
-                                                      "yt_id":  "7mQcKeidHds"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "stunt_theme",
-                      "canonical_title":  "Stunt Theme",
-                      "approx_duration_sec":  110,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Stunt Theme",
-                                                       "id":  "-cEyA0Ej",
-                                                       "duration_sec":  110,
-                                                       "singers":  "Arjun Janya",
-                                                       "album":  "Pailwaan",
-                                                       "yt_id":  "SmR3jjRrQOI"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Stunt Theme",
-                                                         "id":  "Lv62qfxc",
-                                                         "duration_sec":  110,
-                                                         "singers":  "Arjun Janya",
-                                                         "album":  "Pailwaan",
-                                                         "yt_id":  "s1yGjJcTUv4"
-                                                     },
-                                       "hindi":  {
-                                                     "title":  "Stunt Theme",
-                                                     "id":  "NQPM37Mz",
-                                                     "duration_sec":  110,
-                                                     "singers":  "Arjun Janya",
-                                                     "album":  "Pehlwaan",
-                                                     "yt_id":  "_JpHUXhQKXw"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Stunt Theme",
-                                                     "id":  "hYnhaXBA",
-                                                     "duration_sec":  110,
-                                                     "singers":  "Arjun Janya",
-                                                     "album":  "Bailwaan",
-                                                     "yt_id":  "VoBFmZxv9hc"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Stunt Theme",
-                                                      "id":  "GP2-MkxZ",
-                                                      "duration_sec":  110,
-                                                      "singers":  "Arjun Janya",
-                                                      "album":  "Pahalwan",
-                                                      "yt_id":  "moZVk2c8vfk"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Pailwaan",
+    "movie_slug": "pailwaan",
+    "year": 2019,
+    "music_director": "Arjun Janya",
+    "languages": [
+        "kannada",
+        "malayalam",
+        "hindi",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "banda_nodu_pailwaan_theme_song",
+            "canonical_title": "Banda Nodu Pailwaan - Theme Song",
+            "approx_duration_sec": 193,
+            "versions": {
+                "kannada": {
+                    "title": "Banda Nodu Pailwaan - Theme Song",
+                    "id": "ZqaaojfD",
+                    "duration_sec": 193,
+                    "singers": "Vyasa Raj",
+                    "album": "Pailwaan",
+                    "yt_id": "MxK4lQ_-hKE"
+                },
+                "malayalam": {
+                    "title": "Vanne Vanne Pailwaan - Theme Song",
+                    "id": "z7gqdLMz",
+                    "duration_sec": 193,
+                    "singers": "Naveen Madhav",
+                    "album": "Pailwaan",
+                    "yt_id": "o5e8mhbmABE"
+                },
+                "hindi": {
+                    "title": "Dekho Aaya Pehlwaan - Theme Song",
+                    "id": "lGHMHgcX",
+                    "duration_sec": 193,
+                    "singers": "Dev Negi, Vyasa Raj",
+                    "album": "Pehlwaan",
+                    "yt_id": "s_s4DieBBos"
+                },
+                "tamil": {
+                    "title": "Varran Paaru Bailwaan - Theme Song",
+                    "id": "-ehfEqA1",
+                    "duration_sec": 193,
+                    "singers": "Vyasa Raj",
+                    "album": "Bailwaan",
+                    "yt_id": "MxK4lQ_-hKE"
+                },
+                "telugu": {
+                    "title": "Vachaadayyo Pahalwan - Theme Song",
+                    "id": "sLZhRPiA",
+                    "duration_sec": 193,
+                    "singers": "Vyasa Raj",
+                    "album": "Pahalwan",
+                    "yt_id": "MxK4lQ_-hKE"
+                }
+            }
+        },
+        {
+            "slug": "kannmaniye",
+            "canonical_title": "Kannmaniye",
+            "approx_duration_sec": 215,
+            "versions": {
+                "kannada": {
+                    "title": "Kannmaniye",
+                    "id": "eaGMGFOY",
+                    "duration_sec": 215,
+                    "singers": "Sanjith Hegde",
+                    "album": "Pailwaan",
+                    "yt_id": "qEJxvGmx1pA"
+                },
+                "malayalam": {
+                    "title": "Kanninmaniye",
+                    "id": "VsW_RF9g",
+                    "duration_sec": 215,
+                    "singers": "Sanjith Hegde",
+                    "album": "Pailwaan",
+                    "yt_id": "4EUE5qrW3w8"
+                },
+                "hindi": {
+                    "title": "Dil Jaaniye",
+                    "id": "nR-O4lXk",
+                    "duration_sec": 215,
+                    "singers": "Sanjith Hegde",
+                    "album": "Pehlwaan",
+                    "yt_id": "D9bfemz9hr8"
+                },
+                "tamil": {
+                    "title": "Kannu Maniye",
+                    "id": "0nbaBmb9",
+                    "duration_sec": 215,
+                    "singers": "Sanjith Hegde",
+                    "album": "Bailwaan",
+                    "yt_id": "36e998u6rSI"
+                },
+                "telugu": {
+                    "title": "Kanne Pichuka",
+                    "id": "PG2B4_Bv",
+                    "duration_sec": 215,
+                    "singers": "Sanjith Hegde",
+                    "album": "Pahalwan",
+                    "yt_id": "Ndx7HIF6zYI"
+                }
+            }
+        },
+        {
+            "slug": "baaro_pailwaan",
+            "canonical_title": "Baaro Pailwaan",
+            "approx_duration_sec": 240,
+            "versions": {
+                "kannada": {
+                    "title": "Baaro Pailwaan",
+                    "id": "8gOgV4Rf",
+                    "duration_sec": 240,
+                    "singers": "Vijay Prakash, Kailash Kher, Chandan Shetty",
+                    "album": "Pailwaan",
+                    "yt_id": "AlNey9Nki-w"
+                },
+                "malayalam": {
+                    "title": "Va Va Pailwaan",
+                    "id": "8Xf2Iy9w",
+                    "duration_sec": 240,
+                    "singers": "Deepesh, Mc Vicky",
+                    "album": "Pailwaan",
+                    "yt_id": "atv4CxYZpdg"
+                },
+                "hindi": {
+                    "title": "Jai Ho Pehlwaan",
+                    "id": "Y6Pt-fXK",
+                    "duration_sec": 240,
+                    "singers": "Swaroop Khan, Vyasa Raj, Mc Vicky",
+                    "album": "Pehlwaan",
+                    "yt_id": "Fbb-jazgHGQ"
+                },
+                "tamil": {
+                    "title": "Jai Ho Pailwaan",
+                    "id": "aexP2N3d",
+                    "duration_sec": 240,
+                    "singers": "Deepak Blue, Mukesh, Mc Vicky",
+                    "album": "Bailwaan",
+                    "yt_id": "zryGfMV0vhY"
+                },
+                "telugu": {
+                    "title": "Jai Ho Pahalwan",
+                    "id": "kwlIiIsU",
+                    "duration_sec": 240,
+                    "singers": "Saicharan Bhaskaruni, Saketh Komanduri",
+                    "album": "Pahalwan",
+                    "yt_id": "tj0viWRbZi0"
+                }
+            }
+        },
+        {
+            "slug": "dorassani",
+            "canonical_title": "Dorassani",
+            "approx_duration_sec": 258,
+            "versions": {
+                "kannada": {
+                    "title": "Dorassani",
+                    "id": "sLwFhM0-",
+                    "duration_sec": 258,
+                    "singers": "Vijay Prakash",
+                    "album": "Pailwaan",
+                    "yt_id": "OOoi72xbrwE"
+                },
+                "malayalam": {
+                    "title": "Ellamalle",
+                    "id": "OIjgRucx",
+                    "duration_sec": 258,
+                    "singers": "Sarath Santhosh",
+                    "album": "Pailwaan",
+                    "yt_id": "UbtPDtBaQgg"
+                },
+                "hindi": {
+                    "title": "Challa Yaar",
+                    "id": "7SgE-siV",
+                    "duration_sec": 258,
+                    "singers": "Vijay Prakash",
+                    "album": "Pehlwaan",
+                    "yt_id": "1uQrpM4gBNI"
+                },
+                "tamil": {
+                    "title": "Enna Panna",
+                    "id": "yySHOe0J",
+                    "duration_sec": 258,
+                    "singers": "Vijay Prakash",
+                    "album": "Bailwaan",
+                    "yt_id": "mxGx3C04j6I"
+                },
+                "telugu": {
+                    "title": "Fire-U-Brandu",
+                    "id": "DHYmfVbq",
+                    "duration_sec": 258,
+                    "singers": "Revanth",
+                    "album": "Pahalwan",
+                    "yt_id": "3V7bFZMACrI"
+                }
+            }
+        },
+        {
+            "slug": "dhruvataare",
+            "canonical_title": "Dhruvataare",
+            "approx_duration_sec": 288,
+            "versions": {
+                "kannada": {
+                    "title": "Dhruvataare",
+                    "id": "7hQMKGXH",
+                    "duration_sec": 288,
+                    "singers": "Armaan Malik",
+                    "album": "Pailwaan",
+                    "yt_id": "qacPWxaI-wc"
+                },
+                "malayalam": {
+                    "title": "Dhruvataare",
+                    "id": "LfI5yLPt",
+                    "duration_sec": 290,
+                    "singers": "Naresh Iyer",
+                    "album": "Pailwaan",
+                    "yt_id": "HMDx1NKzQD4"
+                },
+                "hindi": {
+                    "title": "Sayyare",
+                    "id": "bGHph1lm",
+                    "duration_sec": 289,
+                    "singers": "Armaan Malik",
+                    "album": "Pehlwaan",
+                    "yt_id": "ZNySp9hdD7g"
+                },
+                "tamil": {
+                    "title": "Vin Meeney",
+                    "id": "6DiggteO",
+                    "duration_sec": 289,
+                    "singers": "Naresh Iyer",
+                    "album": "Bailwaan",
+                    "yt_id": "tdFiBWts-PM"
+                },
+                "telugu": {
+                    "title": "Dhruvataara",
+                    "id": "ogFTnoiy",
+                    "duration_sec": 288,
+                    "singers": "Anurag Kulkarni",
+                    "album": "Pahalwan",
+                    "yt_id": "VHZS4fGUJl4"
+                }
+            }
+        },
+        {
+            "slug": "dheerane",
+            "canonical_title": "Dheerane",
+            "approx_duration_sec": 264,
+            "versions": {
+                "kannada": {
+                    "title": "Dheerane",
+                    "id": "WvWxumE0",
+                    "duration_sec": 264,
+                    "singers": "Vijay Prakash, Siddharth Basrur",
+                    "album": "Pailwaan",
+                    "yt_id": "8wYnIjsf5SI"
+                },
+                "malayalam": {
+                    "title": "Veerane",
+                    "id": "i05JMKbK",
+                    "duration_sec": 264,
+                    "singers": "Kapil",
+                    "album": "Pailwaan",
+                    "yt_id": "49YSRSfb1Ns"
+                },
+                "hindi": {
+                    "title": "Lakshya Ko",
+                    "id": "bN3AZQij",
+                    "duration_sec": 264,
+                    "singers": "Vijay Prakash, Siddharth Basrur, Jasraj Joshi",
+                    "album": "Pehlwaan",
+                    "yt_id": "5AyRJMcT2Ik"
+                },
+                "tamil": {
+                    "title": "Poridu",
+                    "id": "xboqcOVX",
+                    "duration_sec": 264,
+                    "singers": "Vijay Prakash, Siddharth Basrur",
+                    "album": "Bailwaan",
+                    "yt_id": "2ANV_I7Witc"
+                },
+                "telugu": {
+                    "title": "Yodhudaa",
+                    "id": "MIz9WEXP",
+                    "duration_sec": 264,
+                    "singers": "Vijay Prakash, Siddharth Basrur",
+                    "album": "Pahalwan",
+                    "yt_id": "X5PbfYNh2vs"
+                }
+            }
+        },
+        {
+            "slug": "naanu_neenu",
+            "canonical_title": "Naanu Neenu",
+            "approx_duration_sec": 190,
+            "versions": {
+                "kannada": {
+                    "title": "Naanu Neenu",
+                    "id": "5LPZ1vAv",
+                    "duration_sec": 190,
+                    "singers": "Naresh Iyer, Sruthy Sasidharan, Rahul Nambiar",
+                    "album": "Pailwaan",
+                    "yt_id": "IqgSXxc0A00"
+                },
+                "malayalam": {
+                    "title": "Njanum Neeyum",
+                    "id": "FY8X2YVV",
+                    "duration_sec": 192,
+                    "singers": "Jithin, Sruthy Sasidharan, Rahul Nambiar",
+                    "album": "Pailwaan",
+                    "yt_id": "A9Bo8qsnbW4"
+                },
+                "hindi": {
+                    "title": "Teri Meri",
+                    "id": "xU5iObow",
+                    "duration_sec": 190,
+                    "singers": "Hriday Gattani, Aditi Paul, Rahul Nambiar",
+                    "album": "Pehlwaan",
+                    "yt_id": "VUtVK2HY540"
+                },
+                "tamil": {
+                    "title": "Vaanam Vittu",
+                    "id": "ONd2HJXa",
+                    "duration_sec": 190,
+                    "singers": "Naresh Iyer, Sruthy Sasidharan, Rahul Nambiar",
+                    "album": "Bailwaan",
+                    "yt_id": "64xty1d8HrI"
+                },
+                "telugu": {
+                    "title": "Prema Kaalam",
+                    "id": "23kyS-AT",
+                    "duration_sec": 192,
+                    "singers": "Srikrishna, Ramya Behara, Rahul Nambiar",
+                    "album": "Pahalwan",
+                    "yt_id": "e3-MTVf8A6s"
+                }
+            }
+        },
+        {
+            "slug": "mangalyam_theme",
+            "canonical_title": "Mangalyam Theme",
+            "approx_duration_sec": 137,
+            "versions": {
+                "kannada": {
+                    "title": "Mangalyam Theme",
+                    "id": "ZnWZY-bK",
+                    "duration_sec": 137,
+                    "singers": "Arjun Janya",
+                    "album": "Pailwaan",
+                    "yt_id": "7mQcKeidHds"
+                },
+                "malayalam": {
+                    "title": "Mangalyam Theme",
+                    "id": "794QSejx",
+                    "duration_sec": 137,
+                    "singers": "Arjun Janya",
+                    "album": "Pailwaan",
+                    "yt_id": "7mQcKeidHds"
+                },
+                "hindi": {
+                    "title": "Mangalyam Theme",
+                    "id": "rH2xamlM",
+                    "duration_sec": 138,
+                    "singers": "Arjun Janya",
+                    "album": "Pehlwaan",
+                    "yt_id": "7mQcKeidHds"
+                },
+                "tamil": {
+                    "title": "Mangalyam Theme",
+                    "id": "5G9_kjQA",
+                    "duration_sec": 137,
+                    "singers": "Arjun Janya",
+                    "album": "Bailwaan",
+                    "yt_id": "7mQcKeidHds"
+                },
+                "telugu": {
+                    "title": "Mangalyam Theme",
+                    "id": "_qfV1Sjp",
+                    "duration_sec": 137,
+                    "singers": "Arjun Janya",
+                    "album": "Pahalwan",
+                    "yt_id": "7mQcKeidHds"
+                }
+            }
+        },
+        {
+            "slug": "stunt_theme",
+            "canonical_title": "Stunt Theme",
+            "approx_duration_sec": 110,
+            "versions": {
+                "kannada": {
+                    "title": "Stunt Theme",
+                    "id": "-cEyA0Ej",
+                    "duration_sec": 110,
+                    "singers": "Arjun Janya",
+                    "album": "Pailwaan",
+                    "yt_id": "SmR3jjRrQOI"
+                },
+                "malayalam": {
+                    "title": "Stunt Theme",
+                    "id": "Lv62qfxc",
+                    "duration_sec": 110,
+                    "singers": "Arjun Janya",
+                    "album": "Pailwaan",
+                    "yt_id": "s1yGjJcTUv4"
+                },
+                "hindi": {
+                    "title": "Stunt Theme",
+                    "id": "NQPM37Mz",
+                    "duration_sec": 110,
+                    "singers": "Arjun Janya",
+                    "album": "Pehlwaan",
+                    "yt_id": "_JpHUXhQKXw"
+                },
+                "tamil": {
+                    "title": "Stunt Theme",
+                    "id": "hYnhaXBA",
+                    "duration_sec": 110,
+                    "singers": "Arjun Janya",
+                    "album": "Bailwaan",
+                    "yt_id": "VoBFmZxv9hc"
+                },
+                "telugu": {
+                    "title": "Stunt Theme",
+                    "id": "GP2-MkxZ",
+                    "duration_sec": 110,
+                    "singers": "Arjun Janya",
+                    "album": "Pahalwan",
+                    "yt_id": "moZVk2c8vfk"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/vsAJ3rqAXP5GP5eJvUDkCQzGZFX.jpg",
+        "tv_position": "right",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/umWoSbujUE3iyrBjDxstuNapu0m.jpg"
+    }
 }

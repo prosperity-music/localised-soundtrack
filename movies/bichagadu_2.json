@@ -1,0 +1,40 @@
+{
+    "movie": "Bichagadu 2 (Pichaikkaran 2)",
+    "movie_slug": "bichagadu_2",
+    "year": 2023,
+    "music_director": "Vijay Antony, Kharesma Ravichandran",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/5GWX9A160cglkIOFDFliSOxgH4h.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/sZ6b5VYTZRFI1Q66tsOQXKokre7.jpg"
+    },
+    "songs": [
+        {
+            "slug": "nana_buluku",
+            "canonical_title": "Nana Buluku",
+            "approx_duration_sec": 259,
+            "versions": {
+                "tamil": {
+                    "title": "Nana Buluku",
+                    "id": "jf5GEbNi",
+                    "duration_sec": 259,
+                    "singers": "Vijay Antony, Kharesma Ravichandran",
+                    "album": "Nana Buluku (From \"Pichaikkaran 2\")",
+                    "yt_id": "6vEAJjiiNVI"
+                },
+                "telugu": {
+                    "title": "Dumuki Chal",
+                    "id": "WGOTA__3",
+                    "duration_sec": 256,
+                    "singers": "Vijay Antony, Geetha Madhuri",
+                    "album": "Bichagadu 2",
+                    "yt_id": "8WiiMYLN5OI"
+                }
+            }
+        }
+    ]
+}

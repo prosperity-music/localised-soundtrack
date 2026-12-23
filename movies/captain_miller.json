@@ -1,303 +1,313 @@
 {
-    "movie":  "Captain Miller",
-    "movie_slug":  "captain_miller",
-    "year":  2024,
-    "music_director":  "G. V. Prakash Kumar",
-    "languages":  [
-                      "hindi",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "rise_of_miller",
-                      "canonical_title":  "Rise of Miller",
-                      "approx_duration_sec":  186,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Rise of Miller",
-                                                     "id":  "Uh301hKF",
-                                                     "duration_sec":  186,
-                                                     "singers":  "G.V. Prakash Kumar, Jasraj Joshi",
-                                                     "album":  "Captain Miller (Hindi)",
-                                                     "yt_id":  "Wmdb4o64BVI"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Rise of Miller",
-                                                     "id":  "AI0pKUqM",
-                                                     "duration_sec":  186,
-                                                     "singers":  "Arunraja Kamaraj, G.V. Prakash Kumar",
-                                                     "album":  "Captain Miller (Tamil)",
-                                                     "yt_id":  "qonygf72tZs"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Rise of Miller",
-                                                      "id":  "-9FnaKr4",
-                                                      "duration_sec":  186,
-                                                      "singers":  "G.V. Prakash Kumar, Arunraja Kamaraj",
-                                                      "album":  "Captain Miller (Telugu)",
-                                                      "yt_id":  "AjwiqkY96HU"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "sunlo_tumhe_hum",
-                      "canonical_title":  "Sunlo Tumhe Hum",
-                      "approx_duration_sec":  196,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Sunlo Tumhe Hum",
-                                                     "id":  "6F0Dfsdq",
-                                                     "duration_sec":  196,
-                                                     "singers":  "G.V. Prakash Kumar, Pooja Tiwari",
-                                                     "album":  "Captain Miller (Hindi)",
-                                                     "yt_id":  "HOTEYjhFRK4"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Kombari Vettapuli",
-                                                     "id":  "mrePNtEj",
-                                                     "duration_sec":  196,
-                                                     "singers":  "G.V. Prakash Kumar, Dhee",
-                                                     "album":  "Captain Miller (Tamil)",
-                                                     "yt_id":  "lZK9MsbJJLA"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Palanaati",
-                                                      "id":  "Yzapfpue",
-                                                      "duration_sec":  196,
-                                                      "singers":  "G.V. Prakash Kumar, Darshana K.T.",
-                                                      "album":  "Captain Miller (Telugu)",
-                                                      "yt_id":  "-2J2qDC4DVI"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "tu_roshni",
-                      "canonical_title":  "Tu Roshni",
-                      "approx_duration_sec":  216,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Tu Roshni",
-                                                     "id":  "eji_Q6X5",
-                                                     "duration_sec":  216,
-                                                     "singers":  "G.V. Prakash Kumar, Javed Ali",
-                                                     "album":  "Captain Miller (Hindi)",
-                                                     "yt_id":  "UkD_jhAXm2Q"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Un Oliyile",
-                                                     "id":  "pG20grXz",
-                                                     "duration_sec":  216,
-                                                     "singers":  "G.V. Prakash Kumar, Sean Roldan",
-                                                     "album":  "Captain Miller (Tamil)",
-                                                     "yt_id":  "UTRQl4Xzdus"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kree Needale",
-                                                      "id":  "5jqYBfcP",
-                                                      "duration_sec":  216,
-                                                      "singers":  "G.V. Prakash Kumar, Javed Ali",
-                                                      "album":  "Captain Miller (Telugu)",
-                                                      "yt_id":  "I9UDOvMNuIc"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "killer_killer",
-                      "canonical_title":  "Killer Killer",
-                      "approx_duration_sec":  218,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Killer Killer",
-                                                     "id":  "6UuXwYuf",
-                                                     "duration_sec":  218,
-                                                     "singers":  "G.V. Prakash Kumar, Viruss, Dhanush",
-                                                     "album":  "Captain Miller (Hindi)",
-                                                     "yt_id":  "dJYSpde58xc"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Killer Killer",
-                                                     "id":  "X_-HCgVs",
-                                                     "duration_sec":  220,
-                                                     "singers":  "G.V. Prakash Kumar, Dhanush",
-                                                     "album":  "Captain Miller (Tamil)",
-                                                     "yt_id":  "n7TcPomevwg"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Killer Killer",
-                                                      "id":  "u4H2aGIX",
-                                                      "duration_sec":  218,
-                                                      "singers":  "G.V. Prakash Kumar, Hemachandra Vedala, Dhanush",
-                                                      "album":  "Captain Miller (Telugu)",
-                                                      "yt_id":  "AjwiqkY96HU"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "ghora_hara",
-                      "canonical_title":  "Ghora Hara",
-                      "approx_duration_sec":  202,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Ghora Hara",
-                                                     "id":  "dBaueyh4",
-                                                     "duration_sec":  202,
-                                                     "singers":  "G.V. Prakash Kumar, Santosh Hariharan",
-                                                     "album":  "Captain Miller (Hindi)",
-                                                     "yt_id":  "dJHYgl6hxLo"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Koranaaru",
-                                                     "id":  "QrQskaov",
-                                                     "duration_sec":  201,
-                                                     "singers":  "G.V. Prakash Kumar, Deva, Santosh Hariharan, Alexander Babu",
-                                                     "album":  "Captain Miller (Tamil)",
-                                                     "yt_id":  "D9KMVe4TCFI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Ghora Hara",
-                                                      "id":  "jZKJ_OdI",
-                                                      "duration_sec":  201,
-                                                      "singers":  "G.V. Prakash Kumar, Rahul Sipligunj",
-                                                      "album":  "Captain Miller (Telugu)",
-                                                      "yt_id":  "D0Yd3kIenGg"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "miller_s_soul",
-                      "canonical_title":  "Miller\u0027s Soul",
-                      "approx_duration_sec":  124,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Miller\u0027s Soul",
-                                                     "id":  "MyuKlq1n",
-                                                     "duration_sec":  124,
-                                                     "singers":  "G.V. Prakash Kumar",
-                                                     "album":  "Captain Miller (Tamil)",
-                                                     "yt_id":  "A-fM2HxaYXQ"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "shake_in_the_monkey_s_shadow",
-                      "canonical_title":  "Shake In The Monkey\u0027s Shadow",
-                      "approx_duration_sec":  386,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Shake In The Monkey\u0027s Shadow",
-                                                     "id":  "LxF42_6j",
-                                                     "duration_sec":  386,
-                                                     "singers":  "G.V. Prakash Kumar",
-                                                     "album":  "Captain Miller (Tamil)",
-                                                     "yt_id":  "lb44HqcJvJU"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "where_is_miller",
-                      "canonical_title":  "Where is Miller",
-                      "approx_duration_sec":  340,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Where is Miller",
-                                                     "id":  "SJzFGErY",
-                                                     "duration_sec":  340,
-                                                     "singers":  "G.V. Prakash Kumar",
-                                                     "album":  "Captain Miller (Tamil)",
-                                                     "yt_id":  "Sdj4wDZ0zN4"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "200_goats",
-                      "canonical_title":  "200 Goats",
-                      "approx_duration_sec":  280,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "200 Goats",
-                                                     "id":  "sm_CW99e",
-                                                     "duration_sec":  280,
-                                                     "singers":  "G.V. Prakash Kumar",
-                                                     "album":  "Captain Miller (Tamil)",
-                                                     "yt_id":  "CV-RyEA2UB8"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "i_don_t_belong_here",
-                      "canonical_title":  "I Don\u0027t Belong Here",
-                      "approx_duration_sec":  126,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "I Don\u0027t Belong Here",
-                                                     "id":  "ctuOv4yD",
-                                                     "duration_sec":  126,
-                                                     "singers":  "G.V. Prakash Kumar",
-                                                     "album":  "Captain Miller (Tamil)",
-                                                     "yt_id":  "4RlIMFsatuk"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "and_you_call_me_captain_miller",
-                      "canonical_title":  "And You Call Me Captain Miller",
-                      "approx_duration_sec":  142,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "And You Call Me Captain Miller",
-                                                     "id":  "8G5W1AeL",
-                                                     "duration_sec":  142,
-                                                     "singers":  "G.V. Prakash Kumar",
-                                                     "album":  "Captain Miller (Tamil)",
-                                                     "yt_id":  "DQK9P9dPr7A"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "vaiyiru_erridha",
-                      "canonical_title":  "Vaiyiru Erridha",
-                      "approx_duration_sec":  306,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Vaiyiru Erridha",
-                                                     "id":  "1y1AZV2J",
-                                                     "duration_sec":  306,
-                                                     "singers":  "G.V. Prakash Kumar",
-                                                     "album":  "Captain Miller (Tamil)",
-                                                     "yt_id":  "BHRkE8Hp1G8"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "we_will_enter_the_temple",
-                      "canonical_title":  "We Will Enter The Temple",
-                      "approx_duration_sec":  224,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "We Will Enter The Temple",
-                                                     "id":  "AH8dXGtH",
-                                                     "duration_sec":  224,
-                                                     "singers":  "G.V. Prakash Kumar",
-                                                     "album":  "Captain Miller (Tamil)",
-                                                     "yt_id":  "hx3kgqqdR-4"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kuruthi",
-                      "canonical_title":  "Kuruthi",
-                      "approx_duration_sec":  125,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kuruthi",
-                                                     "id":  "BVnTV0ev",
-                                                     "duration_sec":  125,
-                                                     "singers":  "G.V. Prakash Kumar, Arunraja Kamaraj",
-                                                     "album":  "Captain Miller (Tamil)",
-                                                     "yt_id":  "xOOUyNnSBEo"
-                                                 }
-                                   }
-                  }
-              ]
+    "movie": "Captain Miller",
+    "movie_slug": "captain_miller",
+    "year": 2024,
+    "music_director": "G. V. Prakash Kumar",
+    "languages": [
+        "hindi",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "rise_of_miller",
+            "canonical_title": "Rise of Miller",
+            "approx_duration_sec": 186,
+            "versions": {
+                "hindi": {
+                    "title": "Rise of Miller",
+                    "id": "Uh301hKF",
+                    "duration_sec": 186,
+                    "singers": "G.V. Prakash Kumar, Jasraj Joshi",
+                    "album": "Captain Miller (Hindi)",
+                    "yt_id": "Wmdb4o64BVI"
+                },
+                "tamil": {
+                    "title": "Rise of Miller",
+                    "id": "AI0pKUqM",
+                    "duration_sec": 186,
+                    "singers": "Arunraja Kamaraj, G.V. Prakash Kumar",
+                    "album": "Captain Miller (Tamil)",
+                    "yt_id": "qonygf72tZs"
+                },
+                "telugu": {
+                    "title": "Rise of Miller",
+                    "id": "-9FnaKr4",
+                    "duration_sec": 186,
+                    "singers": "G.V. Prakash Kumar, Arunraja Kamaraj",
+                    "album": "Captain Miller (Telugu)",
+                    "yt_id": "AjwiqkY96HU"
+                }
+            }
+        },
+        {
+            "slug": "sunlo_tumhe_hum",
+            "canonical_title": "Sunlo Tumhe Hum",
+            "approx_duration_sec": 196,
+            "versions": {
+                "hindi": {
+                    "title": "Sunlo Tumhe Hum",
+                    "id": "6F0Dfsdq",
+                    "duration_sec": 196,
+                    "singers": "G.V. Prakash Kumar, Pooja Tiwari",
+                    "album": "Captain Miller (Hindi)",
+                    "yt_id": "HOTEYjhFRK4"
+                },
+                "tamil": {
+                    "title": "Kombari Vettapuli",
+                    "id": "mrePNtEj",
+                    "duration_sec": 196,
+                    "singers": "G.V. Prakash Kumar, Dhee",
+                    "album": "Captain Miller (Tamil)",
+                    "yt_id": "lZK9MsbJJLA"
+                },
+                "telugu": {
+                    "title": "Palanaati",
+                    "id": "Yzapfpue",
+                    "duration_sec": 196,
+                    "singers": "G.V. Prakash Kumar, Darshana K.T.",
+                    "album": "Captain Miller (Telugu)",
+                    "yt_id": "-2J2qDC4DVI"
+                }
+            }
+        },
+        {
+            "slug": "tu_roshni",
+            "canonical_title": "Tu Roshni",
+            "approx_duration_sec": 216,
+            "versions": {
+                "hindi": {
+                    "title": "Tu Roshni",
+                    "id": "eji_Q6X5",
+                    "duration_sec": 216,
+                    "singers": "G.V. Prakash Kumar, Javed Ali",
+                    "album": "Captain Miller (Hindi)",
+                    "yt_id": "UkD_jhAXm2Q"
+                },
+                "tamil": {
+                    "title": "Un Oliyile",
+                    "id": "pG20grXz",
+                    "duration_sec": 216,
+                    "singers": "G.V. Prakash Kumar, Sean Roldan",
+                    "album": "Captain Miller (Tamil)",
+                    "yt_id": "UTRQl4Xzdus"
+                },
+                "telugu": {
+                    "title": "Kree Needale",
+                    "id": "5jqYBfcP",
+                    "duration_sec": 216,
+                    "singers": "G.V. Prakash Kumar, Javed Ali",
+                    "album": "Captain Miller (Telugu)",
+                    "yt_id": "I9UDOvMNuIc"
+                }
+            }
+        },
+        {
+            "slug": "killer_killer",
+            "canonical_title": "Killer Killer",
+            "approx_duration_sec": 218,
+            "versions": {
+                "hindi": {
+                    "title": "Killer Killer",
+                    "id": "6UuXwYuf",
+                    "duration_sec": 218,
+                    "singers": "G.V. Prakash Kumar, Viruss, Dhanush",
+                    "album": "Captain Miller (Hindi)",
+                    "yt_id": "dJYSpde58xc"
+                },
+                "tamil": {
+                    "title": "Killer Killer",
+                    "id": "X_-HCgVs",
+                    "duration_sec": 220,
+                    "singers": "G.V. Prakash Kumar, Dhanush",
+                    "album": "Captain Miller (Tamil)",
+                    "yt_id": "n7TcPomevwg"
+                },
+                "telugu": {
+                    "title": "Killer Killer",
+                    "id": "u4H2aGIX",
+                    "duration_sec": 218,
+                    "singers": "G.V. Prakash Kumar, Hemachandra Vedala, Dhanush",
+                    "album": "Captain Miller (Telugu)",
+                    "yt_id": "AjwiqkY96HU"
+                }
+            }
+        },
+        {
+            "slug": "ghora_hara",
+            "canonical_title": "Ghora Hara",
+            "approx_duration_sec": 202,
+            "versions": {
+                "hindi": {
+                    "title": "Ghora Hara",
+                    "id": "dBaueyh4",
+                    "duration_sec": 202,
+                    "singers": "G.V. Prakash Kumar, Santosh Hariharan",
+                    "album": "Captain Miller (Hindi)",
+                    "yt_id": "dJHYgl6hxLo"
+                },
+                "tamil": {
+                    "title": "Koranaaru",
+                    "id": "QrQskaov",
+                    "duration_sec": 201,
+                    "singers": "G.V. Prakash Kumar, Deva, Santosh Hariharan, Alexander Babu",
+                    "album": "Captain Miller (Tamil)",
+                    "yt_id": "D9KMVe4TCFI"
+                },
+                "telugu": {
+                    "title": "Ghora Hara",
+                    "id": "jZKJ_OdI",
+                    "duration_sec": 201,
+                    "singers": "G.V. Prakash Kumar, Rahul Sipligunj",
+                    "album": "Captain Miller (Telugu)",
+                    "yt_id": "D0Yd3kIenGg"
+                }
+            }
+        },
+        {
+            "slug": "miller_s_soul",
+            "canonical_title": "Miller's Soul",
+            "approx_duration_sec": 124,
+            "versions": {
+                "tamil": {
+                    "title": "Miller's Soul",
+                    "id": "MyuKlq1n",
+                    "duration_sec": 124,
+                    "singers": "G.V. Prakash Kumar",
+                    "album": "Captain Miller (Tamil)",
+                    "yt_id": "A-fM2HxaYXQ"
+                }
+            }
+        },
+        {
+            "slug": "shake_in_the_monkey_s_shadow",
+            "canonical_title": "Shake In The Monkey's Shadow",
+            "approx_duration_sec": 386,
+            "versions": {
+                "tamil": {
+                    "title": "Shake In The Monkey's Shadow",
+                    "id": "LxF42_6j",
+                    "duration_sec": 386,
+                    "singers": "G.V. Prakash Kumar",
+                    "album": "Captain Miller (Tamil)",
+                    "yt_id": "lb44HqcJvJU"
+                }
+            }
+        },
+        {
+            "slug": "where_is_miller",
+            "canonical_title": "Where is Miller",
+            "approx_duration_sec": 340,
+            "versions": {
+                "tamil": {
+                    "title": "Where is Miller",
+                    "id": "SJzFGErY",
+                    "duration_sec": 340,
+                    "singers": "G.V. Prakash Kumar",
+                    "album": "Captain Miller (Tamil)",
+                    "yt_id": "Sdj4wDZ0zN4"
+                }
+            }
+        },
+        {
+            "slug": "200_goats",
+            "canonical_title": "200 Goats",
+            "approx_duration_sec": 280,
+            "versions": {
+                "tamil": {
+                    "title": "200 Goats",
+                    "id": "sm_CW99e",
+                    "duration_sec": 280,
+                    "singers": "G.V. Prakash Kumar",
+                    "album": "Captain Miller (Tamil)",
+                    "yt_id": "CV-RyEA2UB8"
+                }
+            }
+        },
+        {
+            "slug": "i_don_t_belong_here",
+            "canonical_title": "I Don't Belong Here",
+            "approx_duration_sec": 126,
+            "versions": {
+                "tamil": {
+                    "title": "I Don't Belong Here",
+                    "id": "ctuOv4yD",
+                    "duration_sec": 126,
+                    "singers": "G.V. Prakash Kumar",
+                    "album": "Captain Miller (Tamil)",
+                    "yt_id": "4RlIMFsatuk"
+                }
+            }
+        },
+        {
+            "slug": "and_you_call_me_captain_miller",
+            "canonical_title": "And You Call Me Captain Miller",
+            "approx_duration_sec": 142,
+            "versions": {
+                "tamil": {
+                    "title": "And You Call Me Captain Miller",
+                    "id": "8G5W1AeL",
+                    "duration_sec": 142,
+                    "singers": "G.V. Prakash Kumar",
+                    "album": "Captain Miller (Tamil)",
+                    "yt_id": "DQK9P9dPr7A"
+                }
+            }
+        },
+        {
+            "slug": "vaiyiru_erridha",
+            "canonical_title": "Vaiyiru Erridha",
+            "approx_duration_sec": 306,
+            "versions": {
+                "tamil": {
+                    "title": "Vaiyiru Erridha",
+                    "id": "1y1AZV2J",
+                    "duration_sec": 306,
+                    "singers": "G.V. Prakash Kumar",
+                    "album": "Captain Miller (Tamil)",
+                    "yt_id": "BHRkE8Hp1G8"
+                }
+            }
+        },
+        {
+            "slug": "we_will_enter_the_temple",
+            "canonical_title": "We Will Enter The Temple",
+            "approx_duration_sec": 224,
+            "versions": {
+                "tamil": {
+                    "title": "We Will Enter The Temple",
+                    "id": "AH8dXGtH",
+                    "duration_sec": 224,
+                    "singers": "G.V. Prakash Kumar",
+                    "album": "Captain Miller (Tamil)",
+                    "yt_id": "hx3kgqqdR-4"
+                }
+            }
+        },
+        {
+            "slug": "kuruthi",
+            "canonical_title": "Kuruthi",
+            "approx_duration_sec": 125,
+            "versions": {
+                "tamil": {
+                    "title": "Kuruthi",
+                    "id": "BVnTV0ev",
+                    "duration_sec": 125,
+                    "singers": "G.V. Prakash Kumar, Arunraja Kamaraj",
+                    "album": "Captain Miller (Tamil)",
+                    "yt_id": "xOOUyNnSBEo"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/jXYEUbvL9WKnp7c6obZNBY98cdO.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/adMjzcPs6QcwqDhyj64nQTFoRiA.jpg",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/6qKnVaE5BvA2fO1L6r4i1ScX34G.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/adMjzcPs6QcwqDhyj64nQTFoRiA.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/nCnLI0MP8BkKK50WfGUiTTmYqIG.jpg"
+        }
+    }
 }

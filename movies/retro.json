@@ -1,364 +1,369 @@
 {
-    "movie":  "Retro",
-    "movie_slug":  "retro",
-    "year":  2025,
-    "music_director":  "Santhosh Narayanan",
-    "languages":  [
-                      "tamil",
-                      "telugu",
-                      "hindi",
-                      "kannada",
-                      "malayalam"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "love_detox",
-                      "canonical_title":  "Love Detox",
-                      "approx_duration_sec":  210,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Love Detox",
-                                                     "id":  "kzbnuGfo",
-                                                     "duration_sec":  210,
-                                                     "singers":  "Punya Selva, Suriya",
-                                                     "album":  "Retro (Tamil)",
-                                                     "yt_id":  "0UvJXcERRss"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Love Detox",
-                                                      "id":  "zmkeeF-z",
-                                                      "duration_sec":  210,
-                                                      "singers":  "Punya Selva, Aditya Ravindran",
-                                                      "album":  "Retro (Telugu)",
-                                                      "yt_id":  "MMG_QMILjko"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Love Detox",
-                                                     "id":  "ZaHZesOj",
-                                                     "duration_sec":  209,
-                                                     "singers":  "Punya Selva, Aditya Ravindran",
-                                                     "album":  "Retro (Hindi)",
-                                                     "yt_id":  "AxhT8R0ni_k"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Love Detox",
-                                                       "id":  "ZZl9Qb1Z",
-                                                       "duration_sec":  210,
-                                                       "album":  "Retro (Kannada)",
-                                                       "yt_id":  "lDGGMLP2skk"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Love Detox",
-                                                         "id":  "87LkBiV2",
-                                                         "duration_sec":  210,
-                                                         "album":  "Retro (Malayalam)",
-                                                         "yt_id":  "NecEu7Gb87A"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "edharkaga_marubadi",
-                      "canonical_title":  "Edharkaga Marubadi",
-                      "approx_duration_sec":  257,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Edharkaga Marubadi",
-                                                     "id":  "6vMzjoed",
-                                                     "duration_sec":  257,
-                                                     "singers":  "Punya Selva",
-                                                     "album":  "Retro (Tamil)",
-                                                     "yt_id":  "eWFTS4Y19xY"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kanu Paapa",
-                                                      "id":  "BWvtWCXf",
-                                                      "duration_sec":  257,
-                                                      "singers":  "Punya Selva",
-                                                      "album":  "Retro (Telugu)",
-                                                      "yt_id":  "PL_WOPe5pQA"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Kyun Phir Se",
-                                                     "id":  "6LZqGLXj",
-                                                     "duration_sec":  255,
-                                                     "singers":  "Punya Selva",
-                                                     "album":  "Retro (Hindi)",
-                                                     "yt_id":  "mD_b4GZwHY4"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Etake",
-                                                       "id":  "cVGyu2GY",
-                                                       "duration_sec":  257,
-                                                       "album":  "Retro (Kannada)",
-                                                       "yt_id":  "QFrX99EVfYI"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Ethirkanga",
-                                                         "id":  "COIJePtg",
-                                                         "duration_sec":  257,
-                                                         "album":  "Retro (Malayalam)",
-                                                         "yt_id":  "vvtxxdEHWjQ"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "the_one",
-                      "canonical_title":  "The One",
-                      "approx_duration_sec":  239,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "The One",
-                                                     "id":  "ag_51MLX",
-                                                     "alt_ids":  [
-                                                                     "dvHVfP39"
-                                                                 ],
-                                                     "duration_sec":  239,
-                                                     "singers":  "Sid Sriram, Santhosh Narayanan, SVDP",
-                                                     "album":  "Retro (Tamil)",
-                                                     "yt_id":  "9TvBBYmhd14"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "The One",
-                                                      "id":  "MWf9F467",
-                                                      "duration_sec":  238,
-                                                      "singers":  "Sarthak Kalyani, The Indian Choral Ensemble, SVDP",
-                                                      "album":  "Retro (Telugu)",
-                                                      "yt_id":  "hBKhlvTDX0w"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "The One",
-                                                     "id":  "5ed-1wKF",
-                                                     "duration_sec":  238,
-                                                     "singers":  "Sarthak Kalyani, The Indian Choral Ensemble, SVDP",
-                                                     "album":  "Retro (Hindi)",
-                                                     "yt_id":  "3AKXdBDygnc"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kannadi_poove",
-                      "canonical_title":  "Kannadi Poove",
-                      "approx_duration_sec":  261,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kannadi Poove",
-                                                     "id":  "whAK12kS",
-                                                     "alt_ids":  [
-                                                                     "tH72sU_Z"
-                                                                 ],
-                                                     "duration_sec":  261,
-                                                     "singers":  "Santhosh Narayanan",
-                                                     "album":  "Retro (Tamil)",
-                                                     "yt_id":  "eNX9VqUzBco"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kannullona",
-                                                      "id":  "2XWhwALp",
-                                                      "alt_ids":  [
-                                                                      "ZVhKte2t"
-                                                                  ],
-                                                      "duration_sec":  261,
-                                                      "singers":  "Kapil Kapilan",
-                                                      "album":  "Retro (Telugu)",
-                                                      "yt_id":  "66YwFR4SrAI"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Gull Ainaa",
-                                                     "id":  "4QNwwWmR",
-                                                     "alt_ids":  [
-                                                                     "NQP-tsoz"
-                                                                 ],
-                                                     "duration_sec":  261,
-                                                     "singers":  "Hriday Gattani",
-                                                     "album":  "Retro (Hindi)",
-                                                     "yt_id":  "opOxIwxx3yA"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Kannalliye",
-                                                       "id":  "8_YFiWrh",
-                                                       "duration_sec":  261,
-                                                       "album":  "Retro (Kannada)",
-                                                       "yt_id":  "OlPCPtf9FvE"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Kannalyee",
-                                                         "id":  "UKEx2p7g",
-                                                         "duration_sec":  261,
-                                                         "album":  "Retro (Malayalam)",
-                                                         "yt_id":  "NaBUKYp9WPs"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "lose_your_fkin_mind",
-                      "canonical_title":  "Lose Your Fkin Mind",
-                      "approx_duration_sec":  102,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Lose Your Fkin Mind",
-                                                     "id":  "PaCoVohN",
-                                                     "duration_sec":  102,
-                                                     "singers":  "Santhosh Narayanan, 808Krshna",
-                                                     "album":  "Retro (Tamil)",
-                                                     "yt_id":  "bZ5wRHlUIy0"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Lose Your Fkin Mind",
-                                                      "id":  "P74VBh3j",
-                                                      "duration_sec":  102,
-                                                      "album":  "Retro (Telugu)"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Lose Your Fkin Mind",
-                                                     "id":  "sHWUUdP5",
-                                                     "duration_sec":  102,
-                                                     "singers":  "Santhosh Narayanan, 808Krshna",
-                                                     "album":  "Retro (Hindi)"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Lose Your Fkin Mind",
-                                                       "id":  "fTWoHRWh",
-                                                       "duration_sec":  102,
-                                                       "album":  "Retro (Kannada)",
-                                                       "yt_id":  "JSFG7aU6AL0"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Lose Your Fkin Mind",
-                                                         "id":  "T-zk8kDn",
-                                                         "duration_sec":  102,
-                                                         "album":  "Retro (Malayalam)",
-                                                         "yt_id":  "eIvPp9jvVqk"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "kanimaa",
-                      "canonical_title":  "Kanimaa",
-                      "approx_duration_sec":  243,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kanimaa",
-                                                     "id":  "vWTUeWV5",
-                                                     "alt_ids":  [
-                                                                     "Tg6XFVk1"
-                                                                 ],
-                                                     "duration_sec":  243,
-                                                     "singers":  "Santhosh Narayanan, The Indian Choral Ensemble",
-                                                     "album":  "Retro (Tamil)",
-                                                     "yt_id":  "yG2MoXdFB34"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Bujjamma",
-                                                      "id":  "j42Ey-SI",
-                                                      "alt_ids":  [
-                                                                      "dX8j_Zk7"
-                                                                  ],
-                                                      "duration_sec":  243,
-                                                      "singers":  "Santhosh Narayanan, The Indian Choral Ensemble",
-                                                      "album":  "Retro (Telugu)",
-                                                      "yt_id":  "i1LOomdMZdM"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Anarkali",
-                                                     "id":  "_kU2ViEj",
-                                                     "alt_ids":  [
-                                                                     "uj75Vqia"
-                                                                 ],
-                                                     "duration_sec":  243,
-                                                     "singers":  "Santhosh Narayanan, The Indian Choral Ensemble",
-                                                     "album":  "Retro (Hindi)",
-                                                     "yt_id":  "0uXN0axms08"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Aase Pattayittu",
-                                                       "id":  "f3mUiDTn",
-                                                       "duration_sec":  243,
-                                                       "album":  "Retro (Kannada)",
-                                                       "yt_id":  "Nu51BeVS5j0"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Kattumalli",
-                                                         "id":  "ZmAUtIm-",
-                                                         "duration_sec":  243,
-                                                         "album":  "Retro (Malayalam)",
-                                                         "yt_id":  "WCntg2r05ZA"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "edharkaga_marubadi_male_version",
-                      "canonical_title":  "Edharkaga Marubadi (Male Version)",
-                      "approx_duration_sec":  257,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Edharkaga Marubadi (Male Version)",
-                                                     "id":  "xH01IxLv",
-                                                     "duration_sec":  257,
-                                                     "singers":  "Ananthu, Santhosh Narayanan, Vivek",
-                                                     "album":  "Retro - Side B (Tamil)",
-                                                     "yt_id":  "m0TQq1PZYJo"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "maar_ka_kahla",
-                      "canonical_title":  "Maar Ka Kahla",
-                      "approx_duration_sec":  146,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Maar Ka Kahla",
-                                                     "id":  "TGc81iyG",
-                                                     "duration_sec":  146,
-                                                     "singers":  "Raqueeb Alam, Santhosh Narayanan",
-                                                     "album":  "Retro - Side B (Tamil)",
-                                                     "yt_id":  "OlMNjtBg5N0"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "punnagaye",
-                      "canonical_title":  "Punnagaye",
-                      "approx_duration_sec":  207,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Punnagaye",
-                                                     "id":  "PLHGkumh",
-                                                     "duration_sec":  207,
-                                                     "singers":  "Aditya Ravindran, Santhosh Narayanan, Vivek",
-                                                     "album":  "Retro - Side B (Tamil)",
-                                                     "yt_id":  "ApPo8_oXlsQ"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "rocket",
-                      "canonical_title":  "Rocket",
-                      "approx_duration_sec":  128,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Rocket",
-                                                     "id":  "zOOXxRMu",
-                                                     "duration_sec":  128,
-                                                     "singers":  "Arjun Sasi, Santhosh Narayanan",
-                                                     "album":  "Retro - Side B (Tamil)",
-                                                     "yt_id":  "FnJ20fQukW4"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "the_cult",
-                      "canonical_title":  "The Cult",
-                      "approx_duration_sec":  182,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "The Cult",
-                                                     "id":  "Vyj7ckzC",
-                                                     "duration_sec":  182,
-                                                     "singers":  "Santhosh Narayanan",
-                                                     "album":  "Retro - Side B (Tamil)",
-                                                     "yt_id":  "D7KN9EHC5mg"
-                                                 }
-                                   }
-                  }
-              ]
+    "movie": "Retro",
+    "movie_slug": "retro",
+    "year": 2025,
+    "music_director": "Santhosh Narayanan",
+    "languages": [
+        "tamil",
+        "telugu",
+        "hindi",
+        "kannada",
+        "malayalam"
+    ],
+    "songs": [
+        {
+            "slug": "love_detox",
+            "canonical_title": "Love Detox",
+            "approx_duration_sec": 210,
+            "versions": {
+                "tamil": {
+                    "title": "Love Detox",
+                    "id": "kzbnuGfo",
+                    "duration_sec": 210,
+                    "singers": "Punya Selva, Suriya",
+                    "album": "Retro (Tamil)",
+                    "yt_id": "0UvJXcERRss"
+                },
+                "telugu": {
+                    "title": "Love Detox",
+                    "id": "zmkeeF-z",
+                    "duration_sec": 210,
+                    "singers": "Punya Selva, Aditya Ravindran",
+                    "album": "Retro (Telugu)",
+                    "yt_id": "MMG_QMILjko"
+                },
+                "hindi": {
+                    "title": "Love Detox",
+                    "id": "ZaHZesOj",
+                    "duration_sec": 209,
+                    "singers": "Punya Selva, Aditya Ravindran",
+                    "album": "Retro (Hindi)",
+                    "yt_id": "AxhT8R0ni_k"
+                },
+                "kannada": {
+                    "title": "Love Detox",
+                    "id": "ZZl9Qb1Z",
+                    "duration_sec": 210,
+                    "album": "Retro (Kannada)",
+                    "yt_id": "lDGGMLP2skk"
+                },
+                "malayalam": {
+                    "title": "Love Detox",
+                    "id": "87LkBiV2",
+                    "duration_sec": 210,
+                    "album": "Retro (Malayalam)",
+                    "yt_id": "NecEu7Gb87A"
+                }
+            }
+        },
+        {
+            "slug": "edharkaga_marubadi",
+            "canonical_title": "Edharkaga Marubadi",
+            "approx_duration_sec": 257,
+            "versions": {
+                "tamil": {
+                    "title": "Edharkaga Marubadi",
+                    "id": "6vMzjoed",
+                    "duration_sec": 257,
+                    "singers": "Punya Selva",
+                    "album": "Retro (Tamil)",
+                    "yt_id": "eWFTS4Y19xY"
+                },
+                "telugu": {
+                    "title": "Kanu Paapa",
+                    "id": "BWvtWCXf",
+                    "duration_sec": 257,
+                    "singers": "Punya Selva",
+                    "album": "Retro (Telugu)",
+                    "yt_id": "PL_WOPe5pQA"
+                },
+                "hindi": {
+                    "title": "Kyun Phir Se",
+                    "id": "6LZqGLXj",
+                    "duration_sec": 255,
+                    "singers": "Punya Selva",
+                    "album": "Retro (Hindi)",
+                    "yt_id": "mD_b4GZwHY4"
+                },
+                "kannada": {
+                    "title": "Etake",
+                    "id": "cVGyu2GY",
+                    "duration_sec": 257,
+                    "album": "Retro (Kannada)",
+                    "yt_id": "QFrX99EVfYI"
+                },
+                "malayalam": {
+                    "title": "Ethirkanga",
+                    "id": "COIJePtg",
+                    "duration_sec": 257,
+                    "album": "Retro (Malayalam)",
+                    "yt_id": "vvtxxdEHWjQ"
+                }
+            }
+        },
+        {
+            "slug": "the_one",
+            "canonical_title": "The One",
+            "approx_duration_sec": 239,
+            "versions": {
+                "tamil": {
+                    "title": "The One",
+                    "id": "ag_51MLX",
+                    "alt_ids": [
+                        "dvHVfP39"
+                    ],
+                    "duration_sec": 239,
+                    "singers": "Sid Sriram, Santhosh Narayanan, SVDP",
+                    "album": "Retro (Tamil)",
+                    "yt_id": "9TvBBYmhd14"
+                },
+                "telugu": {
+                    "title": "The One",
+                    "id": "MWf9F467",
+                    "duration_sec": 238,
+                    "singers": "Sarthak Kalyani, The Indian Choral Ensemble, SVDP",
+                    "album": "Retro (Telugu)",
+                    "yt_id": "hBKhlvTDX0w"
+                },
+                "hindi": {
+                    "title": "The One",
+                    "id": "5ed-1wKF",
+                    "duration_sec": 238,
+                    "singers": "Sarthak Kalyani, The Indian Choral Ensemble, SVDP",
+                    "album": "Retro (Hindi)",
+                    "yt_id": "3AKXdBDygnc"
+                }
+            }
+        },
+        {
+            "slug": "kannadi_poove",
+            "canonical_title": "Kannadi Poove",
+            "approx_duration_sec": 261,
+            "versions": {
+                "tamil": {
+                    "title": "Kannadi Poove",
+                    "id": "whAK12kS",
+                    "alt_ids": [
+                        "tH72sU_Z"
+                    ],
+                    "duration_sec": 261,
+                    "singers": "Santhosh Narayanan",
+                    "album": "Retro (Tamil)",
+                    "yt_id": "eNX9VqUzBco"
+                },
+                "telugu": {
+                    "title": "Kannullona",
+                    "id": "2XWhwALp",
+                    "alt_ids": [
+                        "ZVhKte2t"
+                    ],
+                    "duration_sec": 261,
+                    "singers": "Kapil Kapilan",
+                    "album": "Retro (Telugu)",
+                    "yt_id": "66YwFR4SrAI"
+                },
+                "hindi": {
+                    "title": "Gull Ainaa",
+                    "id": "4QNwwWmR",
+                    "alt_ids": [
+                        "NQP-tsoz"
+                    ],
+                    "duration_sec": 261,
+                    "singers": "Hriday Gattani",
+                    "album": "Retro (Hindi)",
+                    "yt_id": "opOxIwxx3yA"
+                },
+                "kannada": {
+                    "title": "Kannalliye",
+                    "id": "8_YFiWrh",
+                    "duration_sec": 261,
+                    "album": "Retro (Kannada)",
+                    "yt_id": "OlPCPtf9FvE"
+                },
+                "malayalam": {
+                    "title": "Kannalyee",
+                    "id": "UKEx2p7g",
+                    "duration_sec": 261,
+                    "album": "Retro (Malayalam)",
+                    "yt_id": "NaBUKYp9WPs"
+                }
+            }
+        },
+        {
+            "slug": "lose_your_fkin_mind",
+            "canonical_title": "Lose Your Fkin Mind",
+            "approx_duration_sec": 102,
+            "versions": {
+                "tamil": {
+                    "title": "Lose Your Fkin Mind",
+                    "id": "PaCoVohN",
+                    "duration_sec": 102,
+                    "singers": "Santhosh Narayanan, 808Krshna",
+                    "album": "Retro (Tamil)",
+                    "yt_id": "bZ5wRHlUIy0"
+                },
+                "telugu": {
+                    "title": "Lose Your Fkin Mind",
+                    "id": "P74VBh3j",
+                    "duration_sec": 102,
+                    "album": "Retro (Telugu)"
+                },
+                "hindi": {
+                    "title": "Lose Your Fkin Mind",
+                    "id": "sHWUUdP5",
+                    "duration_sec": 102,
+                    "singers": "Santhosh Narayanan, 808Krshna",
+                    "album": "Retro (Hindi)"
+                },
+                "kannada": {
+                    "title": "Lose Your Fkin Mind",
+                    "id": "fTWoHRWh",
+                    "duration_sec": 102,
+                    "album": "Retro (Kannada)",
+                    "yt_id": "JSFG7aU6AL0"
+                },
+                "malayalam": {
+                    "title": "Lose Your Fkin Mind",
+                    "id": "T-zk8kDn",
+                    "duration_sec": 102,
+                    "album": "Retro (Malayalam)",
+                    "yt_id": "eIvPp9jvVqk"
+                }
+            }
+        },
+        {
+            "slug": "kanimaa",
+            "canonical_title": "Kanimaa",
+            "approx_duration_sec": 243,
+            "versions": {
+                "tamil": {
+                    "title": "Kanimaa",
+                    "id": "vWTUeWV5",
+                    "alt_ids": [
+                        "Tg6XFVk1"
+                    ],
+                    "duration_sec": 243,
+                    "singers": "Santhosh Narayanan, The Indian Choral Ensemble",
+                    "album": "Retro (Tamil)",
+                    "yt_id": "yG2MoXdFB34"
+                },
+                "telugu": {
+                    "title": "Bujjamma",
+                    "id": "j42Ey-SI",
+                    "alt_ids": [
+                        "dX8j_Zk7"
+                    ],
+                    "duration_sec": 243,
+                    "singers": "Santhosh Narayanan, The Indian Choral Ensemble",
+                    "album": "Retro (Telugu)",
+                    "yt_id": "i1LOomdMZdM"
+                },
+                "hindi": {
+                    "title": "Anarkali",
+                    "id": "_kU2ViEj",
+                    "alt_ids": [
+                        "uj75Vqia"
+                    ],
+                    "duration_sec": 243,
+                    "singers": "Santhosh Narayanan, The Indian Choral Ensemble",
+                    "album": "Retro (Hindi)",
+                    "yt_id": "0uXN0axms08"
+                },
+                "kannada": {
+                    "title": "Aase Pattayittu",
+                    "id": "f3mUiDTn",
+                    "duration_sec": 243,
+                    "album": "Retro (Kannada)",
+                    "yt_id": "Nu51BeVS5j0"
+                },
+                "malayalam": {
+                    "title": "Kattumalli",
+                    "id": "ZmAUtIm-",
+                    "duration_sec": 243,
+                    "album": "Retro (Malayalam)",
+                    "yt_id": "WCntg2r05ZA"
+                }
+            }
+        },
+        {
+            "slug": "edharkaga_marubadi_male_version",
+            "canonical_title": "Edharkaga Marubadi (Male Version)",
+            "approx_duration_sec": 257,
+            "versions": {
+                "tamil": {
+                    "title": "Edharkaga Marubadi (Male Version)",
+                    "id": "xH01IxLv",
+                    "duration_sec": 257,
+                    "singers": "Ananthu, Santhosh Narayanan, Vivek",
+                    "album": "Retro - Side B (Tamil)",
+                    "yt_id": "m0TQq1PZYJo"
+                }
+            }
+        },
+        {
+            "slug": "maar_ka_kahla",
+            "canonical_title": "Maar Ka Kahla",
+            "approx_duration_sec": 146,
+            "versions": {
+                "tamil": {
+                    "title": "Maar Ka Kahla",
+                    "id": "TGc81iyG",
+                    "duration_sec": 146,
+                    "singers": "Raqueeb Alam, Santhosh Narayanan",
+                    "album": "Retro - Side B (Tamil)",
+                    "yt_id": "OlMNjtBg5N0"
+                }
+            }
+        },
+        {
+            "slug": "punnagaye",
+            "canonical_title": "Punnagaye",
+            "approx_duration_sec": 207,
+            "versions": {
+                "tamil": {
+                    "title": "Punnagaye",
+                    "id": "PLHGkumh",
+                    "duration_sec": 207,
+                    "singers": "Aditya Ravindran, Santhosh Narayanan, Vivek",
+                    "album": "Retro - Side B (Tamil)",
+                    "yt_id": "ApPo8_oXlsQ"
+                }
+            }
+        },
+        {
+            "slug": "rocket",
+            "canonical_title": "Rocket",
+            "approx_duration_sec": 128,
+            "versions": {
+                "tamil": {
+                    "title": "Rocket",
+                    "id": "zOOXxRMu",
+                    "duration_sec": 128,
+                    "singers": "Arjun Sasi, Santhosh Narayanan",
+                    "album": "Retro - Side B (Tamil)",
+                    "yt_id": "FnJ20fQukW4"
+                }
+            }
+        },
+        {
+            "slug": "the_cult",
+            "canonical_title": "The Cult",
+            "approx_duration_sec": 182,
+            "versions": {
+                "tamil": {
+                    "title": "The Cult",
+                    "id": "Vyj7ckzC",
+                    "duration_sec": 182,
+                    "singers": "Santhosh Narayanan",
+                    "album": "Retro - Side B (Tamil)",
+                    "yt_id": "D7KN9EHC5mg"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/rlGr3q1IvUjdPQVnZcrg0Iu10j7.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/505IHyFUTxvim6LZmn9TMkOjkqr.jpg"
+    }
 }

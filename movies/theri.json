@@ -1,0 +1,201 @@
+{
+    "movie": "Theri",
+    "movie_slug": "theri",
+    "year": 2016,
+    "music_director": "G.V. Prakash Kumar",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/yzoyr6nuB3ChA38MSHjYKlMpU6W.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/f6BhexotEqO3GejXa3FopBNGL6M.jpg"
+    },
+    "songs": [
+        {
+            "slug": "jithu_jilladi",
+            "canonical_title": "Jithu Jilladi",
+            "approx_duration_sec": 291,
+            "versions": {
+                "tamil": {
+                    "title": "Jithu Jilladi",
+                    "id": "AZQQtoT4",
+                    "duration_sec": 291,
+                    "singers": "Deva, Balachandran, G.V. Prakash Kumar",
+                    "album": "Theri",
+                    "yt_id": "kbpZsXe1Anc"
+                },
+                "telugu": {
+                    "title": "Ammukutti",
+                    "id": "WNatjdLR",
+                    "duration_sec": 290,
+                    "singers": "Hemachandran, Shashaa Tirupati",
+                    "album": "Policeodu (Original Motion Picture Soundtrack)",
+                    "yt_id": "Q9ZUikZiLzI"
+                }
+            }
+        },
+        {
+            "slug": "en_jeevan",
+            "canonical_title": "En Jeevan",
+            "approx_duration_sec": 322,
+            "versions": {
+                "tamil": {
+                    "title": "En Jeevan",
+                    "id": "5ST9zlcy",
+                    "duration_sec": 322,
+                    "singers": "Hariharan, Saindhavi, Vaikom Vijayalakshmi, G.V. Prakash Kumar, Vijay",
+                    "album": "Theri",
+                    "yt_id": "LoPf32nKYb8"
+                },
+                "telugu": {
+                    "title": "Kannulo Unnavu",
+                    "id": "rlbX-p-i",
+                    "duration_sec": 318,
+                    "singers": "Hariharan, Saindhavi, Vaikom Vijayalakshmi",
+                    "album": "Policeodu (Original Motion Picture Soundtrack)",
+                    "yt_id": "ufz8WXTQb1c"
+                }
+            }
+        },
+        {
+            "slug": "eena_meena_teeka",
+            "canonical_title": "Eena Meena Teeka",
+            "approx_duration_sec": 245,
+            "versions": {
+                "tamil": {
+                    "title": "Eena Meena Teeka",
+                    "id": "O1CgmTIK",
+                    "duration_sec": 245,
+                    "singers": "Uthara Unnikrishnan, G.V. Prakash Kumar",
+                    "album": "Theri",
+                    "yt_id": "W-RAUYomJho"
+                },
+                "telugu": {
+                    "title": "Alli Billi Koona",
+                    "id": "-wuuZ-6R",
+                    "duration_sec": 244,
+                    "singers": "G.V. Prakash Kumar, Uthara Unnikrishanan",
+                    "album": "Policeodu (Original Motion Picture Soundtrack)",
+                    "yt_id": "BGODzUdx7cc"
+                }
+            }
+        },
+        {
+            "slug": "chella_kutti",
+            "canonical_title": "Chella Kutti",
+            "approx_duration_sec": 293,
+            "versions": {
+                "tamil": {
+                    "title": "Chella Kutti",
+                    "id": "8IdG0WZG",
+                    "duration_sec": 293,
+                    "singers": "Vijay, Neeti Mohan, G.V. Prakash Kumar",
+                    "album": "Theri",
+                    "yt_id": "LSzGhidNl6o"
+                },
+                "telugu": {
+                    "title": "Jithula Jilladi",
+                    "id": "PXZUrknB",
+                    "duration_sec": 287,
+                    "singers": "Manikka Vinayagam, Jai Srinivas",
+                    "album": "Policeodu (Original Motion Picture Soundtrack)",
+                    "yt_id": "Yh_W3SlFC8s"
+                }
+            }
+        },
+        {
+            "slug": "thaimai",
+            "canonical_title": "Thaimai",
+            "approx_duration_sec": 168,
+            "versions": {
+                "tamil": {
+                    "title": "Thaimai",
+                    "id": "fRvRGUl3",
+                    "duration_sec": 168,
+                    "singers": "Bombay Jayashri, G.V. Prakash Kumar",
+                    "album": "Theri",
+                    "yt_id": "hsZ1ycmI4Pk"
+                },
+                "telugu": {
+                    "title": "Neela Kannula",
+                    "id": "lLuB8nh8",
+                    "duration_sec": 164,
+                    "singers": "Bombay Jayashri",
+                    "album": "Policeodu (Original Motion Picture Soundtrack)",
+                    "yt_id": "2zK7vgQVgOc"
+                }
+            }
+        },
+        {
+            "slug": "raangu",
+            "canonical_title": "Raangu",
+            "approx_duration_sec": 235,
+            "versions": {
+                "tamil": {
+                    "title": "Raangu",
+                    "id": "DXxuG6R3",
+                    "duration_sec": 235,
+                    "singers": "T. Rajender, G.V. Prakash Kumar, Sonu Kakkar",
+                    "album": "Theri",
+                    "yt_id": "UfBrMcWAhBc"
+                },
+                "telugu": {
+                    "title": "Raangu",
+                    "id": "12TIpUG6",
+                    "duration_sec": 232,
+                    "singers": "Dr.Narayanan, Sonu Kakkar",
+                    "album": "Policeodu (Original Motion Picture Soundtrack)",
+                    "yt_id": "ufz8WXTQb1c"
+                }
+            }
+        },
+        {
+            "slug": "dub_theri_step",
+            "canonical_title": "Dub Theri Step",
+            "approx_duration_sec": 119,
+            "versions": {
+                "tamil": {
+                    "title": "Dub Theri Step",
+                    "id": "Ot3f_kl_",
+                    "duration_sec": 119,
+                    "singers": "Arunraja Kamaraj, G.V. Prakash Kumar",
+                    "album": "Theri",
+                    "yt_id": "m0-eZso4vC0"
+                },
+                "telugu": {
+                    "title": "Dub Police Step",
+                    "id": "nb88aat3",
+                    "duration_sec": 118,
+                    "singers": "Arunraja Kamaraj",
+                    "album": "Policeodu (Original Motion Picture Soundtrack)",
+                    "yt_id": "w3GGEusd0II"
+                }
+            }
+        },
+        {
+            "slug": "hey_aasmaan",
+            "canonical_title": "Hey Aasmaan",
+            "approx_duration_sec": 104,
+            "versions": {
+                "tamil": {
+                    "title": "Hey Aasmaan",
+                    "id": "19HwFPe-",
+                    "duration_sec": 104,
+                    "singers": "Yash Golcha, G.V. Prakash Kumar",
+                    "album": "Theri",
+                    "yt_id": "JqpbvnIYsTY"
+                },
+                "telugu": {
+                    "title": "Hey Aasmaan",
+                    "id": "7SSbvLVM",
+                    "duration_sec": 104,
+                    "singers": "Yash Golcha",
+                    "album": "Policeodu (Original Motion Picture Soundtrack)",
+                    "yt_id": "GX-CVUrQ9tM"
+                }
+            }
+        }
+    ]
+}

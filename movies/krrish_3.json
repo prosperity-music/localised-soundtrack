@@ -1,0 +1,235 @@
+{
+    "movie": "Krrish 3",
+    "movie_slug": "krrish_3",
+    "year": 2013,
+    "music_director": "Rajesh Roshan",
+    "languages": [
+        "hindi",
+        "tamil",
+        "telugu"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/rG2pFglPrNS1H0UmFu5z5KTTPtJ.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/tpCrYKO0S6jIc4qf2rif4J4U4lh.jpg"
+    },
+    "songs": [
+        {
+            "slug": "krrish_krrish_title_track",
+            "canonical_title": "Krrish Krrish (Title Track)",
+            "approx_duration_sec": 313,
+            "versions": {
+                "hindi": {
+                    "title": "Krrish Krrish (Title Track)",
+                    "id": "CsqeevDj",
+                    "duration_sec": 313,
+                    "singers": "Rajesh Roshan, Mamta Sharma, Anirudh Bhola",
+                    "album": "Krrish 3",
+                    "yt_id": "R1f20XKNM4o"
+                },
+                "tamil": {
+                    "title": "Krrish Krrish (Title Track)",
+                    "id": "k1DXxsVq",
+                    "duration_sec": 312,
+                    "singers": "Rajesh Roshan, Priya Hemesh",
+                    "album": "Krrish 3",
+                    "yt_id": "R1f20XKNM4o"
+                },
+                "telugu": {
+                    "title": "Krrish Krrish (Title Track)",
+                    "id": "6fht9eRr",
+                    "duration_sec": 313,
+                    "singers": "Rajesh Roshan, Priya Hemesh",
+                    "album": "Krrish 3",
+                    "yt_id": "R1f20XKNM4o"
+                }
+            }
+        },
+        {
+            "slug": "raghupati_raghav",
+            "canonical_title": "Raghupati Raghav",
+            "approx_duration_sec": 321,
+            "versions": {
+                "hindi": {
+                    "title": "Raghupati Raghav",
+                    "id": "OmuJtq0e",
+                    "duration_sec": 321,
+                    "singers": "Rajesh Roshan, Neeraj Shridhar, Monali Thakur, Bob",
+                    "album": "Krrish 3",
+                    "yt_id": "FWOmkjdAPfA"
+                },
+                "tamil": {
+                    "title": "Raghupathy Raghava",
+                    "id": "SC9TEKH0",
+                    "duration_sec": 320,
+                    "singers": "Rajesh Roshan, Rahul Nambiar, Rita Thyagarajan",
+                    "album": "Krrish 3",
+                    "yt_id": "UVWB9UHpXzY"
+                },
+                "telugu": {
+                    "title": "Raghupathy Raghava",
+                    "id": "DxScLTpG",
+                    "duration_sec": 320,
+                    "singers": "Rajesh Roshan, Rahul Nambiar, Rita Thyagarajan",
+                    "album": "Krrish 3",
+                    "yt_id": "UVWB9UHpXzY"
+                }
+            }
+        },
+        {
+            "slug": "dil_tu_hi_bataa",
+            "canonical_title": "Dil Tu Hi Bataa",
+            "approx_duration_sec": 401,
+            "versions": {
+                "hindi": {
+                    "title": "Dil Tu Hi Bataa",
+                    "id": "m7HCnfRj",
+                    "duration_sec": 401,
+                    "singers": "Rajesh Roshan, Alisha Chinai, Zubeen Garg",
+                    "album": "Krrish 3",
+                    "yt_id": "Hievfejv90c"
+                },
+                "tamil": {
+                    "title": "En Uyir Paravai",
+                    "id": "16UWbCr5",
+                    "duration_sec": 401,
+                    "singers": "Rajesh Roshan, Suchith Suresan, Rita Thyagarajan",
+                    "album": "Krrish 3",
+                    "yt_id": "2O5SugNOr0o"
+                },
+                "telugu": {
+                    "title": "Naa Hrudayamuna",
+                    "id": "5kv8kGFp",
+                    "duration_sec": 401,
+                    "singers": "Rajesh Roshan, Suchith Suresan, Rita Thyagarajan",
+                    "album": "Krrish 3",
+                    "yt_id": "xGxKNTCPEgs"
+                }
+            }
+        },
+        {
+            "slug": "you_are_my_love",
+            "canonical_title": "You Are My Love",
+            "approx_duration_sec": 271,
+            "versions": {
+                "hindi": {
+                    "title": "You Are My Love",
+                    "id": "Mri9CKQm",
+                    "duration_sec": 271,
+                    "singers": "Rajesh Roshan, Mohit Chauhan, Alisha Chinai",
+                    "album": "Krrish 3",
+                    "yt_id": "XhRcWwPrWLg"
+                },
+                "tamil": {
+                    "title": "You Are My Love",
+                    "id": "0zo-Gar3",
+                    "duration_sec": 272,
+                    "singers": "Rajesh Roshan, Ranjith, Priya Hemesh",
+                    "album": "Krrish 3",
+                    "yt_id": "XhRcWwPrWLg"
+                },
+                "telugu": {
+                    "title": "You Are My Love",
+                    "id": "JIbtQrdQ",
+                    "duration_sec": 271,
+                    "singers": "Rajesh Roshan, Ranjith, Priya Hemesh",
+                    "album": "Krrish 3",
+                    "yt_id": "XhRcWwPrWLg"
+                }
+            }
+        },
+        {
+            "slug": "god_allah_aur_bhagwan",
+            "canonical_title": "God Allah Aur Bhagwan",
+            "approx_duration_sec": 388,
+            "versions": {
+                "hindi": {
+                    "title": "God Allah Aur Bhagwan",
+                    "id": "phuyfRgG",
+                    "duration_sec": 388,
+                    "singers": "Rajesh Roshan, Sonu Nigam, Shreya Ghoshal",
+                    "album": "Krrish 3",
+                    "yt_id": "cczl08DLCXQ"
+                },
+                "tamil": {
+                    "title": "God Allah Nam Bhagawan",
+                    "id": "8Rh8rD93",
+                    "duration_sec": 387,
+                    "singers": "Rajesh Roshan, Rahul Nambiar, Shweta Mohan",
+                    "album": "Krrish 3",
+                    "yt_id": "bYxHNc7yxD4"
+                },
+                "telugu": {
+                    "title": "God Allah Aa Bhagawan",
+                    "id": "pKgNCLaL",
+                    "duration_sec": 387,
+                    "singers": "Rajesh Roshan, Rahul Nambiar, Shweta Mohan",
+                    "album": "Krrish 3",
+                    "yt_id": "bYxHNc7yxD4"
+                }
+            }
+        },
+        {
+            "slug": "raghupati_raghav_remix_by_dj_shiva",
+            "canonical_title": "Raghupati Raghav (Remix By DJ Shiva)",
+            "approx_duration_sec": 271,
+            "versions": {
+                "hindi": {
+                    "title": "Raghupati Raghav (Remix By DJ Shiva)",
+                    "id": "Ku1ZO-1u",
+                    "duration_sec": 271,
+                    "singers": "Rajesh Roshan, Neeraj Shridhar, Monali Thakur, Bob",
+                    "album": "Krrish 3",
+                    "yt_id": "t2X0_Bc8UMI"
+                },
+                "tamil": {
+                    "title": "Raghupathy Raghava (Remix By DJ Shiva)",
+                    "id": "pH6HlT7Q",
+                    "duration_sec": 270,
+                    "singers": "Rajesh Roshan, Rahul Nambiar, Rita Thyagarajan",
+                    "album": "Krrish 3",
+                    "yt_id": "t2X0_Bc8UMI"
+                },
+                "telugu": {
+                    "title": "Raghupathy Raghava (Remix By DJ Shiva)",
+                    "id": "nuzrNcuF",
+                    "duration_sec": 271,
+                    "singers": "Rajesh Roshan, Rahul Nambiar, Rita Thyagarajan",
+                    "album": "Krrish 3",
+                    "yt_id": "t2X0_Bc8UMI"
+                }
+            }
+        },
+        {
+            "slug": "dil_tu_hi_bataa_remix_by_dj_shiva",
+            "canonical_title": "Dil Tu Hi Bataa (Remix By DJ Shiva)",
+            "approx_duration_sec": 265,
+            "versions": {
+                "hindi": {
+                    "title": "Dil Tu Hi Bataa (Remix By DJ Shiva)",
+                    "id": "cenxu7rQ",
+                    "duration_sec": 265,
+                    "singers": "Rajesh Roshan, Alisha Chinai, Zubeen Garg",
+                    "album": "Krrish 3",
+                    "yt_id": "-gtvob0jA0Y"
+                },
+                "tamil": {
+                    "title": "En Uyir Paravai (Remix By DJ Shiva)",
+                    "id": "27h9zY-_",
+                    "duration_sec": 258,
+                    "singers": "Rajesh Roshan, Suchith Suresan, Rita Thyagarajan",
+                    "album": "Krrish 3",
+                    "yt_id": "WMSO2y-_GUI"
+                },
+                "telugu": {
+                    "title": "Naa Hrudayamuna (Remix By DJ Shiva)",
+                    "id": "D-QNs2Ss",
+                    "duration_sec": 257,
+                    "singers": "Rajesh Roshan, Suchith Suresan, Rita Thyagarajan",
+                    "album": "Krrish 3",
+                    "yt_id": "lx0txdyf5Mo"
+                }
+            }
+        }
+    ]
+}

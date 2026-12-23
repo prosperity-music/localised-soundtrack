@@ -1,373 +1,378 @@
-﻿{
-    "movie":  "K.G.F: Chapter 2",
-    "movie_slug":  "kgf_chapter_2",
-    "year":  2022,
-    "music_director":  "Ravi Basrur",
-    "languages":  [
-                      "kannada",
-                      "hindi",
-                      "telugu",
-                      "tamil",
-                      "malayalam"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "toofan",
-                      "canonical_title":  "Toofan",
-                      "approx_duration_sec":  214,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Toofan",
-                                                       "id":  "Se7Zdc_d",
-                                                       "duration_sec":  214,
-                                                       "singers":  "Santhosh, Mohan Krishna, Sachin Basrur, Ravi Basrur, Puneeth Rudranag, Varsha Acharya",
-                                                       "album":  "KGF Chapter 2 - Kannada",
-                                                       "yt_id":  "ptyKtBzSlYg",
-                                                       "alt_yt_ids":  [
-                                                                          "f2dTfaNm4n4"
-                                                                      ]
-                                                   },
-                                       "hindi":  {
-                                                     "title":  "Toofan",
-                                                     "id":  "0PgVrSWq",
-                                                     "duration_sec":  213,
-                                                     "singers":  "Brijesh Shandilya, Mohan Krishna, Others",
-                                                     "album":  "KGF Chapter 2 (Hindi)",
-                                                     "yt_id":  "XdHwlEqBvEQ",
-                                                     "alt_yt_ids":  [
-                                                                        "iZjGX6UKpV4"
-                                                                    ],
-                                                     "alt_ids":  [
-                                                                     "bGX4y_H0",
-                                                                     "nHPf1tEr"
-                                                                 ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Toofan",
-                                                      "id":  "tCnTyyYn",
-                                                      "duration_sec":  214,
-                                                      "singers":  "Sri Krishna, Prudhvi Chandra, Arun Kaundinya, Sai Charan, Santhosh, Mohan Krishna, Sachin Basrur, Ravi Basrur, Puneeth Rudranag, Harini Ivaturi",
-                                                      "album":  "KGF Chapter 2 - Telugu",
-                                                      "yt_id":  "OaJYY23l2wU"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Toofan",
-                                                     "id":  "Vlxlt2FX",
-                                                     "duration_sec":  214,
-                                                     "singers":  "Deepak Blue, Govind Prasad, Yogisekar, Mohan Krishna, Santhosh, Sachin Basrur, Ravi Basrur, Puneeth Rudranag, VAISH",
-                                                     "album":  "KGF Chapter 2 - Tamil",
-                                                     "yt_id":  "Dcf6j8eVVH0"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Toofan",
-                                                         "id":  "jXfUW4si",
-                                                         "duration_sec":  214,
-                                                         "singers":  "Mohan Krishna, Anwar Sadath, M.T. Sruthikanth, Vipin Xavier, Prakash Mahadevan, Santhosh, Aishwarya Rangarajan",
-                                                         "album":  "KGF Chapter 2 - Malayalam",
-                                                         "yt_id":  "1UjVv9ZIrQY",
-                                                         "alt_yt_ids":  [
-                                                                            "Ll23uAMG1gI"
-                                                                        ]
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "gagana_nee",
-                      "canonical_title":  "Gagana Nee",
-                      "approx_duration_sec":  171,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Gagana Nee",
-                                                       "id":  "PSgcLVx8",
-                                                       "duration_sec":  171,
-                                                       "singers":  "Suchetha Basrur",
-                                                       "album":  "KGF Chapter 2 - Kannada",
-                                                       "yt_id":  "d2Y1qeB4414"
-                                                   },
-                                       "hindi":  {
-                                                     "title":  "Falak Tu Garaj Tu",
-                                                     "id":  "SuPBX2w-",
-                                                     "duration_sec":  171,
-                                                     "singers":  "Suchetha Basrur",
-                                                     "album":  "KGF Chapter 2 (Hindi)",
-                                                     "yt_id":  "9Qgat7uZwyI",
-                                                     "alt_yt_ids":  [
-                                                                        "5CP9fycq8pk"
-                                                                    ],
-                                                     "alt_ids":  [
-                                                                     "yPcTEgZt",
-                                                                     "Oc4msCLx"
-                                                                 ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Yadagara Yadagara",
-                                                      "id":  "mXd3J6aQ",
-                                                      "duration_sec":  171,
-                                                      "singers":  "Suchetha Basrur",
-                                                      "album":  "KGF Chapter 2 - Telugu",
-                                                      "yt_id":  "fRUWxsp8q4o"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Agilam Nee",
-                                                     "id":  "z0nNHnfc",
-                                                     "duration_sec":  171,
-                                                     "singers":  "Ananya Bhat",
-                                                     "album":  "KGF Chapter 2 - Tamil",
-                                                     "yt_id":  "zeclVkOf2ow"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Gaganam Nee",
-                                                         "id":  "maFmJC0q",
-                                                         "duration_sec":  171,
-                                                         "singers":  "Anna Baby",
-                                                         "album":  "KGF Chapter 2 - Malayalam",
-                                                         "yt_id":  "jvmXGOtZ86o",
-                                                         "alt_yt_ids":  [
-                                                                            "Fpjg1JdKbWY"
-                                                                        ]
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "sulthana",
-                      "canonical_title":  "Sulthana",
-                      "approx_duration_sec":  225,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Sulthana",
-                                                       "id":  "OkVC-QPz",
-                                                       "duration_sec":  225,
-                                                       "singers":  "Santhosh, Mohan Krishna, Sachin Basrur, Ravi Basrur, Puneeth Rudranag, Manish Dinakar, Varsha Acharya",
-                                                       "album":  "KGF Chapter 2 - Kannada",
-                                                       "yt_id":  "YBOUD_JKorg",
-                                                       "alt_yt_ids":  [
-                                                                          "Jdt3HEGiOyI"
-                                                                      ]
-                                                   },
-                                       "hindi":  {
-                                                     "title":  "Sulthan",
-                                                     "id":  "FjxuEUsm",
-                                                     "duration_sec":  225,
-                                                     "singers":  "Brijesh Shandilya, Mohan Krishna, Others",
-                                                     "album":  "KGF Chapter 2 (Hindi)",
-                                                     "yt_id":  "B98G6AP1hcY",
-                                                     "alt_ids":  [
-                                                                     "EVZxV3Ua"
-                                                                 ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Sulthana",
-                                                      "id":  "_cmZz8np",
-                                                      "duration_sec":  224,
-                                                      "singers":  "Sri Krishna, Prudhvi Chandra, Arun Kaundinya, Sai Charan, Santhosh, Mohan Krishna, Sachin Basrur, Ravi Basrur, Puneeth Rudranag, Manish Dinakar, Harini Ivaturi",
-                                                      "album":  "KGF Chapter 2 - Telugu",
-                                                      "yt_id":  "lWi7KVs5few",
-                                                      "alt_yt_ids":  [
-                                                                         "LOXgP5KiJlg"
-                                                                     ]
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Sulthana",
-                                                     "id":  "0RXiIriH",
-                                                     "duration_sec":  225,
-                                                     "singers":  "Deepak Blue, Govind Prasad, Yogisekar, Mohan Krishna, Santhosh, Sachin Basrur, Ravi Basrur, Puneeth Rudranag, Manish Dinakar, VAISH",
-                                                     "album":  "KGF Chapter 2 - Tamil",
-                                                     "yt_id":  "bmPvGC6Paog"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Sulthana",
-                                                         "id":  "0XyTFS7k",
-                                                         "duration_sec":  225,
-                                                         "singers":  "Mohan Krishna, Anwar Sadath, M.T. Sruthikanth, Vipin Xavier, Prakash Mahadevan, Santhosh, Aishwarya Rangarajan",
-                                                         "album":  "KGF Chapter 2 - Malayalam",
-                                                         "yt_id":  "JqTchi9Wpt8"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "mehabooba",
-                      "canonical_title":  "Mehabooba",
-                      "approx_duration_sec":  212,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Mehabooba",
-                                                       "id":  "TN_4m9SE",
-                                                       "duration_sec":  212,
-                                                       "singers":  "Ananya Bhat",
-                                                       "album":  "KGF Chapter 2 - Kannada",
-                                                       "yt_id":  "gQXx1MhrQxE"
-                                                   },
-                                       "hindi":  {
-                                                     "title":  "Mehbooba",
-                                                     "id":  "9H2kXMyB",
-                                                     "duration_sec":  213,
-                                                     "singers":  "Ananya Bhat",
-                                                     "album":  "KGF Chapter 2 (Hindi)",
-                                                     "yt_id":  "9tIuaNVMuN4",
-                                                     "alt_ids":  [
-                                                                     "Px4ijiYZ"
-                                                                 ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Mehabooba",
-                                                      "id":  "92hBBPo0",
-                                                      "duration_sec":  212,
-                                                      "singers":  "Ananya Bhat",
-                                                      "album":  "KGF Chapter 2 - Telugu",
-                                                      "yt_id":  "ENoW43PUu0k"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Mehabooba",
-                                                     "id":  "AeZ5U10S",
-                                                     "duration_sec":  212,
-                                                     "singers":  "Ananya Bhat",
-                                                     "album":  "KGF Chapter 2 - Tamil",
-                                                     "yt_id":  "IftoSSU698k"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Mehabooba",
-                                                         "id":  "s64W7GS3",
-                                                         "duration_sec":  212,
-                                                         "singers":  "Ananya Bhat",
-                                                         "album":  "KGF Chapter 2 - Malayalam",
-                                                         "yt_id":  "QHSdQh9pL4g"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "the_monster_song",
-                      "canonical_title":  "The Monster Song",
-                      "approx_duration_sec":  166,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "The Monster Song (From \"KGF Chapter 2\")",
-                                                       "id":  "6lPzvgFI",
-                                                       "alt_ids":  [
-                                                                       "OWLxY6Qv",
-                                                                       "HvSoicKp",
-                                                                       "rsjX1QoV",
-                                                                       "cpoOHJsM"
-                                                                   ],
-                                                       "duration_sec":  166,
-                                                       "singers":  "Ravi Basrur, Adithi Sagar",
-                                                       "album":  "KGF Chapter 2 - Kannada",
-                                                       "yt_id":  "pFYUqpLxlcw",
-                                                       "alt_yt_ids":  [
-                                                                          "PM8Mjiju3S8"
-                                                                      ]
-                                                   },
-                                       "hindi":  {
-                                                     "title":  "The Monster Song (From \"KGF Chapter 2 - Hindi\")",
-                                                     "id":  "ZBCU9irp",
-                                                     "alt_ids":  [
-                                                                     "l3immTiM",
-                                                                     "qYF5S0Oa",
-                                                                     "hRDIb9Ux"
-                                                                 ],
-                                                     "duration_sec":  166,
-                                                     "singers":  "Adithi Sagar, Ravi Basrur",
-                                                     "album":  "KGF Chapter 2 - Hindi",
-                                                     "yt_id":  "4JNrcJNNe6I",
-                                                     "alt_yt_ids":  [
-                                                                        "GREFHcWSols"
-                                                                    ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "The Monster Song (From \"KGF Chapter 2 - Telugu\")",
-                                                      "id":  "LZT3H-F4",
-                                                      "alt_ids":  [
-                                                                      "94fgCqWZ",
-                                                                      "YjXfMNjB",
-                                                                      "hxSr-AJd"
-                                                                  ],
-                                                      "duration_sec":  166,
-                                                      "singers":  "Adithi Sagar, Ravi Basrur",
-                                                      "album":  "KGF Chapter 2 - Telugu",
-                                                      "yt_id":  "n-agfhroGgg",
-                                                      "alt_yt_ids":  [
-                                                                         "qPjl5FkFrCo"
-                                                                     ]
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "The Monster Song (From \"KGF Chapter 2 - Tamil\")",
-                                                     "id":  "E8JkFSh0",
-                                                     "alt_ids":  [
-                                                                     "6YVWMPKM",
-                                                                     "L3nazYlt",
-                                                                     "dIwr4F2y"
-                                                                 ],
-                                                     "duration_sec":  166,
-                                                     "singers":  "Ravi Basrur, Adithi Sagar",
-                                                     "album":  "KGF Chapter 2 - Tamil",
-                                                     "yt_id":  "nCnXUkGUxIQ",
-                                                     "alt_yt_ids":  [
-                                                                        "D4iyemnW2VM"
-                                                                    ]
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "The Monster Song (From \"KGF Chapter 2 - Malayalam\")",
-                                                         "id":  "6gXT2bh5",
-                                                         "alt_ids":  [
-                                                                         "58ErtCjM",
-                                                                         "R2sJyPxt",
-                                                                         "4OZpPaUs"
-                                                                     ],
-                                                         "duration_sec":  166,
-                                                         "singers":  "Adithi Sagar, Ravi Basrur",
-                                                         "album":  "KGF Chapter 2 - Malayalam",
-                                                         "yt_id":  "DkawStsGmyY",
-                                                         "alt_yt_ids":  [
-                                                                            "d8ZNYvrMuSU"
-                                                                        ]
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "teaser_theme",
-                      "canonical_title":  "Teaser Theme",
-                      "approx_duration_sec":  136,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Teaser Theme (From \"KGF Chapter 2 - Kannada\")",
-                                                       "id":  "",
-                                                       "duration_sec":  136,
-                                                       "singers":  "Ravi Basrur",
-                                                       "album":  "KGF Chapter 2 - Kannada",
-                                                       "yt_id":  "kHR_35yn8lI"
-                                                   },
-                                       "hindi":  {
-                                                     "title":  "Teaser Theme (From \"KGF Chapter 2 - Hindi\")",
-                                                     "id":  "",
-                                                     "duration_sec":  136,
-                                                     "singers":  "Ravi Basrur",
-                                                     "album":  "KGF Chapter 2 - Hindi",
-                                                     "yt_id":  "ZTvnBFQiGUI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Teaser Theme (From \"KGF Chapter 2 - Telugu\")",
-                                                      "id":  "",
-                                                      "duration_sec":  136,
-                                                      "singers":  "Ravi Basrur",
-                                                      "album":  "KGF Chapter 2 - Telugu",
-                                                      "yt_id":  "Y8jLoVf-6H0"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Teaser Theme (From \"KGF Chapter 2 - Tamil\")",
-                                                     "id":  "",
-                                                     "duration_sec":  136,
-                                                     "singers":  "Ravi Basrur",
-                                                     "album":  "KGF Chapter 2 - Tamil",
-                                                     "yt_id":  "jlhFM15-PQc"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Teaser Theme (From \"KGF Chapter 2 - Malayalam\")",
-                                                         "id":  "",
-                                                         "duration_sec":  136,
-                                                         "singers":  "Ravi Basrur",
-                                                         "album":  "KGF Chapter 2 - Malayalam",
-                                                         "yt_id":  "0Qa42aV0uk0"
-                                                     }
-                                   }
-                  }
-              ]
+{
+    "movie": "K.G.F: Chapter 2",
+    "movie_slug": "kgf_chapter_2",
+    "year": 2022,
+    "music_director": "Ravi Basrur",
+    "languages": [
+        "kannada",
+        "hindi",
+        "telugu",
+        "tamil",
+        "malayalam"
+    ],
+    "songs": [
+        {
+            "slug": "toofan",
+            "canonical_title": "Toofan",
+            "approx_duration_sec": 214,
+            "versions": {
+                "kannada": {
+                    "title": "Toofan",
+                    "id": "Se7Zdc_d",
+                    "duration_sec": 214,
+                    "singers": "Santhosh, Mohan Krishna, Sachin Basrur, Ravi Basrur, Puneeth Rudranag, Varsha Acharya",
+                    "album": "KGF Chapter 2 - Kannada",
+                    "yt_id": "ptyKtBzSlYg",
+                    "alt_yt_ids": [
+                        "f2dTfaNm4n4"
+                    ]
+                },
+                "hindi": {
+                    "title": "Toofan",
+                    "id": "0PgVrSWq",
+                    "duration_sec": 213,
+                    "singers": "Brijesh Shandilya, Mohan Krishna, Others",
+                    "album": "KGF Chapter 2 (Hindi)",
+                    "yt_id": "XdHwlEqBvEQ",
+                    "alt_yt_ids": [
+                        "iZjGX6UKpV4"
+                    ],
+                    "alt_ids": [
+                        "bGX4y_H0",
+                        "nHPf1tEr"
+                    ]
+                },
+                "telugu": {
+                    "title": "Toofan",
+                    "id": "tCnTyyYn",
+                    "duration_sec": 214,
+                    "singers": "Sri Krishna, Prudhvi Chandra, Arun Kaundinya, Sai Charan, Santhosh, Mohan Krishna, Sachin Basrur, Ravi Basrur, Puneeth Rudranag, Harini Ivaturi",
+                    "album": "KGF Chapter 2 - Telugu",
+                    "yt_id": "OaJYY23l2wU"
+                },
+                "tamil": {
+                    "title": "Toofan",
+                    "id": "Vlxlt2FX",
+                    "duration_sec": 214,
+                    "singers": "Deepak Blue, Govind Prasad, Yogisekar, Mohan Krishna, Santhosh, Sachin Basrur, Ravi Basrur, Puneeth Rudranag, VAISH",
+                    "album": "KGF Chapter 2 - Tamil",
+                    "yt_id": "Dcf6j8eVVH0"
+                },
+                "malayalam": {
+                    "title": "Toofan",
+                    "id": "jXfUW4si",
+                    "duration_sec": 214,
+                    "singers": "Mohan Krishna, Anwar Sadath, M.T. Sruthikanth, Vipin Xavier, Prakash Mahadevan, Santhosh, Aishwarya Rangarajan",
+                    "album": "KGF Chapter 2 - Malayalam",
+                    "yt_id": "1UjVv9ZIrQY",
+                    "alt_yt_ids": [
+                        "Ll23uAMG1gI"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "gagana_nee",
+            "canonical_title": "Gagana Nee",
+            "approx_duration_sec": 171,
+            "versions": {
+                "kannada": {
+                    "title": "Gagana Nee",
+                    "id": "PSgcLVx8",
+                    "duration_sec": 171,
+                    "singers": "Suchetha Basrur",
+                    "album": "KGF Chapter 2 - Kannada",
+                    "yt_id": "d2Y1qeB4414"
+                },
+                "hindi": {
+                    "title": "Falak Tu Garaj Tu",
+                    "id": "SuPBX2w-",
+                    "duration_sec": 171,
+                    "singers": "Suchetha Basrur",
+                    "album": "KGF Chapter 2 (Hindi)",
+                    "yt_id": "9Qgat7uZwyI",
+                    "alt_yt_ids": [
+                        "5CP9fycq8pk"
+                    ],
+                    "alt_ids": [
+                        "yPcTEgZt",
+                        "Oc4msCLx"
+                    ]
+                },
+                "telugu": {
+                    "title": "Yadagara Yadagara",
+                    "id": "mXd3J6aQ",
+                    "duration_sec": 171,
+                    "singers": "Suchetha Basrur",
+                    "album": "KGF Chapter 2 - Telugu",
+                    "yt_id": "fRUWxsp8q4o"
+                },
+                "tamil": {
+                    "title": "Agilam Nee",
+                    "id": "z0nNHnfc",
+                    "duration_sec": 171,
+                    "singers": "Ananya Bhat",
+                    "album": "KGF Chapter 2 - Tamil",
+                    "yt_id": "zeclVkOf2ow"
+                },
+                "malayalam": {
+                    "title": "Gaganam Nee",
+                    "id": "maFmJC0q",
+                    "duration_sec": 171,
+                    "singers": "Anna Baby",
+                    "album": "KGF Chapter 2 - Malayalam",
+                    "yt_id": "jvmXGOtZ86o",
+                    "alt_yt_ids": [
+                        "Fpjg1JdKbWY"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "sulthana",
+            "canonical_title": "Sulthana",
+            "approx_duration_sec": 225,
+            "versions": {
+                "kannada": {
+                    "title": "Sulthana",
+                    "id": "OkVC-QPz",
+                    "duration_sec": 225,
+                    "singers": "Santhosh, Mohan Krishna, Sachin Basrur, Ravi Basrur, Puneeth Rudranag, Manish Dinakar, Varsha Acharya",
+                    "album": "KGF Chapter 2 - Kannada",
+                    "yt_id": "YBOUD_JKorg",
+                    "alt_yt_ids": [
+                        "Jdt3HEGiOyI"
+                    ]
+                },
+                "hindi": {
+                    "title": "Sulthan",
+                    "id": "FjxuEUsm",
+                    "duration_sec": 225,
+                    "singers": "Brijesh Shandilya, Mohan Krishna, Others",
+                    "album": "KGF Chapter 2 (Hindi)",
+                    "yt_id": "B98G6AP1hcY",
+                    "alt_ids": [
+                        "EVZxV3Ua"
+                    ]
+                },
+                "telugu": {
+                    "title": "Sulthana",
+                    "id": "_cmZz8np",
+                    "duration_sec": 224,
+                    "singers": "Sri Krishna, Prudhvi Chandra, Arun Kaundinya, Sai Charan, Santhosh, Mohan Krishna, Sachin Basrur, Ravi Basrur, Puneeth Rudranag, Manish Dinakar, Harini Ivaturi",
+                    "album": "KGF Chapter 2 - Telugu",
+                    "yt_id": "lWi7KVs5few",
+                    "alt_yt_ids": [
+                        "LOXgP5KiJlg"
+                    ]
+                },
+                "tamil": {
+                    "title": "Sulthana",
+                    "id": "0RXiIriH",
+                    "duration_sec": 225,
+                    "singers": "Deepak Blue, Govind Prasad, Yogisekar, Mohan Krishna, Santhosh, Sachin Basrur, Ravi Basrur, Puneeth Rudranag, Manish Dinakar, VAISH",
+                    "album": "KGF Chapter 2 - Tamil",
+                    "yt_id": "bmPvGC6Paog"
+                },
+                "malayalam": {
+                    "title": "Sulthana",
+                    "id": "0XyTFS7k",
+                    "duration_sec": 225,
+                    "singers": "Mohan Krishna, Anwar Sadath, M.T. Sruthikanth, Vipin Xavier, Prakash Mahadevan, Santhosh, Aishwarya Rangarajan",
+                    "album": "KGF Chapter 2 - Malayalam",
+                    "yt_id": "JqTchi9Wpt8"
+                }
+            }
+        },
+        {
+            "slug": "mehabooba",
+            "canonical_title": "Mehabooba",
+            "approx_duration_sec": 212,
+            "versions": {
+                "kannada": {
+                    "title": "Mehabooba",
+                    "id": "TN_4m9SE",
+                    "duration_sec": 212,
+                    "singers": "Ananya Bhat",
+                    "album": "KGF Chapter 2 - Kannada",
+                    "yt_id": "gQXx1MhrQxE"
+                },
+                "hindi": {
+                    "title": "Mehbooba",
+                    "id": "9H2kXMyB",
+                    "duration_sec": 213,
+                    "singers": "Ananya Bhat",
+                    "album": "KGF Chapter 2 (Hindi)",
+                    "yt_id": "9tIuaNVMuN4",
+                    "alt_ids": [
+                        "Px4ijiYZ"
+                    ]
+                },
+                "telugu": {
+                    "title": "Mehabooba",
+                    "id": "92hBBPo0",
+                    "duration_sec": 212,
+                    "singers": "Ananya Bhat",
+                    "album": "KGF Chapter 2 - Telugu",
+                    "yt_id": "ENoW43PUu0k"
+                },
+                "tamil": {
+                    "title": "Mehabooba",
+                    "id": "AeZ5U10S",
+                    "duration_sec": 212,
+                    "singers": "Ananya Bhat",
+                    "album": "KGF Chapter 2 - Tamil",
+                    "yt_id": "IftoSSU698k"
+                },
+                "malayalam": {
+                    "title": "Mehabooba",
+                    "id": "s64W7GS3",
+                    "duration_sec": 212,
+                    "singers": "Ananya Bhat",
+                    "album": "KGF Chapter 2 - Malayalam",
+                    "yt_id": "QHSdQh9pL4g"
+                }
+            }
+        },
+        {
+            "slug": "the_monster_song",
+            "canonical_title": "The Monster Song",
+            "approx_duration_sec": 166,
+            "versions": {
+                "kannada": {
+                    "title": "The Monster Song (From \"KGF Chapter 2\")",
+                    "id": "6lPzvgFI",
+                    "alt_ids": [
+                        "OWLxY6Qv",
+                        "HvSoicKp",
+                        "rsjX1QoV",
+                        "cpoOHJsM"
+                    ],
+                    "duration_sec": 166,
+                    "singers": "Ravi Basrur, Adithi Sagar",
+                    "album": "KGF Chapter 2 - Kannada",
+                    "yt_id": "pFYUqpLxlcw",
+                    "alt_yt_ids": [
+                        "PM8Mjiju3S8"
+                    ]
+                },
+                "hindi": {
+                    "title": "The Monster Song (From \"KGF Chapter 2 - Hindi\")",
+                    "id": "ZBCU9irp",
+                    "alt_ids": [
+                        "l3immTiM",
+                        "qYF5S0Oa",
+                        "hRDIb9Ux"
+                    ],
+                    "duration_sec": 166,
+                    "singers": "Adithi Sagar, Ravi Basrur",
+                    "album": "KGF Chapter 2 - Hindi",
+                    "yt_id": "4JNrcJNNe6I",
+                    "alt_yt_ids": [
+                        "GREFHcWSols"
+                    ]
+                },
+                "telugu": {
+                    "title": "The Monster Song (From \"KGF Chapter 2 - Telugu\")",
+                    "id": "LZT3H-F4",
+                    "alt_ids": [
+                        "94fgCqWZ",
+                        "YjXfMNjB",
+                        "hxSr-AJd"
+                    ],
+                    "duration_sec": 166,
+                    "singers": "Adithi Sagar, Ravi Basrur",
+                    "album": "KGF Chapter 2 - Telugu",
+                    "yt_id": "n-agfhroGgg",
+                    "alt_yt_ids": [
+                        "qPjl5FkFrCo"
+                    ]
+                },
+                "tamil": {
+                    "title": "The Monster Song (From \"KGF Chapter 2 - Tamil\")",
+                    "id": "E8JkFSh0",
+                    "alt_ids": [
+                        "6YVWMPKM",
+                        "L3nazYlt",
+                        "dIwr4F2y"
+                    ],
+                    "duration_sec": 166,
+                    "singers": "Ravi Basrur, Adithi Sagar",
+                    "album": "KGF Chapter 2 - Tamil",
+                    "yt_id": "nCnXUkGUxIQ",
+                    "alt_yt_ids": [
+                        "D4iyemnW2VM"
+                    ]
+                },
+                "malayalam": {
+                    "title": "The Monster Song (From \"KGF Chapter 2 - Malayalam\")",
+                    "id": "6gXT2bh5",
+                    "alt_ids": [
+                        "58ErtCjM",
+                        "R2sJyPxt",
+                        "4OZpPaUs"
+                    ],
+                    "duration_sec": 166,
+                    "singers": "Adithi Sagar, Ravi Basrur",
+                    "album": "KGF Chapter 2 - Malayalam",
+                    "yt_id": "DkawStsGmyY",
+                    "alt_yt_ids": [
+                        "d8ZNYvrMuSU"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "teaser_theme",
+            "canonical_title": "Teaser Theme",
+            "approx_duration_sec": 136,
+            "versions": {
+                "kannada": {
+                    "title": "Teaser Theme (From \"KGF Chapter 2 - Kannada\")",
+                    "id": "",
+                    "duration_sec": 136,
+                    "singers": "Ravi Basrur",
+                    "album": "KGF Chapter 2 - Kannada",
+                    "yt_id": "kHR_35yn8lI"
+                },
+                "hindi": {
+                    "title": "Teaser Theme (From \"KGF Chapter 2 - Hindi\")",
+                    "id": "",
+                    "duration_sec": 136,
+                    "singers": "Ravi Basrur",
+                    "album": "KGF Chapter 2 - Hindi",
+                    "yt_id": "ZTvnBFQiGUI"
+                },
+                "telugu": {
+                    "title": "Teaser Theme (From \"KGF Chapter 2 - Telugu\")",
+                    "id": "",
+                    "duration_sec": 136,
+                    "singers": "Ravi Basrur",
+                    "album": "KGF Chapter 2 - Telugu",
+                    "yt_id": "Y8jLoVf-6H0"
+                },
+                "tamil": {
+                    "title": "Teaser Theme (From \"KGF Chapter 2 - Tamil\")",
+                    "id": "",
+                    "duration_sec": 136,
+                    "singers": "Ravi Basrur",
+                    "album": "KGF Chapter 2 - Tamil",
+                    "yt_id": "jlhFM15-PQc"
+                },
+                "malayalam": {
+                    "title": "Teaser Theme (From \"KGF Chapter 2 - Malayalam\")",
+                    "id": "",
+                    "duration_sec": 136,
+                    "singers": "Ravi Basrur",
+                    "album": "KGF Chapter 2 - Malayalam",
+                    "yt_id": "0Qa42aV0uk0"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/nsV5Mfi9FAV4w8eDsdr7uqVswOk.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/khNVygolU0TxLIDWff5tQlAhZ23.jpg"
+    }
 }

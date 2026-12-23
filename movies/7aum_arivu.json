@@ -1,0 +1,155 @@
+{
+    "movie": "7aum Arivu",
+    "movie_slug": "7aum_arivu",
+    "year": 2011,
+    "music_director": "Harris Jayaraj",
+    "languages": [
+        "telugu",
+        "tamil"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/2puhyqxtRfWhPDCuxXa2KyaLIW5.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/CUFkhKdgM8GhqWkgOetTw0Skkl.jpg"
+    },
+    "songs": [
+        {
+            "slug": "oh_ringa_ringa",
+            "canonical_title": "Oh Ringa Ringa",
+            "approx_duration_sec": 336,
+            "versions": {
+                "telugu": {
+                    "title": "Oh Ringa Ringa",
+                    "id": "gbvXU2WI",
+                    "duration_sec": 336,
+                    "singers": "Harris Jayaraj, Benny Dayal, Suchitra",
+                    "album": "7th Sense",
+                    "yt_id": "ev_KqKmmNlc"
+                },
+                "tamil": {
+                    "title": "Oh Ringa Ringa",
+                    "id": "7bkC3nnY",
+                    "duration_sec": 334,
+                    "singers": "Harris Jayaraj, Roshan, Jerry John",
+                    "album": "7 Aum Arivu",
+                    "yt_id": "ev_KqKmmNlc"
+                }
+            }
+        },
+        {
+            "slug": "mutyala_dhaarani",
+            "canonical_title": "Mutyala Dhaarani",
+            "approx_duration_sec": 373,
+            "versions": {
+                "telugu": {
+                    "title": "Mutyala Dhaarani",
+                    "id": "yslj--ew",
+                    "duration_sec": 373,
+                    "singers": "Harris Jayaraj, Karthik, Megha, Bhuvana Chandra",
+                    "album": "7th Sense",
+                    "yt_id": "JaFZE7kFnpc"
+                },
+                "tamil": {
+                    "title": "Mun Andhi",
+                    "id": "qNii0bZf",
+                    "duration_sec": 374,
+                    "singers": "Harris Jayaraj, Karthik",
+                    "album": "7 Aum Arivu",
+                    "yt_id": "7fFFbFp8nOg"
+                }
+            }
+        },
+        {
+            "slug": "yellae_lama",
+            "canonical_title": "Yellae Lama",
+            "approx_duration_sec": 322,
+            "versions": {
+                "telugu": {
+                    "title": "Yellae Lama",
+                    "id": "36rXVa5m",
+                    "duration_sec": 322,
+                    "singers": "Harris Jayaraj, Vijay Prakash, Karthik, Pop Shalini, Rita",
+                    "album": "7th Sense",
+                    "yt_id": "hytmqGxd9QE"
+                },
+                "tamil": {
+                    "title": "Yellae Lama",
+                    "id": "2_hLOT14",
+                    "duration_sec": 321,
+                    "singers": "Harris Jayaraj, Vijay Prakash, Karthik, Shruti Haasan, Pop Shalini",
+                    "album": "7 Aum Arivu",
+                    "yt_id": "hytmqGxd9QE"
+                }
+            }
+        },
+        {
+            "slug": "amma_amma",
+            "canonical_title": "Amma Amma",
+            "approx_duration_sec": 367,
+            "versions": {
+                "telugu": {
+                    "title": "Amma Amma",
+                    "id": "cGRtD6Sp",
+                    "duration_sec": 367,
+                    "singers": "Harris Jayaraj, S.P. Balasubrahmanyam, Swetha Mohan",
+                    "album": "7th Sense",
+                    "yt_id": "I2_x_GM1DVI"
+                },
+                "tamil": {
+                    "title": "Yamma Yamma",
+                    "id": "zMMH-VvJ",
+                    "duration_sec": 366,
+                    "singers": "Harris Jayaraj, S.P. Balasubrahmanyam",
+                    "album": "7 Aum Arivu",
+                    "yt_id": "3ICjj_2-r9Q"
+                }
+            }
+        },
+        {
+            "slug": "endukanta_joda",
+            "canonical_title": "Endukanta Joda",
+            "approx_duration_sec": 296,
+            "versions": {
+                "telugu": {
+                    "title": "Endukanta Joda",
+                    "id": "MDAyUL7f",
+                    "duration_sec": 296,
+                    "singers": "Harris Jayaraj, Balram, Naresh Iyer, Suchith Suresan",
+                    "album": "7th Sense",
+                    "yt_id": "mcaRmabOgXk"
+                },
+                "tamil": {
+                    "title": "Innum Enna Thozha",
+                    "id": "HIb4J6Jb",
+                    "duration_sec": 298,
+                    "singers": "Harris Jayaraj, Balram",
+                    "album": "7 Aum Arivu",
+                    "yt_id": "jDRd5QOPxi8"
+                }
+            }
+        },
+        {
+            "slug": "the_rise_of_damo_mandarin",
+            "canonical_title": "The Rise of Damo (Mandarin)",
+            "approx_duration_sec": 194,
+            "versions": {
+                "telugu": {
+                    "title": "The Rise of Damo (Mandarin)",
+                    "id": "zeWo0rJt",
+                    "duration_sec": 194,
+                    "singers": "Harris Jayaraj, Hao Wang, Sunitha Sarathy",
+                    "album": "7th Sense",
+                    "yt_id": "pXTCrhUFbX4"
+                },
+                "tamil": {
+                    "title": "The Rise of Damo (Mandarin)",
+                    "id": "fkXwY6TA",
+                    "duration_sec": 196,
+                    "singers": "Harris Jayaraj, Hao Wang",
+                    "album": "7 Aum Arivu",
+                    "yt_id": "pXTCrhUFbX4"
+                }
+            }
+        }
+    ]
+}

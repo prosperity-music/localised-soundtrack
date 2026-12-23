@@ -1,246 +1,251 @@
 {
-    "movie":  "Ghajini",
-    "movie_slug":  "ghajini",
-    "year":  2008,
-    "music_director":  "A. R. Rahman (Hindi) / Harris Jayaraj (Tamil/Telugu)",
-    "languages":  [
-                      "hindi",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "guzarish",
-                      "canonical_title":  "Guzarish",
-                      "approx_duration_sec":  327,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Guzarish",
-                                                     "id":  "DmFM4XiZ",
-                                                     "duration_sec":  327,
-                                                     "singers":  "Javed Ali",
-                                                     "album":  "Ghajini",
-                                                     "yt_id":  "clzuRgaV5dw"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "aye_bachchu",
-                      "canonical_title":  "Aye Bachchu",
-                      "approx_duration_sec":  226,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Aye Bachchu",
-                                                     "id":  "WVsiHGyT",
-                                                     "duration_sec":  226,
-                                                     "singers":  "Suzanne D\u0027Mello",
-                                                     "album":  "Ghajini",
-                                                     "yt_id":  "tVdnEbRKfK0"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kaise_mujhe",
-                      "canonical_title":  "Kaise Mujhe",
-                      "approx_duration_sec":  343,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Kaise Mujhe",
-                                                     "id":  "ZO6tBK6N",
-                                                     "duration_sec":  343,
-                                                     "singers":  "Benny Dayal, Shreya Ghoshal",
-                                                     "album":  "Ghajini",
-                                                     "yt_id":  "uC1iJcYOyeY"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "behka",
-                      "canonical_title":  "Behka",
-                      "approx_duration_sec":  311,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Behka",
-                                                     "id":  "qNJjVi9V",
-                                                     "duration_sec":  311,
-                                                     "singers":  "Karthik",
-                                                     "album":  "Ghajini",
-                                                     "yt_id":  "ME7yIky1pgI"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "latoo",
-                      "canonical_title":  "Latoo",
-                      "approx_duration_sec":  268,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Latoo",
-                                                     "id":  "VGOEQ3Be",
-                                                     "duration_sec":  268,
-                                                     "singers":  "Shreya Ghoshal",
-                                                     "album":  "Ghajini",
-                                                     "yt_id":  "ORiC-DAahuM"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Rangola",
-                                                     "id":  "MnTZ2gYK",
-                                                     "duration_sec":  267,
-                                                     "singers":  "Sujata, Shankar Mahadevan",
-                                                     "album":  "Ghajini",
-                                                     "yt_id":  "HSi2eMAIuVU"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kaise_mujhe_instrumental",
-                      "canonical_title":  "Kaise Mujhe (Instrumental)",
-                      "approx_duration_sec":  241,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Kaise Mujhe (Instrumental)",
-                                                     "id":  "RLgcUOeY",
-                                                     "duration_sec":  241,
-                                                     "singers":  "A.R. Rahman",
-                                                     "album":  "Ghajini",
-                                                     "yt_id":  "C_yKDS0I9Xs"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "oru_maalai",
-                      "canonical_title":  "Oru Maalai",
-                      "approx_duration_sec":  355,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Oru Maalai",
-                                                     "id":  "f5OUYxJH",
-                                                     "duration_sec":  355,
-                                                     "singers":  "Karthik",
-                                                     "album":  "Ghajini",
-                                                     "yt_id":  "oZxg1hbl_64"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "x_machi",
-                      "canonical_title":  "X Machi",
-                      "approx_duration_sec":  253,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "X Machi",
-                                                     "id":  "yAc6R25Y",
-                                                     "duration_sec":  253,
-                                                     "singers":  "Mathangi, Naghul",
-                                                     "album":  "Ghajini",
-                                                     "yt_id":  "1YFieEbynsI"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "suttum_vizhi",
-                      "canonical_title":  "Suttum Vizhi",
-                      "approx_duration_sec":  319,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Suttum Vizhi",
-                                                     "id":  "UV_FhZsD",
-                                                     "duration_sec":  319,
-                                                     "singers":  "Bombay Jayashri, Sriram Parthasarathi",
-                                                     "album":  "Ghajini",
-                                                     "yt_id":  "8e3DeXyhrgs"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "rahathulla",
-                      "canonical_title":  "Rahathulla",
-                      "approx_duration_sec":  291,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Rahathulla",
-                                                     "id":  "0baPdgGb",
-                                                     "duration_sec":  291,
-                                                     "singers":  "Anubama",
-                                                     "album":  "Ghajini",
-                                                     "yt_id":  "tevq5oyuPc0"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "oka_maru_kalisina_andam",
-                      "canonical_title":  "Oka Maru Kalisina Andam",
-                      "approx_duration_sec":  353,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Oka Maru Kalisina Andam",
-                                                      "id":  "WEQu2WTS",
-                                                      "duration_sec":  353,
-                                                      "singers":  "Karthik, Harris Jayaraj",
-                                                      "album":  "Ghajini",
-                                                      "yt_id":  "2IFs-OOTQ4k"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "hrudayam_ekkadunnadi",
-                      "canonical_title":  "Hrudayam Ekkadunnadi",
-                      "approx_duration_sec":  316,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Hrudayam Ekkadunnadi",
-                                                      "id":  "wqaXpZ0L",
-                                                      "duration_sec":  316,
-                                                      "singers":  "Harish Raghavendra, Bombay Jayashri, Harris Jayaraj",
-                                                      "album":  "Ghajini",
-                                                      "yt_id":  "zYSa88KMcXA"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "rahtulla_rahtulla",
-                      "canonical_title":  "Rahtulla Rahtulla",
-                      "approx_duration_sec":  289,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Rahtulla Rahtulla",
-                                                      "id":  "wqN0eZU9",
-                                                      "duration_sec":  289,
-                                                      "singers":  "Annupamaa, Harris Jayaraj",
-                                                      "album":  "Ghajini",
-                                                      "yt_id":  "ghLmyw4Y0QA"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "rangola_ola",
-                      "canonical_title":  "Rangola Ola",
-                      "approx_duration_sec":  262,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Rangola Ola",
-                                                      "id":  "LavzWCAq",
-                                                      "duration_sec":  262,
-                                                      "singers":  "Tippu, Sujatha Mohan, Ranjith, Suchitra, Harris Jayaraj",
-                                                      "album":  "Ghajini",
-                                                      "yt_id":  "8pIn_DUQKhA"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "x_pichi_y_pichi",
-                      "canonical_title":  "X Pichi Y Pichi",
-                      "approx_duration_sec":  249,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "X Pichi Y Pichi",
-                                                      "id":  "-UpIAKsq",
-                                                      "duration_sec":  249,
-                                                      "singers":  "Mathangi, Nakkhul, Harris Jayaraj",
-                                                      "album":  "Ghajini",
-                                                      "yt_id":  "pPK_GtvAg_8"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Ghajini",
+    "movie_slug": "ghajini",
+    "year": 2008,
+    "music_director": "A. R. Rahman (Hindi) / Harris Jayaraj (Tamil/Telugu)",
+    "languages": [
+        "hindi",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "guzarish",
+            "canonical_title": "Guzarish",
+            "approx_duration_sec": 327,
+            "versions": {
+                "hindi": {
+                    "title": "Guzarish",
+                    "id": "DmFM4XiZ",
+                    "duration_sec": 327,
+                    "singers": "Javed Ali",
+                    "album": "Ghajini",
+                    "yt_id": "clzuRgaV5dw"
+                }
+            }
+        },
+        {
+            "slug": "aye_bachchu",
+            "canonical_title": "Aye Bachchu",
+            "approx_duration_sec": 226,
+            "versions": {
+                "hindi": {
+                    "title": "Aye Bachchu",
+                    "id": "WVsiHGyT",
+                    "duration_sec": 226,
+                    "singers": "Suzanne D'Mello",
+                    "album": "Ghajini",
+                    "yt_id": "tVdnEbRKfK0"
+                }
+            }
+        },
+        {
+            "slug": "kaise_mujhe",
+            "canonical_title": "Kaise Mujhe",
+            "approx_duration_sec": 343,
+            "versions": {
+                "hindi": {
+                    "title": "Kaise Mujhe",
+                    "id": "ZO6tBK6N",
+                    "duration_sec": 343,
+                    "singers": "Benny Dayal, Shreya Ghoshal",
+                    "album": "Ghajini",
+                    "yt_id": "uC1iJcYOyeY"
+                }
+            }
+        },
+        {
+            "slug": "behka",
+            "canonical_title": "Behka",
+            "approx_duration_sec": 311,
+            "versions": {
+                "hindi": {
+                    "title": "Behka",
+                    "id": "qNJjVi9V",
+                    "duration_sec": 311,
+                    "singers": "Karthik",
+                    "album": "Ghajini",
+                    "yt_id": "ME7yIky1pgI"
+                }
+            }
+        },
+        {
+            "slug": "latoo",
+            "canonical_title": "Latoo",
+            "approx_duration_sec": 268,
+            "versions": {
+                "hindi": {
+                    "title": "Latoo",
+                    "id": "VGOEQ3Be",
+                    "duration_sec": 268,
+                    "singers": "Shreya Ghoshal",
+                    "album": "Ghajini",
+                    "yt_id": "ORiC-DAahuM"
+                },
+                "tamil": {
+                    "title": "Rangola",
+                    "id": "MnTZ2gYK",
+                    "duration_sec": 267,
+                    "singers": "Sujata, Shankar Mahadevan",
+                    "album": "Ghajini",
+                    "yt_id": "HSi2eMAIuVU"
+                }
+            }
+        },
+        {
+            "slug": "kaise_mujhe_instrumental",
+            "canonical_title": "Kaise Mujhe (Instrumental)",
+            "approx_duration_sec": 241,
+            "versions": {
+                "hindi": {
+                    "title": "Kaise Mujhe (Instrumental)",
+                    "id": "RLgcUOeY",
+                    "duration_sec": 241,
+                    "singers": "A.R. Rahman",
+                    "album": "Ghajini",
+                    "yt_id": "C_yKDS0I9Xs"
+                }
+            }
+        },
+        {
+            "slug": "oru_maalai",
+            "canonical_title": "Oru Maalai",
+            "approx_duration_sec": 355,
+            "versions": {
+                "tamil": {
+                    "title": "Oru Maalai",
+                    "id": "f5OUYxJH",
+                    "duration_sec": 355,
+                    "singers": "Karthik",
+                    "album": "Ghajini",
+                    "yt_id": "oZxg1hbl_64"
+                }
+            }
+        },
+        {
+            "slug": "x_machi",
+            "canonical_title": "X Machi",
+            "approx_duration_sec": 253,
+            "versions": {
+                "tamil": {
+                    "title": "X Machi",
+                    "id": "yAc6R25Y",
+                    "duration_sec": 253,
+                    "singers": "Mathangi, Naghul",
+                    "album": "Ghajini",
+                    "yt_id": "1YFieEbynsI"
+                }
+            }
+        },
+        {
+            "slug": "suttum_vizhi",
+            "canonical_title": "Suttum Vizhi",
+            "approx_duration_sec": 319,
+            "versions": {
+                "tamil": {
+                    "title": "Suttum Vizhi",
+                    "id": "UV_FhZsD",
+                    "duration_sec": 319,
+                    "singers": "Bombay Jayashri, Sriram Parthasarathi",
+                    "album": "Ghajini",
+                    "yt_id": "8e3DeXyhrgs"
+                }
+            }
+        },
+        {
+            "slug": "rahathulla",
+            "canonical_title": "Rahathulla",
+            "approx_duration_sec": 291,
+            "versions": {
+                "tamil": {
+                    "title": "Rahathulla",
+                    "id": "0baPdgGb",
+                    "duration_sec": 291,
+                    "singers": "Anubama",
+                    "album": "Ghajini",
+                    "yt_id": "tevq5oyuPc0"
+                }
+            }
+        },
+        {
+            "slug": "oka_maru_kalisina_andam",
+            "canonical_title": "Oka Maru Kalisina Andam",
+            "approx_duration_sec": 353,
+            "versions": {
+                "telugu": {
+                    "title": "Oka Maru Kalisina Andam",
+                    "id": "WEQu2WTS",
+                    "duration_sec": 353,
+                    "singers": "Karthik, Harris Jayaraj",
+                    "album": "Ghajini",
+                    "yt_id": "2IFs-OOTQ4k"
+                }
+            }
+        },
+        {
+            "slug": "hrudayam_ekkadunnadi",
+            "canonical_title": "Hrudayam Ekkadunnadi",
+            "approx_duration_sec": 316,
+            "versions": {
+                "telugu": {
+                    "title": "Hrudayam Ekkadunnadi",
+                    "id": "wqaXpZ0L",
+                    "duration_sec": 316,
+                    "singers": "Harish Raghavendra, Bombay Jayashri, Harris Jayaraj",
+                    "album": "Ghajini",
+                    "yt_id": "zYSa88KMcXA"
+                }
+            }
+        },
+        {
+            "slug": "rahtulla_rahtulla",
+            "canonical_title": "Rahtulla Rahtulla",
+            "approx_duration_sec": 289,
+            "versions": {
+                "telugu": {
+                    "title": "Rahtulla Rahtulla",
+                    "id": "wqN0eZU9",
+                    "duration_sec": 289,
+                    "singers": "Annupamaa, Harris Jayaraj",
+                    "album": "Ghajini",
+                    "yt_id": "ghLmyw4Y0QA"
+                }
+            }
+        },
+        {
+            "slug": "rangola_ola",
+            "canonical_title": "Rangola Ola",
+            "approx_duration_sec": 262,
+            "versions": {
+                "telugu": {
+                    "title": "Rangola Ola",
+                    "id": "LavzWCAq",
+                    "duration_sec": 262,
+                    "singers": "Tippu, Sujatha Mohan, Ranjith, Suchitra, Harris Jayaraj",
+                    "album": "Ghajini",
+                    "yt_id": "8pIn_DUQKhA"
+                }
+            }
+        },
+        {
+            "slug": "x_pichi_y_pichi",
+            "canonical_title": "X Pichi Y Pichi",
+            "approx_duration_sec": 249,
+            "versions": {
+                "telugu": {
+                    "title": "X Pichi Y Pichi",
+                    "id": "-UpIAKsq",
+                    "duration_sec": 249,
+                    "singers": "Mathangi, Nakkhul, Harris Jayaraj",
+                    "album": "Ghajini",
+                    "yt_id": "pPK_GtvAg_8"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/zTT7ChHn4TWvfTz5EPAPAF1J9Hj.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/cPLzHxPFRjzNvoyncdtDGBAxjp.jpg"
+    }
 }

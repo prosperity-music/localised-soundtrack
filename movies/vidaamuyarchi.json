@@ -7,6 +7,11 @@
                       "tamil",
                       "telugu"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/AmfF7WN8vV8aoYkDsyTQLcT35GO.jpg",
+                    "tv_position":  "center",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/yx7AYFLoupzBfdfEAlDFuOiei2A.jpg"
+                },
     "songs":  [
                   {
                       "slug":  "sawadeeka",

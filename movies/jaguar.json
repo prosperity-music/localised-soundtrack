@@ -1,127 +1,132 @@
 {
-    "movie":  "Jaguar",
-    "movie_slug":  "jaguar",
-    "year":  2016,
-    "music_director":  "S. Thaman",
-    "languages":  [
-                      "kannada",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "get_set_go_ready",
-                      "canonical_title":  "Get Set Go Ready",
-                      "approx_duration_sec":  225,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Get Set Go Ready",
-                                                       "id":  "bBnrEBDK",
-                                                       "duration_sec":  225,
-                                                       "singers":  "Chandan Shetty",
-                                                       "album":  "Jaguar (Kannada)",
-                                                       "yt_id":  "UsDgnV5W4qY"
-                                                   },
-                                       "telugu":  {
-                                                      "title":  "Get Set Go Ready",
-                                                      "id":  "6svZASd6",
-                                                      "duration_sec":  225,
-                                                      "singers":  "Ranjith",
-                                                      "album":  "Jaguar (Telugu)",
-                                                      "yt_id":  "9J_QG1BQpd4"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "priya_priya",
-                      "canonical_title":  "Priya Priya",
-                      "approx_duration_sec":  324,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Priya Priya",
-                                                       "id":  "m5HwioyN",
-                                                       "duration_sec":  324,
-                                                       "singers":  "Rahul Nambiar",
-                                                       "album":  "Jaguar (Kannada)",
-                                                       "yt_id":  "DAD0VDZX8-M"
-                                                   },
-                                       "telugu":  {
-                                                      "title":  "Nammave Bujji Thalle",
-                                                      "id":  "8Vc40stN",
-                                                      "duration_sec":  324,
-                                                      "singers":  "Rahul Nambiar",
-                                                      "album":  "Jaguar (Telugu)",
-                                                      "yt_id":  "EwRfYHN5YAE"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "selfie",
-                      "canonical_title":  "Selfie",
-                      "approx_duration_sec":  287,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Selfie",
-                                                       "id":  "Q77i862B",
-                                                       "duration_sec":  287,
-                                                       "singers":  "Mika Singh, Kanika Kapoor",
-                                                       "album":  "Jaguar (Kannada)",
-                                                       "yt_id":  "kKalBRzLLsY"
-                                                   },
-                                       "telugu":  {
-                                                      "title":  "Andaniki Selfie Ve",
-                                                      "id":  "4ALBCsne",
-                                                      "duration_sec":  287,
-                                                      "singers":  "Mika Singh, Kanika Kapoor",
-                                                      "album":  "Jaguar (Telugu)",
-                                                      "yt_id":  "1ch_X-CevR8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "mamaseetha",
-                      "canonical_title":  "Mamaseetha",
-                      "approx_duration_sec":  278,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Mamaseetha",
-                                                       "id":  "IObJD_r1",
-                                                       "duration_sec":  278,
-                                                       "singers":  "Karthik, Megha",
-                                                       "album":  "Jaguar (Kannada)",
-                                                       "yt_id":  "DYoQJzfGDZ8"
-                                                   },
-                                       "telugu":  {
-                                                      "title":  "Ma Ma Mama Seetha",
-                                                      "id":  "-F7ZayuB",
-                                                      "duration_sec":  278,
-                                                      "singers":  "Karthik, Megha",
-                                                      "album":  "Jaguar (Telugu)",
-                                                      "yt_id":  "AN1AxBIOfMU"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "sampige",
-                      "canonical_title":  "Sampige",
-                      "approx_duration_sec":  280,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Sampige",
-                                                       "id":  "5AgKG4dl",
-                                                       "duration_sec":  280,
-                                                       "singers":  "Deepak, Sammera",
-                                                       "album":  "Jaguar (Kannada)",
-                                                       "yt_id":  "vPucUzgSPS0"
-                                                   },
-                                       "telugu":  {
-                                                      "title":  "Mandara Thailam",
-                                                      "id":  "DnpbLhAt",
-                                                      "duration_sec":  280,
-                                                      "singers":  "Deepak, Sanjana",
-                                                      "album":  "Jaguar (Telugu)",
-                                                      "yt_id":  "NmE9VjA7BoQ"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Jaguar",
+    "movie_slug": "jaguar",
+    "year": 2016,
+    "music_director": "S. Thaman",
+    "languages": [
+        "kannada",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "get_set_go_ready",
+            "canonical_title": "Get Set Go Ready",
+            "approx_duration_sec": 225,
+            "versions": {
+                "kannada": {
+                    "title": "Get Set Go Ready",
+                    "id": "bBnrEBDK",
+                    "duration_sec": 225,
+                    "singers": "Chandan Shetty",
+                    "album": "Jaguar (Kannada)",
+                    "yt_id": "UsDgnV5W4qY"
+                },
+                "telugu": {
+                    "title": "Get Set Go Ready",
+                    "id": "6svZASd6",
+                    "duration_sec": 225,
+                    "singers": "Ranjith",
+                    "album": "Jaguar (Telugu)",
+                    "yt_id": "9J_QG1BQpd4"
+                }
+            }
+        },
+        {
+            "slug": "priya_priya",
+            "canonical_title": "Priya Priya",
+            "approx_duration_sec": 324,
+            "versions": {
+                "kannada": {
+                    "title": "Priya Priya",
+                    "id": "m5HwioyN",
+                    "duration_sec": 324,
+                    "singers": "Rahul Nambiar",
+                    "album": "Jaguar (Kannada)",
+                    "yt_id": "DAD0VDZX8-M"
+                },
+                "telugu": {
+                    "title": "Nammave Bujji Thalle",
+                    "id": "8Vc40stN",
+                    "duration_sec": 324,
+                    "singers": "Rahul Nambiar",
+                    "album": "Jaguar (Telugu)",
+                    "yt_id": "EwRfYHN5YAE"
+                }
+            }
+        },
+        {
+            "slug": "selfie",
+            "canonical_title": "Selfie",
+            "approx_duration_sec": 287,
+            "versions": {
+                "kannada": {
+                    "title": "Selfie",
+                    "id": "Q77i862B",
+                    "duration_sec": 287,
+                    "singers": "Mika Singh, Kanika Kapoor",
+                    "album": "Jaguar (Kannada)",
+                    "yt_id": "kKalBRzLLsY"
+                },
+                "telugu": {
+                    "title": "Andaniki Selfie Ve",
+                    "id": "4ALBCsne",
+                    "duration_sec": 287,
+                    "singers": "Mika Singh, Kanika Kapoor",
+                    "album": "Jaguar (Telugu)",
+                    "yt_id": "1ch_X-CevR8"
+                }
+            }
+        },
+        {
+            "slug": "mamaseetha",
+            "canonical_title": "Mamaseetha",
+            "approx_duration_sec": 278,
+            "versions": {
+                "kannada": {
+                    "title": "Mamaseetha",
+                    "id": "IObJD_r1",
+                    "duration_sec": 278,
+                    "singers": "Karthik, Megha",
+                    "album": "Jaguar (Kannada)",
+                    "yt_id": "DYoQJzfGDZ8"
+                },
+                "telugu": {
+                    "title": "Ma Ma Mama Seetha",
+                    "id": "-F7ZayuB",
+                    "duration_sec": 278,
+                    "singers": "Karthik, Megha",
+                    "album": "Jaguar (Telugu)",
+                    "yt_id": "AN1AxBIOfMU"
+                }
+            }
+        },
+        {
+            "slug": "sampige",
+            "canonical_title": "Sampige",
+            "approx_duration_sec": 280,
+            "versions": {
+                "kannada": {
+                    "title": "Sampige",
+                    "id": "5AgKG4dl",
+                    "duration_sec": 280,
+                    "singers": "Deepak, Sammera",
+                    "album": "Jaguar (Kannada)",
+                    "yt_id": "vPucUzgSPS0"
+                },
+                "telugu": {
+                    "title": "Mandara Thailam",
+                    "id": "DnpbLhAt",
+                    "duration_sec": 280,
+                    "singers": "Deepak, Sanjana",
+                    "album": "Jaguar (Telugu)",
+                    "yt_id": "NmE9VjA7BoQ"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/mhUWQI5UakIvkD0xck0H84xvHaJ.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/dtk1wVTpQez3FoZ6aRO9S3zbLcp.jpg"
+    }
 }

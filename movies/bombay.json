@@ -1,246 +1,256 @@
 {
-    "movie":  "Bombay",
-    "movie_slug":  "bombay",
-    "year":  1995,
-    "music_director":  "A. R. Rahman",
-    "languages":  [
-                      "tamil",
-                      "hindi",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "bombay_theme_version_1",
-                      "canonical_title":  "Bombay (Theme) (Version 1)",
-                      "approx_duration_sec":  314,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Bombay (Theme) (Version 1)",
-                                                     "id":  "f0mwTLAk",
-                                                     "duration_sec":  314,
-                                                     "singers":  "A. R. Rahman",
-                                                     "album":  "Bombay",
-                                                     "yt_id":  "TGs3vmdCApw"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Ek Ho Gaye Hum Aur Tum (From \"Bombay\")",
-                                                     "id":  "aknAX8Fr",
-                                                     "duration_sec":  313,
-                                                     "singers":  "Remo Fernandes, A.R. Rahman, Swarnalatha, Suresh Peters",
-                                                     "album":  "Bombay",
-                                                     "yt_id":  "JP0Rh_Zo41k"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Adi Arabi Kadalandam (Bombay / Soundtrack Version)",
-                                                      "id":  "AYPbEWem",
-                                                      "duration_sec":  316,
-                                                      "singers":  "Remo Fernandes",
-                                                      "album":  "Bombay",
-                                                      "yt_id":  "XwI5TrhCXr8",
-                                                      "alt_yt_ids":  [
-                                                                         "2tTxFyOS3Fo"
-                                                                     ]
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "idhu_annai_boomi",
-                      "canonical_title":  "Idhu Annai Boomi",
-                      "approx_duration_sec":  209,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Idhu Annai Boomi",
-                                                     "id":  "XX5KdsCn",
-                                                     "duration_sec":  209,
-                                                     "singers":  "Srinivas, Anuradha Sriram, Ganga, Renuka, Noel, Sivanesan",
-                                                     "album":  "Bombay",
-                                                     "yt_id":  "ZGLKVKEJWaQ"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "malarodu_malar_ingu",
-                      "canonical_title":  "Malarodu Malar Ingu",
-                      "approx_duration_sec":  164,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Malarodu Malar Ingu",
-                                                     "id":  "Sr-pneqH",
-                                                     "duration_sec":  164,
-                                                     "singers":  "Srinivas, Noel",
-                                                     "album":  "Bombay",
-                                                     "yt_id":  "UMAEdrfnsNU"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kannalanae",
-                      "canonical_title":  "Kannalanae",
-                      "approx_duration_sec":  353,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kannalanae",
-                                                     "id":  "koyIFpc8",
-                                                     "duration_sec":  353,
-                                                     "singers":  "K. S. Chitra, A. R. Rahman",
-                                                     "album":  "Bombay",
-                                                     "yt_id":  "bNXHhMzKx9Y"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Kehna Hi Kya (From \"Bombay\")",
-                                                     "id":  "niAkyGoW",
-                                                     "duration_sec":  351,
-                                                     "singers":  "K. S. Chithra, Chitra, A.R. Rahman",
-                                                     "album":  "Bombay",
-                                                     "yt_id":  "3XU3mFXMuZU"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kannanule (Bombay / Soundtrack Version)",
-                                                      "id":  "cC4W8--f",
-                                                      "duration_sec":  355,
-                                                      "singers":  "Chitra",
-                                                      "album":  "Bombay",
-                                                      "yt_id":  "6ViLM0XW-3g"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "andha_arabi_kadaloram",
-                      "canonical_title":  "Andha Arabi Kadaloram",
-                      "approx_duration_sec":  314,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Andha Arabi Kadaloram",
-                                                     "id":  "_zocOvJB",
-                                                     "duration_sec":  314,
-                                                     "singers":  "A. R. Rahman",
-                                                     "album":  "Bombay",
-                                                     "yt_id":  "UMAEdrfnsNU"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Bombay Theme (Bombay / Soundtrack Version)",
-                                                     "id":  "AiMKxMdo",
-                                                     "duration_sec":  318,
-                                                     "singers":  "A. R. Rahman",
-                                                     "album":  "Bombay",
-                                                     "yt_id":  "18GFDP5bLLs"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Bombay Theme (Bombay / Soundtrack Version)",
-                                                      "id":  "FGTd7VKx",
-                                                      "duration_sec":  318,
-                                                      "singers":  "A. R. Rahman",
-                                                      "album":  "Bombay",
-                                                      "yt_id":  "NokiJzYHztI"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "uyirae",
-                      "canonical_title":  "Uyirae",
-                      "approx_duration_sec":  435,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Uyirae",
-                                                     "id":  "L_OcPVfR",
-                                                     "duration_sec":  435,
-                                                     "singers":  "Hariharan, K. S. Chitra",
-                                                     "album":  "Bombay"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Tu Hi Re (From \"Bombay\")",
-                                                     "id":  "ibcCsCOi",
-                                                     "duration_sec":  435,
-                                                     "singers":  "Hariharan, Kavita Krishnamurthy",
-                                                     "album":  "Bombay",
-                                                     "yt_id":  "P4NwOb39sTQ"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Vurike Chilakaa (Bombay / Soundtrack Version)",
-                                                      "id":  "akB2Z4TX",
-                                                      "duration_sec":  437,
-                                                      "singers":  "Hariharan, Chitra",
-                                                      "album":  "Bombay",
-                                                      "yt_id":  "fgQfrhd7GPs"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kuchi_kuchi_rakkamma",
-                      "canonical_title":  "Kuchi Kuchi Rakkamma",
-                      "approx_duration_sec":  305,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kuchi Kuchi Rakkamma",
-                                                     "id":  "7mzD6VKc",
-                                                     "duration_sec":  305,
-                                                     "singers":  "Prakash, Swarnalatha, Sharda, Hariharan",
-                                                     "album":  "Bombay",
-                                                     "yt_id":  "yM3C6Xnsank"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Kuchchi Kuchchi Rakkamma (From \"Bombay\")",
-                                                     "id":  "i3dM7NoR",
-                                                     "duration_sec":  305,
-                                                     "singers":  "Udit Narayan, Kavita Krishnamurthy, G.V. Prakash Kumar",
-                                                     "album":  "Bombay",
-                                                     "yt_id":  "Q4g1-nVDH5o"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kuchi Kuchi Konamma (Bombay / Soundtrack Version)",
-                                                      "id":  "7fJGoAqe",
-                                                      "duration_sec":  306,
-                                                      "singers":  "Hariharan, G.V. Prakash Kumar, Shweta, Swarnlatha",
-                                                      "album":  "Bombay",
-                                                      "yt_id":  "PebzZCs3hTg"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "poovukkenna_poottu",
-                      "canonical_title":  "Poovukkenna Poottu",
-                      "approx_duration_sec":  354,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Poovukkenna Poottu",
-                                                     "id":  "tq6mrFDx",
-                                                     "duration_sec":  354,
-                                                     "singers":  "Srinivas, Pallavi, Anupama, Noel",
-                                                     "album":  "Bombay",
-                                                     "yt_id":  "Zk4xqgvGRYE"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Kuch Bhi Na Socho (Bombay / Soundtrack Version)",
-                                                     "id":  "eAv27Gb8",
-                                                     "duration_sec":  354,
-                                                     "singers":  "Pallavi, Anupama, Malgudi Subha, Noel",
-                                                     "album":  "Bombay",
-                                                     "yt_id":  "509QWYWvhBw"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Poolakundi Komma (Bombay / Soundtrack Version)",
-                                                      "id":  "YgPKC_Hj",
-                                                      "duration_sec":  356,
-                                                      "singers":  "Pallavi, Anupama, Shuba",
-                                                      "album":  "Bombay",
-                                                      "yt_id":  "TxZM9JsJPPA"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "bombay_theme_version_2",
-                      "canonical_title":  "Bombay (Theme) (Version 2)",
-                      "approx_duration_sec":  81,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Bombay (Theme) (Version 2)",
-                                                     "id":  "5Ni7Iyyf",
-                                                     "duration_sec":  81,
-                                                     "singers":  "A. R. Rahman",
-                                                     "album":  "Bombay",
-                                                     "yt_id":  "B2nu2eqKzZI"
-                                                 }
-                                   }
-                  }
-              ]
+    "movie": "Bombay",
+    "movie_slug": "bombay",
+    "year": 1995,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "tamil",
+        "hindi",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "bombay_theme_version_1",
+            "canonical_title": "Bombay (Theme) (Version 1)",
+            "approx_duration_sec": 314,
+            "versions": {
+                "tamil": {
+                    "title": "Bombay (Theme) (Version 1)",
+                    "id": "f0mwTLAk",
+                    "duration_sec": 314,
+                    "singers": "A. R. Rahman",
+                    "album": "Bombay",
+                    "yt_id": "TGs3vmdCApw"
+                },
+                "hindi": {
+                    "title": "Ek Ho Gaye Hum Aur Tum (From \"Bombay\")",
+                    "id": "aknAX8Fr",
+                    "duration_sec": 313,
+                    "singers": "Remo Fernandes, A.R. Rahman, Swarnalatha, Suresh Peters",
+                    "album": "Bombay",
+                    "yt_id": "JP0Rh_Zo41k"
+                },
+                "telugu": {
+                    "title": "Adi Arabi Kadalandam (Bombay / Soundtrack Version)",
+                    "id": "AYPbEWem",
+                    "duration_sec": 316,
+                    "singers": "Remo Fernandes",
+                    "album": "Bombay",
+                    "yt_id": "XwI5TrhCXr8",
+                    "alt_yt_ids": [
+                        "2tTxFyOS3Fo"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "idhu_annai_boomi",
+            "canonical_title": "Idhu Annai Boomi",
+            "approx_duration_sec": 209,
+            "versions": {
+                "tamil": {
+                    "title": "Idhu Annai Boomi",
+                    "id": "XX5KdsCn",
+                    "duration_sec": 209,
+                    "singers": "Srinivas, Anuradha Sriram, Ganga, Renuka, Noel, Sivanesan",
+                    "album": "Bombay",
+                    "yt_id": "ZGLKVKEJWaQ"
+                }
+            }
+        },
+        {
+            "slug": "malarodu_malar_ingu",
+            "canonical_title": "Malarodu Malar Ingu",
+            "approx_duration_sec": 164,
+            "versions": {
+                "tamil": {
+                    "title": "Malarodu Malar Ingu",
+                    "id": "Sr-pneqH",
+                    "duration_sec": 164,
+                    "singers": "Srinivas, Noel",
+                    "album": "Bombay",
+                    "yt_id": "UMAEdrfnsNU"
+                }
+            }
+        },
+        {
+            "slug": "kannalanae",
+            "canonical_title": "Kannalanae",
+            "approx_duration_sec": 353,
+            "versions": {
+                "tamil": {
+                    "title": "Kannalanae",
+                    "id": "koyIFpc8",
+                    "duration_sec": 353,
+                    "singers": "K. S. Chitra, A. R. Rahman",
+                    "album": "Bombay",
+                    "yt_id": "bNXHhMzKx9Y"
+                },
+                "hindi": {
+                    "title": "Kehna Hi Kya (From \"Bombay\")",
+                    "id": "niAkyGoW",
+                    "duration_sec": 351,
+                    "singers": "K. S. Chithra, Chitra, A.R. Rahman",
+                    "album": "Bombay",
+                    "yt_id": "3XU3mFXMuZU"
+                },
+                "telugu": {
+                    "title": "Kannanule (Bombay / Soundtrack Version)",
+                    "id": "cC4W8--f",
+                    "duration_sec": 355,
+                    "singers": "Chitra",
+                    "album": "Bombay",
+                    "yt_id": "6ViLM0XW-3g"
+                }
+            }
+        },
+        {
+            "slug": "andha_arabi_kadaloram",
+            "canonical_title": "Andha Arabi Kadaloram",
+            "approx_duration_sec": 314,
+            "versions": {
+                "tamil": {
+                    "title": "Andha Arabi Kadaloram",
+                    "id": "_zocOvJB",
+                    "duration_sec": 314,
+                    "singers": "A. R. Rahman",
+                    "album": "Bombay",
+                    "yt_id": "UMAEdrfnsNU"
+                },
+                "hindi": {
+                    "title": "Bombay Theme (Bombay / Soundtrack Version)",
+                    "id": "AiMKxMdo",
+                    "duration_sec": 318,
+                    "singers": "A. R. Rahman",
+                    "album": "Bombay",
+                    "yt_id": "18GFDP5bLLs"
+                },
+                "telugu": {
+                    "title": "Bombay Theme (Bombay / Soundtrack Version)",
+                    "id": "FGTd7VKx",
+                    "duration_sec": 318,
+                    "singers": "A. R. Rahman",
+                    "album": "Bombay",
+                    "yt_id": "NokiJzYHztI"
+                }
+            }
+        },
+        {
+            "slug": "uyirae",
+            "canonical_title": "Uyirae",
+            "approx_duration_sec": 435,
+            "versions": {
+                "tamil": {
+                    "title": "Uyirae",
+                    "id": "L_OcPVfR",
+                    "duration_sec": 435,
+                    "singers": "Hariharan, K. S. Chitra",
+                    "album": "Bombay"
+                },
+                "hindi": {
+                    "title": "Tu Hi Re (From \"Bombay\")",
+                    "id": "ibcCsCOi",
+                    "duration_sec": 435,
+                    "singers": "Hariharan, Kavita Krishnamurthy",
+                    "album": "Bombay",
+                    "yt_id": "P4NwOb39sTQ"
+                },
+                "telugu": {
+                    "title": "Vurike Chilakaa (Bombay / Soundtrack Version)",
+                    "id": "akB2Z4TX",
+                    "duration_sec": 437,
+                    "singers": "Hariharan, Chitra",
+                    "album": "Bombay",
+                    "yt_id": "fgQfrhd7GPs"
+                }
+            }
+        },
+        {
+            "slug": "kuchi_kuchi_rakkamma",
+            "canonical_title": "Kuchi Kuchi Rakkamma",
+            "approx_duration_sec": 305,
+            "versions": {
+                "tamil": {
+                    "title": "Kuchi Kuchi Rakkamma",
+                    "id": "7mzD6VKc",
+                    "duration_sec": 305,
+                    "singers": "Prakash, Swarnalatha, Sharda, Hariharan",
+                    "album": "Bombay",
+                    "yt_id": "yM3C6Xnsank"
+                },
+                "hindi": {
+                    "title": "Kuchchi Kuchchi Rakkamma (From \"Bombay\")",
+                    "id": "i3dM7NoR",
+                    "duration_sec": 305,
+                    "singers": "Udit Narayan, Kavita Krishnamurthy, G.V. Prakash Kumar",
+                    "album": "Bombay",
+                    "yt_id": "Q4g1-nVDH5o"
+                },
+                "telugu": {
+                    "title": "Kuchi Kuchi Konamma (Bombay / Soundtrack Version)",
+                    "id": "7fJGoAqe",
+                    "duration_sec": 306,
+                    "singers": "Hariharan, G.V. Prakash Kumar, Shweta, Swarnlatha",
+                    "album": "Bombay",
+                    "yt_id": "PebzZCs3hTg"
+                }
+            }
+        },
+        {
+            "slug": "poovukkenna_poottu",
+            "canonical_title": "Poovukkenna Poottu",
+            "approx_duration_sec": 354,
+            "versions": {
+                "tamil": {
+                    "title": "Poovukkenna Poottu",
+                    "id": "tq6mrFDx",
+                    "duration_sec": 354,
+                    "singers": "Srinivas, Pallavi, Anupama, Noel",
+                    "album": "Bombay",
+                    "yt_id": "Zk4xqgvGRYE"
+                },
+                "hindi": {
+                    "title": "Kuch Bhi Na Socho (Bombay / Soundtrack Version)",
+                    "id": "eAv27Gb8",
+                    "duration_sec": 354,
+                    "singers": "Pallavi, Anupama, Malgudi Subha, Noel",
+                    "album": "Bombay",
+                    "yt_id": "509QWYWvhBw"
+                },
+                "telugu": {
+                    "title": "Poolakundi Komma (Bombay / Soundtrack Version)",
+                    "id": "YgPKC_Hj",
+                    "duration_sec": 356,
+                    "singers": "Pallavi, Anupama, Shuba",
+                    "album": "Bombay",
+                    "yt_id": "TxZM9JsJPPA"
+                }
+            }
+        },
+        {
+            "slug": "bombay_theme_version_2",
+            "canonical_title": "Bombay (Theme) (Version 2)",
+            "approx_duration_sec": 81,
+            "versions": {
+                "tamil": {
+                    "title": "Bombay (Theme) (Version 2)",
+                    "id": "5Ni7Iyyf",
+                    "duration_sec": 81,
+                    "singers": "A. R. Rahman",
+                    "album": "Bombay",
+                    "yt_id": "B2nu2eqKzZI"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/mxpBKB25cWU8YahkWyn1i5OJ04y.jpg",
+        "tv_position": "left",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/c7dHdpv3D5RDlQg2qw9R7frKejN.jpg",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/oDIRvMn93bWsEiddNbHj3Wf8viH.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/c7dHdpv3D5RDlQg2qw9R7frKejN.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/g1FXpdQogl84eztCsLI3h8Kmp69.jpg"
+        }
+    }
 }

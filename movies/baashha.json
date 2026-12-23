@@ -1,177 +1,186 @@
-﻿{
-    "movie":  "Baashha",
-    "movie_slug":  "baashha",
-    "year":  1995,
-    "music_director":  "Deva",
-    "languages":  [
-                      "tamil",
-                      "hindi"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "naa_autokaran_autokaran",
-                      "canonical_title":  "Naa Autokaran Autokaran",
-                      "approx_duration_sec":  334,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Naa Autokaran Autokaran",
-                                                     "id":  "mtpLO8yt",
-                                                     "duration_sec":  334,
-                                                     "singers":  "S. P. Balasubrahmanyam, Deva, Vairamuthu",
-                                                     "album":  "Baasha",
-                                                     "yt_id":  "D9uvK28PZTQ"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "style_u_style_u_dhaan_idhu_super",
-                      "canonical_title":  "Style-U Style-U Dhaan Idhu Super",
-                      "approx_duration_sec":  325,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Style-U Style-U Dhaan Idhu Super",
-                                                     "id":  "6Ue_5ZgT",
-                                                     "duration_sec":  325,
-                                                     "singers":  "S. P. Balasubrahmanyam, K. S. Chithra, Deva, Vairamuthu",
-                                                     "album":  "Baasha",
-                                                     "yt_id":  "kQFgv55ovAo"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "ra_ra_raara_ramayya",
-                      "canonical_title":  "Ra Ra Raara Ramayya",
-                      "approx_duration_sec":  391,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Ra Ra Raara Ramayya",
-                                                     "id":  "rJiC80aE",
-                                                     "duration_sec":  391,
-                                                     "singers":  "S. P. Balasubrahmanyam, Swarnalatha, Rajagopal, Deva, Vairamuthu",
-                                                     "album":  "Baasha",
-                                                     "yt_id":  "XkSbvbApjoY"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "thanga_magan_indru_singanadai",
-                      "canonical_title":  "Thanga Magan Indru Singanadai",
-                      "approx_duration_sec":  310,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Thanga Magan Indru Singanadai",
-                                                     "id":  "nRiKlDxi",
-                                                     "duration_sec":  310,
-                                                     "singers":  "K.J. Yesudas, K. S. Chithra, Deva, Vairamuthu",
-                                                     "album":  "Baasha",
-                                                     "yt_id":  "ZDAgPKRPMoI"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "azhagu_azhagu_nee_nadanthal",
-                      "canonical_title":  "Azhagu Azhagu Nee Nadanthal",
-                      "approx_duration_sec":  310,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Azhagu Azhagu Nee Nadanthal",
-                                                     "id":  "GsTyznGd",
-                                                     "duration_sec":  310,
-                                                     "singers":  "S. P. Balasubrahmanyam, K. S. Chithra, Deva, Vairamuthu",
-                                                     "album":  "Baasha",
-                                                     "yt_id":  "IchIwK8w-Ko"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "auto_wala",
-                      "canonical_title":  "Auto Wala",
-                      "approx_duration_sec":  339,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Auto Wala",
-                                                     "id":  "2Zo-b8WQ",
-                                                     "duration_sec":  339,
-                                                     "singers":  "S.P. Balasubrahmanyam",
-                                                     "album":  "Baashha",
-                                                     "yt_id":  "rffoEo8111U"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "baashha_baashha",
-                      "canonical_title":  "Baashha Baashha",
-                      "approx_duration_sec":  78,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Baashha Baashha",
-                                                     "id":  "PryZXHAp",
-                                                     "duration_sec":  78,
-                                                     "singers":  "Kavita Krishnamurthy",
-                                                     "album":  "Baashha",
-                                                     "yt_id":  "l97D84O3kiE"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "chahra_hai_tera",
-                      "canonical_title":  "Chahra Hai Tera",
-                      "approx_duration_sec":  356,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Chahra Hai Tera",
-                                                     "id":  "mMucG5jP",
-                                                     "duration_sec":  356,
-                                                     "singers":  "Kumar Sanu, Poornima",
-                                                     "album":  "Baashha",
-                                                     "yt_id":  "2F5_LDUHNvI"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "chahre_pe_dhup",
-                      "canonical_title":  "Chahre Pe Dhup",
-                      "approx_duration_sec":  293,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Chahre Pe Dhup",
-                                                     "id":  "c4xnZg-S",
-                                                     "duration_sec":  293,
-                                                     "singers":  "Udit Narayan",
-                                                     "album":  "Baashha",
-                                                     "yt_id":  "G7yNBBp4WP8"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "ek_hi_chand_hai",
-                      "canonical_title":  "Ek Hi Chand Hai",
-                      "approx_duration_sec":  362,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Ek Hi Chand Hai",
-                                                     "id":  "1mT37BW7",
-                                                     "duration_sec":  362,
-                                                     "singers":  "Kavita Krishnamurthy, K.J. Yesudas",
-                                                     "album":  "Baashha",
-                                                     "yt_id":  "zQZdHCLeFwQ"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "super_style",
-                      "canonical_title":  "Super Style",
-                      "approx_duration_sec":  317,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Super Style",
-                                                     "id":  "OL3CODwu",
-                                                     "duration_sec":  317,
-                                                     "singers":  "S.P. Balasubrahmanyam",
-                                                     "album":  "Baashha",
-                                                     "yt_id":  "dK5Ar6kv8Sw"
-                                                 }
-                                   }
-                  }
-              ]
+{
+    "movie": "Baashha",
+    "movie_slug": "baashha",
+    "year": 1995,
+    "music_director": "Deva",
+    "languages": [
+        "tamil",
+        "hindi"
+    ],
+    "songs": [
+        {
+            "slug": "naa_autokaran_autokaran",
+            "canonical_title": "Naa Autokaran Autokaran",
+            "approx_duration_sec": 334,
+            "versions": {
+                "tamil": {
+                    "title": "Naa Autokaran Autokaran",
+                    "id": "mtpLO8yt",
+                    "duration_sec": 334,
+                    "singers": "S. P. Balasubrahmanyam, Deva, Vairamuthu",
+                    "album": "Baasha",
+                    "yt_id": "D9uvK28PZTQ"
+                }
+            }
+        },
+        {
+            "slug": "style_u_style_u_dhaan_idhu_super",
+            "canonical_title": "Style-U Style-U Dhaan Idhu Super",
+            "approx_duration_sec": 325,
+            "versions": {
+                "tamil": {
+                    "title": "Style-U Style-U Dhaan Idhu Super",
+                    "id": "6Ue_5ZgT",
+                    "duration_sec": 325,
+                    "singers": "S. P. Balasubrahmanyam, K. S. Chithra, Deva, Vairamuthu",
+                    "album": "Baasha",
+                    "yt_id": "kQFgv55ovAo"
+                }
+            }
+        },
+        {
+            "slug": "ra_ra_raara_ramayya",
+            "canonical_title": "Ra Ra Raara Ramayya",
+            "approx_duration_sec": 391,
+            "versions": {
+                "tamil": {
+                    "title": "Ra Ra Raara Ramayya",
+                    "id": "rJiC80aE",
+                    "duration_sec": 391,
+                    "singers": "S. P. Balasubrahmanyam, Swarnalatha, Rajagopal, Deva, Vairamuthu",
+                    "album": "Baasha",
+                    "yt_id": "XkSbvbApjoY"
+                }
+            }
+        },
+        {
+            "slug": "thanga_magan_indru_singanadai",
+            "canonical_title": "Thanga Magan Indru Singanadai",
+            "approx_duration_sec": 310,
+            "versions": {
+                "tamil": {
+                    "title": "Thanga Magan Indru Singanadai",
+                    "id": "nRiKlDxi",
+                    "duration_sec": 310,
+                    "singers": "K.J. Yesudas, K. S. Chithra, Deva, Vairamuthu",
+                    "album": "Baasha",
+                    "yt_id": "ZDAgPKRPMoI"
+                }
+            }
+        },
+        {
+            "slug": "azhagu_azhagu_nee_nadanthal",
+            "canonical_title": "Azhagu Azhagu Nee Nadanthal",
+            "approx_duration_sec": 310,
+            "versions": {
+                "tamil": {
+                    "title": "Azhagu Azhagu Nee Nadanthal",
+                    "id": "GsTyznGd",
+                    "duration_sec": 310,
+                    "singers": "S. P. Balasubrahmanyam, K. S. Chithra, Deva, Vairamuthu",
+                    "album": "Baasha",
+                    "yt_id": "IchIwK8w-Ko"
+                }
+            }
+        },
+        {
+            "slug": "auto_wala",
+            "canonical_title": "Auto Wala",
+            "approx_duration_sec": 339,
+            "versions": {
+                "hindi": {
+                    "title": "Auto Wala",
+                    "id": "2Zo-b8WQ",
+                    "duration_sec": 339,
+                    "singers": "S.P. Balasubrahmanyam",
+                    "album": "Baashha",
+                    "yt_id": "rffoEo8111U"
+                }
+            }
+        },
+        {
+            "slug": "baashha_baashha",
+            "canonical_title": "Baashha Baashha",
+            "approx_duration_sec": 78,
+            "versions": {
+                "hindi": {
+                    "title": "Baashha Baashha",
+                    "id": "PryZXHAp",
+                    "duration_sec": 78,
+                    "singers": "Kavita Krishnamurthy",
+                    "album": "Baashha",
+                    "yt_id": "l97D84O3kiE"
+                }
+            }
+        },
+        {
+            "slug": "chahra_hai_tera",
+            "canonical_title": "Chahra Hai Tera",
+            "approx_duration_sec": 356,
+            "versions": {
+                "hindi": {
+                    "title": "Chahra Hai Tera",
+                    "id": "mMucG5jP",
+                    "duration_sec": 356,
+                    "singers": "Kumar Sanu, Poornima",
+                    "album": "Baashha",
+                    "yt_id": "2F5_LDUHNvI"
+                }
+            }
+        },
+        {
+            "slug": "chahre_pe_dhup",
+            "canonical_title": "Chahre Pe Dhup",
+            "approx_duration_sec": 293,
+            "versions": {
+                "hindi": {
+                    "title": "Chahre Pe Dhup",
+                    "id": "c4xnZg-S",
+                    "duration_sec": 293,
+                    "singers": "Udit Narayan",
+                    "album": "Baashha",
+                    "yt_id": "G7yNBBp4WP8"
+                }
+            }
+        },
+        {
+            "slug": "ek_hi_chand_hai",
+            "canonical_title": "Ek Hi Chand Hai",
+            "approx_duration_sec": 362,
+            "versions": {
+                "hindi": {
+                    "title": "Ek Hi Chand Hai",
+                    "id": "1mT37BW7",
+                    "duration_sec": 362,
+                    "singers": "Kavita Krishnamurthy, K.J. Yesudas",
+                    "album": "Baashha",
+                    "yt_id": "zQZdHCLeFwQ"
+                }
+            }
+        },
+        {
+            "slug": "super_style",
+            "canonical_title": "Super Style",
+            "approx_duration_sec": 317,
+            "versions": {
+                "hindi": {
+                    "title": "Super Style",
+                    "id": "OL3CODwu",
+                    "duration_sec": 317,
+                    "singers": "S.P. Balasubrahmanyam",
+                    "album": "Baashha",
+                    "yt_id": "dK5Ar6kv8Sw"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/elW5H6nojIt51JFDyS9hfhk2bO2.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/p4y2qAeEqTBa7YImSBgV8vK3IWc.jpg",
+        "phone_covers_by_lang": {
+            "tamil": "https://image.tmdb.org/t/p/original/p4y2qAeEqTBa7YImSBgV8vK3IWc.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/rKpgiiXLYkvuY6vaVVZ4K99E0gH.jpg"
+        }
+    }
 }

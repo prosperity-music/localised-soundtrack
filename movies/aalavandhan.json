@@ -8,6 +8,16 @@
                       "hindi",
                       "telugu"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/A7UpQd14JCK0FjgfyLqYlmT8vXi.jpg",
+                    "tv_position":  "center",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/7dsfE8BOgntZgQdQuw0ofWd6tUz.jpg",
+                    "phone_covers_by_lang":  {
+                                                 "hindi":  "https://image.tmdb.org/t/p/original/iTW1BW7yz98CGszapcYydp4jr64.jpg",
+                                                 "tamil":  "https://image.tmdb.org/t/p/original/7dsfE8BOgntZgQdQuw0ofWd6tUz.jpg",
+                                                 "telugu":  "https://image.tmdb.org/t/p/original/u6C8youno9ycdYfO7DaRi01meax.jpg"
+                                             }
+                },
     "songs":  [
                   {
                       "slug":  "africa_kattu_puli",

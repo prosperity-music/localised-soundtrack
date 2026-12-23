@@ -1,180 +1,185 @@
-﻿{
-    "movie":  "Kaththi",
-    "movie_slug":  "kaththi",
-    "year":  2014,
-    "music_director":  "Anirudh Ravichander",
-    "languages":  [
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "pakkam_vanthu",
-                      "canonical_title":  "Pakkam Vanthu",
-                      "approx_duration_sec":  257,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Pakkam Vanthu",
-                                                     "id":  "XJL26NmA",
-                                                     "duration_sec":  257,
-                                                     "singers":  "Hiphop Tamizha, Anirudh Ravichander",
-                                                     "album":  "Kaththi",
-                                                     "yt_id":  "Zy_KwCohQd0"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "A Pilladekh",
-                                                      "id":  "quBn97c1",
-                                                      "duration_sec":  257,
-                                                      "singers":  "Anirudh Ravichander, Benny Dayal",
-                                                      "album":  "Kaththi (Telugu)",
-                                                      "yt_id":  "aDh_r2H3lDM"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "paalam",
-                      "canonical_title":  "Paalam",
-                      "approx_duration_sec":  312,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Paalam",
-                                                     "id":  "YTfEgfID",
-                                                     "duration_sec":  312,
-                                                     "singers":  "Madhan Karky, Anirudh Ravichander, Shankar Mahadevan, Swetha Mohan",
-                                                     "album":  "Kaththi",
-                                                     "yt_id":  "osIgJfFtG0Y"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kottu Kottu Whistel Kottle",
-                                                      "id":  "mTZJo99G",
-                                                      "duration_sec":  316,
-                                                      "singers":  "Anirudh Ravichander, Mano, Swetha Mohan",
-                                                      "album":  "Kaththi (Telugu)",
-                                                      "yt_id":  "cfj5zAV16sQ"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "selfie_pulla",
-                      "canonical_title":  "Selfie Pulla",
-                      "approx_duration_sec":  291,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Selfie Pulla",
-                                                     "id":  "456BcuDS",
-                                                     "duration_sec":  291,
-                                                     "singers":  "Vijay, Madhan Karky, Anirudh Ravichander, Sunidhi Chauhan",
-                                                     "album":  "Kaththi",
-                                                     "yt_id":  "emwl2Ejy83o"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Selfie Bomma",
-                                                      "id":  "l9H-3AAR",
-                                                      "duration_sec":  294,
-                                                      "singers":  "Anirudh Ravichander, Suchitra",
-                                                      "album":  "Kaththi (Telugu)",
-                                                      "yt_id":  "KJgS_CXS184"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "nee_yaaro",
-                      "canonical_title":  "Nee Yaaro",
-                      "approx_duration_sec":  233,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Nee Yaaro",
-                                                     "id":  "1KMfM-Q2",
-                                                     "duration_sec":  233,
-                                                     "singers":  "Pa. Vijay, Anirudh Ravichander, K.J. Yesudas",
-                                                     "album":  "Kaththi",
-                                                     "yt_id":  "O8WwOxociN8"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "aathi",
-                      "canonical_title":  "Aathi",
-                      "approx_duration_sec":  305,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Aathi",
-                                                     "id":  "i-4_CKSX",
-                                                     "duration_sec":  305,
-                                                     "singers":  "Yugabharathi, Anirudh Ravichander, Vishal Dadlani",
-                                                     "album":  "Kaththi",
-                                                     "yt_id":  "05GTf2PggOs"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kathi Lanti",
-                                                      "id":  "a-J37hL8",
-                                                      "duration_sec":  305,
-                                                      "singers":  "Anirudh Ravichander, Karthik",
-                                                      "album":  "Kaththi (Telugu)",
-                                                      "yt_id":  "lid97DLYHYM"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kaththi_theme_the_sword_of_destiny",
-                      "canonical_title":  "Kaththi Theme The Sword of Destiny",
-                      "approx_duration_sec":  62,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kaththi Theme The Sword of Destiny",
-                                                     "id":  "7yKbdq2l",
-                                                     "duration_sec":  62,
-                                                     "singers":  "Anirudh Ravichander",
-                                                     "album":  "Kaththi",
-                                                     "yt_id":  "6dXn9PQbfUM"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kaththi Theme The Sword of Destiny",
-                                                      "id":  "EpwaRgfJ",
-                                                      "duration_sec":  62,
-                                                      "singers":  "Anirudh Ravichander",
-                                                      "album":  "Kaththi (Telugu)",
-                                                      "yt_id":  "IWK64oSlY74"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "bad_eyes_villain_theme",
-                      "canonical_title":  "Bad Eyes Villain Theme",
-                      "approx_duration_sec":  88,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Bad Eyes Villain Theme",
-                                                     "id":  "qW-83fHK",
-                                                     "duration_sec":  88,
-                                                     "singers":  "Anirudh Ravichander",
-                                                     "album":  "Kaththi",
-                                                     "yt_id":  "ghR8TvQ5vsI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Bad Eyes Villain Theme",
-                                                      "id":  "GWB3HZWV",
-                                                      "duration_sec":  88,
-                                                      "singers":  "Anirudh Ravichander",
-                                                      "album":  "Kaththi (Telugu)",
-                                                      "yt_id":  "lysY3OlqNJk"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "ye_kadupu_panto",
-                      "canonical_title":  "Ye Kadupu Panto",
-                      "approx_duration_sec":  239,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Ye Kadupu Panto",
-                                                      "id":  "zvZbH_6H",
-                                                      "duration_sec":  239,
-                                                      "singers":  "Anirudh Ravichander, Vijay Yesudas",
-                                                      "album":  "Kaththi (Telugu)",
-                                                      "yt_id":  "JuaVvWBK7VA"
-                                                  }
-                                   }
-                  }
-              ]
+{
+    "movie": "Kaththi",
+    "movie_slug": "kaththi",
+    "year": 2014,
+    "music_director": "Anirudh Ravichander",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "pakkam_vanthu",
+            "canonical_title": "Pakkam Vanthu",
+            "approx_duration_sec": 257,
+            "versions": {
+                "tamil": {
+                    "title": "Pakkam Vanthu",
+                    "id": "XJL26NmA",
+                    "duration_sec": 257,
+                    "singers": "Hiphop Tamizha, Anirudh Ravichander",
+                    "album": "Kaththi",
+                    "yt_id": "Zy_KwCohQd0"
+                },
+                "telugu": {
+                    "title": "A Pilladekh",
+                    "id": "quBn97c1",
+                    "duration_sec": 257,
+                    "singers": "Anirudh Ravichander, Benny Dayal",
+                    "album": "Kaththi (Telugu)",
+                    "yt_id": "aDh_r2H3lDM"
+                }
+            }
+        },
+        {
+            "slug": "paalam",
+            "canonical_title": "Paalam",
+            "approx_duration_sec": 312,
+            "versions": {
+                "tamil": {
+                    "title": "Paalam",
+                    "id": "YTfEgfID",
+                    "duration_sec": 312,
+                    "singers": "Madhan Karky, Anirudh Ravichander, Shankar Mahadevan, Swetha Mohan",
+                    "album": "Kaththi",
+                    "yt_id": "osIgJfFtG0Y"
+                },
+                "telugu": {
+                    "title": "Kottu Kottu Whistel Kottle",
+                    "id": "mTZJo99G",
+                    "duration_sec": 316,
+                    "singers": "Anirudh Ravichander, Mano, Swetha Mohan",
+                    "album": "Kaththi (Telugu)",
+                    "yt_id": "cfj5zAV16sQ"
+                }
+            }
+        },
+        {
+            "slug": "selfie_pulla",
+            "canonical_title": "Selfie Pulla",
+            "approx_duration_sec": 291,
+            "versions": {
+                "tamil": {
+                    "title": "Selfie Pulla",
+                    "id": "456BcuDS",
+                    "duration_sec": 291,
+                    "singers": "Vijay, Madhan Karky, Anirudh Ravichander, Sunidhi Chauhan",
+                    "album": "Kaththi",
+                    "yt_id": "emwl2Ejy83o"
+                },
+                "telugu": {
+                    "title": "Selfie Bomma",
+                    "id": "l9H-3AAR",
+                    "duration_sec": 294,
+                    "singers": "Anirudh Ravichander, Suchitra",
+                    "album": "Kaththi (Telugu)",
+                    "yt_id": "KJgS_CXS184"
+                }
+            }
+        },
+        {
+            "slug": "nee_yaaro",
+            "canonical_title": "Nee Yaaro",
+            "approx_duration_sec": 233,
+            "versions": {
+                "tamil": {
+                    "title": "Nee Yaaro",
+                    "id": "1KMfM-Q2",
+                    "duration_sec": 233,
+                    "singers": "Pa. Vijay, Anirudh Ravichander, K.J. Yesudas",
+                    "album": "Kaththi",
+                    "yt_id": "O8WwOxociN8"
+                }
+            }
+        },
+        {
+            "slug": "aathi",
+            "canonical_title": "Aathi",
+            "approx_duration_sec": 305,
+            "versions": {
+                "tamil": {
+                    "title": "Aathi",
+                    "id": "i-4_CKSX",
+                    "duration_sec": 305,
+                    "singers": "Yugabharathi, Anirudh Ravichander, Vishal Dadlani",
+                    "album": "Kaththi",
+                    "yt_id": "05GTf2PggOs"
+                },
+                "telugu": {
+                    "title": "Kathi Lanti",
+                    "id": "a-J37hL8",
+                    "duration_sec": 305,
+                    "singers": "Anirudh Ravichander, Karthik",
+                    "album": "Kaththi (Telugu)",
+                    "yt_id": "lid97DLYHYM"
+                }
+            }
+        },
+        {
+            "slug": "kaththi_theme_the_sword_of_destiny",
+            "canonical_title": "Kaththi Theme The Sword of Destiny",
+            "approx_duration_sec": 62,
+            "versions": {
+                "tamil": {
+                    "title": "Kaththi Theme The Sword of Destiny",
+                    "id": "7yKbdq2l",
+                    "duration_sec": 62,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Kaththi",
+                    "yt_id": "6dXn9PQbfUM"
+                },
+                "telugu": {
+                    "title": "Kaththi Theme The Sword of Destiny",
+                    "id": "EpwaRgfJ",
+                    "duration_sec": 62,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Kaththi (Telugu)",
+                    "yt_id": "IWK64oSlY74"
+                }
+            }
+        },
+        {
+            "slug": "bad_eyes_villain_theme",
+            "canonical_title": "Bad Eyes Villain Theme",
+            "approx_duration_sec": 88,
+            "versions": {
+                "tamil": {
+                    "title": "Bad Eyes Villain Theme",
+                    "id": "qW-83fHK",
+                    "duration_sec": 88,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Kaththi",
+                    "yt_id": "ghR8TvQ5vsI"
+                },
+                "telugu": {
+                    "title": "Bad Eyes Villain Theme",
+                    "id": "GWB3HZWV",
+                    "duration_sec": 88,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Kaththi (Telugu)",
+                    "yt_id": "lysY3OlqNJk"
+                }
+            }
+        },
+        {
+            "slug": "ye_kadupu_panto",
+            "canonical_title": "Ye Kadupu Panto",
+            "approx_duration_sec": 239,
+            "versions": {
+                "telugu": {
+                    "title": "Ye Kadupu Panto",
+                    "id": "zvZbH_6H",
+                    "duration_sec": 239,
+                    "singers": "Anirudh Ravichander, Vijay Yesudas",
+                    "album": "Kaththi (Telugu)",
+                    "yt_id": "JuaVvWBK7VA"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/iOnnXN8XPMWrh7flteI1mCftYBZ.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/y8hvai0Y96Fz1yqyvtAG0hnATuZ.jpg"
+    }
 }

@@ -1,263 +1,268 @@
 {
-    "movie":  "Rangeela",
-    "movie_slug":  "rangeela",
-    "year":  1995,
-    "music_director":  "A. R. Rahman",
-    "languages":  [
-                      "hindi",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "hai_rama",
-                      "canonical_title":  "Hai Rama",
-                      "approx_duration_sec":  407,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Hai Rama",
-                                                     "id":  "X5NTopqu",
-                                                     "duration_sec":  407,
-                                                     "singers":  "A.R. Rahman, Hariharan, Swarnalatha, Mehboob",
-                                                     "album":  "Rangeela",
-                                                     "yt_id":  "KQUS-phhM0Y"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Hai Rama",
-                                                     "id":  "FdgZddWC",
-                                                     "duration_sec":  406,
-                                                     "singers":  "Hariharan, Swarnalatha",
-                                                     "album":  "Rangeela",
-                                                     "yt_id":  "oCns_sFVBT0"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Hai Rama",
-                                                      "id":  "4DkLXsxo",
-                                                      "duration_sec":  409,
-                                                      "singers":  "Hariharan, Swarnalatha",
-                                                      "album":  "Rangeli",
-                                                      "yt_id":  "tE8eoRfJjDE"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kya_kare_kya_na_kare",
-                      "canonical_title":  "Kya Kare Kya Na Kare",
-                      "approx_duration_sec":  343,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Kya Kare Kya Na Kare",
-                                                     "id":  "3s1R7g7t",
-                                                     "duration_sec":  343,
-                                                     "singers":  "A.R. Rahman, Udit Narayan, Mehboob",
-                                                     "album":  "Rangeela",
-                                                     "yt_id":  "q8RvuxzJc6s"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Kamban Shelly",
-                                                     "id":  "cZkXWLCP",
-                                                     "duration_sec":  340,
-                                                     "singers":  "S. P. Balasubramaniam",
-                                                     "album":  "Rangeela",
-                                                     "yt_id":  "pg6t1jtfoh4"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Yemi Cheyyavachu",
-                                                      "id":  "ZCO2pUjV",
-                                                      "duration_sec":  341,
-                                                      "singers":  "Mano",
-                                                      "album":  "Rangeli",
-                                                      "yt_id":  "K2lqJyAOZXs"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "mangta_hai_kya",
-                      "canonical_title":  "Mangta Hai Kya",
-                      "approx_duration_sec":  406,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Mangta Hai Kya",
-                                                     "id":  "R-9QxGq7",
-                                                     "duration_sec":  406,
-                                                     "singers":  "A.R. Rahman, Shweta Shetty, Mehboob",
-                                                     "album":  "Rangeela",
-                                                     "yt_id":  "gB2gnujkHbY"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Iyaiyo Kanava",
-                                                     "id":  "2L33YEQz",
-                                                     "duration_sec":  405,
-                                                     "singers":  "A.R.RAHMAN, Anupama",
-                                                     "album":  "Rangeela",
-                                                     "yt_id":  "ZchWVw2PhA4"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Aiyayo",
-                                                      "id":  "Y5DR4Hrd",
-                                                      "duration_sec":  405,
-                                                      "singers":  "A.R. Rahman, Annupamaa",
-                                                      "album":  "Rangeli",
-                                                      "yt_id":  "YjYYv1ZDgfI"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "pyaar_yeh_jaane_kaise",
-                      "canonical_title":  "Pyaar Yeh Jaane Kaise",
-                      "approx_duration_sec":  299,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Pyaar Yeh Jaane Kaise",
-                                                     "id":  "LsVTqLFS",
-                                                     "duration_sec":  299,
-                                                     "singers":  "A.R. Rahman, Suresh Wadkar, Kavita Krishnamurthy, Mehboob",
-                                                     "album":  "Rangeela",
-                                                     "yt_id":  "DwkTheE0noA"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Khadhalae",
-                                                     "id":  "2j18ZDjh",
-                                                     "duration_sec":  306,
-                                                     "singers":  "Unnikrishnan, Kavitha Krishnamurty",
-                                                     "album":  "Rangeela",
-                                                     "yt_id":  "IV3uKf5d6uo"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Yemito Yemo",
-                                                      "id":  "E51yaxN7",
-                                                      "duration_sec":  298,
-                                                      "singers":  "Hariharan, Kavita Krishnamurthy",
-                                                      "album":  "Rangeli",
-                                                      "yt_id":  "ZSajcIkzGL8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "rangeela_re",
-                      "canonical_title":  "Rangeela Re",
-                      "approx_duration_sec":  334,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Rangeela Re",
-                                                     "id":  "0N_0v-RN",
-                                                     "duration_sec":  334,
-                                                     "singers":  "A.R. Rahman, Asha Bhosle, Aditya Narayan, Mehboob",
-                                                     "album":  "Rangeela",
-                                                     "yt_id":  "rsHRdLO4nYo"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Rangeela Rangeela",
-                                                     "id":  "VTpHnKWB",
-                                                     "duration_sec":  316,
-                                                     "singers":  "Sujatha Mohan",
-                                                     "album":  "Rangeela",
-                                                     "yt_id":  "4DZcfncTdMI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Yaayire",
-                                                      "id":  "2Truf2P1",
-                                                      "duration_sec":  311,
-                                                      "singers":  "S. Janaki",
-                                                      "album":  "Rangeli",
-                                                      "yt_id":  "F385gwDHcJ8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "tanha_tanha_yahan_pe_jeena",
-                      "canonical_title":  "Tanha Tanha Yahan Pe Jeena",
-                      "approx_duration_sec":  336,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Tanha Tanha Yahan Pe Jeena",
-                                                     "id":  "i0ljwK5q",
-                                                     "duration_sec":  336,
-                                                     "singers":  "A.R. Rahman, Asha Bhosle, Mehboob",
-                                                     "album":  "Rangeela",
-                                                     "yt_id":  "t01xy30jZ7A"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Thaniae Thaniae",
-                                                     "id":  "lghAvRak",
-                                                     "duration_sec":  333,
-                                                     "singers":  "S. Janaki",
-                                                     "album":  "Rangeela",
-                                                     "yt_id":  "YLtHC0epGfg"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Yepudokapudu Kalanthu",
-                                                      "id":  "b9R6hmEj",
-                                                      "duration_sec":  333,
-                                                      "singers":  "S. Janaki",
-                                                      "album":  "Rangeli",
-                                                      "yt_id":  "LZTPIWGhfzs"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "spirit_of_rangeela_instrumental",
-                      "canonical_title":  "Spirit Of Rangeela (Instrumental)",
-                      "approx_duration_sec":  180,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Spirit Of Rangeela (Instrumental)",
-                                                     "id":  "CzeJoqZR",
-                                                     "duration_sec":  180,
-                                                     "singers":  "A.R. Rahman",
-                                                     "album":  "Rangeela",
-                                                     "yt_id":  "PQg7stCB_-I"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Spirit Of Rangeela",
-                                                     "id":  "ldzyrPM1",
-                                                     "duration_sec":  182,
-                                                     "singers":  "A.R.Rahman",
-                                                     "album":  "Rangeela",
-                                                     "yt_id":  "jRHvgvQ3D1w"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Dinakatha",
-                                                      "id":  "ghmlimBm",
-                                                      "duration_sec":  181,
-                                                      "singers":  "Annupamaa",
-                                                      "album":  "Rangeli",
-                                                      "yt_id":  "Ilid7Uq6l3w"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "yaaron_sun_lo_zara",
-                      "canonical_title":  "Yaaron Sun Lo Zara",
-                      "approx_duration_sec":  354,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Yaaron Sun Lo Zara",
-                                                     "id":  "kZVNjwyv",
-                                                     "duration_sec":  354,
-                                                     "singers":  "A.R. Rahman, Udit Narayan, K. S. Chithra, Mehboob",
-                                                     "album":  "Rangeela",
-                                                     "yt_id":  "gSzWH7lI-Wo"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "hai_rama_remix",
-                      "canonical_title":  "Hai Rama (Remix)",
-                      "approx_duration_sec":  156,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Hai Rama (Remix)",
-                                                     "id":  "4KRZEwaE",
-                                                     "duration_sec":  156,
-                                                     "singers":  "A.R. Rahman, Hariharan, Swarnalatha, Mehboob",
-                                                     "album":  "Rangeela",
-                                                     "yt_id":  "ZZKvHo-lRKk",
-                                                     "alt_yt_ids":  [
-                                                                        "kXk2XJ-jQAU"
-                                                                    ]
-                                                 }
-                                   }
-                  }
-              ]
+    "movie": "Rangeela",
+    "movie_slug": "rangeela",
+    "year": 1995,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "hindi",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "hai_rama",
+            "canonical_title": "Hai Rama",
+            "approx_duration_sec": 407,
+            "versions": {
+                "hindi": {
+                    "title": "Hai Rama",
+                    "id": "X5NTopqu",
+                    "duration_sec": 407,
+                    "singers": "A.R. Rahman, Hariharan, Swarnalatha, Mehboob",
+                    "album": "Rangeela",
+                    "yt_id": "KQUS-phhM0Y"
+                },
+                "tamil": {
+                    "title": "Hai Rama",
+                    "id": "FdgZddWC",
+                    "duration_sec": 406,
+                    "singers": "Hariharan, Swarnalatha",
+                    "album": "Rangeela",
+                    "yt_id": "oCns_sFVBT0"
+                },
+                "telugu": {
+                    "title": "Hai Rama",
+                    "id": "4DkLXsxo",
+                    "duration_sec": 409,
+                    "singers": "Hariharan, Swarnalatha",
+                    "album": "Rangeli",
+                    "yt_id": "tE8eoRfJjDE"
+                }
+            }
+        },
+        {
+            "slug": "kya_kare_kya_na_kare",
+            "canonical_title": "Kya Kare Kya Na Kare",
+            "approx_duration_sec": 343,
+            "versions": {
+                "hindi": {
+                    "title": "Kya Kare Kya Na Kare",
+                    "id": "3s1R7g7t",
+                    "duration_sec": 343,
+                    "singers": "A.R. Rahman, Udit Narayan, Mehboob",
+                    "album": "Rangeela",
+                    "yt_id": "q8RvuxzJc6s"
+                },
+                "tamil": {
+                    "title": "Kamban Shelly",
+                    "id": "cZkXWLCP",
+                    "duration_sec": 340,
+                    "singers": "S. P. Balasubramaniam",
+                    "album": "Rangeela",
+                    "yt_id": "pg6t1jtfoh4"
+                },
+                "telugu": {
+                    "title": "Yemi Cheyyavachu",
+                    "id": "ZCO2pUjV",
+                    "duration_sec": 341,
+                    "singers": "Mano",
+                    "album": "Rangeli",
+                    "yt_id": "K2lqJyAOZXs"
+                }
+            }
+        },
+        {
+            "slug": "mangta_hai_kya",
+            "canonical_title": "Mangta Hai Kya",
+            "approx_duration_sec": 406,
+            "versions": {
+                "hindi": {
+                    "title": "Mangta Hai Kya",
+                    "id": "R-9QxGq7",
+                    "duration_sec": 406,
+                    "singers": "A.R. Rahman, Shweta Shetty, Mehboob",
+                    "album": "Rangeela",
+                    "yt_id": "gB2gnujkHbY"
+                },
+                "tamil": {
+                    "title": "Iyaiyo Kanava",
+                    "id": "2L33YEQz",
+                    "duration_sec": 405,
+                    "singers": "A.R.RAHMAN, Anupama",
+                    "album": "Rangeela",
+                    "yt_id": "ZchWVw2PhA4"
+                },
+                "telugu": {
+                    "title": "Aiyayo",
+                    "id": "Y5DR4Hrd",
+                    "duration_sec": 405,
+                    "singers": "A.R. Rahman, Annupamaa",
+                    "album": "Rangeli",
+                    "yt_id": "YjYYv1ZDgfI"
+                }
+            }
+        },
+        {
+            "slug": "pyaar_yeh_jaane_kaise",
+            "canonical_title": "Pyaar Yeh Jaane Kaise",
+            "approx_duration_sec": 299,
+            "versions": {
+                "hindi": {
+                    "title": "Pyaar Yeh Jaane Kaise",
+                    "id": "LsVTqLFS",
+                    "duration_sec": 299,
+                    "singers": "A.R. Rahman, Suresh Wadkar, Kavita Krishnamurthy, Mehboob",
+                    "album": "Rangeela",
+                    "yt_id": "DwkTheE0noA"
+                },
+                "tamil": {
+                    "title": "Khadhalae",
+                    "id": "2j18ZDjh",
+                    "duration_sec": 306,
+                    "singers": "Unnikrishnan, Kavitha Krishnamurty",
+                    "album": "Rangeela",
+                    "yt_id": "IV3uKf5d6uo"
+                },
+                "telugu": {
+                    "title": "Yemito Yemo",
+                    "id": "E51yaxN7",
+                    "duration_sec": 298,
+                    "singers": "Hariharan, Kavita Krishnamurthy",
+                    "album": "Rangeli",
+                    "yt_id": "ZSajcIkzGL8"
+                }
+            }
+        },
+        {
+            "slug": "rangeela_re",
+            "canonical_title": "Rangeela Re",
+            "approx_duration_sec": 334,
+            "versions": {
+                "hindi": {
+                    "title": "Rangeela Re",
+                    "id": "0N_0v-RN",
+                    "duration_sec": 334,
+                    "singers": "A.R. Rahman, Asha Bhosle, Aditya Narayan, Mehboob",
+                    "album": "Rangeela",
+                    "yt_id": "rsHRdLO4nYo"
+                },
+                "tamil": {
+                    "title": "Rangeela Rangeela",
+                    "id": "VTpHnKWB",
+                    "duration_sec": 316,
+                    "singers": "Sujatha Mohan",
+                    "album": "Rangeela",
+                    "yt_id": "4DZcfncTdMI"
+                },
+                "telugu": {
+                    "title": "Yaayire",
+                    "id": "2Truf2P1",
+                    "duration_sec": 311,
+                    "singers": "S. Janaki",
+                    "album": "Rangeli",
+                    "yt_id": "F385gwDHcJ8"
+                }
+            }
+        },
+        {
+            "slug": "tanha_tanha_yahan_pe_jeena",
+            "canonical_title": "Tanha Tanha Yahan Pe Jeena",
+            "approx_duration_sec": 336,
+            "versions": {
+                "hindi": {
+                    "title": "Tanha Tanha Yahan Pe Jeena",
+                    "id": "i0ljwK5q",
+                    "duration_sec": 336,
+                    "singers": "A.R. Rahman, Asha Bhosle, Mehboob",
+                    "album": "Rangeela",
+                    "yt_id": "t01xy30jZ7A"
+                },
+                "tamil": {
+                    "title": "Thaniae Thaniae",
+                    "id": "lghAvRak",
+                    "duration_sec": 333,
+                    "singers": "S. Janaki",
+                    "album": "Rangeela",
+                    "yt_id": "YLtHC0epGfg"
+                },
+                "telugu": {
+                    "title": "Yepudokapudu Kalanthu",
+                    "id": "b9R6hmEj",
+                    "duration_sec": 333,
+                    "singers": "S. Janaki",
+                    "album": "Rangeli",
+                    "yt_id": "LZTPIWGhfzs"
+                }
+            }
+        },
+        {
+            "slug": "spirit_of_rangeela_instrumental",
+            "canonical_title": "Spirit Of Rangeela (Instrumental)",
+            "approx_duration_sec": 180,
+            "versions": {
+                "hindi": {
+                    "title": "Spirit Of Rangeela (Instrumental)",
+                    "id": "CzeJoqZR",
+                    "duration_sec": 180,
+                    "singers": "A.R. Rahman",
+                    "album": "Rangeela",
+                    "yt_id": "PQg7stCB_-I"
+                },
+                "tamil": {
+                    "title": "Spirit Of Rangeela",
+                    "id": "ldzyrPM1",
+                    "duration_sec": 182,
+                    "singers": "A.R.Rahman",
+                    "album": "Rangeela",
+                    "yt_id": "jRHvgvQ3D1w"
+                },
+                "telugu": {
+                    "title": "Dinakatha",
+                    "id": "ghmlimBm",
+                    "duration_sec": 181,
+                    "singers": "Annupamaa",
+                    "album": "Rangeli",
+                    "yt_id": "Ilid7Uq6l3w"
+                }
+            }
+        },
+        {
+            "slug": "yaaron_sun_lo_zara",
+            "canonical_title": "Yaaron Sun Lo Zara",
+            "approx_duration_sec": 354,
+            "versions": {
+                "hindi": {
+                    "title": "Yaaron Sun Lo Zara",
+                    "id": "kZVNjwyv",
+                    "duration_sec": 354,
+                    "singers": "A.R. Rahman, Udit Narayan, K. S. Chithra, Mehboob",
+                    "album": "Rangeela",
+                    "yt_id": "gSzWH7lI-Wo"
+                }
+            }
+        },
+        {
+            "slug": "hai_rama_remix",
+            "canonical_title": "Hai Rama (Remix)",
+            "approx_duration_sec": 156,
+            "versions": {
+                "hindi": {
+                    "title": "Hai Rama (Remix)",
+                    "id": "4KRZEwaE",
+                    "duration_sec": 156,
+                    "singers": "A.R. Rahman, Hariharan, Swarnalatha, Mehboob",
+                    "album": "Rangeela",
+                    "yt_id": "ZZKvHo-lRKk",
+                    "alt_yt_ids": [
+                        "kXk2XJ-jQAU"
+                    ]
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/fd3aBqqVVccXUZfxcPRqdeN4x2I.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/tw2rqOJeuAV4izVoeGxtIPjeZQT.jpg"
+    }
 }

@@ -1,203 +1,208 @@
 {
-    "movie":  "Bade Miyan Chote Miyan",
-    "movie_slug":  "bade_miyan_chote_miyan",
-    "year":  2024,
-    "music_director":  "Vishal Mishra",
-    "languages":  [
-                      "hindi",
-                      "kannada",
-                      "malayalam",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "bade_miyan_chote_miyan_title_track",
-                      "canonical_title":  "Bade Miyan Chote Miyan Title Track",
-                      "approx_duration_sec":  159,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Bade Miyan Chote Miyan Title Track",
-                                                     "id":  "a2h-fIN2",
-                                                     "duration_sec":  159,
-                                                     "singers":  "Vishal Mishra, Anirudh Ravichander, Irshad Kamil",
-                                                     "album":  "Bade Miyan Chote Miyan (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "ovK-9hXK0z8"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Bade Miyan Chote Miyan Title Track",
-                                                       "id":  "b7JvESZ_",
-                                                       "duration_sec":  159,
-                                                       "singers":  "Vishal Mishra, Aniruddha Sastry, Abhishek M R, Hrushikesh B R",
-                                                       "album":  "Bade Miyan Chote Miyan - Kannada",
-                                                       "yt_id":  "pl_fzz2pgsY"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Bade Miyan Chote Miyan Title Track",
-                                                         "id":  "zqKpaBNR",
-                                                         "duration_sec":  159,
-                                                         "singers":  "Vishal Mishra, Manu Vardhan, Santhosh, Hafis",
-                                                         "album":  "Bade Miyan Chote Miyan - Malayalam",
-                                                         "yt_id":  "dJV_v6meGMY"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Bade Miyan Chote Miyan Title Track",
-                                                     "id":  "7pi2zsLX",
-                                                     "duration_sec":  159,
-                                                     "singers":  "Vishal Mishra, Deepak Blue, Sarath Santosh",
-                                                     "album":  "Bade Miyan Chote Miyan - Tamil",
-                                                     "yt_id":  "lcGgsj7grMM"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Bade Miyan Chote Miyan Title Track",
-                                                      "id":  "SC3j-dL6",
-                                                      "duration_sec":  159,
-                                                      "singers":  "Sarath Santosh, Vishal Mishra, Deepak Blue",
-                                                      "album":  "Bade Miyan Chote Miyan - Telugu",
-                                                      "yt_id":  "KQjxeqDl2O8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "mast_malang_jhoom",
-                      "canonical_title":  "Mast Malang Jhoom",
-                      "approx_duration_sec":  200,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Mast Malang Jhoom",
-                                                     "id":  "O0LCabOK",
-                                                     "duration_sec":  200,
-                                                     "singers":  "Vishal Mishra, Arijit Singh, Nikhita Gandhi, Irshad Kamil",
-                                                     "album":  "Bade Miyan Chote Miyan (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "QoXwBD44O4E"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Mast Malang Jhoom",
-                                                       "id":  "_crX7-FQ",
-                                                       "duration_sec":  200,
-                                                       "singers":  "Vishal Mishra, Aniruddha Sastry, Madhwesh Bharadwaj, Surabhi Bharadwaj",
-                                                       "album":  "Bade Miyan Chote Miyan - Kannada",
-                                                       "yt_id":  "GXKB-AiJaRs"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Mast Malang Jhoom",
-                                                         "id":  "SyXfvX3o",
-                                                         "duration_sec":  200,
-                                                         "singers":  "Vishal Mishra, Manu Vardhan, Jaasim, Athira Janakan",
-                                                         "album":  "Bade Miyan Chote Miyan - Malayalam",
-                                                         "yt_id":  "F6V3-HxYA9o"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Mast Malang Jhoom",
-                                                     "id":  "o4BnHZtK",
-                                                     "duration_sec":  200,
-                                                     "singers":  "Vishal Mishra, Deepak Blue, Sarath Santosh, Reshma Shyam, Madhurakavi",
-                                                     "album":  "Bade Miyan Chote Miyan - Tamil",
-                                                     "yt_id":  "8oK3qPZtFG4"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Mast Malang Jhoom",
-                                                      "id":  "YqItLusH",
-                                                      "duration_sec":  200,
-                                                      "singers":  "Deepak Blue, Sarath Santosh, Reshma Shyam, Vishal Mishra",
-                                                      "album":  "Bade Miyan Chote Miyan - Telugu",
-                                                      "yt_id":  "CTv5Ut9Txsc"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "wallah_habibi",
-                      "canonical_title":  "Wallah Habibi",
-                      "approx_duration_sec":  161,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Wallah Habibi",
-                                                     "id":  "lvD1OZpw",
-                                                     "duration_sec":  161,
-                                                     "singers":  "Vishal Mishra, Vishal Dadlani, Dipakshi Kalita, Irshad Kamil",
-                                                     "album":  "Bade Miyan Chote Miyan (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "pra6Zho7_0k"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Wallah Habibi",
-                                                       "id":  "0wNg4sfd",
-                                                       "duration_sec":  157,
-                                                       "singers":  "Aniruddha Sastry, Vishal Mishra, Supreeth Phalguna, Prithwi Bhat",
-                                                       "album":  "Bade Miyan Chote Miyan - Kannada",
-                                                       "yt_id":  "3K7x7Vp_eDk"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Wallah Habibi",
-                                                         "id":  "lhCfpiQX",
-                                                         "duration_sec":  157,
-                                                         "singers":  "Vishal Mishra, Vishnu Vardhan, Jaasim, Anila Rajeev",
-                                                         "album":  "Bade Miyan Chote Miyan - Malayalam",
-                                                         "yt_id":  "Gct2D26lZ2g"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Wallah Habibi",
-                                                     "id":  "QqJKlaWI",
-                                                     "duration_sec":  157,
-                                                     "singers":  "Vishal Mishra, Deepak Blue, Sarath Santosh, Deepthi Suresh",
-                                                     "album":  "Bade Miyan Chote Miyan - Tamil",
-                                                     "yt_id":  "mrnA_Nqc6vM"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Wallah Habibi",
-                                                      "id":  "dMWHGmMT",
-                                                      "duration_sec":  157,
-                                                      "singers":  "Deepak Blue, Sarath Santosh, Deepthi Suresh, Vishal Mishra",
-                                                      "album":  "Bade Miyan Chote Miyan - Telugu",
-                                                      "yt_id":  "pUpKoUsOIPI"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "rang_ishq_ka",
-                      "canonical_title":  "Rang Ishq Ka",
-                      "approx_duration_sec":  199,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Rang Ishq Ka",
-                                                     "id":  "0yIv6AGv",
-                                                     "duration_sec":  199,
-                                                     "singers":  "Vishal Mishra, Irshad Kamil",
-                                                     "album":  "Bade Miyan Chote Miyan (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "jWWAoRNwNso"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Rang Ishq Ka",
-                                                       "id":  "itURqv3-",
-                                                       "duration_sec":  199,
-                                                       "singers":  "Aniruddha Sastry, Vishal Mishra",
-                                                       "album":  "Bade Miyan Chote Miyan - Kannada",
-                                                       "yt_id":  "fuL9WdRhlE0"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Rang Ishq Ka",
-                                                         "id":  "_JU22CK7",
-                                                         "duration_sec":  199,
-                                                         "singers":  "Vishal Mishra, Jaasim",
-                                                         "album":  "Bade Miyan Chote Miyan - Malayalam",
-                                                         "yt_id":  "SAspZb4A0yU"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Rang Ishq Ka",
-                                                     "id":  "IGx_vkxK",
-                                                     "duration_sec":  199,
-                                                     "singers":  "Vishal Mishra, Sarath Santosh",
-                                                     "album":  "Bade Miyan Chote Miyan - Tamil",
-                                                     "yt_id":  "4BWQRzZeBwk"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Rang Ishq Ka",
-                                                      "id":  "FE-I1_3m",
-                                                      "duration_sec":  199,
-                                                      "singers":  "Vishal Mishra, Sarath Santosh",
-                                                      "album":  "Bade Miyan Chote Miyan - Telugu",
-                                                      "yt_id":  "hUXFTpNc_HI"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Bade Miyan Chote Miyan",
+    "movie_slug": "bade_miyan_chote_miyan",
+    "year": 2024,
+    "music_director": "Vishal Mishra",
+    "languages": [
+        "hindi",
+        "kannada",
+        "malayalam",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "bade_miyan_chote_miyan_title_track",
+            "canonical_title": "Bade Miyan Chote Miyan Title Track",
+            "approx_duration_sec": 159,
+            "versions": {
+                "hindi": {
+                    "title": "Bade Miyan Chote Miyan Title Track",
+                    "id": "a2h-fIN2",
+                    "duration_sec": 159,
+                    "singers": "Vishal Mishra, Anirudh Ravichander, Irshad Kamil",
+                    "album": "Bade Miyan Chote Miyan (Original Motion Picture Soundtrack)",
+                    "yt_id": "ovK-9hXK0z8"
+                },
+                "kannada": {
+                    "title": "Bade Miyan Chote Miyan Title Track",
+                    "id": "b7JvESZ_",
+                    "duration_sec": 159,
+                    "singers": "Vishal Mishra, Aniruddha Sastry, Abhishek M R, Hrushikesh B R",
+                    "album": "Bade Miyan Chote Miyan - Kannada",
+                    "yt_id": "pl_fzz2pgsY"
+                },
+                "malayalam": {
+                    "title": "Bade Miyan Chote Miyan Title Track",
+                    "id": "zqKpaBNR",
+                    "duration_sec": 159,
+                    "singers": "Vishal Mishra, Manu Vardhan, Santhosh, Hafis",
+                    "album": "Bade Miyan Chote Miyan - Malayalam",
+                    "yt_id": "dJV_v6meGMY"
+                },
+                "tamil": {
+                    "title": "Bade Miyan Chote Miyan Title Track",
+                    "id": "7pi2zsLX",
+                    "duration_sec": 159,
+                    "singers": "Vishal Mishra, Deepak Blue, Sarath Santosh",
+                    "album": "Bade Miyan Chote Miyan - Tamil",
+                    "yt_id": "lcGgsj7grMM"
+                },
+                "telugu": {
+                    "title": "Bade Miyan Chote Miyan Title Track",
+                    "id": "SC3j-dL6",
+                    "duration_sec": 159,
+                    "singers": "Sarath Santosh, Vishal Mishra, Deepak Blue",
+                    "album": "Bade Miyan Chote Miyan - Telugu",
+                    "yt_id": "KQjxeqDl2O8"
+                }
+            }
+        },
+        {
+            "slug": "mast_malang_jhoom",
+            "canonical_title": "Mast Malang Jhoom",
+            "approx_duration_sec": 200,
+            "versions": {
+                "hindi": {
+                    "title": "Mast Malang Jhoom",
+                    "id": "O0LCabOK",
+                    "duration_sec": 200,
+                    "singers": "Vishal Mishra, Arijit Singh, Nikhita Gandhi, Irshad Kamil",
+                    "album": "Bade Miyan Chote Miyan (Original Motion Picture Soundtrack)",
+                    "yt_id": "QoXwBD44O4E"
+                },
+                "kannada": {
+                    "title": "Mast Malang Jhoom",
+                    "id": "_crX7-FQ",
+                    "duration_sec": 200,
+                    "singers": "Vishal Mishra, Aniruddha Sastry, Madhwesh Bharadwaj, Surabhi Bharadwaj",
+                    "album": "Bade Miyan Chote Miyan - Kannada",
+                    "yt_id": "GXKB-AiJaRs"
+                },
+                "malayalam": {
+                    "title": "Mast Malang Jhoom",
+                    "id": "SyXfvX3o",
+                    "duration_sec": 200,
+                    "singers": "Vishal Mishra, Manu Vardhan, Jaasim, Athira Janakan",
+                    "album": "Bade Miyan Chote Miyan - Malayalam",
+                    "yt_id": "F6V3-HxYA9o"
+                },
+                "tamil": {
+                    "title": "Mast Malang Jhoom",
+                    "id": "o4BnHZtK",
+                    "duration_sec": 200,
+                    "singers": "Vishal Mishra, Deepak Blue, Sarath Santosh, Reshma Shyam, Madhurakavi",
+                    "album": "Bade Miyan Chote Miyan - Tamil",
+                    "yt_id": "8oK3qPZtFG4"
+                },
+                "telugu": {
+                    "title": "Mast Malang Jhoom",
+                    "id": "YqItLusH",
+                    "duration_sec": 200,
+                    "singers": "Deepak Blue, Sarath Santosh, Reshma Shyam, Vishal Mishra",
+                    "album": "Bade Miyan Chote Miyan - Telugu",
+                    "yt_id": "CTv5Ut9Txsc"
+                }
+            }
+        },
+        {
+            "slug": "wallah_habibi",
+            "canonical_title": "Wallah Habibi",
+            "approx_duration_sec": 161,
+            "versions": {
+                "hindi": {
+                    "title": "Wallah Habibi",
+                    "id": "lvD1OZpw",
+                    "duration_sec": 161,
+                    "singers": "Vishal Mishra, Vishal Dadlani, Dipakshi Kalita, Irshad Kamil",
+                    "album": "Bade Miyan Chote Miyan (Original Motion Picture Soundtrack)",
+                    "yt_id": "pra6Zho7_0k"
+                },
+                "kannada": {
+                    "title": "Wallah Habibi",
+                    "id": "0wNg4sfd",
+                    "duration_sec": 157,
+                    "singers": "Aniruddha Sastry, Vishal Mishra, Supreeth Phalguna, Prithwi Bhat",
+                    "album": "Bade Miyan Chote Miyan - Kannada",
+                    "yt_id": "3K7x7Vp_eDk"
+                },
+                "malayalam": {
+                    "title": "Wallah Habibi",
+                    "id": "lhCfpiQX",
+                    "duration_sec": 157,
+                    "singers": "Vishal Mishra, Vishnu Vardhan, Jaasim, Anila Rajeev",
+                    "album": "Bade Miyan Chote Miyan - Malayalam",
+                    "yt_id": "Gct2D26lZ2g"
+                },
+                "tamil": {
+                    "title": "Wallah Habibi",
+                    "id": "QqJKlaWI",
+                    "duration_sec": 157,
+                    "singers": "Vishal Mishra, Deepak Blue, Sarath Santosh, Deepthi Suresh",
+                    "album": "Bade Miyan Chote Miyan - Tamil",
+                    "yt_id": "mrnA_Nqc6vM"
+                },
+                "telugu": {
+                    "title": "Wallah Habibi",
+                    "id": "dMWHGmMT",
+                    "duration_sec": 157,
+                    "singers": "Deepak Blue, Sarath Santosh, Deepthi Suresh, Vishal Mishra",
+                    "album": "Bade Miyan Chote Miyan - Telugu",
+                    "yt_id": "pUpKoUsOIPI"
+                }
+            }
+        },
+        {
+            "slug": "rang_ishq_ka",
+            "canonical_title": "Rang Ishq Ka",
+            "approx_duration_sec": 199,
+            "versions": {
+                "hindi": {
+                    "title": "Rang Ishq Ka",
+                    "id": "0yIv6AGv",
+                    "duration_sec": 199,
+                    "singers": "Vishal Mishra, Irshad Kamil",
+                    "album": "Bade Miyan Chote Miyan (Original Motion Picture Soundtrack)",
+                    "yt_id": "jWWAoRNwNso"
+                },
+                "kannada": {
+                    "title": "Rang Ishq Ka",
+                    "id": "itURqv3-",
+                    "duration_sec": 199,
+                    "singers": "Aniruddha Sastry, Vishal Mishra",
+                    "album": "Bade Miyan Chote Miyan - Kannada",
+                    "yt_id": "fuL9WdRhlE0"
+                },
+                "malayalam": {
+                    "title": "Rang Ishq Ka",
+                    "id": "_JU22CK7",
+                    "duration_sec": 199,
+                    "singers": "Vishal Mishra, Jaasim",
+                    "album": "Bade Miyan Chote Miyan - Malayalam",
+                    "yt_id": "SAspZb4A0yU"
+                },
+                "tamil": {
+                    "title": "Rang Ishq Ka",
+                    "id": "IGx_vkxK",
+                    "duration_sec": 199,
+                    "singers": "Vishal Mishra, Sarath Santosh",
+                    "album": "Bade Miyan Chote Miyan - Tamil",
+                    "yt_id": "4BWQRzZeBwk"
+                },
+                "telugu": {
+                    "title": "Rang Ishq Ka",
+                    "id": "FE-I1_3m",
+                    "duration_sec": 199,
+                    "singers": "Vishal Mishra, Sarath Santosh",
+                    "album": "Bade Miyan Chote Miyan - Telugu",
+                    "yt_id": "hUXFTpNc_HI"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/b795kAB6Vbw0P92tyQwQyr4YzGf.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/b795kAB6Vbw0P92tyQwQyr4YzGf.jpg"
+    }
 }

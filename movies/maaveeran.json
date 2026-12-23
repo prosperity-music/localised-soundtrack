@@ -1,157 +1,162 @@
-﻿{
-    "movie":  "Maaveeran",
-    "movie_slug":  "maaveeran",
-    "year":  2023,
-    "music_director":  "Bharath Sankar",
-    "languages":  [
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "scene_ah_scene_ah",
-                      "canonical_title":  "Scene Ah Scene Ah",
-                      "approx_duration_sec":  304,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Scene Ah Scene Ah",
-                                                     "id":  "dp4LLtHd",
-                                                     "duration_sec":  304,
-                                                     "singers":  "Bharath Sankar, Anirudh Ravichander",
-                                                     "album":  "Maaveeran",
-                                                     "yt_id":  "FO6aMc8Itec"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Gaana Gaana",
-                                                      "id":  "hVqJtH7W",
-                                                      "duration_sec":  304,
-                                                      "singers":  "Bharath Sankar, Yazin Nizar",
-                                                      "album":  "Mahaveerudu",
-                                                      "yt_id":  "CARlU93mmOs"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "maaveeran_theme",
-                      "canonical_title":  "Maaveeran Theme",
-                      "approx_duration_sec":  130,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Maaveeran Theme",
-                                                     "id":  "ujcIEoFQ",
-                                                     "duration_sec":  130,
-                                                     "singers":  "Bharath Sankar",
-                                                     "album":  "Maaveeran",
-                                                     "yt_id":  "_dAmilLii1k"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Mahaveerudu Theme",
-                                                      "id":  "xO0U2s6a",
-                                                      "duration_sec":  130,
-                                                      "singers":  "Bharath Sankar",
-                                                      "album":  "Mahaveerudu",
-                                                      "yt_id":  "_dAmilLii1k"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "vannarapettayila",
-                      "canonical_title":  "Vannarapettayila",
-                      "approx_duration_sec":  208,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Vannarapettayila",
-                                                     "id":  "s-_9O7Ob",
-                                                     "duration_sec":  208,
-                                                     "singers":  "Bharath Sankar, Sivakarthikeyan, Aditi Shankar",
-                                                     "album":  "Maaveeran",
-                                                     "yt_id":  "YSm8QESe7QU"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Bangaarupetalona",
-                                                      "id":  "XTgOcQ6X",
-                                                      "duration_sec":  208,
-                                                      "singers":  "Bharath Sankar, Aditi Shankar",
-                                                      "album":  "Mahaveerudu",
-                                                      "yt_id":  "p_lGnbqY63Q"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "vaa_veera",
-                      "canonical_title":  "Vaa Veera",
-                      "approx_duration_sec":  324,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Vaa Veera",
-                                                     "id":  "Pxo31nZS",
-                                                     "duration_sec":  324,
-                                                     "singers":  "Bharath Sankar, Vaikom Vijayalakshmi",
-                                                     "album":  "Maaveeran",
-                                                     "yt_id":  "M7ZgU0R2Q0E"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Raa Veera",
-                                                      "id":  "avBIBRof",
-                                                      "duration_sec":  324,
-                                                      "singers":  "Bharath Sankar, Gowtham Bharadwaj, Pavithra Chari",
-                                                      "album":  "Mahaveerudu",
-                                                      "yt_id":  "riDfxk_4L2M"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kekkutha_boat_fight_song",
-                      "canonical_title":  "Kekkutha (Boat Fight Song)",
-                      "approx_duration_sec":  147,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kekkutha (Boat Fight Song)",
-                                                     "id":  "D1l_VRig",
-                                                     "duration_sec":  147,
-                                                     "singers":  "Bharath Sankar, Prashanth Mohanasundaram",
-                                                     "album":  "Maaveeran",
-                                                     "yt_id":  "_sBCUfb9G8A"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Climax Fight Theme",
-                                                      "id":  "jIjVVwsJ",
-                                                      "duration_sec":  142,
-                                                      "singers":  "Bharath Sankar",
-                                                      "album":  "Mahaveerudu",
-                                                      "yt_id":  "HEIXb4xvrPk"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "climax_fight_theme",
-                      "canonical_title":  "Climax Fight Theme",
-                      "approx_duration_sec":  142,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Climax Fight Theme",
-                                                     "id":  "_4Go5o5e",
-                                                     "duration_sec":  142,
-                                                     "singers":  "Bharath Sankar, Sivakarthikeyan, Vijay Sethupathi",
-                                                     "album":  "Maaveeran",
-                                                     "yt_id":  "99Yd3Il1oUE"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "boat_fight_song",
-                      "canonical_title":  "Boat Fight Song",
-                      "approx_duration_sec":  147,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Boat Fight Song",
-                                                      "id":  "wFTOGsIn",
-                                                      "duration_sec":  147,
-                                                      "singers":  "Bharath Sankar, Prashanth Mohanasundaram",
-                                                      "album":  "Mahaveerudu",
-                                                      "yt_id":  "_sBCUfb9G8A"
-                                                  }
-                                   }
-                  }
-              ]
+{
+    "movie": "Maaveeran",
+    "movie_slug": "maaveeran",
+    "year": 2023,
+    "music_director": "Bharath Sankar",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "scene_ah_scene_ah",
+            "canonical_title": "Scene Ah Scene Ah",
+            "approx_duration_sec": 304,
+            "versions": {
+                "tamil": {
+                    "title": "Scene Ah Scene Ah",
+                    "id": "dp4LLtHd",
+                    "duration_sec": 304,
+                    "singers": "Bharath Sankar, Anirudh Ravichander",
+                    "album": "Maaveeran",
+                    "yt_id": "FO6aMc8Itec"
+                },
+                "telugu": {
+                    "title": "Gaana Gaana",
+                    "id": "hVqJtH7W",
+                    "duration_sec": 304,
+                    "singers": "Bharath Sankar, Yazin Nizar",
+                    "album": "Mahaveerudu",
+                    "yt_id": "CARlU93mmOs"
+                }
+            }
+        },
+        {
+            "slug": "maaveeran_theme",
+            "canonical_title": "Maaveeran Theme",
+            "approx_duration_sec": 130,
+            "versions": {
+                "tamil": {
+                    "title": "Maaveeran Theme",
+                    "id": "ujcIEoFQ",
+                    "duration_sec": 130,
+                    "singers": "Bharath Sankar",
+                    "album": "Maaveeran",
+                    "yt_id": "_dAmilLii1k"
+                },
+                "telugu": {
+                    "title": "Mahaveerudu Theme",
+                    "id": "xO0U2s6a",
+                    "duration_sec": 130,
+                    "singers": "Bharath Sankar",
+                    "album": "Mahaveerudu",
+                    "yt_id": "_dAmilLii1k"
+                }
+            }
+        },
+        {
+            "slug": "vannarapettayila",
+            "canonical_title": "Vannarapettayila",
+            "approx_duration_sec": 208,
+            "versions": {
+                "tamil": {
+                    "title": "Vannarapettayila",
+                    "id": "s-_9O7Ob",
+                    "duration_sec": 208,
+                    "singers": "Bharath Sankar, Sivakarthikeyan, Aditi Shankar",
+                    "album": "Maaveeran",
+                    "yt_id": "YSm8QESe7QU"
+                },
+                "telugu": {
+                    "title": "Bangaarupetalona",
+                    "id": "XTgOcQ6X",
+                    "duration_sec": 208,
+                    "singers": "Bharath Sankar, Aditi Shankar",
+                    "album": "Mahaveerudu",
+                    "yt_id": "p_lGnbqY63Q"
+                }
+            }
+        },
+        {
+            "slug": "vaa_veera",
+            "canonical_title": "Vaa Veera",
+            "approx_duration_sec": 324,
+            "versions": {
+                "tamil": {
+                    "title": "Vaa Veera",
+                    "id": "Pxo31nZS",
+                    "duration_sec": 324,
+                    "singers": "Bharath Sankar, Vaikom Vijayalakshmi",
+                    "album": "Maaveeran",
+                    "yt_id": "M7ZgU0R2Q0E"
+                },
+                "telugu": {
+                    "title": "Raa Veera",
+                    "id": "avBIBRof",
+                    "duration_sec": 324,
+                    "singers": "Bharath Sankar, Gowtham Bharadwaj, Pavithra Chari",
+                    "album": "Mahaveerudu",
+                    "yt_id": "riDfxk_4L2M"
+                }
+            }
+        },
+        {
+            "slug": "kekkutha_boat_fight_song",
+            "canonical_title": "Kekkutha (Boat Fight Song)",
+            "approx_duration_sec": 147,
+            "versions": {
+                "tamil": {
+                    "title": "Kekkutha (Boat Fight Song)",
+                    "id": "D1l_VRig",
+                    "duration_sec": 147,
+                    "singers": "Bharath Sankar, Prashanth Mohanasundaram",
+                    "album": "Maaveeran",
+                    "yt_id": "_sBCUfb9G8A"
+                },
+                "telugu": {
+                    "title": "Climax Fight Theme",
+                    "id": "jIjVVwsJ",
+                    "duration_sec": 142,
+                    "singers": "Bharath Sankar",
+                    "album": "Mahaveerudu",
+                    "yt_id": "HEIXb4xvrPk"
+                }
+            }
+        },
+        {
+            "slug": "climax_fight_theme",
+            "canonical_title": "Climax Fight Theme",
+            "approx_duration_sec": 142,
+            "versions": {
+                "tamil": {
+                    "title": "Climax Fight Theme",
+                    "id": "_4Go5o5e",
+                    "duration_sec": 142,
+                    "singers": "Bharath Sankar, Sivakarthikeyan, Vijay Sethupathi",
+                    "album": "Maaveeran",
+                    "yt_id": "99Yd3Il1oUE"
+                }
+            }
+        },
+        {
+            "slug": "boat_fight_song",
+            "canonical_title": "Boat Fight Song",
+            "approx_duration_sec": 147,
+            "versions": {
+                "telugu": {
+                    "title": "Boat Fight Song",
+                    "id": "wFTOGsIn",
+                    "duration_sec": 147,
+                    "singers": "Bharath Sankar, Prashanth Mohanasundaram",
+                    "album": "Mahaveerudu",
+                    "yt_id": "_sBCUfb9G8A"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/g9tiB40IJFsuiNsBMBybsbmPqDt.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/3dNSizkWTsjfhbxIzhteLFsvPU9.jpg"
+    }
 }

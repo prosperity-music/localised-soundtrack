@@ -10,6 +10,11 @@
                       "tamil",
                       "telugu"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/o9o0eonaDxri1ZKe6f5VIJkjj1V.jpg",
+                    "tv_position":  "center",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/33Ie6djL9TTJ1fDw3TIPKwvutkA.jpg"
+                },
     "songs":  [
                   {
                       "slug":  "tabaahi",

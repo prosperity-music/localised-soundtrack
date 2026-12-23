@@ -1,127 +1,136 @@
-﻿{
-    "movie":  "Bigil",
-    "movie_slug":  "bigil",
-    "year":  2019,
-    "music_director":  "A. R. Rahman",
-    "languages":  [
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "singappenney",
-                      "canonical_title":  "Singappenney",
-                      "approx_duration_sec":  364,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Singappenney",
-                                                     "id":  "eTzVoWQe",
-                                                     "duration_sec":  364,
-                                                     "singers":  "A.R. Rahman, Shashaa Tirupati",
-                                                     "album":  "Bigil",
-                                                     "yt_id":  "IiUNRYQ1Cak"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Sivangivey",
-                                                      "id":  "Oh6y3tkX",
-                                                      "duration_sec":  364,
-                                                      "singers":  "A.R. Rahman, Shashaa Tirupati, Sarath Santosh",
-                                                      "album":  "Whistle",
-                                                      "yt_id":  "duKrQ7T3jcQ"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "verithanam",
-                      "canonical_title":  "Verithanam",
-                      "approx_duration_sec":  246,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Verithanam",
-                                                     "id":  "9ZsGIwO5",
-                                                     "duration_sec":  246,
-                                                     "singers":  "Vijay, A.R. Rahman, Vivek",
-                                                     "album":  "Bigil",
-                                                     "yt_id":  "rtd_VveAEaI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Verrekkiddam",
-                                                      "id":  "ywN-kkKW",
-                                                      "duration_sec":  245,
-                                                      "singers":  "A.R. Rahman, Revanth",
-                                                      "album":  "Whistle",
-                                                      "yt_id":  "m3cyhStxnHU"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "unakaga",
-                      "canonical_title":  "Unakaga",
-                      "approx_duration_sec":  266,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Unakaga",
-                                                     "id":  "-Nn9rlop",
-                                                     "duration_sec":  266,
-                                                     "singers":  "A.R. Rahman, Sreekanth Hariharan, Madhura Dhara Talluri, Vivek",
-                                                     "album":  "Bigil",
-                                                     "yt_id":  "IdDaf8Rr33E"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Neethone",
-                                                      "id":  "w6KzSDFM",
-                                                      "duration_sec":  265,
-                                                      "singers":  "A.R. Rahman, Anurag Kulkarni, Madhura Dhara Talluri",
-                                                      "album":  "Whistle",
-                                                      "yt_id":  "uHjY2CKE-cc"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "maathare",
-                      "canonical_title":  "Maathare",
-                      "approx_duration_sec":  261,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Maathare",
-                                                     "id":  "_vQm86wI",
-                                                     "duration_sec":  261,
-                                                     "singers":  "A.R. Rahman, Chinmayi, Madhura Dhara Talluri, Sireesha Bhagavatula, Akshara, Vithusayni",
-                                                     "album":  "Bigil",
-                                                     "yt_id":  "5pfLlFfaMWU"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Maanini",
-                                                      "id":  "3ptagpFl",
-                                                      "duration_sec":  261,
-                                                      "singers":  "A.R. Rahman, Chinmayi, Madhura Dhara Talluri, Sireesha Bhagavatula",
-                                                      "album":  "Whistle",
-                                                      "yt_id":  "tu_gqfxjrL4"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "bigil_bigil_bigiluma",
-                      "canonical_title":  "Bigil Bigil Bigiluma",
-                      "approx_duration_sec":  122,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Bigil Bigil Bigiluma",
-                                                     "id":  "JyKELKrH",
-                                                     "duration_sec":  122,
-                                                     "singers":  "A.R. Rahman",
-                                                     "album":  "Bigil",
-                                                     "yt_id":  "wHhUta4UAq0"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Whistlu Whistlu Whistluma",
-                                                      "id":  "a6SWY6z5",
-                                                      "duration_sec":  122,
-                                                      "singers":  "A.R. Rahman",
-                                                      "album":  "Whistle",
-                                                      "yt_id":  "PruY7YIo9YE"
-                                                  }
-                                   }
-                  }
-              ]
+{
+    "movie": "Bigil",
+    "movie_slug": "bigil",
+    "year": 2019,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "singappenney",
+            "canonical_title": "Singappenney",
+            "approx_duration_sec": 364,
+            "versions": {
+                "tamil": {
+                    "title": "Singappenney",
+                    "id": "eTzVoWQe",
+                    "duration_sec": 364,
+                    "singers": "A.R. Rahman, Shashaa Tirupati",
+                    "album": "Bigil",
+                    "yt_id": "IiUNRYQ1Cak"
+                },
+                "telugu": {
+                    "title": "Sivangivey",
+                    "id": "Oh6y3tkX",
+                    "duration_sec": 364,
+                    "singers": "A.R. Rahman, Shashaa Tirupati, Sarath Santosh",
+                    "album": "Whistle",
+                    "yt_id": "duKrQ7T3jcQ"
+                }
+            }
+        },
+        {
+            "slug": "verithanam",
+            "canonical_title": "Verithanam",
+            "approx_duration_sec": 246,
+            "versions": {
+                "tamil": {
+                    "title": "Verithanam",
+                    "id": "9ZsGIwO5",
+                    "duration_sec": 246,
+                    "singers": "Vijay, A.R. Rahman, Vivek",
+                    "album": "Bigil",
+                    "yt_id": "rtd_VveAEaI"
+                },
+                "telugu": {
+                    "title": "Verrekkiddam",
+                    "id": "ywN-kkKW",
+                    "duration_sec": 245,
+                    "singers": "A.R. Rahman, Revanth",
+                    "album": "Whistle",
+                    "yt_id": "m3cyhStxnHU"
+                }
+            }
+        },
+        {
+            "slug": "unakaga",
+            "canonical_title": "Unakaga",
+            "approx_duration_sec": 266,
+            "versions": {
+                "tamil": {
+                    "title": "Unakaga",
+                    "id": "-Nn9rlop",
+                    "duration_sec": 266,
+                    "singers": "A.R. Rahman, Sreekanth Hariharan, Madhura Dhara Talluri, Vivek",
+                    "album": "Bigil",
+                    "yt_id": "IdDaf8Rr33E"
+                },
+                "telugu": {
+                    "title": "Neethone",
+                    "id": "w6KzSDFM",
+                    "duration_sec": 265,
+                    "singers": "A.R. Rahman, Anurag Kulkarni, Madhura Dhara Talluri",
+                    "album": "Whistle",
+                    "yt_id": "uHjY2CKE-cc"
+                }
+            }
+        },
+        {
+            "slug": "maathare",
+            "canonical_title": "Maathare",
+            "approx_duration_sec": 261,
+            "versions": {
+                "tamil": {
+                    "title": "Maathare",
+                    "id": "_vQm86wI",
+                    "duration_sec": 261,
+                    "singers": "A.R. Rahman, Chinmayi, Madhura Dhara Talluri, Sireesha Bhagavatula, Akshara, Vithusayni",
+                    "album": "Bigil",
+                    "yt_id": "5pfLlFfaMWU"
+                },
+                "telugu": {
+                    "title": "Maanini",
+                    "id": "3ptagpFl",
+                    "duration_sec": 261,
+                    "singers": "A.R. Rahman, Chinmayi, Madhura Dhara Talluri, Sireesha Bhagavatula",
+                    "album": "Whistle",
+                    "yt_id": "tu_gqfxjrL4"
+                }
+            }
+        },
+        {
+            "slug": "bigil_bigil_bigiluma",
+            "canonical_title": "Bigil Bigil Bigiluma",
+            "approx_duration_sec": 122,
+            "versions": {
+                "tamil": {
+                    "title": "Bigil Bigil Bigiluma",
+                    "id": "JyKELKrH",
+                    "duration_sec": 122,
+                    "singers": "A.R. Rahman",
+                    "album": "Bigil",
+                    "yt_id": "wHhUta4UAq0"
+                },
+                "telugu": {
+                    "title": "Whistlu Whistlu Whistluma",
+                    "id": "a6SWY6z5",
+                    "duration_sec": 122,
+                    "singers": "A.R. Rahman",
+                    "album": "Whistle",
+                    "yt_id": "PruY7YIo9YE"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/cYC3Yp3RGg0xXLxs5bHu0gMiyPU.jpg",
+        "tv_position": "right",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/1H3wUs9WblAGRFsD5nZbbUhkoVJ.jpg",
+        "phone_covers_by_lang": {
+            "tamil": "https://image.tmdb.org/t/p/original/1H3wUs9WblAGRFsD5nZbbUhkoVJ.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/bk6x3PHpTC3zpVHedGFfygHxbll.jpg"
+        }
+    }
 }

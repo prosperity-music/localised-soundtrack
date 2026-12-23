@@ -1,228 +1,233 @@
 {
-    "movie":  "Puli",
-    "movie_slug":  "puli",
-    "year":  2015,
-    "music_director":  "Devi Sri Prasad",
-    "languages":  [
-                      "hindi",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "teri_meri",
-                      "canonical_title":  "Teri Meri",
-                      "approx_duration_sec":  254,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Teri Meri",
-                                                     "id":  "BqbrrL6d",
-                                                     "duration_sec":  254,
-                                                     "singers":  "Devi Sri Prasad, Neeti Mohan",
-                                                     "album":  "Puli (Hindi) [Original Motion Picture Soundtrack]",
-                                                     "yt_id":  "S7bkTDIJULU"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Yaendi Yaendi",
-                                                     "id":  "FvyR6COI",
-                                                     "duration_sec":  253,
-                                                     "singers":  "Vijay, Shruti Haasan, Devi Sri Prasad, Vairamuthu",
-                                                     "album":  "Puli",
-                                                     "yt_id":  "oL4SC97QBoU"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Yenti Yenti",
-                                                      "id":  "C8NnHxiS",
-                                                      "duration_sec":  254,
-                                                      "singers":  "Devi Sri Prasad, Sagar, Srinidhi Sriprakash",
-                                                      "album":  "Puli (Telugu) [Original Motion Picture Soundtrack]",
-                                                      "yt_id":  "X60cfWPoGPg"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "jingiliya",
-                      "canonical_title":  "Jingiliya",
-                      "approx_duration_sec":  265,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Jingiliya",
-                                                     "id":  "wpcCKWAT",
-                                                     "duration_sec":  265,
-                                                     "singers":  "Devi Sri Prasad, Javed Ali, Mamta Sharma",
-                                                     "album":  "Puli (Hindi) [Original Motion Picture Soundtrack]",
-                                                     "yt_id":  "EHj4Gnn72KM"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Jingiliya",
-                                                     "id":  "e3ytO4_B",
-                                                     "duration_sec":  265,
-                                                     "singers":  "Devi Sri Prasad, Javed Ali, Pooja Av",
-                                                     "album":  "Puli",
-                                                     "yt_id":  "L9w7MMaSAXw"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Jingiliya",
-                                                      "id":  "M-IHVWPo",
-                                                      "duration_sec":  266,
-                                                      "singers":  "Devi Sri Prasad, Javed Ali, Pooja Av",
-                                                      "album":  "Puli (Telugu) [Original Motion Picture Soundtrack]",
-                                                      "yt_id":  "gU4B0-JwtK8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "baadalon",
-                      "canonical_title":  "Baadalon",
-                      "approx_duration_sec":  328,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Baadalon",
-                                                     "id":  "udZY7HyO",
-                                                     "duration_sec":  328,
-                                                     "singers":  "Devi Sri Prasad, Jaspreet Jasz, Chinmayi",
-                                                     "album":  "Puli (Hindi) [Original Motion Picture Soundtrack]",
-                                                     "yt_id":  "s5bDR4_RFxg"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Mannavanae Mannavanae",
-                                                     "id":  "BwCntTpM",
-                                                     "duration_sec":  327,
-                                                     "singers":  "Devi Sri Prasad, Sooraj Santhosh, M.L.R. Karthikeyan, Chinmayi, Anitha Karthikeyan",
-                                                     "album":  "Puli",
-                                                     "yt_id":  "NxjAw6_wgio"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Manmadhuda Manmadhuda",
-                                                      "id":  "soR8fvn2",
-                                                      "duration_sec":  328,
-                                                      "singers":  "Devi Sri Prasad, Sooraj Santhosh, M.L.R. Karthikeyan, Chinmayi",
-                                                      "album":  "Puli (Telugu) [Original Motion Picture Soundtrack]",
-                                                      "yt_id":  "OyWT0EA-zk0"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "loot_maar",
-                      "canonical_title":  "Loot Maar",
-                      "approx_duration_sec":  250,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Loot Maar",
-                                                     "id":  "dfRg3oTN",
-                                                     "duration_sec":  250,
-                                                     "singers":  "Devi Sri Prasad, Shankar Mahadevan, M.M. Manasi",
-                                                     "album":  "Puli (Hindi) [Original Motion Picture Soundtrack]",
-                                                     "yt_id":  "9oc-HIGfuVA"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Sottavaala",
-                                                     "id":  "a62mMdpV",
-                                                     "duration_sec":  250,
-                                                     "singers":  "Devi Sri Prasad, Shankar Mahadevan, M.M. Manasi",
-                                                     "album":  "Puli",
-                                                     "yt_id":  "qVipZEm-N_Q"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Pittakalla",
-                                                      "id":  "UNE33E9v",
-                                                      "duration_sec":  250,
-                                                      "singers":  "Devi Sri Prasad, Shankar Mahadevan, M.M. Manasi",
-                                                      "album":  "Puli (Telugu) [Original Motion Picture Soundtrack]",
-                                                      "yt_id":  "YqdaY7-XwK8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "puli",
-                      "canonical_title":  "Puli",
-                      "approx_duration_sec":  277,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Puli",
-                                                     "id":  "TwxIdk-w",
-                                                     "duration_sec":  277,
-                                                     "singers":  "Devi Sri Prasad, Vijay Prakash, Shipra Goyal",
-                                                     "album":  "Puli (Hindi) [Original Motion Picture Soundtrack]",
-                                                     "yt_id":  "-lUzTxesW-Y"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Puli",
-                                                     "id":  "ptn1P9sr",
-                                                     "duration_sec":  277,
-                                                     "singers":  "Devi Sri Prasad, Mano, Priyadarshini",
-                                                     "album":  "Puli",
-                                                     "yt_id":  "A_U8rtVCzlI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Puli",
-                                                      "id":  "mAcLGFOa",
-                                                      "duration_sec":  276,
-                                                      "singers":  "Devi Sri Prasad, Mano, M.M. Monissha",
-                                                      "album":  "Puli (Telugu) [Original Motion Picture Soundtrack]",
-                                                      "yt_id":  "A5XfY3_EgB4"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "ladhjaa",
-                      "canonical_title":  "Ladhjaa",
-                      "approx_duration_sec":  226,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Ladhjaa",
-                                                     "id":  "B8jy6-Qw",
-                                                     "duration_sec":  226,
-                                                     "singers":  "Devi Sri Prasad, Siddharth Mahadevan",
-                                                     "album":  "Puli (Hindi) [Original Motion Picture Soundtrack]",
-                                                     "yt_id":  "mwR-7Nz7AaI"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Manidha Manidha",
-                                                     "id":  "ANFW4hOp",
-                                                     "duration_sec":  225,
-                                                     "singers":  "Devi Sri Prasad, Tipu",
-                                                     "album":  "Puli",
-                                                     "yt_id":  "9ZkrZjN3Xik"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Naruda Naruda",
-                                                      "id":  "250ORRXu",
-                                                      "duration_sec":  225,
-                                                      "singers":  "Devi Sri Prasad, M.L.R. Karthikeyan",
-                                                      "album":  "Puli (Telugu) [Original Motion Picture Soundtrack]",
-                                                      "yt_id":  "HqW2kVdb89M"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "yaendi_yaendi_teaser",
-                      "canonical_title":  "Yaendi Yaendi Teaser",
-                      "approx_duration_sec":  90,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Yaendi Yaendi Teaser",
-                                                     "id":  "Wvd555SD",
-                                                     "duration_sec":  90,
-                                                     "singers":  "Vijay, Shruti Haasan",
-                                                     "album":  "Puli"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "puli_promo",
-                      "canonical_title":  "Puli Promo",
-                      "approx_duration_sec":  124,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Puli Promo",
-                                                      "id":  "gwZ3Pk5I",
-                                                      "duration_sec":  124,
-                                                      "singers":  "Devi Sri Prasad",
-                                                      "album":  "Puli (Telugu) [Original Motion Picture Soundtrack]",
-                                                      "yt_id":  "B2N4QFTmg1s"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Puli",
+    "movie_slug": "puli",
+    "year": 2015,
+    "music_director": "Devi Sri Prasad",
+    "languages": [
+        "hindi",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "teri_meri",
+            "canonical_title": "Teri Meri",
+            "approx_duration_sec": 254,
+            "versions": {
+                "hindi": {
+                    "title": "Teri Meri",
+                    "id": "BqbrrL6d",
+                    "duration_sec": 254,
+                    "singers": "Devi Sri Prasad, Neeti Mohan",
+                    "album": "Puli (Hindi) [Original Motion Picture Soundtrack]",
+                    "yt_id": "S7bkTDIJULU"
+                },
+                "tamil": {
+                    "title": "Yaendi Yaendi",
+                    "id": "FvyR6COI",
+                    "duration_sec": 253,
+                    "singers": "Vijay, Shruti Haasan, Devi Sri Prasad, Vairamuthu",
+                    "album": "Puli",
+                    "yt_id": "oL4SC97QBoU"
+                },
+                "telugu": {
+                    "title": "Yenti Yenti",
+                    "id": "C8NnHxiS",
+                    "duration_sec": 254,
+                    "singers": "Devi Sri Prasad, Sagar, Srinidhi Sriprakash",
+                    "album": "Puli (Telugu) [Original Motion Picture Soundtrack]",
+                    "yt_id": "X60cfWPoGPg"
+                }
+            }
+        },
+        {
+            "slug": "jingiliya",
+            "canonical_title": "Jingiliya",
+            "approx_duration_sec": 265,
+            "versions": {
+                "hindi": {
+                    "title": "Jingiliya",
+                    "id": "wpcCKWAT",
+                    "duration_sec": 265,
+                    "singers": "Devi Sri Prasad, Javed Ali, Mamta Sharma",
+                    "album": "Puli (Hindi) [Original Motion Picture Soundtrack]",
+                    "yt_id": "EHj4Gnn72KM"
+                },
+                "tamil": {
+                    "title": "Jingiliya",
+                    "id": "e3ytO4_B",
+                    "duration_sec": 265,
+                    "singers": "Devi Sri Prasad, Javed Ali, Pooja Av",
+                    "album": "Puli",
+                    "yt_id": "L9w7MMaSAXw"
+                },
+                "telugu": {
+                    "title": "Jingiliya",
+                    "id": "M-IHVWPo",
+                    "duration_sec": 266,
+                    "singers": "Devi Sri Prasad, Javed Ali, Pooja Av",
+                    "album": "Puli (Telugu) [Original Motion Picture Soundtrack]",
+                    "yt_id": "gU4B0-JwtK8"
+                }
+            }
+        },
+        {
+            "slug": "baadalon",
+            "canonical_title": "Baadalon",
+            "approx_duration_sec": 328,
+            "versions": {
+                "hindi": {
+                    "title": "Baadalon",
+                    "id": "udZY7HyO",
+                    "duration_sec": 328,
+                    "singers": "Devi Sri Prasad, Jaspreet Jasz, Chinmayi",
+                    "album": "Puli (Hindi) [Original Motion Picture Soundtrack]",
+                    "yt_id": "s5bDR4_RFxg"
+                },
+                "tamil": {
+                    "title": "Mannavanae Mannavanae",
+                    "id": "BwCntTpM",
+                    "duration_sec": 327,
+                    "singers": "Devi Sri Prasad, Sooraj Santhosh, M.L.R. Karthikeyan, Chinmayi, Anitha Karthikeyan",
+                    "album": "Puli",
+                    "yt_id": "NxjAw6_wgio"
+                },
+                "telugu": {
+                    "title": "Manmadhuda Manmadhuda",
+                    "id": "soR8fvn2",
+                    "duration_sec": 328,
+                    "singers": "Devi Sri Prasad, Sooraj Santhosh, M.L.R. Karthikeyan, Chinmayi",
+                    "album": "Puli (Telugu) [Original Motion Picture Soundtrack]",
+                    "yt_id": "OyWT0EA-zk0"
+                }
+            }
+        },
+        {
+            "slug": "loot_maar",
+            "canonical_title": "Loot Maar",
+            "approx_duration_sec": 250,
+            "versions": {
+                "hindi": {
+                    "title": "Loot Maar",
+                    "id": "dfRg3oTN",
+                    "duration_sec": 250,
+                    "singers": "Devi Sri Prasad, Shankar Mahadevan, M.M. Manasi",
+                    "album": "Puli (Hindi) [Original Motion Picture Soundtrack]",
+                    "yt_id": "9oc-HIGfuVA"
+                },
+                "tamil": {
+                    "title": "Sottavaala",
+                    "id": "a62mMdpV",
+                    "duration_sec": 250,
+                    "singers": "Devi Sri Prasad, Shankar Mahadevan, M.M. Manasi",
+                    "album": "Puli",
+                    "yt_id": "qVipZEm-N_Q"
+                },
+                "telugu": {
+                    "title": "Pittakalla",
+                    "id": "UNE33E9v",
+                    "duration_sec": 250,
+                    "singers": "Devi Sri Prasad, Shankar Mahadevan, M.M. Manasi",
+                    "album": "Puli (Telugu) [Original Motion Picture Soundtrack]",
+                    "yt_id": "YqdaY7-XwK8"
+                }
+            }
+        },
+        {
+            "slug": "puli",
+            "canonical_title": "Puli",
+            "approx_duration_sec": 277,
+            "versions": {
+                "hindi": {
+                    "title": "Puli",
+                    "id": "TwxIdk-w",
+                    "duration_sec": 277,
+                    "singers": "Devi Sri Prasad, Vijay Prakash, Shipra Goyal",
+                    "album": "Puli (Hindi) [Original Motion Picture Soundtrack]",
+                    "yt_id": "-lUzTxesW-Y"
+                },
+                "tamil": {
+                    "title": "Puli",
+                    "id": "ptn1P9sr",
+                    "duration_sec": 277,
+                    "singers": "Devi Sri Prasad, Mano, Priyadarshini",
+                    "album": "Puli",
+                    "yt_id": "A_U8rtVCzlI"
+                },
+                "telugu": {
+                    "title": "Puli",
+                    "id": "mAcLGFOa",
+                    "duration_sec": 276,
+                    "singers": "Devi Sri Prasad, Mano, M.M. Monissha",
+                    "album": "Puli (Telugu) [Original Motion Picture Soundtrack]",
+                    "yt_id": "A5XfY3_EgB4"
+                }
+            }
+        },
+        {
+            "slug": "ladhjaa",
+            "canonical_title": "Ladhjaa",
+            "approx_duration_sec": 226,
+            "versions": {
+                "hindi": {
+                    "title": "Ladhjaa",
+                    "id": "B8jy6-Qw",
+                    "duration_sec": 226,
+                    "singers": "Devi Sri Prasad, Siddharth Mahadevan",
+                    "album": "Puli (Hindi) [Original Motion Picture Soundtrack]",
+                    "yt_id": "mwR-7Nz7AaI"
+                },
+                "tamil": {
+                    "title": "Manidha Manidha",
+                    "id": "ANFW4hOp",
+                    "duration_sec": 225,
+                    "singers": "Devi Sri Prasad, Tipu",
+                    "album": "Puli",
+                    "yt_id": "9ZkrZjN3Xik"
+                },
+                "telugu": {
+                    "title": "Naruda Naruda",
+                    "id": "250ORRXu",
+                    "duration_sec": 225,
+                    "singers": "Devi Sri Prasad, M.L.R. Karthikeyan",
+                    "album": "Puli (Telugu) [Original Motion Picture Soundtrack]",
+                    "yt_id": "HqW2kVdb89M"
+                }
+            }
+        },
+        {
+            "slug": "yaendi_yaendi_teaser",
+            "canonical_title": "Yaendi Yaendi Teaser",
+            "approx_duration_sec": 90,
+            "versions": {
+                "tamil": {
+                    "title": "Yaendi Yaendi Teaser",
+                    "id": "Wvd555SD",
+                    "duration_sec": 90,
+                    "singers": "Vijay, Shruti Haasan",
+                    "album": "Puli"
+                }
+            }
+        },
+        {
+            "slug": "puli_promo",
+            "canonical_title": "Puli Promo",
+            "approx_duration_sec": 124,
+            "versions": {
+                "telugu": {
+                    "title": "Puli Promo",
+                    "id": "gwZ3Pk5I",
+                    "duration_sec": 124,
+                    "singers": "Devi Sri Prasad",
+                    "album": "Puli (Telugu) [Original Motion Picture Soundtrack]",
+                    "yt_id": "B2N4QFTmg1s"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/cbHum8RfCnGhSaZfDW08NXBu9xM.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/jOaQRIwweY6pkqp7TEZpklNqrvd.jpg"
+    }
 }

@@ -1,344 +1,349 @@
-﻿{
-    "movie":  "Salaar: Part 1 – Ceasefire",
-    "movie_slug":  "salaar",
-    "year":  2023,
-    "music_director":  "Ravi Basrur",
-    "languages":  [
-                      "telugu",
-                      "hindi",
-                      "tamil",
-                      "kannada",
-                      "malayalam"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "sooreede",
-                      "canonical_title":  "Sooreede (From \"Salaar Cease Fire - Telugu\")",
-                      "approx_duration_sec":  198,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Sooreede (From \"Salaar Cease Fire - Telugu\")",
-                                                      "id":  "XQ1WirKu",
-                                                      "duration_sec":  198,
-                                                      "singers":  "Krishna Kanth, Ravi Basrur, Harini Ivaturi",
-                                                      "album":  "Salaar Cease Fire - Telugu",
-                                                      "yt_id":  "ORztTS91aHo"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Sooraj Hi Chhaon Banke (From \"Salaar Cease Fire - Hindi\")",
-                                                     "id":  "JQGRU33q",
-                                                     "duration_sec":  198,
-                                                     "singers":  "Riya Mukherjee, Ravi Basrur, Menuka Poudel",
-                                                     "album":  "Salaar Cease Fire - Hindi",
-                                                     "yt_id":  "hdMkTt4Lswg"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Suriyan Kudaiya Neetti (From \"Salaar Cease Fire - Tamil\")",
-                                                     "id":  "iXkCyEsh",
-                                                     "duration_sec":  198,
-                                                     "singers":  "Madhurakavi, Ravi Basrur, Airaa Udupi",
-                                                     "album":  "Salaar Cease Fire - Tamil",
-                                                     "yt_id":  "RHc1RMYtFR4"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Aakaasha Gadiya (From \"Salaar Cease Fire - Kannada\")",
-                                                       "id":  "y2myn02T",
-                                                       "duration_sec":  198,
-                                                       "singers":  "Kinnal Raj, Ravi Basrur, Vijayalaxmi Mettinahole",
-                                                       "album":  "Salaar Cease Fire - Kannada",
-                                                       "yt_id":  "pm1kzgDjunM"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Suryangam (From \"Salaar Cease Fire - Malayalam\")",
-                                                         "id":  "e5KcFhft",
-                                                         "duration_sec":  198,
-                                                         "singers":  "Rajeev Govindan, Ravi Basrur, Indulekha Warrier",
-                                                         "album":  "Salaar Cease Fire - Malayalam",
-                                                         "yt_id":  "AJH2W6khYS8"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "prathi_gaadhalo",
-                      "canonical_title":  "Prathi Gaadhalo (From \"Salaar Cease Fire - Telugu\")",
-                      "approx_duration_sec":  187,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Prathi Gaadhalo (From \"Salaar Cease Fire - Telugu\")",
-                                                      "id":  "ziLNwR9Z",
-                                                      "duration_sec":  187,
-                                                      "singers":  "Krishna Kanth, Ravi Basrur, Ravi Basrur and Team",
-                                                      "album":  "Salaar Cease Fire - Telugu",
-                                                      "yt_id":  "rwyAmW9_Z1U"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Qissonmein (From \"Salaar Cease Fire - Hindi\")",
-                                                     "id":  "OcJr_ne3",
-                                                     "duration_sec":  187,
-                                                     "singers":  "Riya Mukherjee, Ravi Basrur, Ravi Basrur and Team",
-                                                     "album":  "Salaar Cease Fire - Hindi",
-                                                     "yt_id":  "A67buhxt5Og"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Pala Kadhaiyil (From \"Salaar Cease Fire - Tamil\")",
-                                                     "id":  "xytbInO2",
-                                                     "duration_sec":  187,
-                                                     "singers":  "Madhurakavi, Ravi Basrur, Ravi Basrur and Team",
-                                                     "album":  "Salaar Cease Fire - Tamil",
-                                                     "yt_id":  "fvE7ZCJs6pA"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Prathikatheya (From \"Salaar Cease Fire - Kannada\")",
-                                                       "id":  "GIbyZol_",
-                                                       "duration_sec":  187,
-                                                       "singers":  "Ravi Basrur, Ravi Basrur and Team",
-                                                       "album":  "Salaar Cease Fire - Kannada",
-                                                       "yt_id":  "1pG6YGmytow"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Prathikaramo (From \"Salaar Cease Fire - Malayalam\")",
-                                                         "id":  "AKQTAcyc",
-                                                         "duration_sec":  187,
-                                                         "singers":  "Rajeev Govindan, Ravi Basrur, Ravi Basrur and Team",
-                                                         "album":  "Salaar Cease Fire - Malayalam",
-                                                         "yt_id":  "kErkVKbGOVc"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "vinaraa",
-                      "canonical_title":  "Vinaraa (From \"Salaar Cease Fire - Telugu\")",
-                      "approx_duration_sec":  195,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Vinaraa (From \"Salaar Cease Fire - Telugu\")",
-                                                      "id":  "68YCytEz",
-                                                      "duration_sec":  195,
-                                                      "singers":  "Krishna Kanth, Ravi Basrur, Sachin Basrur",
-                                                      "album":  "Salaar Cease Fire - Telugu",
-                                                      "yt_id":  "-fYFzw09OGw"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Yaraa (From \"Salaar Cease Fire - Hindi\")",
-                                                     "id":  "YfNCywbi",
-                                                     "duration_sec":  195,
-                                                     "singers":  "Riya Mukherjee, Ravi Basrur, Srikrishna Vishnubhotla",
-                                                     "album":  "Salaar Cease Fire - Hindi",
-                                                     "yt_id":  "BwyC0x8DkdU"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Arivaai (From \"Salaar Cease Fire - Tamil\")",
-                                                     "id":  "VhMUuDnA",
-                                                     "duration_sec":  195,
-                                                     "singers":  "Madhurakavi, Ravi Basrur, Santhosh",
-                                                     "album":  "Salaar Cease Fire - Tamil",
-                                                     "yt_id":  "GEUtD3tSLbI"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Geleya (From \"Salaar Cease Fire - Kannada\")",
-                                                       "id":  "NxgqWyJP",
-                                                       "duration_sec":  195,
-                                                       "singers":  "Ravi Basrur, Sachin Basrur",
-                                                       "album":  "Salaar Cease Fire - Kannada",
-                                                       "yt_id":  "rDBkhjUJ34E"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Varamaay (From \"Salaar Cease Fire - Malayalam\")",
-                                                         "id":  "K-501qTk",
-                                                         "duration_sec":  195,
-                                                         "singers":  "Rajeev Govindan, Ravi Basrur, Arjun Vijay",
-                                                         "album":  "Salaar Cease Fire - Malayalam",
-                                                         "yt_id":  "SJOA7r2fhoI"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "aaru_sethulunnaa",
-                      "canonical_title":  "Aaru Sethulunnaa (From \"Salaar Cease Fire - Telugu\")",
-                      "approx_duration_sec":  97,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Aaru Sethulunnaa (From \"Salaar Cease Fire - Telugu\")",
-                                                      "id":  "82OR4fjs",
-                                                      "duration_sec":  97,
-                                                      "singers":  "Krishna Kanth, Ravi Basrur, Gotte Kanakavva",
-                                                      "album":  "Salaar Cease Fire - Telugu",
-                                                      "yt_id":  "8zuY3i5ga6M"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Kaali Maa (From \"Salaar Cease Fire - Hindi\")",
-                                                     "id":  "PUgXNnd0",
-                                                     "duration_sec":  97,
-                                                     "singers":  "Riya Mukherjee, Ravi Basrur, Shashika Mooruth",
-                                                     "album":  "Salaar Cease Fire - Hindi",
-                                                     "yt_id":  "eIFXzpJ8kkg"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Aaru Kaiyi (From \"Salaar Cease Fire - Tamil\")",
-                                                     "id":  "MBGQC8Ar",
-                                                     "duration_sec":  97,
-                                                     "singers":  "Madhurakavi, Ravi Basrur, Kidakuzhi Mariyammal",
-                                                     "album":  "Salaar Cease Fire - Tamil",
-                                                     "yt_id":  "-WwCSZquH58"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Aru Katti (From \"Salaar Cease Fire - Kannada\")",
-                                                       "id":  "Grdf_sxM",
-                                                       "duration_sec":  97,
-                                                       "singers":  "Kinnal Raj, Ravi Basrur, Vasanthi Shenoy",
-                                                       "album":  "Salaar Cease Fire - Kannada",
-                                                       "yt_id":  "TWyuRsX5WFk"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Aaru Kaikal (From \"Salaar Cease Fire - Malayalam\")",
-                                                         "id":  "U_WfwE7b",
-                                                         "duration_sec":  97,
-                                                         "singers":  "Rajeev Govindan, Ravi Basrur, Kidakuzhi Mariyammal",
-                                                         "album":  "Salaar Cease Fire - Malayalam",
-                                                         "yt_id":  "adJlKUmzXVU"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "sound_of_salaar",
-                      "canonical_title":  "Sound of Salaar (From \"Salaar Cease Fire\")",
-                      "approx_duration_sec":  175,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Sound of Salaar (From \"Salaar Cease Fire\")",
-                                                      "id":  "273VBtnr",
-                                                      "duration_sec":  175,
-                                                      "singers":  "Ravi Basrur, Yair Albeg Wein, Songs To Your Eyes",
-                                                      "album":  "Salaar Cease Fire - Telugu",
-                                                      "yt_id":  "GTIe9HvcGk0"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Sound of Salaar (From \"Salaar Cease Fire\")",
-                                                     "id":  "kKFM7A3P",
-                                                     "duration_sec":  175,
-                                                     "singers":  "Ravi Basrur, Yair Albeg Wein, Songs To Your Eyes",
-                                                     "album":  "Salaar Cease Fire - Hindi",
-                                                     "yt_id":  "uON9DOxqpqo"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Sound of Salaar (From \"Salaar Cease Fire\")",
-                                                     "id":  "erIhfJGB",
-                                                     "duration_sec":  175,
-                                                     "singers":  "Ravi Basrur, Yair Albeg Wein, Songs To Your Eyes",
-                                                     "album":  "Salaar Cease Fire - Tamil",
-                                                     "yt_id":  "oMikldVbg0c"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Sound of Salaar (From \"Salaar Cease Fire\")",
-                                                       "id":  "wUCz8rIu",
-                                                       "duration_sec":  175,
-                                                       "singers":  "Ravi Basrur, Yair Albeg Wein, Songs To Your Eyes",
-                                                       "album":  "Salaar Cease Fire - Kannada",
-                                                       "yt_id":  "yoQ1HAg2s-o"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Sound of Salaar (From \"Salaar Cease Fire\")",
-                                                         "id":  "KYiqYzrj",
-                                                         "duration_sec":  175,
-                                                         "singers":  "Ravi Basrur, Yair Albeg Wein, Songs To Your Eyes",
-                                                         "album":  "Salaar Cease Fire - Malayalam",
-                                                         "yt_id":  "n1QHTRWtm0o"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "salaar_cease_fire_telugu_trailer_theme",
-                      "canonical_title":  "Salaar Cease Fire Telugu Trailer Theme (From \"Salaar Cease Fire Telugu Trailer\")",
-                      "approx_duration_sec":  228,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Salaar Cease Fire Telugu Trailer Theme (From \"Salaar Cease Fire Telugu Trailer\")",
-                                                      "id":  "iduEJycG",
-                                                      "duration_sec":  228,
-                                                      "singers":  "Ravi Basrur",
-                                                      "album":  "Salaar Cease Fire - Telugu",
-                                                      "yt_id":  "b4E4K4Iq4Fw"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Salaar Cease Fire Hindi Trailer Theme (From \"Salaar Cease Fire Hindi Trailer\")",
-                                                     "id":  "N5I5zILA",
-                                                     "duration_sec":  228,
-                                                     "singers":  "Ravi Basrur",
-                                                     "album":  "Salaar Cease Fire - Hindi",
-                                                     "yt_id":  "uBCSu21QA-k"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Salaar Cease Fire Tamil Trailer Theme (From \"Salaar Cease Fire Tamil Trailer\")",
-                                                     "id":  "IECk9TLN",
-                                                     "duration_sec":  228,
-                                                     "singers":  "Ravi Basrur",
-                                                     "album":  "Salaar Cease Fire - Tamil",
-                                                     "yt_id":  "6iNPqzt3m9g"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Salaar Cease Fire Kannada Trailer Theme (From \"Salaar Cease Fire Kannada Trailer\")",
-                                                       "id":  "qJ2uCdCg",
-                                                       "duration_sec":  228,
-                                                       "singers":  "Ravi Basrur",
-                                                       "album":  "Salaar Cease Fire - Kannada",
-                                                       "yt_id":  "SYKb_3wehOI"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Salaar Cease Fire Malayalam Trailer Theme (From \"Salaar Cease Fire Malayalam Trailer\")",
-                                                         "id":  "yHA1bs5Z",
-                                                         "duration_sec":  228,
-                                                         "singers":  "Ravi Basrur",
-                                                         "album":  "Salaar Cease Fire - Malayalam",
-                                                         "yt_id":  "12YpF-O1TIk"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "salaar_final_punch",
-                      "canonical_title":  "Salaar - Final Punch (From \"Salaar Cease Fire - Telugu Trailer\")",
-                      "approx_duration_sec":  173,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Salaar - Final Punch (From \"Salaar Cease Fire - Telugu Trailer\")",
-                                                      "id":  "lnAPX32l",
-                                                      "duration_sec":  173,
-                                                      "singers":  "Ravi Basrur",
-                                                      "album":  "Salaar Cease Fire - Telugu",
-                                                      "yt_id":  "LYhJjeW_AwA"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Salaar - Final Punch (From \"Salaar Cease Fire - Hindi Trailer\")",
-                                                     "id":  "UJHVoEK1",
-                                                     "duration_sec":  173,
-                                                     "singers":  "Ravi Basrur",
-                                                     "album":  "Salaar Cease Fire - Hindi",
-                                                     "yt_id":  "FefPZdSkh-c"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Salaar - Final Punch (From \"Salaar Cease Fire - Tamil Trailer\")",
-                                                     "id":  "iNuW-wH9",
-                                                     "duration_sec":  173,
-                                                     "singers":  "Ravi Basrur",
-                                                     "album":  "Salaar Cease Fire - Tamil",
-                                                     "yt_id":  "ipcqPa8W4Yo"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Salaar - Final Punch (From \"Salaar Cease Fire - Kannada Trailer\")",
-                                                       "id":  "kmmou_5G",
-                                                       "duration_sec":  173,
-                                                       "singers":  "Ravi Basrur",
-                                                       "album":  "Salaar Cease Fire - Kannada",
-                                                       "yt_id":  "S3X9-6dk5xA"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Salaar - Final Punch (From \"Salaar Cease Fire - Malayalam Trailer\")",
-                                                         "id":  "CN0vHs5E",
-                                                         "duration_sec":  173,
-                                                         "singers":  "Ravi Basrur",
-                                                         "album":  "Salaar Cease Fire - Malayalam",
-                                                         "yt_id":  "_2CPlqZhivM"
-                                                     }
-                                   }
-                  }
-              ]
+{
+    "movie": "Salaar: Part 1 – Ceasefire",
+    "movie_slug": "salaar",
+    "year": 2023,
+    "music_director": "Ravi Basrur",
+    "languages": [
+        "telugu",
+        "hindi",
+        "tamil",
+        "kannada",
+        "malayalam"
+    ],
+    "songs": [
+        {
+            "slug": "sooreede",
+            "canonical_title": "Sooreede (From \"Salaar Cease Fire - Telugu\")",
+            "approx_duration_sec": 198,
+            "versions": {
+                "telugu": {
+                    "title": "Sooreede (From \"Salaar Cease Fire - Telugu\")",
+                    "id": "XQ1WirKu",
+                    "duration_sec": 198,
+                    "singers": "Krishna Kanth, Ravi Basrur, Harini Ivaturi",
+                    "album": "Salaar Cease Fire - Telugu",
+                    "yt_id": "ORztTS91aHo"
+                },
+                "hindi": {
+                    "title": "Sooraj Hi Chhaon Banke (From \"Salaar Cease Fire - Hindi\")",
+                    "id": "JQGRU33q",
+                    "duration_sec": 198,
+                    "singers": "Riya Mukherjee, Ravi Basrur, Menuka Poudel",
+                    "album": "Salaar Cease Fire - Hindi",
+                    "yt_id": "hdMkTt4Lswg"
+                },
+                "tamil": {
+                    "title": "Suriyan Kudaiya Neetti (From \"Salaar Cease Fire - Tamil\")",
+                    "id": "iXkCyEsh",
+                    "duration_sec": 198,
+                    "singers": "Madhurakavi, Ravi Basrur, Airaa Udupi",
+                    "album": "Salaar Cease Fire - Tamil",
+                    "yt_id": "RHc1RMYtFR4"
+                },
+                "kannada": {
+                    "title": "Aakaasha Gadiya (From \"Salaar Cease Fire - Kannada\")",
+                    "id": "y2myn02T",
+                    "duration_sec": 198,
+                    "singers": "Kinnal Raj, Ravi Basrur, Vijayalaxmi Mettinahole",
+                    "album": "Salaar Cease Fire - Kannada",
+                    "yt_id": "pm1kzgDjunM"
+                },
+                "malayalam": {
+                    "title": "Suryangam (From \"Salaar Cease Fire - Malayalam\")",
+                    "id": "e5KcFhft",
+                    "duration_sec": 198,
+                    "singers": "Rajeev Govindan, Ravi Basrur, Indulekha Warrier",
+                    "album": "Salaar Cease Fire - Malayalam",
+                    "yt_id": "AJH2W6khYS8"
+                }
+            }
+        },
+        {
+            "slug": "prathi_gaadhalo",
+            "canonical_title": "Prathi Gaadhalo (From \"Salaar Cease Fire - Telugu\")",
+            "approx_duration_sec": 187,
+            "versions": {
+                "telugu": {
+                    "title": "Prathi Gaadhalo (From \"Salaar Cease Fire - Telugu\")",
+                    "id": "ziLNwR9Z",
+                    "duration_sec": 187,
+                    "singers": "Krishna Kanth, Ravi Basrur, Ravi Basrur and Team",
+                    "album": "Salaar Cease Fire - Telugu",
+                    "yt_id": "rwyAmW9_Z1U"
+                },
+                "hindi": {
+                    "title": "Qissonmein (From \"Salaar Cease Fire - Hindi\")",
+                    "id": "OcJr_ne3",
+                    "duration_sec": 187,
+                    "singers": "Riya Mukherjee, Ravi Basrur, Ravi Basrur and Team",
+                    "album": "Salaar Cease Fire - Hindi",
+                    "yt_id": "A67buhxt5Og"
+                },
+                "tamil": {
+                    "title": "Pala Kadhaiyil (From \"Salaar Cease Fire - Tamil\")",
+                    "id": "xytbInO2",
+                    "duration_sec": 187,
+                    "singers": "Madhurakavi, Ravi Basrur, Ravi Basrur and Team",
+                    "album": "Salaar Cease Fire - Tamil",
+                    "yt_id": "fvE7ZCJs6pA"
+                },
+                "kannada": {
+                    "title": "Prathikatheya (From \"Salaar Cease Fire - Kannada\")",
+                    "id": "GIbyZol_",
+                    "duration_sec": 187,
+                    "singers": "Ravi Basrur, Ravi Basrur and Team",
+                    "album": "Salaar Cease Fire - Kannada",
+                    "yt_id": "1pG6YGmytow"
+                },
+                "malayalam": {
+                    "title": "Prathikaramo (From \"Salaar Cease Fire - Malayalam\")",
+                    "id": "AKQTAcyc",
+                    "duration_sec": 187,
+                    "singers": "Rajeev Govindan, Ravi Basrur, Ravi Basrur and Team",
+                    "album": "Salaar Cease Fire - Malayalam",
+                    "yt_id": "kErkVKbGOVc"
+                }
+            }
+        },
+        {
+            "slug": "vinaraa",
+            "canonical_title": "Vinaraa (From \"Salaar Cease Fire - Telugu\")",
+            "approx_duration_sec": 195,
+            "versions": {
+                "telugu": {
+                    "title": "Vinaraa (From \"Salaar Cease Fire - Telugu\")",
+                    "id": "68YCytEz",
+                    "duration_sec": 195,
+                    "singers": "Krishna Kanth, Ravi Basrur, Sachin Basrur",
+                    "album": "Salaar Cease Fire - Telugu",
+                    "yt_id": "-fYFzw09OGw"
+                },
+                "hindi": {
+                    "title": "Yaraa (From \"Salaar Cease Fire - Hindi\")",
+                    "id": "YfNCywbi",
+                    "duration_sec": 195,
+                    "singers": "Riya Mukherjee, Ravi Basrur, Srikrishna Vishnubhotla",
+                    "album": "Salaar Cease Fire - Hindi",
+                    "yt_id": "BwyC0x8DkdU"
+                },
+                "tamil": {
+                    "title": "Arivaai (From \"Salaar Cease Fire - Tamil\")",
+                    "id": "VhMUuDnA",
+                    "duration_sec": 195,
+                    "singers": "Madhurakavi, Ravi Basrur, Santhosh",
+                    "album": "Salaar Cease Fire - Tamil",
+                    "yt_id": "GEUtD3tSLbI"
+                },
+                "kannada": {
+                    "title": "Geleya (From \"Salaar Cease Fire - Kannada\")",
+                    "id": "NxgqWyJP",
+                    "duration_sec": 195,
+                    "singers": "Ravi Basrur, Sachin Basrur",
+                    "album": "Salaar Cease Fire - Kannada",
+                    "yt_id": "rDBkhjUJ34E"
+                },
+                "malayalam": {
+                    "title": "Varamaay (From \"Salaar Cease Fire - Malayalam\")",
+                    "id": "K-501qTk",
+                    "duration_sec": 195,
+                    "singers": "Rajeev Govindan, Ravi Basrur, Arjun Vijay",
+                    "album": "Salaar Cease Fire - Malayalam",
+                    "yt_id": "SJOA7r2fhoI"
+                }
+            }
+        },
+        {
+            "slug": "aaru_sethulunnaa",
+            "canonical_title": "Aaru Sethulunnaa (From \"Salaar Cease Fire - Telugu\")",
+            "approx_duration_sec": 97,
+            "versions": {
+                "telugu": {
+                    "title": "Aaru Sethulunnaa (From \"Salaar Cease Fire - Telugu\")",
+                    "id": "82OR4fjs",
+                    "duration_sec": 97,
+                    "singers": "Krishna Kanth, Ravi Basrur, Gotte Kanakavva",
+                    "album": "Salaar Cease Fire - Telugu",
+                    "yt_id": "8zuY3i5ga6M"
+                },
+                "hindi": {
+                    "title": "Kaali Maa (From \"Salaar Cease Fire - Hindi\")",
+                    "id": "PUgXNnd0",
+                    "duration_sec": 97,
+                    "singers": "Riya Mukherjee, Ravi Basrur, Shashika Mooruth",
+                    "album": "Salaar Cease Fire - Hindi",
+                    "yt_id": "eIFXzpJ8kkg"
+                },
+                "tamil": {
+                    "title": "Aaru Kaiyi (From \"Salaar Cease Fire - Tamil\")",
+                    "id": "MBGQC8Ar",
+                    "duration_sec": 97,
+                    "singers": "Madhurakavi, Ravi Basrur, Kidakuzhi Mariyammal",
+                    "album": "Salaar Cease Fire - Tamil",
+                    "yt_id": "-WwCSZquH58"
+                },
+                "kannada": {
+                    "title": "Aru Katti (From \"Salaar Cease Fire - Kannada\")",
+                    "id": "Grdf_sxM",
+                    "duration_sec": 97,
+                    "singers": "Kinnal Raj, Ravi Basrur, Vasanthi Shenoy",
+                    "album": "Salaar Cease Fire - Kannada",
+                    "yt_id": "TWyuRsX5WFk"
+                },
+                "malayalam": {
+                    "title": "Aaru Kaikal (From \"Salaar Cease Fire - Malayalam\")",
+                    "id": "U_WfwE7b",
+                    "duration_sec": 97,
+                    "singers": "Rajeev Govindan, Ravi Basrur, Kidakuzhi Mariyammal",
+                    "album": "Salaar Cease Fire - Malayalam",
+                    "yt_id": "adJlKUmzXVU"
+                }
+            }
+        },
+        {
+            "slug": "sound_of_salaar",
+            "canonical_title": "Sound of Salaar (From \"Salaar Cease Fire\")",
+            "approx_duration_sec": 175,
+            "versions": {
+                "telugu": {
+                    "title": "Sound of Salaar (From \"Salaar Cease Fire\")",
+                    "id": "273VBtnr",
+                    "duration_sec": 175,
+                    "singers": "Ravi Basrur, Yair Albeg Wein, Songs To Your Eyes",
+                    "album": "Salaar Cease Fire - Telugu",
+                    "yt_id": "GTIe9HvcGk0"
+                },
+                "hindi": {
+                    "title": "Sound of Salaar (From \"Salaar Cease Fire\")",
+                    "id": "kKFM7A3P",
+                    "duration_sec": 175,
+                    "singers": "Ravi Basrur, Yair Albeg Wein, Songs To Your Eyes",
+                    "album": "Salaar Cease Fire - Hindi",
+                    "yt_id": "uON9DOxqpqo"
+                },
+                "tamil": {
+                    "title": "Sound of Salaar (From \"Salaar Cease Fire\")",
+                    "id": "erIhfJGB",
+                    "duration_sec": 175,
+                    "singers": "Ravi Basrur, Yair Albeg Wein, Songs To Your Eyes",
+                    "album": "Salaar Cease Fire - Tamil",
+                    "yt_id": "oMikldVbg0c"
+                },
+                "kannada": {
+                    "title": "Sound of Salaar (From \"Salaar Cease Fire\")",
+                    "id": "wUCz8rIu",
+                    "duration_sec": 175,
+                    "singers": "Ravi Basrur, Yair Albeg Wein, Songs To Your Eyes",
+                    "album": "Salaar Cease Fire - Kannada",
+                    "yt_id": "yoQ1HAg2s-o"
+                },
+                "malayalam": {
+                    "title": "Sound of Salaar (From \"Salaar Cease Fire\")",
+                    "id": "KYiqYzrj",
+                    "duration_sec": 175,
+                    "singers": "Ravi Basrur, Yair Albeg Wein, Songs To Your Eyes",
+                    "album": "Salaar Cease Fire - Malayalam",
+                    "yt_id": "n1QHTRWtm0o"
+                }
+            }
+        },
+        {
+            "slug": "salaar_cease_fire_telugu_trailer_theme",
+            "canonical_title": "Salaar Cease Fire Telugu Trailer Theme (From \"Salaar Cease Fire Telugu Trailer\")",
+            "approx_duration_sec": 228,
+            "versions": {
+                "telugu": {
+                    "title": "Salaar Cease Fire Telugu Trailer Theme (From \"Salaar Cease Fire Telugu Trailer\")",
+                    "id": "iduEJycG",
+                    "duration_sec": 228,
+                    "singers": "Ravi Basrur",
+                    "album": "Salaar Cease Fire - Telugu",
+                    "yt_id": "b4E4K4Iq4Fw"
+                },
+                "hindi": {
+                    "title": "Salaar Cease Fire Hindi Trailer Theme (From \"Salaar Cease Fire Hindi Trailer\")",
+                    "id": "N5I5zILA",
+                    "duration_sec": 228,
+                    "singers": "Ravi Basrur",
+                    "album": "Salaar Cease Fire - Hindi",
+                    "yt_id": "uBCSu21QA-k"
+                },
+                "tamil": {
+                    "title": "Salaar Cease Fire Tamil Trailer Theme (From \"Salaar Cease Fire Tamil Trailer\")",
+                    "id": "IECk9TLN",
+                    "duration_sec": 228,
+                    "singers": "Ravi Basrur",
+                    "album": "Salaar Cease Fire - Tamil",
+                    "yt_id": "6iNPqzt3m9g"
+                },
+                "kannada": {
+                    "title": "Salaar Cease Fire Kannada Trailer Theme (From \"Salaar Cease Fire Kannada Trailer\")",
+                    "id": "qJ2uCdCg",
+                    "duration_sec": 228,
+                    "singers": "Ravi Basrur",
+                    "album": "Salaar Cease Fire - Kannada",
+                    "yt_id": "SYKb_3wehOI"
+                },
+                "malayalam": {
+                    "title": "Salaar Cease Fire Malayalam Trailer Theme (From \"Salaar Cease Fire Malayalam Trailer\")",
+                    "id": "yHA1bs5Z",
+                    "duration_sec": 228,
+                    "singers": "Ravi Basrur",
+                    "album": "Salaar Cease Fire - Malayalam",
+                    "yt_id": "12YpF-O1TIk"
+                }
+            }
+        },
+        {
+            "slug": "salaar_final_punch",
+            "canonical_title": "Salaar - Final Punch (From \"Salaar Cease Fire - Telugu Trailer\")",
+            "approx_duration_sec": 173,
+            "versions": {
+                "telugu": {
+                    "title": "Salaar - Final Punch (From \"Salaar Cease Fire - Telugu Trailer\")",
+                    "id": "lnAPX32l",
+                    "duration_sec": 173,
+                    "singers": "Ravi Basrur",
+                    "album": "Salaar Cease Fire - Telugu",
+                    "yt_id": "LYhJjeW_AwA"
+                },
+                "hindi": {
+                    "title": "Salaar - Final Punch (From \"Salaar Cease Fire - Hindi Trailer\")",
+                    "id": "UJHVoEK1",
+                    "duration_sec": 173,
+                    "singers": "Ravi Basrur",
+                    "album": "Salaar Cease Fire - Hindi",
+                    "yt_id": "FefPZdSkh-c"
+                },
+                "tamil": {
+                    "title": "Salaar - Final Punch (From \"Salaar Cease Fire - Tamil Trailer\")",
+                    "id": "iNuW-wH9",
+                    "duration_sec": 173,
+                    "singers": "Ravi Basrur",
+                    "album": "Salaar Cease Fire - Tamil",
+                    "yt_id": "ipcqPa8W4Yo"
+                },
+                "kannada": {
+                    "title": "Salaar - Final Punch (From \"Salaar Cease Fire - Kannada Trailer\")",
+                    "id": "kmmou_5G",
+                    "duration_sec": 173,
+                    "singers": "Ravi Basrur",
+                    "album": "Salaar Cease Fire - Kannada",
+                    "yt_id": "S3X9-6dk5xA"
+                },
+                "malayalam": {
+                    "title": "Salaar - Final Punch (From \"Salaar Cease Fire - Malayalam Trailer\")",
+                    "id": "CN0vHs5E",
+                    "duration_sec": 173,
+                    "singers": "Ravi Basrur",
+                    "album": "Salaar Cease Fire - Malayalam",
+                    "yt_id": "_2CPlqZhivM"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/7MEw97UlmMHhePiM0P3sReL7Mec.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/nlu9WbcetNFRGXXPWITr30ob7W6.jpg"
+    }
 }

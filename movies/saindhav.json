@@ -1,168 +1,173 @@
-﻿{
-    "movie":  "Saindhav",
-    "movie_slug":  "saindhav",
-    "year":  2024,
-    "music_director":  "Santhosh Narayanan",
-    "languages":  [
-                      "hindi",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "wrong_usage",
-                      "canonical_title":  "Wrong Usage",
-                      "approx_duration_sec":  217,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Wrong Usage",
-                                                     "id":  "jgOITiVP",
-                                                     "duration_sec":  217,
-                                                     "singers":  "Santhosh Narayanan, Nakash Aziz",
-                                                     "album":  "Saindhav (Hindi)",
-                                                     "yt_id":  "yBwFk4cEPWA"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Wrong Pannadha",
-                                                     "id":  "P4jSE1p5",
-                                                     "duration_sec":  217,
-                                                     "singers":  "Santhosh Narayanan",
-                                                     "album":  "Saindhav (Tamil)",
-                                                     "yt_id":  "VK99Ts4_igc"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Wrong Usage",
-                                                      "id":  "yYDtaE6w",
-                                                      "duration_sec":  217,
-                                                      "singers":  "Santhosh Narayanan, Nakash Aziz",
-                                                      "album":  "Saindhav (Telugu)",
-                                                      "yt_id":  "V00W43cfq1k"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "dhadkan_dhadkan_sa",
-                      "canonical_title":  "Dhadkan Dhadkan Sa",
-                      "approx_duration_sec":  218,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Dhadkan Dhadkan Sa",
-                                                     "id":  "J0yXUEmD",
-                                                     "duration_sec":  218,
-                                                     "singers":  "Santhosh Narayanan, Anurag Kulkarni",
-                                                     "album":  "Saindhav (Hindi)",
-                                                     "yt_id":  "iy9yAaeYEho"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Venbaa Penne",
-                                                     "id":  "7ZgFuNCx",
-                                                     "duration_sec":  218,
-                                                     "singers":  "Santhosh Narayanan, Anurag Kulkarni",
-                                                     "album":  "Saindhav (Tamil)",
-                                                     "yt_id":  "l1kqgcth9rw"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Sarada Saradaga",
-                                                      "id":  "jbXjpPH1",
-                                                      "duration_sec":  218,
-                                                      "singers":  "Santhosh Narayanan, Anurag Kulkarni",
-                                                      "album":  "Saindhav (Telugu)",
-                                                      "yt_id":  "CSfWSM6bbyo"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "laado_meri",
-                      "canonical_title":  "Laado Meri",
-                      "approx_duration_sec":  204,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Laado Meri",
-                                                     "id":  "mX07VtdM",
-                                                     "duration_sec":  204,
-                                                     "singers":  "Santhosh Narayanan, S.P. Charan",
-                                                     "album":  "Saindhav (Hindi)",
-                                                     "yt_id":  "WNm1koVRhI4"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Pooraname",
-                                                     "id":  "l--An_5x",
-                                                     "duration_sec":  202,
-                                                     "singers":  "Santhosh Narayanan, S.P. Charan",
-                                                     "album":  "Saindhav (Tamil)",
-                                                     "yt_id":  "-5cdzSsL7C0"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Bujjikondave",
-                                                      "id":  "6vOYwELr",
-                                                      "duration_sec":  201,
-                                                      "singers":  "Santhosh Narayanan, S.P. Charan",
-                                                      "album":  "Saindhav (Telugu)",
-                                                      "yt_id":  "gNLN2UWZ07o"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "tu_jee_dharthi",
-                      "canonical_title":  "Tu Jee Dharthi",
-                      "approx_duration_sec":  168,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Tu Jee Dharthi",
-                                                     "id":  "E5WM0e1R",
-                                                     "duration_sec":  168,
-                                                     "singers":  "Santhosh Narayanan, Prudhvi Chandra",
-                                                     "album":  "Saindhav (Hindi)",
-                                                     "yt_id":  "SwK3Xk9fxTw"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Oru Erula Pokka",
-                                                     "id":  "wp0enmej",
-                                                     "duration_sec":  168,
-                                                     "singers":  "Santhosh Narayanan, Prudhvi Chandra",
-                                                     "album":  "Saindhav (Tamil)",
-                                                     "yt_id":  "yaaVSEZ39as"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Lekka Maaruddi",
-                                                      "id":  "la6G4J2m",
-                                                      "duration_sec":  168,
-                                                      "singers":  "Santhosh Narayanan, Prudhvi Chandra",
-                                                      "album":  "Saindhav (Telugu)",
-                                                      "yt_id":  "mO2IQnFWNKQ"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "simple_gentle",
-                      "canonical_title":  "Simple Gentle",
-                      "approx_duration_sec":  85,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Simple Gentle",
-                                                     "id":  "YNxo1bT0",
-                                                     "duration_sec":  85,
-                                                     "singers":  "Karthik Manivasagam, Santhosh Narayanan",
-                                                     "album":  "Saindhav (Hindi)",
-                                                     "yt_id":  "x6_eJ5TbCvk"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Simple Gentle",
-                                                     "id":  "_KHWH5ud",
-                                                     "duration_sec":  85,
-                                                     "singers":  "Karthik Manivasagam, Santhosh Narayanan",
-                                                     "album":  "Saindhav (Tamil)",
-                                                     "yt_id":  "m-c2SlEfre8"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Simple Gentle",
-                                                      "id":  "XQkoRB27",
-                                                      "duration_sec":  85,
-                                                      "singers":  "Karthik Manivasagam, Santhosh Narayanan",
-                                                      "album":  "Saindhav (Telugu)",
-                                                      "yt_id":  "CSA4YymoRuc"
-                                                  }
-                                   }
-                  }
-              ]
+{
+    "movie": "Saindhav",
+    "movie_slug": "saindhav",
+    "year": 2024,
+    "music_director": "Santhosh Narayanan",
+    "languages": [
+        "hindi",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "wrong_usage",
+            "canonical_title": "Wrong Usage",
+            "approx_duration_sec": 217,
+            "versions": {
+                "hindi": {
+                    "title": "Wrong Usage",
+                    "id": "jgOITiVP",
+                    "duration_sec": 217,
+                    "singers": "Santhosh Narayanan, Nakash Aziz",
+                    "album": "Saindhav (Hindi)",
+                    "yt_id": "yBwFk4cEPWA"
+                },
+                "tamil": {
+                    "title": "Wrong Pannadha",
+                    "id": "P4jSE1p5",
+                    "duration_sec": 217,
+                    "singers": "Santhosh Narayanan",
+                    "album": "Saindhav (Tamil)",
+                    "yt_id": "VK99Ts4_igc"
+                },
+                "telugu": {
+                    "title": "Wrong Usage",
+                    "id": "yYDtaE6w",
+                    "duration_sec": 217,
+                    "singers": "Santhosh Narayanan, Nakash Aziz",
+                    "album": "Saindhav (Telugu)",
+                    "yt_id": "V00W43cfq1k"
+                }
+            }
+        },
+        {
+            "slug": "dhadkan_dhadkan_sa",
+            "canonical_title": "Dhadkan Dhadkan Sa",
+            "approx_duration_sec": 218,
+            "versions": {
+                "hindi": {
+                    "title": "Dhadkan Dhadkan Sa",
+                    "id": "J0yXUEmD",
+                    "duration_sec": 218,
+                    "singers": "Santhosh Narayanan, Anurag Kulkarni",
+                    "album": "Saindhav (Hindi)",
+                    "yt_id": "iy9yAaeYEho"
+                },
+                "tamil": {
+                    "title": "Venbaa Penne",
+                    "id": "7ZgFuNCx",
+                    "duration_sec": 218,
+                    "singers": "Santhosh Narayanan, Anurag Kulkarni",
+                    "album": "Saindhav (Tamil)",
+                    "yt_id": "l1kqgcth9rw"
+                },
+                "telugu": {
+                    "title": "Sarada Saradaga",
+                    "id": "jbXjpPH1",
+                    "duration_sec": 218,
+                    "singers": "Santhosh Narayanan, Anurag Kulkarni",
+                    "album": "Saindhav (Telugu)",
+                    "yt_id": "CSfWSM6bbyo"
+                }
+            }
+        },
+        {
+            "slug": "laado_meri",
+            "canonical_title": "Laado Meri",
+            "approx_duration_sec": 204,
+            "versions": {
+                "hindi": {
+                    "title": "Laado Meri",
+                    "id": "mX07VtdM",
+                    "duration_sec": 204,
+                    "singers": "Santhosh Narayanan, S.P. Charan",
+                    "album": "Saindhav (Hindi)",
+                    "yt_id": "WNm1koVRhI4"
+                },
+                "tamil": {
+                    "title": "Pooraname",
+                    "id": "l--An_5x",
+                    "duration_sec": 202,
+                    "singers": "Santhosh Narayanan, S.P. Charan",
+                    "album": "Saindhav (Tamil)",
+                    "yt_id": "-5cdzSsL7C0"
+                },
+                "telugu": {
+                    "title": "Bujjikondave",
+                    "id": "6vOYwELr",
+                    "duration_sec": 201,
+                    "singers": "Santhosh Narayanan, S.P. Charan",
+                    "album": "Saindhav (Telugu)",
+                    "yt_id": "gNLN2UWZ07o"
+                }
+            }
+        },
+        {
+            "slug": "tu_jee_dharthi",
+            "canonical_title": "Tu Jee Dharthi",
+            "approx_duration_sec": 168,
+            "versions": {
+                "hindi": {
+                    "title": "Tu Jee Dharthi",
+                    "id": "E5WM0e1R",
+                    "duration_sec": 168,
+                    "singers": "Santhosh Narayanan, Prudhvi Chandra",
+                    "album": "Saindhav (Hindi)",
+                    "yt_id": "SwK3Xk9fxTw"
+                },
+                "tamil": {
+                    "title": "Oru Erula Pokka",
+                    "id": "wp0enmej",
+                    "duration_sec": 168,
+                    "singers": "Santhosh Narayanan, Prudhvi Chandra",
+                    "album": "Saindhav (Tamil)",
+                    "yt_id": "yaaVSEZ39as"
+                },
+                "telugu": {
+                    "title": "Lekka Maaruddi",
+                    "id": "la6G4J2m",
+                    "duration_sec": 168,
+                    "singers": "Santhosh Narayanan, Prudhvi Chandra",
+                    "album": "Saindhav (Telugu)",
+                    "yt_id": "mO2IQnFWNKQ"
+                }
+            }
+        },
+        {
+            "slug": "simple_gentle",
+            "canonical_title": "Simple Gentle",
+            "approx_duration_sec": 85,
+            "versions": {
+                "hindi": {
+                    "title": "Simple Gentle",
+                    "id": "YNxo1bT0",
+                    "duration_sec": 85,
+                    "singers": "Karthik Manivasagam, Santhosh Narayanan",
+                    "album": "Saindhav (Hindi)",
+                    "yt_id": "x6_eJ5TbCvk"
+                },
+                "tamil": {
+                    "title": "Simple Gentle",
+                    "id": "_KHWH5ud",
+                    "duration_sec": 85,
+                    "singers": "Karthik Manivasagam, Santhosh Narayanan",
+                    "album": "Saindhav (Tamil)",
+                    "yt_id": "m-c2SlEfre8"
+                },
+                "telugu": {
+                    "title": "Simple Gentle",
+                    "id": "XQkoRB27",
+                    "duration_sec": 85,
+                    "singers": "Karthik Manivasagam, Santhosh Narayanan",
+                    "album": "Saindhav (Telugu)",
+                    "yt_id": "CSA4YymoRuc"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/zTCZD3GTWszmuQnmMMTib8f0RG9.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/kD7j3Xfl8abBp4kpRrsNUiT5U46.jpg"
+    }
 }

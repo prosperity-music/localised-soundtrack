@@ -7,6 +7,11 @@
                       "tamil",
                       "telugu"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/uw0wBVuKOVr58nHAG2t8yX1aiCs.jpg",
+                    "tv_position":  "center",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/gGpGExsJxhEJYx0VtfeRR44B6fp.jpg"
+                },
     "songs":  [
                   {
                       "slug":  "theme_of_thalapathy",

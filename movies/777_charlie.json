@@ -10,6 +10,18 @@
                       "tamil",
                       "telugu"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/3Sdi32wfIIOtDz1hYik6bGe1iWC.jpg",
+                    "tv_position":  "left",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/hQh7xrfudzFNpyi3O9LETWIRj15.jpg",
+                    "phone_covers_by_lang":  {
+                                                 "hindi":  "https://image.tmdb.org/t/p/original/672ObvXhKf4LH8LFBE4QiqQu2TL.jpg",
+                                                 "kannada":  "https://image.tmdb.org/t/p/original/hQh7xrfudzFNpyi3O9LETWIRj15.jpg",
+                                                 "malayalam":  "https://image.tmdb.org/t/p/original/jPbGlq9VAwraqJVxcJOQpqr68WX.jpg",
+                                                 "tamil":  "https://image.tmdb.org/t/p/original/cbuLpqYQ0p9D9u6y0MOU2bjJieY.jpg",
+                                                 "telugu":  "https://image.tmdb.org/t/p/original/jLMUxtmk987b3ZnKijEDvQHGHfm.jpg"
+                                             }
+                },
     "songs":  [
                   {
                       "slug":  "life_of_charlie",

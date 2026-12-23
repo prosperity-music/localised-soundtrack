@@ -1,127 +1,132 @@
-﻿{
-    "movie":  "Sarkar",
-    "movie_slug":  "sarkar",
-    "year":  2018,
-    "music_director":  "A. R. Rahman",
-    "languages":  [
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "simtaangaran",
-                      "canonical_title":  "Simtaangaran",
-                      "approx_duration_sec":  284,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Simtaangaran",
-                                                     "id":  "8yEh4y64",
-                                                     "duration_sec":  284,
-                                                     "singers":  "A.R. Rahman, Bamba Bakya, Vipin Aneja, Aparna Narayanan",
-                                                     "album":  "Sarkar (Tamil)",
-                                                     "yt_id":  "aP7qPDeoIv0"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Rapta Maara",
-                                                      "id":  "d5vq7kB3",
-                                                      "duration_sec":  282,
-                                                      "singers":  "A.R. Rahman, Bamba Bakya, Vipin Aneja, Aparna Narayanan",
-                                                      "album":  "Sarkar (Telugu)",
-                                                      "yt_id":  "bqAuG364XMI"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "oru_viral_puratchi",
-                      "canonical_title":  "Oru Viral Puratchi",
-                      "approx_duration_sec":  330,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Oru Viral Puratchi",
-                                                     "id":  "_xG2QHkb",
-                                                     "duration_sec":  330,
-                                                     "singers":  "A.R. Rahman, Srinidhi Venkatesh",
-                                                     "album":  "Sarkar (Tamil)",
-                                                     "yt_id":  "OXev61xSIf4"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Vulikithe Vudhyamam",
-                                                      "id":  "i0d3Pw_-",
-                                                      "duration_sec":  328,
-                                                      "singers":  "A.R. Rahman, Sid Sriram, Srinidhi Venkatesh",
-                                                      "album":  "Sarkar (Telugu)",
-                                                      "yt_id":  "9ONcq1UeTJY"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "top_tucker",
-                      "canonical_title":  "Top Tucker",
-                      "approx_duration_sec":  223,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Top Tucker",
-                                                     "id":  "7hdofP0l",
-                                                     "duration_sec":  223,
-                                                     "singers":  "A.R. Rahman, Mohit Chauhan",
-                                                     "album":  "Sarkar (Tamil)",
-                                                     "yt_id":  "IhbLQ4uxGw0"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Top Tucker (Telugu)",
-                                                      "id":  "nJSpnT-w",
-                                                      "duration_sec":  222,
-                                                      "singers":  "A.R. Rahman, Mohit Chauhan",
-                                                      "album":  "Sarkar (Telugu)",
-                                                      "yt_id":  "nKhwqiXeeA8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "omg_ponnu",
-                      "canonical_title":  "OMG Ponnu",
-                      "approx_duration_sec":  284,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "OMG Ponnu",
-                                                     "id":  "WLfq_pYc",
-                                                     "duration_sec":  284,
-                                                     "singers":  "A.R. Rahman, Sid Sriram, Jonita Gandhi",
-                                                     "album":  "Sarkar (Tamil)",
-                                                     "yt_id":  "GFKPdlT26iM"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "OMG Pilla",
-                                                      "id":  "elEdfj2f",
-                                                      "duration_sec":  282,
-                                                      "singers":  "A.R. Rahman, Sid Sriram, Jonita Gandhi",
-                                                      "album":  "Sarkar (Telugu)",
-                                                      "yt_id":  "zNBsfGGIeuM"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "ceo_in_the_house",
-                      "canonical_title":  "CEO in the House",
-                      "approx_duration_sec":  236,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "CEO in the House",
-                                                     "id":  "cWJoQtdP",
-                                                     "duration_sec":  236,
-                                                     "singers":  "A.R. Rahman, Nakul Abhyankar, Blaaze",
-                                                     "album":  "Sarkar (Tamil)",
-                                                     "yt_id":  "u8BxVzRG9bE"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "CEO in the House (Telugu)",
-                                                      "id":  "08d5fbgv",
-                                                      "duration_sec":  233,
-                                                      "singers":  "A.R. Rahman, Nakul Abhyankar, Blaaze",
-                                                      "album":  "Sarkar (Telugu)",
-                                                      "yt_id":  "6lagQ77xabY"
-                                                  }
-                                   }
-                  }
-              ]
+{
+    "movie": "Sarkar",
+    "movie_slug": "sarkar",
+    "year": 2018,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "simtaangaran",
+            "canonical_title": "Simtaangaran",
+            "approx_duration_sec": 284,
+            "versions": {
+                "tamil": {
+                    "title": "Simtaangaran",
+                    "id": "8yEh4y64",
+                    "duration_sec": 284,
+                    "singers": "A.R. Rahman, Bamba Bakya, Vipin Aneja, Aparna Narayanan",
+                    "album": "Sarkar (Tamil)",
+                    "yt_id": "aP7qPDeoIv0"
+                },
+                "telugu": {
+                    "title": "Rapta Maara",
+                    "id": "d5vq7kB3",
+                    "duration_sec": 282,
+                    "singers": "A.R. Rahman, Bamba Bakya, Vipin Aneja, Aparna Narayanan",
+                    "album": "Sarkar (Telugu)",
+                    "yt_id": "bqAuG364XMI"
+                }
+            }
+        },
+        {
+            "slug": "oru_viral_puratchi",
+            "canonical_title": "Oru Viral Puratchi",
+            "approx_duration_sec": 330,
+            "versions": {
+                "tamil": {
+                    "title": "Oru Viral Puratchi",
+                    "id": "_xG2QHkb",
+                    "duration_sec": 330,
+                    "singers": "A.R. Rahman, Srinidhi Venkatesh",
+                    "album": "Sarkar (Tamil)",
+                    "yt_id": "OXev61xSIf4"
+                },
+                "telugu": {
+                    "title": "Vulikithe Vudhyamam",
+                    "id": "i0d3Pw_-",
+                    "duration_sec": 328,
+                    "singers": "A.R. Rahman, Sid Sriram, Srinidhi Venkatesh",
+                    "album": "Sarkar (Telugu)",
+                    "yt_id": "9ONcq1UeTJY"
+                }
+            }
+        },
+        {
+            "slug": "top_tucker",
+            "canonical_title": "Top Tucker",
+            "approx_duration_sec": 223,
+            "versions": {
+                "tamil": {
+                    "title": "Top Tucker",
+                    "id": "7hdofP0l",
+                    "duration_sec": 223,
+                    "singers": "A.R. Rahman, Mohit Chauhan",
+                    "album": "Sarkar (Tamil)",
+                    "yt_id": "IhbLQ4uxGw0"
+                },
+                "telugu": {
+                    "title": "Top Tucker (Telugu)",
+                    "id": "nJSpnT-w",
+                    "duration_sec": 222,
+                    "singers": "A.R. Rahman, Mohit Chauhan",
+                    "album": "Sarkar (Telugu)",
+                    "yt_id": "nKhwqiXeeA8"
+                }
+            }
+        },
+        {
+            "slug": "omg_ponnu",
+            "canonical_title": "OMG Ponnu",
+            "approx_duration_sec": 284,
+            "versions": {
+                "tamil": {
+                    "title": "OMG Ponnu",
+                    "id": "WLfq_pYc",
+                    "duration_sec": 284,
+                    "singers": "A.R. Rahman, Sid Sriram, Jonita Gandhi",
+                    "album": "Sarkar (Tamil)",
+                    "yt_id": "GFKPdlT26iM"
+                },
+                "telugu": {
+                    "title": "OMG Pilla",
+                    "id": "elEdfj2f",
+                    "duration_sec": 282,
+                    "singers": "A.R. Rahman, Sid Sriram, Jonita Gandhi",
+                    "album": "Sarkar (Telugu)",
+                    "yt_id": "zNBsfGGIeuM"
+                }
+            }
+        },
+        {
+            "slug": "ceo_in_the_house",
+            "canonical_title": "CEO in the House",
+            "approx_duration_sec": 236,
+            "versions": {
+                "tamil": {
+                    "title": "CEO in the House",
+                    "id": "cWJoQtdP",
+                    "duration_sec": 236,
+                    "singers": "A.R. Rahman, Nakul Abhyankar, Blaaze",
+                    "album": "Sarkar (Tamil)",
+                    "yt_id": "u8BxVzRG9bE"
+                },
+                "telugu": {
+                    "title": "CEO in the House (Telugu)",
+                    "id": "08d5fbgv",
+                    "duration_sec": 233,
+                    "singers": "A.R. Rahman, Nakul Abhyankar, Blaaze",
+                    "album": "Sarkar (Telugu)",
+                    "yt_id": "6lagQ77xabY"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/dhifkRV8UMaZgE4lS6yIT82n3xt.jpg",
+        "tv_position": "right",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/v1kaWdTivmeIDnU06oJeLCXubLZ.jpg"
+    }
 }

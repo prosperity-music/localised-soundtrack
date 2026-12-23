@@ -1,250 +1,255 @@
 {
-    "movie":  "Double iSmart",
-    "movie_slug":  "double_ismart",
-    "year":  2024,
-    "music_director":  "Mani Sharma",
-    "languages":  [
-                      "hindi",
-                      "kannada",
-                      "malayalam",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "steppamaar",
-                      "canonical_title":  "SteppaMaar",
-                      "approx_duration_sec":  232,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "SteppaMaar",
-                                                     "id":  "Cm-Qwfu7",
-                                                     "duration_sec":  232,
-                                                     "singers":  "Mani Sharma, Nakash Aziz, Sanjana Kalmanje",
-                                                     "album":  "Double ISMART (Hindi)",
-                                                     "yt_id":  "7HOOpaCSlCE"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "SteppaMaar",
-                                                       "id":  "_m_gwUTF",
-                                                       "duration_sec":  232,
-                                                       "singers":  "Mani Sharma, Kaushik Harsha, Sahithi Chaganti",
-                                                       "album":  "Double ISMART (Kannada)",
-                                                       "yt_id":  "TpqTIxR-MFY"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "SteppaMaar",
-                                                         "id":  "BX_-KEtd",
-                                                         "duration_sec":  232,
-                                                         "singers":  "Mani Sharma, Jayadevan Vasudevan Adoor, Sahithi Chaganti",
-                                                         "album":  "Double ISMART (Malayalam)",
-                                                         "yt_id":  "f1_ytZTgscQ"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "SteppaMaar",
-                                                     "id":  "4YZEMKQY",
-                                                     "duration_sec":  232,
-                                                     "singers":  "Mani Sharma, Sunandhan, Sahithi Chaganti",
-                                                     "album":  "Double ISMART (Tamil)",
-                                                     "yt_id":  "NY7PazpTNFs"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "SteppaMaar",
-                                                      "id":  "x0D-xvda",
-                                                      "duration_sec":  232,
-                                                      "singers":  "Mani Sharma, Anurag Kulkarni, Sahithi Chaganti",
-                                                      "album":  "Double ISMART",
-                                                      "yt_id":  "WKgR7LlFyq8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "maar_muntha_chod_chinta",
-                      "canonical_title":  "Maar Muntha Chod Chinta",
-                      "approx_duration_sec":  231,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Maar Muntha Chod Chinta",
-                                                     "id":  "2tsg8I5s",
-                                                     "duration_sec":  231,
-                                                     "singers":  "Mani Sharma, Nakash Aziz, Bhoomi Trivedi",
-                                                     "album":  "Double ISMART (Hindi)",
-                                                     "yt_id":  "zBYhC7434JA"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Maar Muntha Chod Chinta",
-                                                       "id":  "WWSWAI9Z",
-                                                       "duration_sec":  231,
-                                                       "singers":  "Mani Sharma, Vishak Nagalapura, Meghana Haliyal",
-                                                       "album":  "Double ISMART (Kannada)",
-                                                       "yt_id":  ""
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Maar Muntha Chod Chinta",
-                                                         "id":  "ZLK6dkQG",
-                                                         "duration_sec":  231,
-                                                         "singers":  "Mani Sharma, Geogy Thomas, Rathima K.R.",
-                                                         "album":  "Double ISMART (Malayalam)",
-                                                         "yt_id":  "wVRZDUslvp4"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Maar Muntha Chod Chinta",
-                                                     "id":  "HC3c_L_1",
-                                                     "duration_sec":  231,
-                                                     "singers":  "Mani Sharma, T. Kothandaraman, Chavali Sameera",
-                                                     "album":  "Double ISMART (Tamil)",
-                                                     "yt_id":  "ztlYqpGXdlw"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Maar Muntha Chod Chinta",
-                                                      "id":  "f-O1wV9t",
-                                                      "duration_sec":  231,
-                                                      "singers":  "Mani Sharma, Rahul Sipligunj, Keerthana Sharma, Dhanunjay",
-                                                      "album":  "Double ISMART",
-                                                      "yt_id":  "-Kba0qmTtZE"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kya_lafda_hindi",
-                      "canonical_title":  "Kya Lafda (Hindi)",
-                      "approx_duration_sec":  271,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Kya Lafda (Hindi)",
-                                                     "id":  "_088Ll9b",
-                                                     "duration_sec":  271,
-                                                     "singers":  "Mani Sharma, Dev Negi, Swati Sharma",
-                                                     "album":  "Double ISMART (Hindi)",
-                                                     "yt_id":  "f59IQkZ2vpA"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Kya Lafda (Kannada)",
-                                                       "id":  "eCi2xl1p",
-                                                       "duration_sec":  271,
-                                                       "singers":  "Mani Sharma, Chethan Kumar, Chethan Naik, Meghana Joshi",
-                                                       "album":  "Double ISMART (Kannada)",
-                                                       "yt_id":  "p-QcOKRAPyc"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Kya Lafda (Malayalam)",
-                                                         "id":  "PPw82Ekn",
-                                                         "duration_sec":  271,
-                                                         "singers":  "Mani Sharma, Jayadevan Vasudevan Adoor, Gayathri Suresh",
-                                                         "album":  "Double ISMART (Malayalam)",
-                                                         "yt_id":  "-jFX-82cx3E"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Kya Lafda (Tamil)",
-                                                     "id":  "TAaRtVv_",
-                                                     "duration_sec":  271,
-                                                     "singers":  "Mani Sharma, Sharath S Matthew, Ramya R",
-                                                     "album":  "Double ISMART (Tamil)",
-                                                     "yt_id":  "HvAylsc6wKU"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kya Lafda (Telugu)",
-                                                      "id":  "PR4Q2DdO",
-                                                      "duration_sec":  271,
-                                                      "singers":  "Mani Sharma, Dhanunjay Seepana, Sindhuja Srinivasan",
-                                                      "album":  "Double ISMART",
-                                                      "yt_id":  "11PTkpKHrH8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "big_bull_hindi",
-                      "canonical_title":  "Big Bull (Hindi)",
-                      "approx_duration_sec":  247,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Big Bull (Hindi)",
-                                                     "id":  "yMA6beJO",
-                                                     "duration_sec":  247,
-                                                     "singers":  "Mani Sharma, Vinod Rathod, Ritu Pathak",
-                                                     "album":  "Double ISMART (Hindi)",
-                                                     "yt_id":  "ekeKYqfpKQY"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Big Bull (Kannada)",
-                                                       "id":  "aj4_Kr_I",
-                                                       "duration_sec":  247,
-                                                       "singers":  "Mani Sharma, Guru Kiran, Meghana Joshi",
-                                                       "album":  "Double ISMART (Kannada)",
-                                                       "yt_id":  "rEb_M7X50tw"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Big Bull (Malayalam)",
-                                                         "id":  "sWT0ZFvp",
-                                                         "duration_sec":  247,
-                                                         "singers":  "Mani Sharma, Geogy Thomas, Gayathri Suresh",
-                                                         "album":  "Double ISMART (Malayalam)",
-                                                         "yt_id":  "N_Gnd0eQaGw"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Big Bull (Tamil)",
-                                                     "id":  "WXPChXwF",
-                                                     "duration_sec":  247,
-                                                     "singers":  "Mani Sharma, T. Kothandaraman, Sabita Chowdhury",
-                                                     "album":  "Double ISMART (Tamil)",
-                                                     "yt_id":  "vn8ulLS99x0"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Big Bull (Telugu)",
-                                                      "id":  "0-6vZ5Hg",
-                                                      "duration_sec":  247,
-                                                      "singers":  "Mani Sharma, Prudhvi Chandra, Sanjana Kalmanje",
-                                                      "album":  "Double ISMART",
-                                                      "yt_id":  "mDvHspq8Xrg"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "mother_song_hindi",
-                      "canonical_title":  "Mother Song (Hindi)",
-                      "approx_duration_sec":  212,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Mother Song (Hindi)",
-                                                     "id":  "_lb9aDav",
-                                                     "duration_sec":  212,
-                                                     "singers":  "Mani Sharma, Aanandi Joshi",
-                                                     "album":  "Double ISMART (Hindi)",
-                                                     "yt_id":  "N0a74uUvYlI"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Mother Song (Kannada)",
-                                                       "id":  "ECQw8jbI",
-                                                       "duration_sec":  212,
-                                                       "singers":  "Mani Sharma, Meghana Joshi",
-                                                       "album":  "Double ISMART (Kannada)",
-                                                       "yt_id":  "C7etTeYQxMg"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Mother Song (Malayalam)",
-                                                         "id":  "j-F-nby-",
-                                                         "duration_sec":  212,
-                                                         "singers":  "Mani Sharma, Baiju George",
-                                                         "album":  "Double ISMART (Malayalam)",
-                                                         "yt_id":  "SglBu6eIQ7Y"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Mother Song (Tamil)",
-                                                     "id":  "etoYEely",
-                                                     "duration_sec":  212,
-                                                     "singers":  "Mani Sharma, Jeeva Varshini",
-                                                     "album":  "Double ISMART (Tamil)",
-                                                     "yt_id":  "rl9vU3Up9Hs"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Mother Song (Telugu)",
-                                                      "id":  "pCpibO0v",
-                                                      "duration_sec":  212,
-                                                      "singers":  "Mani Sharma, Ramya Behara",
-                                                      "album":  "Double ISMART",
-                                                      "yt_id":  "kSIfTr9nSBU"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Double iSmart",
+    "movie_slug": "double_ismart",
+    "year": 2024,
+    "music_director": "Mani Sharma",
+    "languages": [
+        "hindi",
+        "kannada",
+        "malayalam",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "steppamaar",
+            "canonical_title": "SteppaMaar",
+            "approx_duration_sec": 232,
+            "versions": {
+                "hindi": {
+                    "title": "SteppaMaar",
+                    "id": "Cm-Qwfu7",
+                    "duration_sec": 232,
+                    "singers": "Mani Sharma, Nakash Aziz, Sanjana Kalmanje",
+                    "album": "Double ISMART (Hindi)",
+                    "yt_id": "7HOOpaCSlCE"
+                },
+                "kannada": {
+                    "title": "SteppaMaar",
+                    "id": "_m_gwUTF",
+                    "duration_sec": 232,
+                    "singers": "Mani Sharma, Kaushik Harsha, Sahithi Chaganti",
+                    "album": "Double ISMART (Kannada)",
+                    "yt_id": "TpqTIxR-MFY"
+                },
+                "malayalam": {
+                    "title": "SteppaMaar",
+                    "id": "BX_-KEtd",
+                    "duration_sec": 232,
+                    "singers": "Mani Sharma, Jayadevan Vasudevan Adoor, Sahithi Chaganti",
+                    "album": "Double ISMART (Malayalam)",
+                    "yt_id": "f1_ytZTgscQ"
+                },
+                "tamil": {
+                    "title": "SteppaMaar",
+                    "id": "4YZEMKQY",
+                    "duration_sec": 232,
+                    "singers": "Mani Sharma, Sunandhan, Sahithi Chaganti",
+                    "album": "Double ISMART (Tamil)",
+                    "yt_id": "NY7PazpTNFs"
+                },
+                "telugu": {
+                    "title": "SteppaMaar",
+                    "id": "x0D-xvda",
+                    "duration_sec": 232,
+                    "singers": "Mani Sharma, Anurag Kulkarni, Sahithi Chaganti",
+                    "album": "Double ISMART",
+                    "yt_id": "WKgR7LlFyq8"
+                }
+            }
+        },
+        {
+            "slug": "maar_muntha_chod_chinta",
+            "canonical_title": "Maar Muntha Chod Chinta",
+            "approx_duration_sec": 231,
+            "versions": {
+                "hindi": {
+                    "title": "Maar Muntha Chod Chinta",
+                    "id": "2tsg8I5s",
+                    "duration_sec": 231,
+                    "singers": "Mani Sharma, Nakash Aziz, Bhoomi Trivedi",
+                    "album": "Double ISMART (Hindi)",
+                    "yt_id": "zBYhC7434JA"
+                },
+                "kannada": {
+                    "title": "Maar Muntha Chod Chinta",
+                    "id": "WWSWAI9Z",
+                    "duration_sec": 231,
+                    "singers": "Mani Sharma, Vishak Nagalapura, Meghana Haliyal",
+                    "album": "Double ISMART (Kannada)",
+                    "yt_id": ""
+                },
+                "malayalam": {
+                    "title": "Maar Muntha Chod Chinta",
+                    "id": "ZLK6dkQG",
+                    "duration_sec": 231,
+                    "singers": "Mani Sharma, Geogy Thomas, Rathima K.R.",
+                    "album": "Double ISMART (Malayalam)",
+                    "yt_id": "wVRZDUslvp4"
+                },
+                "tamil": {
+                    "title": "Maar Muntha Chod Chinta",
+                    "id": "HC3c_L_1",
+                    "duration_sec": 231,
+                    "singers": "Mani Sharma, T. Kothandaraman, Chavali Sameera",
+                    "album": "Double ISMART (Tamil)",
+                    "yt_id": "ztlYqpGXdlw"
+                },
+                "telugu": {
+                    "title": "Maar Muntha Chod Chinta",
+                    "id": "f-O1wV9t",
+                    "duration_sec": 231,
+                    "singers": "Mani Sharma, Rahul Sipligunj, Keerthana Sharma, Dhanunjay",
+                    "album": "Double ISMART",
+                    "yt_id": "-Kba0qmTtZE"
+                }
+            }
+        },
+        {
+            "slug": "kya_lafda_hindi",
+            "canonical_title": "Kya Lafda (Hindi)",
+            "approx_duration_sec": 271,
+            "versions": {
+                "hindi": {
+                    "title": "Kya Lafda (Hindi)",
+                    "id": "_088Ll9b",
+                    "duration_sec": 271,
+                    "singers": "Mani Sharma, Dev Negi, Swati Sharma",
+                    "album": "Double ISMART (Hindi)",
+                    "yt_id": "f59IQkZ2vpA"
+                },
+                "kannada": {
+                    "title": "Kya Lafda (Kannada)",
+                    "id": "eCi2xl1p",
+                    "duration_sec": 271,
+                    "singers": "Mani Sharma, Chethan Kumar, Chethan Naik, Meghana Joshi",
+                    "album": "Double ISMART (Kannada)",
+                    "yt_id": "p-QcOKRAPyc"
+                },
+                "malayalam": {
+                    "title": "Kya Lafda (Malayalam)",
+                    "id": "PPw82Ekn",
+                    "duration_sec": 271,
+                    "singers": "Mani Sharma, Jayadevan Vasudevan Adoor, Gayathri Suresh",
+                    "album": "Double ISMART (Malayalam)",
+                    "yt_id": "-jFX-82cx3E"
+                },
+                "tamil": {
+                    "title": "Kya Lafda (Tamil)",
+                    "id": "TAaRtVv_",
+                    "duration_sec": 271,
+                    "singers": "Mani Sharma, Sharath S Matthew, Ramya R",
+                    "album": "Double ISMART (Tamil)",
+                    "yt_id": "HvAylsc6wKU"
+                },
+                "telugu": {
+                    "title": "Kya Lafda (Telugu)",
+                    "id": "PR4Q2DdO",
+                    "duration_sec": 271,
+                    "singers": "Mani Sharma, Dhanunjay Seepana, Sindhuja Srinivasan",
+                    "album": "Double ISMART",
+                    "yt_id": "11PTkpKHrH8"
+                }
+            }
+        },
+        {
+            "slug": "big_bull_hindi",
+            "canonical_title": "Big Bull (Hindi)",
+            "approx_duration_sec": 247,
+            "versions": {
+                "hindi": {
+                    "title": "Big Bull (Hindi)",
+                    "id": "yMA6beJO",
+                    "duration_sec": 247,
+                    "singers": "Mani Sharma, Vinod Rathod, Ritu Pathak",
+                    "album": "Double ISMART (Hindi)",
+                    "yt_id": "ekeKYqfpKQY"
+                },
+                "kannada": {
+                    "title": "Big Bull (Kannada)",
+                    "id": "aj4_Kr_I",
+                    "duration_sec": 247,
+                    "singers": "Mani Sharma, Guru Kiran, Meghana Joshi",
+                    "album": "Double ISMART (Kannada)",
+                    "yt_id": "rEb_M7X50tw"
+                },
+                "malayalam": {
+                    "title": "Big Bull (Malayalam)",
+                    "id": "sWT0ZFvp",
+                    "duration_sec": 247,
+                    "singers": "Mani Sharma, Geogy Thomas, Gayathri Suresh",
+                    "album": "Double ISMART (Malayalam)",
+                    "yt_id": "N_Gnd0eQaGw"
+                },
+                "tamil": {
+                    "title": "Big Bull (Tamil)",
+                    "id": "WXPChXwF",
+                    "duration_sec": 247,
+                    "singers": "Mani Sharma, T. Kothandaraman, Sabita Chowdhury",
+                    "album": "Double ISMART (Tamil)",
+                    "yt_id": "vn8ulLS99x0"
+                },
+                "telugu": {
+                    "title": "Big Bull (Telugu)",
+                    "id": "0-6vZ5Hg",
+                    "duration_sec": 247,
+                    "singers": "Mani Sharma, Prudhvi Chandra, Sanjana Kalmanje",
+                    "album": "Double ISMART",
+                    "yt_id": "mDvHspq8Xrg"
+                }
+            }
+        },
+        {
+            "slug": "mother_song_hindi",
+            "canonical_title": "Mother Song (Hindi)",
+            "approx_duration_sec": 212,
+            "versions": {
+                "hindi": {
+                    "title": "Mother Song (Hindi)",
+                    "id": "_lb9aDav",
+                    "duration_sec": 212,
+                    "singers": "Mani Sharma, Aanandi Joshi",
+                    "album": "Double ISMART (Hindi)",
+                    "yt_id": "N0a74uUvYlI"
+                },
+                "kannada": {
+                    "title": "Mother Song (Kannada)",
+                    "id": "ECQw8jbI",
+                    "duration_sec": 212,
+                    "singers": "Mani Sharma, Meghana Joshi",
+                    "album": "Double ISMART (Kannada)",
+                    "yt_id": "C7etTeYQxMg"
+                },
+                "malayalam": {
+                    "title": "Mother Song (Malayalam)",
+                    "id": "j-F-nby-",
+                    "duration_sec": 212,
+                    "singers": "Mani Sharma, Baiju George",
+                    "album": "Double ISMART (Malayalam)",
+                    "yt_id": "SglBu6eIQ7Y"
+                },
+                "tamil": {
+                    "title": "Mother Song (Tamil)",
+                    "id": "etoYEely",
+                    "duration_sec": 212,
+                    "singers": "Mani Sharma, Jeeva Varshini",
+                    "album": "Double ISMART (Tamil)",
+                    "yt_id": "rl9vU3Up9Hs"
+                },
+                "telugu": {
+                    "title": "Mother Song (Telugu)",
+                    "id": "pCpibO0v",
+                    "duration_sec": 212,
+                    "singers": "Mani Sharma, Ramya Behara",
+                    "album": "Double ISMART",
+                    "yt_id": "kSIfTr9nSBU"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/r8cUWwAbUDENr2r1Sf0K4Js8E5R.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/kwaitETl1wiQ9kgOMxIuNOawcJP.jpg"
+    }
 }

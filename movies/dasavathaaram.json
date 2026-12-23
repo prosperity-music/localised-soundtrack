@@ -1,199 +1,209 @@
-﻿{
-    "movie":  "Dasavathaaram",
-    "movie_slug":  "dasavathaaram",
-    "year":  2008,
-    "music_director":  "Himesh Reshammiya",
-    "languages":  [
-                      "tamil",
-                      "telugu",
-                      "hindi"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "oh_ho_sanam_remix",
-                      "canonical_title":  "Oh..Ho..Sanam (Remix)",
-                      "approx_duration_sec":  228,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Oh..Ho..Sanam (Remix)",
-                                                     "id":  "Br4a92j4",
-                                                     "duration_sec":  228,
-                                                     "singers":  "Himesh Reshammiya, Mahalakshmi Iyer",
-                                                     "album":  "Dhasavathaaram",
-                                                     "yt_id":  "f2s3Kp8OBBk"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Oh Sanam Ho Sanam (DJ Mix)",
-                                                      "id":  "1BCj02LZ",
-                                                      "duration_sec":  227,
-                                                      "singers":  "Himesh Reshammiya, Shaan, Mahalakshmi Iyer",
-                                                      "album":  "Dhasavathaaram (Telugu)",
-                                                      "yt_id":  "ZvtozvWZaiI"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Oh Sanam Ho Sanam (Remix)",
-                                                     "id":  "iQkznpjw",
-                                                     "duration_sec":  227,
-                                                     "singers":  "Himesh Reshammiya, Shaan, Mahalakshmi Iyer",
-                                                     "album":  "Dashavtar - Hindi",
-                                                     "yt_id":  "OJhNfDu6_xw"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kaa_karuppanukkum",
-                      "canonical_title":  "Kaa.. Karuppanukkum",
-                      "approx_duration_sec":  306,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kaa.. Karuppanukkum",
-                                                     "id":  "czXoZWdC",
-                                                     "duration_sec":  306,
-                                                     "singers":  "Himesh Reshammiya, Pop Shalini",
-                                                     "album":  "Dhasavathaaram",
-                                                     "yt_id":  "Wv0B0fp-Di0"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Ka Katukaki",
-                                                      "id":  "lXTPn6SU",
-                                                      "duration_sec":  306,
-                                                      "singers":  "Himesh Reshammiya, Pop Shalini",
-                                                      "album":  "Dhasavathaaram (Telugu)",
-                                                      "yt_id":  "3_jbJP3bppI"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Hey Black Ho Ya White",
-                                                     "id":  "N7pgnD0F",
-                                                     "duration_sec":  306,
-                                                     "singers":  "Himesh Reshammiya, Pop Shalini",
-                                                     "album":  "Dashavtar - Hindi",
-                                                     "yt_id":  "9lPk5U6gtF0"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "mukundha_mukundha",
-                      "canonical_title":  "Mukundha Mukundha",
-                      "approx_duration_sec":  392,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Mukundha Mukundha",
-                                                     "id":  "HAqQjy4u",
-                                                     "duration_sec":  392,
-                                                     "singers":  "Himesh Reshammiya, Sadhana Sargam, Kamal Haasan",
-                                                     "album":  "Dhasavathaaram",
-                                                     "yt_id":  "FcjIuYTg8jk"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Mukundha Mukundha",
-                                                      "id":  "8Ne70LiU",
-                                                      "duration_sec":  392,
-                                                      "singers":  "Himesh Reshammiya, Sadhana Sargam, Kamal Haasan",
-                                                      "album":  "Dhasavathaaram (Telugu)",
-                                                      "yt_id":  "BkC8rOLBAL0"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Mukundha Mukundha",
-                                                     "id":  "FycN7hQh",
-                                                     "duration_sec":  392,
-                                                     "singers":  "Kamal Haasan, Himesh Reshammiya, Sadhana Sargam",
-                                                     "album":  "Dashavtar - Hindi",
-                                                     "yt_id":  "Rz4kmZi4qO8"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "oh_ho_sanam",
-                      "canonical_title":  "Oh..Ho..Sanam",
-                      "approx_duration_sec":  331,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Oh..Ho..Sanam",
-                                                     "id":  "MKDakdlc",
-                                                     "duration_sec":  331,
-                                                     "singers":  "Himesh Reshammiya, Mahalakshmi Iyer, Kamal Haasan",
-                                                     "album":  "Dhasavathaaram",
-                                                     "yt_id":  "syMgzlRjNPU"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Oh Sanam Ho Sanam",
-                                                      "id":  "d0WJNTep",
-                                                      "duration_sec":  331,
-                                                      "singers":  "Himesh Reshammiya, Shaan, Mahalakshmi Iyer",
-                                                      "album":  "Dhasavathaaram (Telugu)",
-                                                      "yt_id":  "BJierTnygHw"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Oh Sanam Ho Sanam",
-                                                     "id":  "C1oGVOGl",
-                                                     "duration_sec":  331,
-                                                     "singers":  "Himesh Reshammiya, Shaan, Mahalakshmi Iyer",
-                                                     "album":  "Dashavtar - Hindi",
-                                                     "yt_id":  "5np0XY6fKz0"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "ulaga_nayagan_come_dance_with_me",
-                      "canonical_title":  "Ulaga Nayagan (Come Dance With Me)",
-                      "approx_duration_sec":  334,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Ulaga Nayagan (Come Dance With Me)",
-                                                     "id":  "SyusvodF",
-                                                     "duration_sec":  334,
-                                                     "singers":  "Himesh Reshammiya, Vinit",
-                                                     "album":  "Dhasavathaaram",
-                                                     "yt_id":  "RyJSQEgIwz4"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Loka Nayakuda (Come Dance With Me)",
-                                                      "id":  "fz2WJLez",
-                                                      "duration_sec":  334,
-                                                      "singers":  "Himesh Reshammiya, Vineet Singh",
-                                                      "album":  "Dhasavathaaram (Telugu)",
-                                                      "yt_id":  "s5eIYoz2ZL4"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Koi Tumsa (Come Dance with Me)",
-                                                     "id":  "-suM4NUc",
-                                                     "duration_sec":  334,
-                                                     "singers":  "Himesh Reshammiya, Vineeth Sreenivasan",
-                                                     "album":  "Dashavtar - Hindi",
-                                                     "yt_id":  "VXKw4VJE9Kc"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kallai_mattum_kandal",
-                      "canonical_title":  "Kallai Mattum Kandal",
-                      "approx_duration_sec":  328,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kallai Mattum Kandal",
-                                                     "id":  "vsFWRipU",
-                                                     "duration_sec":  328,
-                                                     "singers":  "Himesh Reshammiya, Hariharan",
-                                                     "album":  "Dhasavathaaram",
-                                                     "yt_id":  "fYamfEDX-QU"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Rayini Maatram",
-                                                      "id":  "SSTmsPmf",
-                                                      "duration_sec":  328,
-                                                      "singers":  "Himesh Reshammiya, Hariharan",
-                                                      "album":  "Dhasavathaaram (Telugu)",
-                                                      "yt_id":  "DrLzxztUxlQ"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Om Namo Narayan",
-                                                     "id":  "qoQqHNCZ",
-                                                     "duration_sec":  328,
-                                                     "singers":  "Himesh Reshammiya, Hariharan",
-                                                     "album":  "Dashavtar - Hindi",
-                                                     "yt_id":  "VBQwOoE9JeQ"
-                                                 }
-                                   }
-                  }
-              ]
+{
+    "movie": "Dasavathaaram",
+    "movie_slug": "dasavathaaram",
+    "year": 2008,
+    "music_director": "Himesh Reshammiya",
+    "languages": [
+        "tamil",
+        "telugu",
+        "hindi"
+    ],
+    "songs": [
+        {
+            "slug": "oh_ho_sanam_remix",
+            "canonical_title": "Oh..Ho..Sanam (Remix)",
+            "approx_duration_sec": 228,
+            "versions": {
+                "tamil": {
+                    "title": "Oh..Ho..Sanam (Remix)",
+                    "id": "Br4a92j4",
+                    "duration_sec": 228,
+                    "singers": "Himesh Reshammiya, Mahalakshmi Iyer",
+                    "album": "Dhasavathaaram",
+                    "yt_id": "f2s3Kp8OBBk"
+                },
+                "telugu": {
+                    "title": "Oh Sanam Ho Sanam (DJ Mix)",
+                    "id": "1BCj02LZ",
+                    "duration_sec": 227,
+                    "singers": "Himesh Reshammiya, Shaan, Mahalakshmi Iyer",
+                    "album": "Dhasavathaaram (Telugu)",
+                    "yt_id": "ZvtozvWZaiI"
+                },
+                "hindi": {
+                    "title": "Oh Sanam Ho Sanam (Remix)",
+                    "id": "iQkznpjw",
+                    "duration_sec": 227,
+                    "singers": "Himesh Reshammiya, Shaan, Mahalakshmi Iyer",
+                    "album": "Dashavtar - Hindi",
+                    "yt_id": "OJhNfDu6_xw"
+                }
+            }
+        },
+        {
+            "slug": "kaa_karuppanukkum",
+            "canonical_title": "Kaa.. Karuppanukkum",
+            "approx_duration_sec": 306,
+            "versions": {
+                "tamil": {
+                    "title": "Kaa.. Karuppanukkum",
+                    "id": "czXoZWdC",
+                    "duration_sec": 306,
+                    "singers": "Himesh Reshammiya, Pop Shalini",
+                    "album": "Dhasavathaaram",
+                    "yt_id": "Wv0B0fp-Di0"
+                },
+                "telugu": {
+                    "title": "Ka Katukaki",
+                    "id": "lXTPn6SU",
+                    "duration_sec": 306,
+                    "singers": "Himesh Reshammiya, Pop Shalini",
+                    "album": "Dhasavathaaram (Telugu)",
+                    "yt_id": "3_jbJP3bppI"
+                },
+                "hindi": {
+                    "title": "Hey Black Ho Ya White",
+                    "id": "N7pgnD0F",
+                    "duration_sec": 306,
+                    "singers": "Himesh Reshammiya, Pop Shalini",
+                    "album": "Dashavtar - Hindi",
+                    "yt_id": "9lPk5U6gtF0"
+                }
+            }
+        },
+        {
+            "slug": "mukundha_mukundha",
+            "canonical_title": "Mukundha Mukundha",
+            "approx_duration_sec": 392,
+            "versions": {
+                "tamil": {
+                    "title": "Mukundha Mukundha",
+                    "id": "HAqQjy4u",
+                    "duration_sec": 392,
+                    "singers": "Himesh Reshammiya, Sadhana Sargam, Kamal Haasan",
+                    "album": "Dhasavathaaram",
+                    "yt_id": "FcjIuYTg8jk"
+                },
+                "telugu": {
+                    "title": "Mukundha Mukundha",
+                    "id": "8Ne70LiU",
+                    "duration_sec": 392,
+                    "singers": "Himesh Reshammiya, Sadhana Sargam, Kamal Haasan",
+                    "album": "Dhasavathaaram (Telugu)",
+                    "yt_id": "BkC8rOLBAL0"
+                },
+                "hindi": {
+                    "title": "Mukundha Mukundha",
+                    "id": "FycN7hQh",
+                    "duration_sec": 392,
+                    "singers": "Kamal Haasan, Himesh Reshammiya, Sadhana Sargam",
+                    "album": "Dashavtar - Hindi",
+                    "yt_id": "Rz4kmZi4qO8"
+                }
+            }
+        },
+        {
+            "slug": "oh_ho_sanam",
+            "canonical_title": "Oh..Ho..Sanam",
+            "approx_duration_sec": 331,
+            "versions": {
+                "tamil": {
+                    "title": "Oh..Ho..Sanam",
+                    "id": "MKDakdlc",
+                    "duration_sec": 331,
+                    "singers": "Himesh Reshammiya, Mahalakshmi Iyer, Kamal Haasan",
+                    "album": "Dhasavathaaram",
+                    "yt_id": "syMgzlRjNPU"
+                },
+                "telugu": {
+                    "title": "Oh Sanam Ho Sanam",
+                    "id": "d0WJNTep",
+                    "duration_sec": 331,
+                    "singers": "Himesh Reshammiya, Shaan, Mahalakshmi Iyer",
+                    "album": "Dhasavathaaram (Telugu)",
+                    "yt_id": "BJierTnygHw"
+                },
+                "hindi": {
+                    "title": "Oh Sanam Ho Sanam",
+                    "id": "C1oGVOGl",
+                    "duration_sec": 331,
+                    "singers": "Himesh Reshammiya, Shaan, Mahalakshmi Iyer",
+                    "album": "Dashavtar - Hindi",
+                    "yt_id": "5np0XY6fKz0"
+                }
+            }
+        },
+        {
+            "slug": "ulaga_nayagan_come_dance_with_me",
+            "canonical_title": "Ulaga Nayagan (Come Dance With Me)",
+            "approx_duration_sec": 334,
+            "versions": {
+                "tamil": {
+                    "title": "Ulaga Nayagan (Come Dance With Me)",
+                    "id": "SyusvodF",
+                    "duration_sec": 334,
+                    "singers": "Himesh Reshammiya, Vinit",
+                    "album": "Dhasavathaaram",
+                    "yt_id": "RyJSQEgIwz4"
+                },
+                "telugu": {
+                    "title": "Loka Nayakuda (Come Dance With Me)",
+                    "id": "fz2WJLez",
+                    "duration_sec": 334,
+                    "singers": "Himesh Reshammiya, Vineet Singh",
+                    "album": "Dhasavathaaram (Telugu)",
+                    "yt_id": "s5eIYoz2ZL4"
+                },
+                "hindi": {
+                    "title": "Koi Tumsa (Come Dance with Me)",
+                    "id": "-suM4NUc",
+                    "duration_sec": 334,
+                    "singers": "Himesh Reshammiya, Vineeth Sreenivasan",
+                    "album": "Dashavtar - Hindi",
+                    "yt_id": "VXKw4VJE9Kc"
+                }
+            }
+        },
+        {
+            "slug": "kallai_mattum_kandal",
+            "canonical_title": "Kallai Mattum Kandal",
+            "approx_duration_sec": 328,
+            "versions": {
+                "tamil": {
+                    "title": "Kallai Mattum Kandal",
+                    "id": "vsFWRipU",
+                    "duration_sec": 328,
+                    "singers": "Himesh Reshammiya, Hariharan",
+                    "album": "Dhasavathaaram",
+                    "yt_id": "fYamfEDX-QU"
+                },
+                "telugu": {
+                    "title": "Rayini Maatram",
+                    "id": "SSTmsPmf",
+                    "duration_sec": 328,
+                    "singers": "Himesh Reshammiya, Hariharan",
+                    "album": "Dhasavathaaram (Telugu)",
+                    "yt_id": "DrLzxztUxlQ"
+                },
+                "hindi": {
+                    "title": "Om Namo Narayan",
+                    "id": "qoQqHNCZ",
+                    "duration_sec": 328,
+                    "singers": "Himesh Reshammiya, Hariharan",
+                    "album": "Dashavtar - Hindi",
+                    "yt_id": "VBQwOoE9JeQ"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/sVImmZxxflmCxhsMEgWyoPWoTTe.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/6JVJEJmFb0cL7r7p00BvNDeC70Y.jpg",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/uneXf0dZgViRsxpebYnwvJHVsA4.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/6JVJEJmFb0cL7r7p00BvNDeC70Y.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/gh02Vev5jEfuu5zS4ybTwVUWk2u.jpg"
+        }
+    }
 }

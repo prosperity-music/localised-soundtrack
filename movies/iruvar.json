@@ -1,0 +1,201 @@
+{
+    "movie": "Iruvar",
+    "movie_slug": "iruvar",
+    "year": 1997,
+    "music_director": "A.R.Rahman",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/mGZY68Ab7QeVedY4jWZ6H2xeYaD.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/aBeV0TNUJi4DNQmTnDITCN1JAaa.jpg"
+    },
+    "songs": [
+        {
+            "slug": "kannai_kattikkollathae",
+            "canonical_title": "Kannai Kattikkollathae",
+            "approx_duration_sec": 361,
+            "versions": {
+                "tamil": {
+                    "title": "Kannai Kattikkollathae",
+                    "id": "2sV85asB",
+                    "duration_sec": 361,
+                    "singers": "Hariharan",
+                    "album": "Iruvar",
+                    "yt_id": "W_6goZ7p1bE"
+                },
+                "telugu": {
+                    "title": "Kallagganthalu Kattadhoi",
+                    "id": "NmgCazVS",
+                    "duration_sec": 356,
+                    "singers": "A.R. Rahman, Hariharan",
+                    "album": "Iddaru",
+                    "yt_id": "r-8aYvoJ9sc"
+                }
+            }
+        },
+        {
+            "slug": "vennilaa",
+            "canonical_title": "Vennilaa",
+            "approx_duration_sec": 297,
+            "versions": {
+                "tamil": {
+                    "title": "Vennilaa",
+                    "id": "VGJkWF7V",
+                    "duration_sec": 297,
+                    "singers": "Asha Bhosle",
+                    "album": "Iruvar",
+                    "yt_id": "g0JJV0Sfcx4"
+                },
+                "telugu": {
+                    "title": "Vennelaa",
+                    "id": "Y9gv2SGE",
+                    "duration_sec": 298,
+                    "singers": "A.R. Rahman, Asha Bhosle",
+                    "album": "Iddaru",
+                    "yt_id": "uT5UWVNbMbs"
+                }
+            }
+        },
+        {
+            "slug": "udal_mannukku",
+            "canonical_title": "Udal Mannukku",
+            "approx_duration_sec": 172,
+            "versions": {
+                "tamil": {
+                    "title": "Udal Mannukku",
+                    "id": "2LP-eIEz",
+                    "duration_sec": 172,
+                    "singers": "Arvind Swamy",
+                    "album": "Iruvar",
+                    "yt_id": "_Cyhps2FFrI"
+                },
+                "telugu": {
+                    "title": "Odalu Mannanta",
+                    "id": "v4S8izXn",
+                    "duration_sec": 173,
+                    "singers": "A.R. Rahman, Mano",
+                    "album": "Iddaru",
+                    "yt_id": "kPBCAg_cheM"
+                }
+            }
+        },
+        {
+            "slug": "poong_kodien_punnagai",
+            "canonical_title": "Poong Kodien Punnagai",
+            "approx_duration_sec": 333,
+            "versions": {
+                "tamil": {
+                    "title": "Poong Kodien Punnagai",
+                    "id": "-G48BN1y",
+                    "duration_sec": 333,
+                    "singers": "Sandhya J.K.",
+                    "album": "Iruvar",
+                    "yt_id": "rpIETjfNOx4"
+                },
+                "telugu": {
+                    "title": "Poonagave",
+                    "id": "Rp5-B3Mn",
+                    "duration_sec": 331,
+                    "singers": "A.R. Rahman, Sandhya",
+                    "album": "Iddaru",
+                    "yt_id": "2yq3uOjPpc8"
+                }
+            }
+        },
+        {
+            "slug": "aayirathil_naan_oruvan",
+            "canonical_title": "Aayirathil Naan Oruvan",
+            "approx_duration_sec": 352,
+            "versions": {
+                "tamil": {
+                    "title": "Aayirathil Naan Oruvan",
+                    "id": "GgE73vl9",
+                    "duration_sec": 352,
+                    "singers": "Mano",
+                    "album": "Iruvar",
+                    "yt_id": "WW5iHRh_oG8"
+                },
+                "telugu": {
+                    "title": "Aadhukonadam Vratha Mai",
+                    "id": "0O1IzjXQ",
+                    "duration_sec": 351,
+                    "singers": "Mano Children, Choir",
+                    "album": "Iddaru",
+                    "yt_id": "m5Ay1J5-GXY"
+                }
+            }
+        },
+        {
+            "slug": "narumugaiyeh_narumugaiyeh",
+            "canonical_title": "Narumugaiyeh Narumugaiyeh",
+            "approx_duration_sec": 387,
+            "versions": {
+                "tamil": {
+                    "title": "Narumugaiyeh Narumugaiyeh",
+                    "id": "Wk02bWcu",
+                    "duration_sec": 387,
+                    "singers": "Unnikrishnan, Bombay Jayashri",
+                    "album": "Iruvar",
+                    "yt_id": "9ieYGepWrPk"
+                },
+                "telugu": {
+                    "title": "Sasivadane",
+                    "id": "B5py8tyX",
+                    "duration_sec": 382,
+                    "singers": "A.R. Rahman, Bombay Jayashri, Unni Krishnan",
+                    "album": "Iddaru",
+                    "yt_id": "Bvd0kNVlSmA"
+                }
+            }
+        },
+        {
+            "slug": "unnodu_naan_erundha",
+            "canonical_title": "Unnodu Naan Erundha",
+            "approx_duration_sec": 155,
+            "versions": {
+                "tamil": {
+                    "title": "Unnodu Naan Erundha",
+                    "id": "LwQ8uMm9",
+                    "duration_sec": 155,
+                    "singers": "Arvind Swamy",
+                    "album": "Iruvar",
+                    "yt_id": "fcRL-2yRojw"
+                },
+                "telugu": {
+                    "title": "Uninaanu Neeku Thodugaa",
+                    "id": "DitHoil4",
+                    "duration_sec": 156,
+                    "singers": "A.R. Rahman, S.P.B. Dominique",
+                    "album": "Iddaru",
+                    "yt_id": "fksL7ciMyVg"
+                }
+            }
+        },
+        {
+            "slug": "halo_mr_ethir_katchi",
+            "canonical_title": "Halo Mr: Ethir Katchi",
+            "approx_duration_sec": 252,
+            "versions": {
+                "tamil": {
+                    "title": "Halo Mr: Ethir Katchi",
+                    "id": "D4YPzHCW",
+                    "duration_sec": 252,
+                    "singers": "Harini, Rajagopal",
+                    "album": "Iruvar",
+                    "yt_id": "feNggkFke6U"
+                },
+                "telugu": {
+                    "title": "Hello Mister Edurpakshi",
+                    "id": "bSKLb2zV",
+                    "duration_sec": 253,
+                    "singers": "A.R. Rahman, Harini, Rajagopal",
+                    "album": "Iddaru",
+                    "yt_id": "feNggkFke6U"
+                }
+            }
+        }
+    ]
+}

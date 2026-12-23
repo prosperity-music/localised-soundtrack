@@ -1,564 +1,582 @@
 {
-    "movie":  "Animal",
-    "movie_slug":  "animal",
-    "year":  2023,
-    "music_director":  "JAM8, Vishal Mishra, Harshavardhan",
-    "languages":  [
-                      "hindi",
-                      "telugu",
-                      "tamil",
-                      "kannada",
-                      "malayalam"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "arjan_vailly",
-                      "canonical_title":  "Arjan Vailly",
-                      "approx_duration_sec":  182,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Arjan Vailly",
-                                                     "id":  "FjRsSX9u",
-                                                     "duration_sec":  182,
-                                                     "singers":  "Manan Bhardwaj, Bhupinder Babbal",
-                                                     "album":  "ANIMAL (Deluxe Edition Album)",
-                                                     "yt_id":  "vaSRih9ThTE"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Yaalo Yaalaa",
-                                                      "id":  "mjJETxZg",
-                                                      "duration_sec":  182,
-                                                      "singers":  "Jaani, Anurag Kulkarni, Anantha Sriram",
-                                                      "album":  "ANIMAL (Telugu) (Deluxe Edition Album)",
-                                                      "yt_id":  "B6JqNa1ADS0",
-                                                      "alt_yt_ids":  [
-                                                                         "62Z2BePNKsc"
-                                                                     ]
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Moochchaangoode",
-                                                     "id":  "Gq5-lTap",
-                                                     "duration_sec":  182,
-                                                     "singers":  "Jaani, Mahalingam, Mohan Rajan",
-                                                     "album":  "ANIMAL (Tamil) (Deluxe Edition Album)",
-                                                     "yt_id":  "9cigjgB5aHY"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Appa Nee Nagu",
-                                                       "id":  "5OZnehB-",
-                                                       "duration_sec":  182,
-                                                       "singers":  "Jaani, Anurag Kulkarni, Varadaraj Chikkaballapura",
-                                                       "album":  "ANIMAL (Kannada) (Deluxe Edition Album)",
-                                                       "yt_id":  "FbQ-cEDJGpU"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Enivarumo Aa Nall",
-                                                         "id":  "g_Qxzuwk",
-                                                         "duration_sec":  182,
-                                                         "singers":  "MahalingJaani, Mahalingam, Mankompu Gopalakrishnanam",
-                                                         "album":  "ANIMAL (Malayalam) (Deluxe Edition Album)",
-                                                         "yt_id":  "GR90A4cDKwg"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "hua_main",
-                      "canonical_title":  "Hua Main",
-                      "approx_duration_sec":  277,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Hua Main",
-                                                     "id":  "DQlaNOn5",
-                                                     "duration_sec":  277,
-                                                     "singers":  "Pritam, Raghav Chaitanya, Manoj Muntashir",
-                                                     "album":  "ANIMAL (Deluxe Edition Album)",
-                                                     "yt_id":  "65-VQkyE72I"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Ammayi",
-                                                      "id":  "_-jHTLKm",
-                                                      "duration_sec":  275,
-                                                      "singers":  "Raghav Chaitanya, Anantha Sriram, Pritam",
-                                                      "album":  "ANIMAL (Telugu) (Deluxe Edition Album)",
-                                                      "yt_id":  "xSU1-_gocNg"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Nee Vaadi",
-                                                     "id":  "Pq0SOPqK",
-                                                     "duration_sec":  275,
-                                                     "singers":  "Raghav Chaitanya, Mohan Rajan, Pritam",
-                                                     "album":  "ANIMAL (Tamil) (Deluxe Edition Album)",
-                                                     "yt_id":  "L1bRzP_0OMA"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Oh Baale",
-                                                       "id":  "UOcLUiY7",
-                                                       "duration_sec":  275,
-                                                       "singers":  "Raghav Chaitanya, Varadaraj Chikkaballapura, Pritam",
-                                                       "album":  "ANIMAL (Kannada) (Deluxe Edition Album)",
-                                                       "yt_id":  "xJWgmnj-ds0"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Pennaale",
-                                                         "id":  "oxcZkP24",
-                                                         "duration_sec":  274,
-                                                         "singers":  "Kapil Kapilan, Mankombu Gopalakrishnan, Pritam",
-                                                         "album":  "ANIMAL (Malayalam) (Deluxe Edition Album)",
-                                                         "yt_id":  "DfVGD3McBnU"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "satranga",
-                      "canonical_title":  "Satranga",
-                      "approx_duration_sec":  271,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Satranga",
-                                                     "id":  "VHv6gtN9",
-                                                     "duration_sec":  271,
-                                                     "singers":  "Shreyas Puranik, Arijit Singh, Siddharth-Garima",
-                                                     "album":  "ANIMAL (Deluxe Edition Album)",
-                                                     "yt_id":  "YCwP7X42wfw"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Ney Veyrey",
-                                                      "id":  "IqZQ7yQZ",
-                                                      "duration_sec":  271,
-                                                      "singers":  "Karthik, Shreyas Puranik, Anantha Sriram",
-                                                      "album":  "ANIMAL (Telugu) (Deluxe Edition Album)",
-                                                      "yt_id":  "g0ghPuWqYR0",
-                                                      "alt_yt_ids":  [
-                                                                         "QvWo6Ru-TB8"
-                                                                     ]
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Pogaadhe",
-                                                     "id":  "JGjGC8DV",
-                                                     "duration_sec":  271,
-                                                     "singers":  "Karthik, Shreyas Puranik, Mohan Rajan",
-                                                     "album":  "ANIMAL (Tamil) (Deluxe Edition Album)",
-                                                     "yt_id":  "L--DPfs8CWw"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Naa Bere Nee Bere",
-                                                       "id":  "VEF7e2po",
-                                                       "duration_sec":  271,
-                                                       "singers":  "Karthik, Shreyas Puranik, Varadaraj Chikkaballapura",
-                                                       "album":  "ANIMAL (Kannada) (Deluxe Edition Album)",
-                                                       "yt_id":  "jnccbpxYLJA"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Nee Vere Njan",
-                                                         "id":  "T5mkhVeY",
-                                                         "duration_sec":  271,
-                                                         "singers":  "Karthik, Shreyas Puranik, Mankompu Gopalakrishnan",
-                                                         "album":  "ANIMAL (Malayalam) (Deluxe Edition Album)",
-                                                         "yt_id":  "A5DqVc9fAuE"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "papa_meri_jaan",
-                      "canonical_title":  "Papa Meri Jaan",
-                      "approx_duration_sec":  321,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Papa Meri Jaan",
-                                                     "id":  "NFoGAX5r",
-                                                     "duration_sec":  321,
-                                                     "singers":  "Sonu Nigam, Harshavardhan Rameshwar, Raj Shekhar",
-                                                     "album":  "ANIMAL (Deluxe Edition Album)",
-                                                     "yt_id":  "5ohe59CobMs"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Nanna Nuv Naa Pranam",
-                                                      "id":  "rBe3UIEt",
-                                                      "duration_sec":  321,
-                                                      "singers":  "Sonu Nigam, Harshavardhan Rameshwar, Anantha Sriram",
-                                                      "album":  "ANIMAL (Telugu) (Deluxe Edition Album)",
-                                                      "yt_id":  "T33DenCJdrg"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Nee En Ulagam",
-                                                     "id":  "8YN8-ZH3",
-                                                     "duration_sec":  321,
-                                                     "singers":  "Sonu Nigam, Harshavardhan Rameshwar, Mohan Rajan",
-                                                     "album":  "ANIMAL (Tamil) (Deluxe Edition Album)",
-                                                     "yt_id":  "-KerrFGOw_w"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Nanna Ravi Neene",
-                                                       "id":  "dNSYVEpi",
-                                                       "duration_sec":  321,
-                                                       "singers":  "Sonu Nigam, Harshavardhan Rameshwar, Varadaraj Chikkaballapura",
-                                                       "album":  "ANIMAL (Kannada) (Deluxe Edition Album)",
-                                                       "yt_id":  "8nd44GVnUH4"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Neeyanakhilam Thaathaa",
-                                                         "id":  "E46FE_gd",
-                                                         "duration_sec":  321,
-                                                         "singers":  "Madhu Balakrishnan, Harshavardhan Rameshwar, Mankompu Gopalakrishnan",
-                                                         "album":  "ANIMAL (Malayalam) (Deluxe Edition Album)",
-                                                         "yt_id":  "d6YZLFqqkjw"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "pehle_bhi_main",
-                      "canonical_title":  "Pehle Bhi Main",
-                      "approx_duration_sec":  250,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Pehle Bhi Main",
-                                                     "id":  "u5ydU8mL",
-                                                     "duration_sec":  250,
-                                                     "singers":  "Vishal Mishra, Raj Shekhar",
-                                                     "album":  "ANIMAL (Deluxe Edition Album)",
-                                                     "yt_id":  "9cHq63r1vHQ"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Evarevaro",
-                                                      "id":  "xdbW52Kv",
-                                                      "duration_sec":  250,
-                                                      "singers":  "Vishal Mishra, Anantha Sriram",
-                                                      "album":  "ANIMAL (Telugu) (Deluxe Edition Album)",
-                                                      "yt_id":  "HXMCI988re4"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Yaar Yaaro",
-                                                     "id":  "vmkoV08x",
-                                                     "duration_sec":  250,
-                                                     "singers":  "Vishal Mishra, Mohan Rajan",
-                                                     "album":  "ANIMAL (Tamil) (Deluxe Edition Album)",
-                                                     "yt_id":  "arEGDicxADc"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Nooraru",
-                                                       "id":  "I6Fv0_jN",
-                                                       "duration_sec":  250,
-                                                       "singers":  "Vishal Mishra, Adithya RK, Varadaraj Chikkaballapura",
-                                                       "album":  "ANIMAL (Kannada) (Deluxe Edition Album)",
-                                                       "yt_id":  "GqYh387caIw"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Pala Mukhangal",
-                                                         "id":  "HBdqyyoo",
-                                                         "duration_sec":  250,
-                                                         "singers":  "Vishal Mishra, Adithya RK, Mankompu Gopalakrishnan",
-                                                         "album":  "ANIMAL (Malayalam) (Deluxe Edition Album)",
-                                                         "yt_id":  "yA2Y9Na2rcs"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "kashmir",
-                      "canonical_title":  "Kashmir",
-                      "approx_duration_sec":  216,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Kashmir",
-                                                     "id":  "EYKAi7Dv",
-                                                     "duration_sec":  216,
-                                                     "singers":  "Shreya Ghoshal, Manan Bhardwaj",
-                                                     "album":  "ANIMAL (Deluxe Edition Album)",
-                                                     "yt_id":  "8VaxvwuVX14"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kashmeeru",
-                                                      "id":  "ZMNYbJk0",
-                                                      "duration_sec":  217,
-                                                      "singers":  "Manan Bhardwaj, Shreya Ghoshal, Yazin Nizar",
-                                                      "album":  "ANIMAL (Telugu) (Deluxe Edition Album)",
-                                                      "yt_id":  "Gy-0n1CzgtI"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Theeraadha",
-                                                     "id":  "0kbZyujC",
-                                                     "duration_sec":  215,
-                                                     "singers":  "Manan Bhardwaj, Shreya Ghoshal, Yazin Nizar",
-                                                     "album":  "ANIMAL (Tamil) (Deluxe Edition Album)",
-                                                     "yt_id":  "MslunbGLpmU"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Kaashmira Thaana",
-                                                       "id":  "YS0i25Pb",
-                                                       "duration_sec":  217,
-                                                       "singers":  "Manan Bhardwaj, Sithara Krishnakumar, Yazin Nizar",
-                                                       "album":  "ANIMAL (Kannada) (Deluxe Edition Album)",
-                                                       "yt_id":  "Y8h_FV6gQew"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Kashmirin Saanu",
-                                                         "id":  "liQjNCiW",
-                                                         "duration_sec":  217,
-                                                         "singers":  "Manan Bhardwaj, Sithara Krishnakumar, Yazin Nizar",
-                                                         "album":  "ANIMAL (Malayalam) (Deluxe Edition Album)",
-                                                         "yt_id":  "65R9zHQ4CTo"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "saari_duniya_jalaa_denge",
-                      "canonical_title":  "Saari Duniya Jalaa Denge",
-                      "approx_duration_sec":  182,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Saari Duniya Jalaa Denge",
-                                                     "id":  "W3LCHxTq",
-                                                     "duration_sec":  182,
-                                                     "singers":  "Manan Bhardwaj, Shreya Ghoshal",
-                                                     "album":  "ANIMAL (Deluxe Edition Album)",
-                                                     "yt_id":  "ijgt1qDQKQA"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "haiwaan",
-                      "canonical_title":  "Haiwaan",
-                      "approx_duration_sec":  162,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Haiwaan",
-                                                     "id":  "-BFMoiTM",
-                                                     "duration_sec":  162,
-                                                     "singers":  "Ashim Kemson",
-                                                     "album":  "ANIMAL (Deluxe Edition Album)",
-                                                     "yt_id":  "8umeusjglFk"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "papa_meri_jaan_child_s_version",
-                      "canonical_title":  "Papa Meri Jaan (Child\u0027s Version)",
-                      "approx_duration_sec":  324,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Papa Meri Jaan (Child\u0027s Version)",
-                                                     "id":  "30bYoxXf",
-                                                     "duration_sec":  324,
-                                                     "singers":  "Harshavardhan Rameshwar, R.P. Krishaang, Raj Shekhar",
-                                                     "album":  "ANIMAL (Deluxe Edition Album)",
-                                                     "yt_id":  "x0wGo_NLypo"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Nanna Nuv Naa Pranam (Child\u0027s Version)",
-                                                      "id":  "ppJ36LaR",
-                                                      "duration_sec":  325,
-                                                      "singers":  "Harshavardhan Rameshwar, R.P. Krishaang, Anantha Sriram",
-                                                      "album":  "ANIMAL (Telugu) (Deluxe Edition Album)",
-                                                      "yt_id":  "YdxpyDOk6zM"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Nee En Ulagam (Child\u0027s Version)",
-                                                     "id":  "h1mpz6eO",
-                                                     "duration_sec":  325,
-                                                     "singers":  "Harshavardhan Rameshwar, R.P. Krishaang, Mohan Rajan",
-                                                     "album":  "ANIMAL (Tamil) (Deluxe Edition Album)",
-                                                     "yt_id":  "V2w8WUet4FE"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Nanna Ravi Neene (Child\u0027s Version)",
-                                                       "id":  "nBigjXUa",
-                                                       "duration_sec":  325,
-                                                       "singers":  "Harshavardhan Rameshwar, R.P. Krishaang, Varadaraj Chikkaballapura",
-                                                       "album":  "ANIMAL (Kannada) (Deluxe Edition Album)",
-                                                       "yt_id":  "WTjCrXOXkBo"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Neeyanakhilam Thaathaa (Child\u0027s Version)",
-                                                         "id":  "cP9huPfJ",
-                                                         "duration_sec":  325,
-                                                         "singers":  "Harshavardhan Rameshwar, R.P. Krishaang, Mankompu Gopalakrishnan",
-                                                         "album":  "ANIMAL (Malayalam) (Deluxe Edition Album)",
-                                                         "yt_id":  "d6YZLFqqkjw"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "ranvijay_s_entry_medley",
-                      "canonical_title":  "Ranvijay\u0027s Entry Medley",
-                      "approx_duration_sec":  218,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Ranvijay\u0027s Entry Medley",
-                                                     "id":  "QnaZGT7p",
-                                                     "duration_sec":  218,
-                                                     "singers":  "A.R. Rahman, Threeory Band",
-                                                     "album":  "ANIMAL (Deluxe Edition Album)",
-                                                     "yt_id":  "DOAHNFwdtz0"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "abrar_s_entry_jamal_kudu",
-                      "canonical_title":  "Abrar’S Entry Jamal Kudu",
-                      "approx_duration_sec":  134,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Abrar’S Entry Jamal Kudu",
-                                                     "id":  "H9DzPsVv",
-                                                     "duration_sec":  134,
-                                                     "singers":  "Harshavardhan Rameshwar, Choir",
-                                                     "album":  "ANIMAL (Deluxe Edition Album)",
-                                                     "yt_id":  "0Vw9n1Y1iMA"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "bhaavein_jaane_ya_na_jaane",
-                      "canonical_title":  "Bhaavein Jaane Ya Na Jaane",
-                      "approx_duration_sec":  207,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Bhaavein Jaane Ya Na Jaane",
-                                                     "id":  "rctY7n8h",
-                                                     "duration_sec":  207,
-                                                     "singers":  "Bhupinder Babbal",
-                                                     "album":  "ANIMAL (Deluxe Edition Album)",
-                                                     "yt_id":  "lpX8SwhP8NE"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "marham_pehle_bhi_main",
-                      "canonical_title":  "Marham (Pehle Bhi Main)",
-                      "approx_duration_sec":  113,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Marham (Pehle Bhi Main)",
-                                                     "id":  "XbCbadfz",
-                                                     "duration_sec":  113,
-                                                     "singers":  "Vishal Mishra, Raj Shekhar",
-                                                     "album":  "ANIMAL (Deluxe Edition Album)",
-                                                     "yt_id":  "9cHq63r1vHQ"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Evarevaro (Soul Version)",
-                                                      "id":  "6scKDrCq",
-                                                      "duration_sec":  113,
-                                                      "singers":  "Vishal Mishra, Anantha Sriram",
-                                                      "album":  "ANIMAL (Telugu) (Deluxe Edition Album)",
-                                                      "yt_id":  "e-hKWRfEZ_w"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Yaar Yaaro (Soul Version)",
-                                                     "id":  "7v5wBsby",
-                                                     "duration_sec":  113,
-                                                     "singers":  "Vishal Mishra, Mohan Rajan",
-                                                     "album":  "ANIMAL (Tamil) (Deluxe Edition Album)",
-                                                     "yt_id":  "arEGDicxADc"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Nooraru (Soul Version)",
-                                                       "id":  "DI7aHL2k",
-                                                       "duration_sec":  113,
-                                                       "singers":  "Vishal Mishra, Adithya RK, Varadaraj Chikkaballapura",
-                                                       "album":  "ANIMAL (Kannada) (Deluxe Edition Album)",
-                                                       "yt_id":  "FOpPiaa_Ndc"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Pala Mukhangal (Soul Version)",
-                                                         "id":  "PXDAaMcO",
-                                                         "duration_sec":  113,
-                                                         "singers":  "Vishal Mishra, Adithya RK, Mankompu Gopalakrishnan",
-                                                         "album":  "ANIMAL (Malayalam) (Deluxe Edition Album)",
-                                                         "yt_id":  "O7QBhWKvtTw"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "satranga_stripped",
-                      "canonical_title":  "Satranga (Stripped)",
-                      "approx_duration_sec":  194,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Satranga (Stripped)",
-                                                     "id":  "zH46xvkA",
-                                                     "duration_sec":  194,
-                                                     "singers":  "Shreyas Puranik, Siddharth-Garima",
-                                                     "album":  "ANIMAL (Deluxe Edition Album)",
-                                                     "yt_id":  "G3i9LUvkk10"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "urdu_ke_jaisa_ishq_kashmir",
-                      "canonical_title":  "Urdu Ke Jaisa Ishq (Kashmir)",
-                      "approx_duration_sec":  144,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Urdu Ke Jaisa Ishq (Kashmir)",
-                                                     "id":  "2rnyjNLI",
-                                                     "duration_sec":  144,
-                                                     "singers":  "Manan Bhardwaj",
-                                                     "album":  "ANIMAL (Deluxe Edition Album)",
-                                                     "yt_id":  "HdwI22eu2kU"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "saari_duniya_jalaa_denge_extended_film_version",
-                      "canonical_title":  "Saari Duniya Jalaa Denge (Extended Film Version)",
-                      "approx_duration_sec":  348,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Saari Duniya Jalaa Denge (Extended Film Version)",
-                                                     "id":  "EadJDaxV",
-                                                     "duration_sec":  348,
-                                                     "singers":  "B Praak, Jaani",
-                                                     "album":  "ANIMAL (Deluxe Edition Album)",
-                                                     "yt_id":  "ijgt1qDQKQA"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Yaalo Yaalaa (Extended Film Version)",
-                                                      "id":  "rPZFOJ67",
-                                                      "duration_sec":  348,
-                                                      "singers":  "Jaani, Anurag Kulkarni, Anantha Sriram",
-                                                      "album":  "ANIMAL (Telugu) (Deluxe Edition Album)",
-                                                      "yt_id":  "aTfkN4TOHAE"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Moochchaangoode (Extended Film Version)",
-                                                     "id":  "WOeEG2GQ",
-                                                     "duration_sec":  348,
-                                                     "singers":  "Jaani, Mahalingam, Mohan Rajan",
-                                                     "album":  "ANIMAL (Tamil) (Deluxe Edition Album)",
-                                                     "yt_id":  "9cigjgB5aHY"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Appa Nee Nagu (Extended Film Version)",
-                                                       "id":  "tPrg-Cf9",
-                                                       "duration_sec":  348,
-                                                       "singers":  "Jaani, Anurag Kulkarni, Varadaraj Chikkaballapura",
-                                                       "album":  "ANIMAL (Kannada) (Deluxe Edition Album)",
-                                                       "yt_id":  "tNbbNInOaxE"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Enivarumo Aa Nall (Extended Film Version)",
-                                                         "id":  "y9-u9bdY",
-                                                         "duration_sec":  348,
-                                                         "singers":  "Jaani, Mahalingam, Mankompu Gopalakrishnan",
-                                                         "album":  "ANIMAL (Malayalam) (Deluxe Edition Album)",
-                                                         "yt_id":  "HtLH7ZAGxH0"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "papa_meri_jaan_whistle",
-                      "canonical_title":  "Papa Meri Jaan (Whistle)",
-                      "approx_duration_sec":  322,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Papa Meri Jaan (Whistle)",
-                                                     "id":  "6exHTF-S",
-                                                     "duration_sec":  322,
-                                                     "singers":  "Harshavardhan Rameshwar",
-                                                     "album":  "ANIMAL (Deluxe Edition Album)",
-                                                     "yt_id":  "99s3hBe37HE"
-                                                 }
-                                   }
-                  }
-              ]
+    "movie": "Animal",
+    "movie_slug": "animal",
+    "year": 2023,
+    "music_director": "JAM8, Vishal Mishra, Harshavardhan",
+    "languages": [
+        "hindi",
+        "telugu",
+        "tamil",
+        "kannada",
+        "malayalam"
+    ],
+    "songs": [
+        {
+            "slug": "arjan_vailly",
+            "canonical_title": "Arjan Vailly",
+            "approx_duration_sec": 182,
+            "versions": {
+                "hindi": {
+                    "title": "Arjan Vailly",
+                    "id": "FjRsSX9u",
+                    "duration_sec": 182,
+                    "singers": "Manan Bhardwaj, Bhupinder Babbal",
+                    "album": "ANIMAL (Deluxe Edition Album)",
+                    "yt_id": "vaSRih9ThTE"
+                },
+                "telugu": {
+                    "title": "Yaalo Yaalaa",
+                    "id": "mjJETxZg",
+                    "duration_sec": 182,
+                    "singers": "Jaani, Anurag Kulkarni, Anantha Sriram",
+                    "album": "ANIMAL (Telugu) (Deluxe Edition Album)",
+                    "yt_id": "B6JqNa1ADS0",
+                    "alt_yt_ids": [
+                        "62Z2BePNKsc"
+                    ]
+                },
+                "tamil": {
+                    "title": "Moochchaangoode",
+                    "id": "Gq5-lTap",
+                    "duration_sec": 182,
+                    "singers": "Jaani, Mahalingam, Mohan Rajan",
+                    "album": "ANIMAL (Tamil) (Deluxe Edition Album)",
+                    "yt_id": "9cigjgB5aHY"
+                },
+                "kannada": {
+                    "title": "Appa Nee Nagu",
+                    "id": "5OZnehB-",
+                    "duration_sec": 182,
+                    "singers": "Jaani, Anurag Kulkarni, Varadaraj Chikkaballapura",
+                    "album": "ANIMAL (Kannada) (Deluxe Edition Album)",
+                    "yt_id": "FbQ-cEDJGpU"
+                },
+                "malayalam": {
+                    "title": "Enivarumo Aa Nall",
+                    "id": "g_Qxzuwk",
+                    "duration_sec": 182,
+                    "singers": "MahalingJaani, Mahalingam, Mankompu Gopalakrishnanam",
+                    "album": "ANIMAL (Malayalam) (Deluxe Edition Album)",
+                    "yt_id": "GR90A4cDKwg"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/3XWWwZHdNYo5bhiqsstMxPAA8BJ.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "hua_main",
+            "canonical_title": "Hua Main",
+            "approx_duration_sec": 277,
+            "versions": {
+                "hindi": {
+                    "title": "Hua Main",
+                    "id": "DQlaNOn5",
+                    "duration_sec": 277,
+                    "singers": "Pritam, Raghav Chaitanya, Manoj Muntashir",
+                    "album": "ANIMAL (Deluxe Edition Album)",
+                    "yt_id": "65-VQkyE72I"
+                },
+                "telugu": {
+                    "title": "Ammayi",
+                    "id": "_-jHTLKm",
+                    "duration_sec": 275,
+                    "singers": "Raghav Chaitanya, Anantha Sriram, Pritam",
+                    "album": "ANIMAL (Telugu) (Deluxe Edition Album)",
+                    "yt_id": "xSU1-_gocNg"
+                },
+                "tamil": {
+                    "title": "Nee Vaadi",
+                    "id": "Pq0SOPqK",
+                    "duration_sec": 275,
+                    "singers": "Raghav Chaitanya, Mohan Rajan, Pritam",
+                    "album": "ANIMAL (Tamil) (Deluxe Edition Album)",
+                    "yt_id": "L1bRzP_0OMA"
+                },
+                "kannada": {
+                    "title": "Oh Baale",
+                    "id": "UOcLUiY7",
+                    "duration_sec": 275,
+                    "singers": "Raghav Chaitanya, Varadaraj Chikkaballapura, Pritam",
+                    "album": "ANIMAL (Kannada) (Deluxe Edition Album)",
+                    "yt_id": "xJWgmnj-ds0"
+                },
+                "malayalam": {
+                    "title": "Pennaale",
+                    "id": "oxcZkP24",
+                    "duration_sec": 274,
+                    "singers": "Kapil Kapilan, Mankombu Gopalakrishnan, Pritam",
+                    "album": "ANIMAL (Malayalam) (Deluxe Edition Album)",
+                    "yt_id": "DfVGD3McBnU"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/wRG2lEV8KfT9Zj1hqzpfXWPI8Oe.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "satranga",
+            "canonical_title": "Satranga",
+            "approx_duration_sec": 271,
+            "versions": {
+                "hindi": {
+                    "title": "Satranga",
+                    "id": "VHv6gtN9",
+                    "duration_sec": 271,
+                    "singers": "Shreyas Puranik, Arijit Singh, Siddharth-Garima",
+                    "album": "ANIMAL (Deluxe Edition Album)",
+                    "yt_id": "YCwP7X42wfw"
+                },
+                "telugu": {
+                    "title": "Ney Veyrey",
+                    "id": "IqZQ7yQZ",
+                    "duration_sec": 271,
+                    "singers": "Karthik, Shreyas Puranik, Anantha Sriram",
+                    "album": "ANIMAL (Telugu) (Deluxe Edition Album)",
+                    "yt_id": "g0ghPuWqYR0",
+                    "alt_yt_ids": [
+                        "QvWo6Ru-TB8"
+                    ]
+                },
+                "tamil": {
+                    "title": "Pogaadhe",
+                    "id": "JGjGC8DV",
+                    "duration_sec": 271,
+                    "singers": "Karthik, Shreyas Puranik, Mohan Rajan",
+                    "album": "ANIMAL (Tamil) (Deluxe Edition Album)",
+                    "yt_id": "L--DPfs8CWw"
+                },
+                "kannada": {
+                    "title": "Naa Bere Nee Bere",
+                    "id": "VEF7e2po",
+                    "duration_sec": 271,
+                    "singers": "Karthik, Shreyas Puranik, Varadaraj Chikkaballapura",
+                    "album": "ANIMAL (Kannada) (Deluxe Edition Album)",
+                    "yt_id": "jnccbpxYLJA"
+                },
+                "malayalam": {
+                    "title": "Nee Vere Njan",
+                    "id": "T5mkhVeY",
+                    "duration_sec": 271,
+                    "singers": "Karthik, Shreyas Puranik, Mankompu Gopalakrishnan",
+                    "album": "ANIMAL (Malayalam) (Deluxe Edition Album)",
+                    "yt_id": "A5DqVc9fAuE"
+                }
+            }
+        },
+        {
+            "slug": "papa_meri_jaan",
+            "canonical_title": "Papa Meri Jaan",
+            "approx_duration_sec": 321,
+            "versions": {
+                "hindi": {
+                    "title": "Papa Meri Jaan",
+                    "id": "NFoGAX5r",
+                    "duration_sec": 321,
+                    "singers": "Sonu Nigam, Harshavardhan Rameshwar, Raj Shekhar",
+                    "album": "ANIMAL (Deluxe Edition Album)",
+                    "yt_id": "5ohe59CobMs"
+                },
+                "telugu": {
+                    "title": "Nanna Nuv Naa Pranam",
+                    "id": "rBe3UIEt",
+                    "duration_sec": 321,
+                    "singers": "Sonu Nigam, Harshavardhan Rameshwar, Anantha Sriram",
+                    "album": "ANIMAL (Telugu) (Deluxe Edition Album)",
+                    "yt_id": "T33DenCJdrg"
+                },
+                "tamil": {
+                    "title": "Nee En Ulagam",
+                    "id": "8YN8-ZH3",
+                    "duration_sec": 321,
+                    "singers": "Sonu Nigam, Harshavardhan Rameshwar, Mohan Rajan",
+                    "album": "ANIMAL (Tamil) (Deluxe Edition Album)",
+                    "yt_id": "-KerrFGOw_w"
+                },
+                "kannada": {
+                    "title": "Nanna Ravi Neene",
+                    "id": "dNSYVEpi",
+                    "duration_sec": 321,
+                    "singers": "Sonu Nigam, Harshavardhan Rameshwar, Varadaraj Chikkaballapura",
+                    "album": "ANIMAL (Kannada) (Deluxe Edition Album)",
+                    "yt_id": "8nd44GVnUH4"
+                },
+                "malayalam": {
+                    "title": "Neeyanakhilam Thaathaa",
+                    "id": "E46FE_gd",
+                    "duration_sec": 321,
+                    "singers": "Madhu Balakrishnan, Harshavardhan Rameshwar, Mankompu Gopalakrishnan",
+                    "album": "ANIMAL (Malayalam) (Deluxe Edition Album)",
+                    "yt_id": "d6YZLFqqkjw"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/9PqAThugqGpzcVAqgj6NX5pv9Jz.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "pehle_bhi_main",
+            "canonical_title": "Pehle Bhi Main",
+            "approx_duration_sec": 250,
+            "versions": {
+                "hindi": {
+                    "title": "Pehle Bhi Main",
+                    "id": "u5ydU8mL",
+                    "duration_sec": 250,
+                    "singers": "Vishal Mishra, Raj Shekhar",
+                    "album": "ANIMAL (Deluxe Edition Album)",
+                    "yt_id": "9cHq63r1vHQ"
+                },
+                "telugu": {
+                    "title": "Evarevaro",
+                    "id": "xdbW52Kv",
+                    "duration_sec": 250,
+                    "singers": "Vishal Mishra, Anantha Sriram",
+                    "album": "ANIMAL (Telugu) (Deluxe Edition Album)",
+                    "yt_id": "HXMCI988re4"
+                },
+                "tamil": {
+                    "title": "Yaar Yaaro",
+                    "id": "vmkoV08x",
+                    "duration_sec": 250,
+                    "singers": "Vishal Mishra, Mohan Rajan",
+                    "album": "ANIMAL (Tamil) (Deluxe Edition Album)",
+                    "yt_id": "arEGDicxADc"
+                },
+                "kannada": {
+                    "title": "Nooraru",
+                    "id": "I6Fv0_jN",
+                    "duration_sec": 250,
+                    "singers": "Vishal Mishra, Adithya RK, Varadaraj Chikkaballapura",
+                    "album": "ANIMAL (Kannada) (Deluxe Edition Album)",
+                    "yt_id": "GqYh387caIw"
+                },
+                "malayalam": {
+                    "title": "Pala Mukhangal",
+                    "id": "HBdqyyoo",
+                    "duration_sec": 250,
+                    "singers": "Vishal Mishra, Adithya RK, Mankompu Gopalakrishnan",
+                    "album": "ANIMAL (Malayalam) (Deluxe Edition Album)",
+                    "yt_id": "yA2Y9Na2rcs"
+                }
+            }
+        },
+        {
+            "slug": "kashmir",
+            "canonical_title": "Kashmir",
+            "approx_duration_sec": 216,
+            "versions": {
+                "hindi": {
+                    "title": "Kashmir",
+                    "id": "EYKAi7Dv",
+                    "duration_sec": 216,
+                    "singers": "Shreya Ghoshal, Manan Bhardwaj",
+                    "album": "ANIMAL (Deluxe Edition Album)",
+                    "yt_id": "8VaxvwuVX14"
+                },
+                "telugu": {
+                    "title": "Kashmeeru",
+                    "id": "ZMNYbJk0",
+                    "duration_sec": 217,
+                    "singers": "Manan Bhardwaj, Shreya Ghoshal, Yazin Nizar",
+                    "album": "ANIMAL (Telugu) (Deluxe Edition Album)",
+                    "yt_id": "Gy-0n1CzgtI"
+                },
+                "tamil": {
+                    "title": "Theeraadha",
+                    "id": "0kbZyujC",
+                    "duration_sec": 215,
+                    "singers": "Manan Bhardwaj, Shreya Ghoshal, Yazin Nizar",
+                    "album": "ANIMAL (Tamil) (Deluxe Edition Album)",
+                    "yt_id": "MslunbGLpmU"
+                },
+                "kannada": {
+                    "title": "Kaashmira Thaana",
+                    "id": "YS0i25Pb",
+                    "duration_sec": 217,
+                    "singers": "Manan Bhardwaj, Sithara Krishnakumar, Yazin Nizar",
+                    "album": "ANIMAL (Kannada) (Deluxe Edition Album)",
+                    "yt_id": "Y8h_FV6gQew"
+                },
+                "malayalam": {
+                    "title": "Kashmirin Saanu",
+                    "id": "liQjNCiW",
+                    "duration_sec": 217,
+                    "singers": "Manan Bhardwaj, Sithara Krishnakumar, Yazin Nizar",
+                    "album": "ANIMAL (Malayalam) (Deluxe Edition Album)",
+                    "yt_id": "65R9zHQ4CTo"
+                }
+            }
+        },
+        {
+            "slug": "saari_duniya_jalaa_denge",
+            "canonical_title": "Saari Duniya Jalaa Denge",
+            "approx_duration_sec": 182,
+            "versions": {
+                "hindi": {
+                    "title": "Saari Duniya Jalaa Denge",
+                    "id": "W3LCHxTq",
+                    "duration_sec": 182,
+                    "singers": "Manan Bhardwaj, Shreya Ghoshal",
+                    "album": "ANIMAL (Deluxe Edition Album)",
+                    "yt_id": "ijgt1qDQKQA"
+                }
+            }
+        },
+        {
+            "slug": "haiwaan",
+            "canonical_title": "Haiwaan",
+            "approx_duration_sec": 162,
+            "versions": {
+                "hindi": {
+                    "title": "Haiwaan",
+                    "id": "-BFMoiTM",
+                    "duration_sec": 162,
+                    "singers": "Ashim Kemson",
+                    "album": "ANIMAL (Deluxe Edition Album)",
+                    "yt_id": "8umeusjglFk"
+                }
+            }
+        },
+        {
+            "slug": "papa_meri_jaan_child_s_version",
+            "canonical_title": "Papa Meri Jaan (Child's Version)",
+            "approx_duration_sec": 324,
+            "versions": {
+                "hindi": {
+                    "title": "Papa Meri Jaan (Child's Version)",
+                    "id": "30bYoxXf",
+                    "duration_sec": 324,
+                    "singers": "Harshavardhan Rameshwar, R.P. Krishaang, Raj Shekhar",
+                    "album": "ANIMAL (Deluxe Edition Album)",
+                    "yt_id": "x0wGo_NLypo"
+                },
+                "telugu": {
+                    "title": "Nanna Nuv Naa Pranam (Child's Version)",
+                    "id": "ppJ36LaR",
+                    "duration_sec": 325,
+                    "singers": "Harshavardhan Rameshwar, R.P. Krishaang, Anantha Sriram",
+                    "album": "ANIMAL (Telugu) (Deluxe Edition Album)",
+                    "yt_id": "YdxpyDOk6zM"
+                },
+                "tamil": {
+                    "title": "Nee En Ulagam (Child's Version)",
+                    "id": "h1mpz6eO",
+                    "duration_sec": 325,
+                    "singers": "Harshavardhan Rameshwar, R.P. Krishaang, Mohan Rajan",
+                    "album": "ANIMAL (Tamil) (Deluxe Edition Album)",
+                    "yt_id": "V2w8WUet4FE"
+                },
+                "kannada": {
+                    "title": "Nanna Ravi Neene (Child's Version)",
+                    "id": "nBigjXUa",
+                    "duration_sec": 325,
+                    "singers": "Harshavardhan Rameshwar, R.P. Krishaang, Varadaraj Chikkaballapura",
+                    "album": "ANIMAL (Kannada) (Deluxe Edition Album)",
+                    "yt_id": "WTjCrXOXkBo"
+                },
+                "malayalam": {
+                    "title": "Neeyanakhilam Thaathaa (Child's Version)",
+                    "id": "cP9huPfJ",
+                    "duration_sec": 325,
+                    "singers": "Harshavardhan Rameshwar, R.P. Krishaang, Mankompu Gopalakrishnan",
+                    "album": "ANIMAL (Malayalam) (Deluxe Edition Album)",
+                    "yt_id": "d6YZLFqqkjw"
+                }
+            }
+        },
+        {
+            "slug": "ranvijay_s_entry_medley",
+            "canonical_title": "Ranvijay's Entry Medley",
+            "approx_duration_sec": 218,
+            "versions": {
+                "hindi": {
+                    "title": "Ranvijay's Entry Medley",
+                    "id": "QnaZGT7p",
+                    "duration_sec": 218,
+                    "singers": "A.R. Rahman, Threeory Band",
+                    "album": "ANIMAL (Deluxe Edition Album)",
+                    "yt_id": "DOAHNFwdtz0"
+                }
+            }
+        },
+        {
+            "slug": "abrar_s_entry_jamal_kudu",
+            "canonical_title": "Abrar’S Entry Jamal Kudu",
+            "approx_duration_sec": 134,
+            "versions": {
+                "hindi": {
+                    "title": "Abrar’S Entry Jamal Kudu",
+                    "id": "H9DzPsVv",
+                    "duration_sec": 134,
+                    "singers": "Harshavardhan Rameshwar, Choir",
+                    "album": "ANIMAL (Deluxe Edition Album)",
+                    "yt_id": "0Vw9n1Y1iMA"
+                }
+            }
+        },
+        {
+            "slug": "bhaavein_jaane_ya_na_jaane",
+            "canonical_title": "Bhaavein Jaane Ya Na Jaane",
+            "approx_duration_sec": 207,
+            "versions": {
+                "hindi": {
+                    "title": "Bhaavein Jaane Ya Na Jaane",
+                    "id": "rctY7n8h",
+                    "duration_sec": 207,
+                    "singers": "Bhupinder Babbal",
+                    "album": "ANIMAL (Deluxe Edition Album)",
+                    "yt_id": "lpX8SwhP8NE"
+                }
+            }
+        },
+        {
+            "slug": "marham_pehle_bhi_main",
+            "canonical_title": "Marham (Pehle Bhi Main)",
+            "approx_duration_sec": 113,
+            "versions": {
+                "hindi": {
+                    "title": "Marham (Pehle Bhi Main)",
+                    "id": "XbCbadfz",
+                    "duration_sec": 113,
+                    "singers": "Vishal Mishra, Raj Shekhar",
+                    "album": "ANIMAL (Deluxe Edition Album)",
+                    "yt_id": "9cHq63r1vHQ"
+                },
+                "telugu": {
+                    "title": "Evarevaro (Soul Version)",
+                    "id": "6scKDrCq",
+                    "duration_sec": 113,
+                    "singers": "Vishal Mishra, Anantha Sriram",
+                    "album": "ANIMAL (Telugu) (Deluxe Edition Album)",
+                    "yt_id": "e-hKWRfEZ_w"
+                },
+                "tamil": {
+                    "title": "Yaar Yaaro (Soul Version)",
+                    "id": "7v5wBsby",
+                    "duration_sec": 113,
+                    "singers": "Vishal Mishra, Mohan Rajan",
+                    "album": "ANIMAL (Tamil) (Deluxe Edition Album)",
+                    "yt_id": "arEGDicxADc"
+                },
+                "kannada": {
+                    "title": "Nooraru (Soul Version)",
+                    "id": "DI7aHL2k",
+                    "duration_sec": 113,
+                    "singers": "Vishal Mishra, Adithya RK, Varadaraj Chikkaballapura",
+                    "album": "ANIMAL (Kannada) (Deluxe Edition Album)",
+                    "yt_id": "FOpPiaa_Ndc"
+                },
+                "malayalam": {
+                    "title": "Pala Mukhangal (Soul Version)",
+                    "id": "PXDAaMcO",
+                    "duration_sec": 113,
+                    "singers": "Vishal Mishra, Adithya RK, Mankompu Gopalakrishnan",
+                    "album": "ANIMAL (Malayalam) (Deluxe Edition Album)",
+                    "yt_id": "O7QBhWKvtTw"
+                }
+            }
+        },
+        {
+            "slug": "satranga_stripped",
+            "canonical_title": "Satranga (Stripped)",
+            "approx_duration_sec": 194,
+            "versions": {
+                "hindi": {
+                    "title": "Satranga (Stripped)",
+                    "id": "zH46xvkA",
+                    "duration_sec": 194,
+                    "singers": "Shreyas Puranik, Siddharth-Garima",
+                    "album": "ANIMAL (Deluxe Edition Album)",
+                    "yt_id": "G3i9LUvkk10"
+                }
+            }
+        },
+        {
+            "slug": "urdu_ke_jaisa_ishq_kashmir",
+            "canonical_title": "Urdu Ke Jaisa Ishq (Kashmir)",
+            "approx_duration_sec": 144,
+            "versions": {
+                "hindi": {
+                    "title": "Urdu Ke Jaisa Ishq (Kashmir)",
+                    "id": "2rnyjNLI",
+                    "duration_sec": 144,
+                    "singers": "Manan Bhardwaj",
+                    "album": "ANIMAL (Deluxe Edition Album)",
+                    "yt_id": "HdwI22eu2kU"
+                }
+            }
+        },
+        {
+            "slug": "saari_duniya_jalaa_denge_extended_film_version",
+            "canonical_title": "Saari Duniya Jalaa Denge (Extended Film Version)",
+            "approx_duration_sec": 348,
+            "versions": {
+                "hindi": {
+                    "title": "Saari Duniya Jalaa Denge (Extended Film Version)",
+                    "id": "EadJDaxV",
+                    "duration_sec": 348,
+                    "singers": "B Praak, Jaani",
+                    "album": "ANIMAL (Deluxe Edition Album)",
+                    "yt_id": "ijgt1qDQKQA"
+                },
+                "telugu": {
+                    "title": "Yaalo Yaalaa (Extended Film Version)",
+                    "id": "rPZFOJ67",
+                    "duration_sec": 348,
+                    "singers": "Jaani, Anurag Kulkarni, Anantha Sriram",
+                    "album": "ANIMAL (Telugu) (Deluxe Edition Album)",
+                    "yt_id": "aTfkN4TOHAE"
+                },
+                "tamil": {
+                    "title": "Moochchaangoode (Extended Film Version)",
+                    "id": "WOeEG2GQ",
+                    "duration_sec": 348,
+                    "singers": "Jaani, Mahalingam, Mohan Rajan",
+                    "album": "ANIMAL (Tamil) (Deluxe Edition Album)",
+                    "yt_id": "9cigjgB5aHY"
+                },
+                "kannada": {
+                    "title": "Appa Nee Nagu (Extended Film Version)",
+                    "id": "tPrg-Cf9",
+                    "duration_sec": 348,
+                    "singers": "Jaani, Anurag Kulkarni, Varadaraj Chikkaballapura",
+                    "album": "ANIMAL (Kannada) (Deluxe Edition Album)",
+                    "yt_id": "tNbbNInOaxE"
+                },
+                "malayalam": {
+                    "title": "Enivarumo Aa Nall (Extended Film Version)",
+                    "id": "y9-u9bdY",
+                    "duration_sec": 348,
+                    "singers": "Jaani, Mahalingam, Mankompu Gopalakrishnan",
+                    "album": "ANIMAL (Malayalam) (Deluxe Edition Album)",
+                    "yt_id": "HtLH7ZAGxH0"
+                }
+            }
+        },
+        {
+            "slug": "papa_meri_jaan_whistle",
+            "canonical_title": "Papa Meri Jaan (Whistle)",
+            "approx_duration_sec": 322,
+            "versions": {
+                "hindi": {
+                    "title": "Papa Meri Jaan (Whistle)",
+                    "id": "6exHTF-S",
+                    "duration_sec": 322,
+                    "singers": "Harshavardhan Rameshwar",
+                    "album": "ANIMAL (Deluxe Edition Album)",
+                    "yt_id": "99s3hBe37HE"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/nBIHiMCLjdDX2GXbbPBRWafFJNn.jpg",
+        "tv_position": "right",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/hr9rjR3J0xBBKmlJ4n3gHId9ccx.jpg",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/hr9rjR3J0xBBKmlJ4n3gHId9ccx.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/5J4kNv3UWrq8oyTKn9CmsAuiFiI.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/iuFu6PvDUPhOhpyZqE14emxUfpH.jpg",
+            "kannada": "https://image.tmdb.org/t/p/original/winT8vjInGKsr0dVirTDrdXlZmz.jpg",
+            "malayalam": "https://image.tmdb.org/t/p/original/9TSqgDwCNW865fcwJQVSm8D3CWp.jpg"
+        }
+    }
 }

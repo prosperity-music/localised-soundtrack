@@ -1,4 +1,4 @@
-﻿{
+{
     "movie": "Roja",
     "movie_slug": "roja",
     "year": 1992,
@@ -383,5 +383,10 @@
                 }
             }
         }
-    ]
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/pWgrBvyUwyMu4VaFVCvnZTO7aeD.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/wO1r6ZB5kXIdGqDResOMU49KH2N.jpg"
+    }
 }

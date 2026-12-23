@@ -8,6 +8,11 @@
         "telugu",
         "hindi"
     ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/dHP45KQqj2OIosynSnxH6RDJlzx.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/5Cdi9MFxEGsfphvDxV4TyY4znP6.jpg"
+    },
     "songs": [
         {
             "slug": "chilla_chilla",

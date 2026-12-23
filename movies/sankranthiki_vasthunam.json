@@ -1,185 +1,190 @@
-﻿{
-    "movie":  "Sankranthiki Vasthunam",
-    "movie_slug":  "sankranthiki_vasthunam",
-    "year":  2025,
-    "music_director":  "Bheems Ceciroleo",
-    "languages":  [
-                      "telugu",
-                      "malayalam"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "godari_gattu_meedha",
-                      "canonical_title":  "Godari Gattu Meedha",
-                      "approx_duration_sec":  250,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Godari Gattu Meedha",
-                                                      "id":  "A4yp49AA",
-                                                      "duration_sec":  250,
-                                                      "singers":  "Ramana Gogula, Madhu Priya",
-                                                      "album":  "Sankranthiki Vasthunam",
-                                                      "yt_id":  "Apj9ISyXr_s"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "meenu",
-                      "canonical_title":  "Meenu",
-                      "approx_duration_sec":  285,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Meenu",
-                                                      "id":  "h8U_91uB",
-                                                      "duration_sec":  285,
-                                                      "singers":  "Bheems Ceciroleo, Pranavi Acharya",
-                                                      "album":  "Sankranthiki Vasthunam",
-                                                      "yt_id":  "E_GSGIVbmKM"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "blockbuster_pongal",
-                      "canonical_title":  "Blockbuster Pongal",
-                      "approx_duration_sec":  189,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Blockbuster Pongal",
-                                                      "id":  "NM893wr2",
-                                                      "duration_sec":  189,
-                                                      "singers":  "Venkatesh, Bheems Ceciroleo, Rohini Soratt",
-                                                      "album":  "Sankranthiki Vasthunam",
-                                                      "yt_id":  "-zkBGLzTw1Y"
-                                                  },
-                                       "malayalam":  {
-                                                         "title":  "Kokkaruku Koli",
-                                                         "id":  "eKNTxzDl",
-                                                         "duration_sec":  190,
-                                                         "singers":  "Ashok, Rachana",
-                                                         "album":  "Sankranthiki Vasthunam (Malayalam)",
-                                                         "yt_id":  "joIHMFddd_w"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "lallayire",
-                      "canonical_title":  "Lallayire",
-                      "approx_duration_sec":  93,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Lallayire",
-                                                      "id":  "U66AuRXo",
-                                                      "duration_sec":  93,
-                                                      "singers":  "Bheems Ceciroleo",
-                                                      "album":  "Sankranthiki Vasthunam",
-                                                      "yt_id":  "O0ayhE-Yhfg"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "guruvarya",
-                      "canonical_title":  "Guruvarya",
-                      "approx_duration_sec":  212,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Guruvarya",
-                                                      "id":  "D1W8QgJh",
-                                                      "duration_sec":  212,
-                                                      "singers":  "Sri Krishna",
-                                                      "album":  "Sankranthiki Vasthunam",
-                                                      "yt_id":  "SFc2pgs10YA"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "chinna_raju",
-                      "canonical_title":  "Chinna Raju",
-                      "approx_duration_sec":  57,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Chinna Raju",
-                                                      "id":  "7S_WwzHU",
-                                                      "duration_sec":  57,
-                                                      "singers":  "Revathi Mannava, Madhavi Ravuri, Sudha",
-                                                      "album":  "Sankranthiki Vasthunam",
-                                                      "yt_id":  "L6dWRteBkj0"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "yenninum_shreshtam",
-                      "canonical_title":  "Yenninum Shreshtam",
-                      "approx_duration_sec":  221,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Yenninum Shreshtam",
-                                                         "id":  "fN9EQPNy",
-                                                         "duration_sec":  221,
-                                                         "singers":  "Ashok, Rajeshwari",
-                                                         "album":  "Sankranthiki Vasthunam (Malayalam)",
-                                                         "yt_id":  "UaCmZhL9XW8"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "hey_moham",
-                      "canonical_title":  "Hey Moham",
-                      "approx_duration_sec":  278,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Hey Moham",
-                                                         "id":  "qLDdshwz",
-                                                         "duration_sec":  278,
-                                                         "singers":  "Ashok, Rachana",
-                                                         "album":  "Sankranthiki Vasthunam (Malayalam)",
-                                                         "yt_id":  "rQNivcdlC9A"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "lallayi_lallayi",
-                      "canonical_title":  "Lallayi Lallayi",
-                      "approx_duration_sec":  175,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Lallayi Lallayi",
-                                                         "id":  "ND4tLEym",
-                                                         "duration_sec":  175,
-                                                         "singers":  "Nikhil",
-                                                         "album":  "Sankranthiki Vasthunam (Malayalam)",
-                                                         "yt_id":  "P21-MDJU5js"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "guru_deva",
-                      "canonical_title":  "Guru Deva",
-                      "approx_duration_sec":  71,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Guru Deva",
-                                                         "id":  "79KW8V2u",
-                                                         "duration_sec":  71,
-                                                         "singers":  "Ashok, Rachana",
-                                                         "album":  "Sankranthiki Vasthunam (Malayalam)",
-                                                         "yt_id":  "NwzlhY5LXW4"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "shri_rama_rama",
-                      "canonical_title":  "Shri Rama Rama",
-                      "approx_duration_sec":  47,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Shri Rama Rama",
-                                                         "id":  "zNK_MrBK",
-                                                         "duration_sec":  47,
-                                                         "singers":  "Rachana, Rajeshwari",
-                                                         "album":  "Sankranthiki Vasthunam (Malayalam)",
-                                                         "yt_id":  "-IFaXc1jCvg"
-                                                     }
-                                   }
-                  }
-              ]
+{
+    "movie": "Sankranthiki Vasthunam",
+    "movie_slug": "sankranthiki_vasthunam",
+    "year": 2025,
+    "music_director": "Bheems Ceciroleo",
+    "languages": [
+        "telugu",
+        "malayalam"
+    ],
+    "songs": [
+        {
+            "slug": "godari_gattu_meedha",
+            "canonical_title": "Godari Gattu Meedha",
+            "approx_duration_sec": 250,
+            "versions": {
+                "telugu": {
+                    "title": "Godari Gattu Meedha",
+                    "id": "A4yp49AA",
+                    "duration_sec": 250,
+                    "singers": "Ramana Gogula, Madhu Priya",
+                    "album": "Sankranthiki Vasthunam",
+                    "yt_id": "Apj9ISyXr_s"
+                }
+            }
+        },
+        {
+            "slug": "meenu",
+            "canonical_title": "Meenu",
+            "approx_duration_sec": 285,
+            "versions": {
+                "telugu": {
+                    "title": "Meenu",
+                    "id": "h8U_91uB",
+                    "duration_sec": 285,
+                    "singers": "Bheems Ceciroleo, Pranavi Acharya",
+                    "album": "Sankranthiki Vasthunam",
+                    "yt_id": "E_GSGIVbmKM"
+                }
+            }
+        },
+        {
+            "slug": "blockbuster_pongal",
+            "canonical_title": "Blockbuster Pongal",
+            "approx_duration_sec": 189,
+            "versions": {
+                "telugu": {
+                    "title": "Blockbuster Pongal",
+                    "id": "NM893wr2",
+                    "duration_sec": 189,
+                    "singers": "Venkatesh, Bheems Ceciroleo, Rohini Soratt",
+                    "album": "Sankranthiki Vasthunam",
+                    "yt_id": "-zkBGLzTw1Y"
+                },
+                "malayalam": {
+                    "title": "Kokkaruku Koli",
+                    "id": "eKNTxzDl",
+                    "duration_sec": 190,
+                    "singers": "Ashok, Rachana",
+                    "album": "Sankranthiki Vasthunam (Malayalam)",
+                    "yt_id": "joIHMFddd_w"
+                }
+            }
+        },
+        {
+            "slug": "lallayire",
+            "canonical_title": "Lallayire",
+            "approx_duration_sec": 93,
+            "versions": {
+                "telugu": {
+                    "title": "Lallayire",
+                    "id": "U66AuRXo",
+                    "duration_sec": 93,
+                    "singers": "Bheems Ceciroleo",
+                    "album": "Sankranthiki Vasthunam",
+                    "yt_id": "O0ayhE-Yhfg"
+                }
+            }
+        },
+        {
+            "slug": "guruvarya",
+            "canonical_title": "Guruvarya",
+            "approx_duration_sec": 212,
+            "versions": {
+                "telugu": {
+                    "title": "Guruvarya",
+                    "id": "D1W8QgJh",
+                    "duration_sec": 212,
+                    "singers": "Sri Krishna",
+                    "album": "Sankranthiki Vasthunam",
+                    "yt_id": "SFc2pgs10YA"
+                }
+            }
+        },
+        {
+            "slug": "chinna_raju",
+            "canonical_title": "Chinna Raju",
+            "approx_duration_sec": 57,
+            "versions": {
+                "telugu": {
+                    "title": "Chinna Raju",
+                    "id": "7S_WwzHU",
+                    "duration_sec": 57,
+                    "singers": "Revathi Mannava, Madhavi Ravuri, Sudha",
+                    "album": "Sankranthiki Vasthunam",
+                    "yt_id": "L6dWRteBkj0"
+                }
+            }
+        },
+        {
+            "slug": "yenninum_shreshtam",
+            "canonical_title": "Yenninum Shreshtam",
+            "approx_duration_sec": 221,
+            "versions": {
+                "malayalam": {
+                    "title": "Yenninum Shreshtam",
+                    "id": "fN9EQPNy",
+                    "duration_sec": 221,
+                    "singers": "Ashok, Rajeshwari",
+                    "album": "Sankranthiki Vasthunam (Malayalam)",
+                    "yt_id": "UaCmZhL9XW8"
+                }
+            }
+        },
+        {
+            "slug": "hey_moham",
+            "canonical_title": "Hey Moham",
+            "approx_duration_sec": 278,
+            "versions": {
+                "malayalam": {
+                    "title": "Hey Moham",
+                    "id": "qLDdshwz",
+                    "duration_sec": 278,
+                    "singers": "Ashok, Rachana",
+                    "album": "Sankranthiki Vasthunam (Malayalam)",
+                    "yt_id": "rQNivcdlC9A"
+                }
+            }
+        },
+        {
+            "slug": "lallayi_lallayi",
+            "canonical_title": "Lallayi Lallayi",
+            "approx_duration_sec": 175,
+            "versions": {
+                "malayalam": {
+                    "title": "Lallayi Lallayi",
+                    "id": "ND4tLEym",
+                    "duration_sec": 175,
+                    "singers": "Nikhil",
+                    "album": "Sankranthiki Vasthunam (Malayalam)",
+                    "yt_id": "P21-MDJU5js"
+                }
+            }
+        },
+        {
+            "slug": "guru_deva",
+            "canonical_title": "Guru Deva",
+            "approx_duration_sec": 71,
+            "versions": {
+                "malayalam": {
+                    "title": "Guru Deva",
+                    "id": "79KW8V2u",
+                    "duration_sec": 71,
+                    "singers": "Ashok, Rachana",
+                    "album": "Sankranthiki Vasthunam (Malayalam)",
+                    "yt_id": "NwzlhY5LXW4"
+                }
+            }
+        },
+        {
+            "slug": "shri_rama_rama",
+            "canonical_title": "Shri Rama Rama",
+            "approx_duration_sec": 47,
+            "versions": {
+                "malayalam": {
+                    "title": "Shri Rama Rama",
+                    "id": "zNK_MrBK",
+                    "duration_sec": 47,
+                    "singers": "Rachana, Rajeshwari",
+                    "album": "Sankranthiki Vasthunam (Malayalam)",
+                    "yt_id": "-IFaXc1jCvg"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/zDjB4ADKPfhSTfowii7jjW5heWd.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/eaYiZ3mNBHvqn7TVWxlRtNnnyvH.jpg"
+    }
 }

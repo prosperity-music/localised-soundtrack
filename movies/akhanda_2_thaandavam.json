@@ -10,6 +10,18 @@
                       "tamil",
                       "telugu"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/805aMQucnpLkSmQ35Pql35fq3Gw.jpg",
+                    "tv_position":  "left",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/2RGcVKH22rPBN21bq4nlx8wBUD6.jpg",
+                    "phone_covers_by_lang":  {
+                                                 "hindi":  "https://image.tmdb.org/t/p/original/kTOq5cNwBpMOHZr42TqFpsoCotK.jpg",
+                                                 "kannada":  "https://image.tmdb.org/t/p/original/5v6b1Z1GF7QDDRTyKuJMaLrYCEO.jpg",
+                                                 "malayalam":  "https://image.tmdb.org/t/p/original/meCOtKbx74p5M50YI9zqkozLsUV.jpg",
+                                                 "tamil":  "https://image.tmdb.org/t/p/original/64jH86H2UgWeOuA3DM5HntljKTu.jpg",
+                                                 "telugu":  "https://image.tmdb.org/t/p/original/2RGcVKH22rPBN21bq4nlx8wBUD6.jpg"
+                                             }
+                },
     "songs":  [
                   {
                       "slug":  "the_thaandavam_hindi",

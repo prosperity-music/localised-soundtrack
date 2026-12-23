@@ -1,250 +1,262 @@
 {
-    "movie":  "Kushi",
-    "movie_slug":  "kushi",
-    "year":  2023,
-    "music_director":  "Hesham Abdul Wahab",
-    "languages":  [
-                      "telugu",
-                      "hindi",
-                      "tamil",
-                      "kannada",
-                      "malayalam"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "na_roja_nuvve",
-                      "canonical_title":  "Na Roja Nuvve",
-                      "approx_duration_sec":  242,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Na Roja Nuvve",
-                                                      "id":  "IFMjxeIn",
-                                                      "duration_sec":  242,
-                                                      "singers":  "Hesham Abdul Wahab",
-                                                      "album":  "Kushi (Telugu)",
-                                                      "yt_id":  "0SpwDWi2opQ"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Tu Meri Roja",
-                                                     "id":  "sgvWZdqm",
-                                                     "duration_sec":  242,
-                                                     "singers":  "Hesham Abdul Wahab, Javed Ali",
-                                                     "album":  "Kushi (Hindi)",
-                                                     "yt_id":  "yVVyz91UcA4"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "En Rojaa Neeye",
-                                                     "id":  "C9thZ3bZ",
-                                                     "duration_sec":  243,
-                                                     "singers":  "Hesham Abdul Wahab",
-                                                     "album":  "Kushi (Tamil)",
-                                                     "yt_id":  "wIsSNCMj7Xw"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Nanna Roja Neene",
-                                                       "id":  "nrj-czzy",
-                                                       "duration_sec":  243,
-                                                       "singers":  "Hesham Abdul Wahab",
-                                                       "album":  "Kushi (Kannada)",
-                                                       "yt_id":  "PjX9Ho0_Nos"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "En Roja Neeye",
-                                                         "id":  "KpICXpNG",
-                                                         "duration_sec":  243,
-                                                         "singers":  "Hesham Abdul Wahab",
-                                                         "album":  "Kushi (Malayalam)",
-                                                         "yt_id":  "Dtr9ah5WwJU"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "aradhya",
-                      "canonical_title":  "Aradhya",
-                      "approx_duration_sec":  282,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Aradhya",
-                                                      "id":  "mGfJJZC7",
-                                                      "duration_sec":  282,
-                                                      "singers":  "Hesham Abdul Wahab, Sid Sriram, Chinmayi Sripaada",
-                                                      "album":  "Kushi (Telugu)",
-                                                      "yt_id":  "GP-QHy0NcFo"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Aradhya",
-                                                     "id":  "lnRVlG5O",
-                                                     "duration_sec":  282,
-                                                     "singers":  "Hesham Abdul Wahab, Jubin Nautiyal, Palak Muchhal",
-                                                     "album":  "Kushi (Hindi)",
-                                                     "yt_id":  "brIc56h3XqY"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Aradhya",
-                                                     "id":  "l131zC3u",
-                                                     "duration_sec":  282,
-                                                     "singers":  "Hesham Abdul Wahab, Sid Sriram, Chinmayi Sripaada",
-                                                     "album":  "Kushi (Tamil)",
-                                                     "yt_id":  "zSeR_26OKKw"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Aradhya",
-                                                       "id":  "xN1NwBrY",
-                                                       "duration_sec":  281,
-                                                       "singers":  "Hesham Abdul Wahab, Haricharan, Chinmayi Sripaada",
-                                                       "album":  "Kushi (Kannada)",
-                                                       "yt_id":  "7rK3a2l_MjY"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Aradhya",
-                                                         "id":  "7FCPsPU2",
-                                                         "duration_sec":  281,
-                                                         "singers":  "Hesham Abdul Wahab, KS Harisankar, Shweta Mohan",
-                                                         "album":  "Kushi (Malayalam)",
-                                                         "yt_id":  "g1QsA36R1oQ"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "kushi_title_song",
-                      "canonical_title":  "Kushi Title Song",
-                      "approx_duration_sec":  210,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Kushi Title Song",
-                                                      "id":  "QvefEcFv",
-                                                      "duration_sec":  210,
-                                                      "singers":  "Hesham Abdul Wahab",
-                                                      "album":  "Kushi (Telugu)",
-                                                      "yt_id":  "qDsRF9QnfcA"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Kushi Title Song",
-                                                     "id":  "eSuJm7vf",
-                                                     "duration_sec":  210,
-                                                     "singers":  "Hesham Abdul Wahab",
-                                                     "album":  "Kushi (Hindi)",
-                                                     "yt_id":  "0sZkxmiKK9A"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Kushi Title Song",
-                                                     "id":  "i9EUJS5U",
-                                                     "duration_sec":  210,
-                                                     "singers":  "Hesham Abdul Wahab, Anurag Kulkarni",
-                                                     "album":  "Kushi (Tamil)",
-                                                     "yt_id":  "7ATvYd1vqDY"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Kushi Title Song",
-                                                       "id":  "UXEIocKo",
-                                                       "duration_sec":  210,
-                                                       "singers":  "Hesham Abdul Wahab, Anurag Kulkarni",
-                                                       "album":  "Kushi (Kannada)",
-                                                       "yt_id":  "ITB3djFQRoE"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Kushi Title Song",
-                                                         "id":  "e_oK1jIx",
-                                                         "duration_sec":  210,
-                                                         "singers":  "Hesham Abdul Wahab, Anurag Kulkarni",
-                                                         "album":  "Kushi (Malayalam)",
-                                                         "yt_id":  "qi-9Re3zr2M"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "yedhaki_oka_gaayam",
-                      "canonical_title":  "Yedhaki Oka Gaayam",
-                      "approx_duration_sec":  230,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Yedhaki Oka Gaayam",
-                                                      "id":  "RZ7LTEKc",
-                                                      "duration_sec":  230,
-                                                      "singers":  "Hesham Abdul Wahab, Divya S. Menon",
-                                                      "album":  "Kushi (Telugu)",
-                                                      "yt_id":  "cM5p4K7vyCc"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Sabr-E-Dil Toote",
-                                                     "id":  "wqd8y_Jx",
-                                                     "duration_sec":  230,
-                                                     "singers":  "Hesham Abdul Wahab, Vishal Mishra, Gayatri Asokan",
-                                                     "album":  "Kushi (Hindi)",
-                                                     "yt_id":  "jI3NJElzkmw"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Vizhi Edhiril Thaeyum",
-                                                     "id":  "LZsHFYyB",
-                                                     "duration_sec":  230,
-                                                     "singers":  "Hesham Abdul Wahab, Haricharan, Padmaja Srinivasan",
-                                                     "album":  "Kushi (Tamil)",
-                                                     "yt_id":  "g49Q43TXsoY"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Hrudayavidu Maounaa",
-                                                       "id":  "X9tYt8LS",
-                                                       "duration_sec":  230,
-                                                       "singers":  "Hesham Abdul Wahab, Haricharan, Bhavana Isvi",
-                                                       "album":  "Kushi (Kannada)",
-                                                       "yt_id":  "U779dEkvUnY"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Vijanamoru Theeram",
-                                                         "id":  "GCSM8upp",
-                                                         "duration_sec":  230,
-                                                         "singers":  "Hesham Abdul Wahab, KS Harisankar, Divya S. Menon",
-                                                         "album":  "Kushi (Malayalam)",
-                                                         "yt_id":  "0di2gqiBpWw"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "osi_pellama",
-                      "canonical_title":  "Osi Pellama",
-                      "approx_duration_sec":  218,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Osi Pellama",
-                                                      "id":  "Rck2OvuQ",
-                                                      "duration_sec":  218,
-                                                      "singers":  "Hesham Abdul Wahab, Rahul Sipligunj, Saketh Komanduri",
-                                                      "album":  "Kushi (Telugu)",
-                                                      "yt_id":  "ebUsiO8Qkko"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Meri Jaane Man",
-                                                     "id":  "860LqQP3",
-                                                     "duration_sec":  218,
-                                                     "singers":  "Hesham Abdul Wahab, Nakash Aziz",
-                                                     "album":  "Kushi (Hindi)",
-                                                     "yt_id":  "nJYjeb4XSDY"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "En Ponnamma",
-                                                     "id":  "5k_SoKy6",
-                                                     "duration_sec":  218,
-                                                     "singers":  "Hesham Abdul Wahab, Vijay Prakash",
-                                                     "album":  "Kushi (Tamil)",
-                                                     "yt_id":  "JNO-pqAUD0M"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "He..Hendati",
-                                                       "id":  "lwHiFoij",
-                                                       "duration_sec":  218,
-                                                       "singers":  "Hesham Abdul Wahab, Vijay Prakash",
-                                                       "album":  "Kushi (Kannada)",
-                                                       "yt_id":  "TTCRW0Y9BmQ"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Oru Pennithaa",
-                                                         "id":  "mqIlSMC_",
-                                                         "duration_sec":  218,
-                                                         "singers":  "Hesham Abdul Wahab, Vipin Xavier, Anwar Sadath",
-                                                         "album":  "Kushi (Malayalam)",
-                                                         "yt_id":  "hVL1VdY074Q"
-                                                     }
-                                   }
-                  }
-              ]
+    "movie": "Kushi",
+    "movie_slug": "kushi",
+    "year": 2023,
+    "music_director": "Hesham Abdul Wahab",
+    "languages": [
+        "telugu",
+        "hindi",
+        "tamil",
+        "kannada",
+        "malayalam"
+    ],
+    "songs": [
+        {
+            "slug": "na_roja_nuvve",
+            "canonical_title": "Na Roja Nuvve",
+            "approx_duration_sec": 242,
+            "versions": {
+                "telugu": {
+                    "title": "Na Roja Nuvve",
+                    "id": "IFMjxeIn",
+                    "duration_sec": 242,
+                    "singers": "Hesham Abdul Wahab",
+                    "album": "Kushi (Telugu)",
+                    "yt_id": "0SpwDWi2opQ"
+                },
+                "hindi": {
+                    "title": "Tu Meri Roja",
+                    "id": "sgvWZdqm",
+                    "duration_sec": 242,
+                    "singers": "Hesham Abdul Wahab, Javed Ali",
+                    "album": "Kushi (Hindi)",
+                    "yt_id": "yVVyz91UcA4"
+                },
+                "tamil": {
+                    "title": "En Rojaa Neeye",
+                    "id": "C9thZ3bZ",
+                    "duration_sec": 243,
+                    "singers": "Hesham Abdul Wahab",
+                    "album": "Kushi (Tamil)",
+                    "yt_id": "wIsSNCMj7Xw"
+                },
+                "kannada": {
+                    "title": "Nanna Roja Neene",
+                    "id": "nrj-czzy",
+                    "duration_sec": 243,
+                    "singers": "Hesham Abdul Wahab",
+                    "album": "Kushi (Kannada)",
+                    "yt_id": "PjX9Ho0_Nos"
+                },
+                "malayalam": {
+                    "title": "En Roja Neeye",
+                    "id": "KpICXpNG",
+                    "duration_sec": 243,
+                    "singers": "Hesham Abdul Wahab",
+                    "album": "Kushi (Malayalam)",
+                    "yt_id": "Dtr9ah5WwJU"
+                }
+            }
+        },
+        {
+            "slug": "aradhya",
+            "canonical_title": "Aradhya",
+            "approx_duration_sec": 282,
+            "versions": {
+                "telugu": {
+                    "title": "Aradhya",
+                    "id": "mGfJJZC7",
+                    "duration_sec": 282,
+                    "singers": "Hesham Abdul Wahab, Sid Sriram, Chinmayi Sripaada",
+                    "album": "Kushi (Telugu)",
+                    "yt_id": "GP-QHy0NcFo"
+                },
+                "hindi": {
+                    "title": "Aradhya",
+                    "id": "lnRVlG5O",
+                    "duration_sec": 282,
+                    "singers": "Hesham Abdul Wahab, Jubin Nautiyal, Palak Muchhal",
+                    "album": "Kushi (Hindi)",
+                    "yt_id": "brIc56h3XqY"
+                },
+                "tamil": {
+                    "title": "Aradhya",
+                    "id": "l131zC3u",
+                    "duration_sec": 282,
+                    "singers": "Hesham Abdul Wahab, Sid Sriram, Chinmayi Sripaada",
+                    "album": "Kushi (Tamil)",
+                    "yt_id": "zSeR_26OKKw"
+                },
+                "kannada": {
+                    "title": "Aradhya",
+                    "id": "xN1NwBrY",
+                    "duration_sec": 281,
+                    "singers": "Hesham Abdul Wahab, Haricharan, Chinmayi Sripaada",
+                    "album": "Kushi (Kannada)",
+                    "yt_id": "7rK3a2l_MjY"
+                },
+                "malayalam": {
+                    "title": "Aradhya",
+                    "id": "7FCPsPU2",
+                    "duration_sec": 281,
+                    "singers": "Hesham Abdul Wahab, KS Harisankar, Shweta Mohan",
+                    "album": "Kushi (Malayalam)",
+                    "yt_id": "g1QsA36R1oQ"
+                }
+            }
+        },
+        {
+            "slug": "kushi_title_song",
+            "canonical_title": "Kushi Title Song",
+            "approx_duration_sec": 210,
+            "versions": {
+                "telugu": {
+                    "title": "Kushi Title Song",
+                    "id": "QvefEcFv",
+                    "duration_sec": 210,
+                    "singers": "Hesham Abdul Wahab",
+                    "album": "Kushi (Telugu)",
+                    "yt_id": "qDsRF9QnfcA"
+                },
+                "hindi": {
+                    "title": "Kushi Title Song",
+                    "id": "eSuJm7vf",
+                    "duration_sec": 210,
+                    "singers": "Hesham Abdul Wahab",
+                    "album": "Kushi (Hindi)",
+                    "yt_id": "0sZkxmiKK9A"
+                },
+                "tamil": {
+                    "title": "Kushi Title Song",
+                    "id": "i9EUJS5U",
+                    "duration_sec": 210,
+                    "singers": "Hesham Abdul Wahab, Anurag Kulkarni",
+                    "album": "Kushi (Tamil)",
+                    "yt_id": "7ATvYd1vqDY"
+                },
+                "kannada": {
+                    "title": "Kushi Title Song",
+                    "id": "UXEIocKo",
+                    "duration_sec": 210,
+                    "singers": "Hesham Abdul Wahab, Anurag Kulkarni",
+                    "album": "Kushi (Kannada)",
+                    "yt_id": "ITB3djFQRoE"
+                },
+                "malayalam": {
+                    "title": "Kushi Title Song",
+                    "id": "e_oK1jIx",
+                    "duration_sec": 210,
+                    "singers": "Hesham Abdul Wahab, Anurag Kulkarni",
+                    "album": "Kushi (Malayalam)",
+                    "yt_id": "qi-9Re3zr2M"
+                }
+            }
+        },
+        {
+            "slug": "yedhaki_oka_gaayam",
+            "canonical_title": "Yedhaki Oka Gaayam",
+            "approx_duration_sec": 230,
+            "versions": {
+                "telugu": {
+                    "title": "Yedhaki Oka Gaayam",
+                    "id": "RZ7LTEKc",
+                    "duration_sec": 230,
+                    "singers": "Hesham Abdul Wahab, Divya S. Menon",
+                    "album": "Kushi (Telugu)",
+                    "yt_id": "cM5p4K7vyCc"
+                },
+                "hindi": {
+                    "title": "Sabr-E-Dil Toote",
+                    "id": "wqd8y_Jx",
+                    "duration_sec": 230,
+                    "singers": "Hesham Abdul Wahab, Vishal Mishra, Gayatri Asokan",
+                    "album": "Kushi (Hindi)",
+                    "yt_id": "jI3NJElzkmw"
+                },
+                "tamil": {
+                    "title": "Vizhi Edhiril Thaeyum",
+                    "id": "LZsHFYyB",
+                    "duration_sec": 230,
+                    "singers": "Hesham Abdul Wahab, Haricharan, Padmaja Srinivasan",
+                    "album": "Kushi (Tamil)",
+                    "yt_id": "g49Q43TXsoY"
+                },
+                "kannada": {
+                    "title": "Hrudayavidu Maounaa",
+                    "id": "X9tYt8LS",
+                    "duration_sec": 230,
+                    "singers": "Hesham Abdul Wahab, Haricharan, Bhavana Isvi",
+                    "album": "Kushi (Kannada)",
+                    "yt_id": "U779dEkvUnY"
+                },
+                "malayalam": {
+                    "title": "Vijanamoru Theeram",
+                    "id": "GCSM8upp",
+                    "duration_sec": 230,
+                    "singers": "Hesham Abdul Wahab, KS Harisankar, Divya S. Menon",
+                    "album": "Kushi (Malayalam)",
+                    "yt_id": "0di2gqiBpWw"
+                }
+            }
+        },
+        {
+            "slug": "osi_pellama",
+            "canonical_title": "Osi Pellama",
+            "approx_duration_sec": 218,
+            "versions": {
+                "telugu": {
+                    "title": "Osi Pellama",
+                    "id": "Rck2OvuQ",
+                    "duration_sec": 218,
+                    "singers": "Hesham Abdul Wahab, Rahul Sipligunj, Saketh Komanduri",
+                    "album": "Kushi (Telugu)",
+                    "yt_id": "ebUsiO8Qkko"
+                },
+                "hindi": {
+                    "title": "Meri Jaane Man",
+                    "id": "860LqQP3",
+                    "duration_sec": 218,
+                    "singers": "Hesham Abdul Wahab, Nakash Aziz",
+                    "album": "Kushi (Hindi)",
+                    "yt_id": "nJYjeb4XSDY"
+                },
+                "tamil": {
+                    "title": "En Ponnamma",
+                    "id": "5k_SoKy6",
+                    "duration_sec": 218,
+                    "singers": "Hesham Abdul Wahab, Vijay Prakash",
+                    "album": "Kushi (Tamil)",
+                    "yt_id": "JNO-pqAUD0M"
+                },
+                "kannada": {
+                    "title": "He..Hendati",
+                    "id": "lwHiFoij",
+                    "duration_sec": 218,
+                    "singers": "Hesham Abdul Wahab, Vijay Prakash",
+                    "album": "Kushi (Kannada)",
+                    "yt_id": "TTCRW0Y9BmQ"
+                },
+                "malayalam": {
+                    "title": "Oru Pennithaa",
+                    "id": "mqIlSMC_",
+                    "duration_sec": 218,
+                    "singers": "Hesham Abdul Wahab, Vipin Xavier, Anwar Sadath",
+                    "album": "Kushi (Malayalam)",
+                    "yt_id": "hVL1VdY074Q"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/vSy9seFhAueaZ446BeFxHEfwRzP.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/kq22m0mo84lr8LixYbBzqqK4xaC.jpg",
+        "phone_covers_by_lang": {
+            "kannada": "https://image.tmdb.org/t/p/original/A3ReUFLQahq0m11f9tMqdOy1QtS.jpg",
+            "malayalam": "https://image.tmdb.org/t/p/original/yFJx1MSErJLJ5B44cCFceKzPYJx.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/gu4kX8SoLLBdH4LkH6Av9S7gM6o.jpg",
+            "hindi": "https://image.tmdb.org/t/p/original/dwdxy7vuCV4pJLD4Sd6cnJSbQTn.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/kq22m0mo84lr8LixYbBzqqK4xaC.jpg"
+        }
+    }
 }

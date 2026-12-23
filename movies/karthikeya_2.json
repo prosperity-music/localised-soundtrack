@@ -1,81 +1,93 @@
 {
-    "movie":  "Karthikeya 2",
-    "movie_slug":  "karthikeya_2",
-    "year":  2022,
-    "music_director":  "Kaala Bhairava",
-    "languages":  [
-                      "hindi",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "kya_hua",
-                      "canonical_title":  "Kya Hua",
-                      "approx_duration_sec":  218,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Kya Hua",
-                                                     "id":  "yD2MRO1B",
-                                                     "duration_sec":  218,
-                                                     "singers":  "Hymath Mohammed",
-                                                     "album":  "Karthikeya 2 - Hindi",
-                                                     "yt_id":  "yieUXuGMkhk"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Adigaa",
-                                                      "id":  "PstHFghW",
-                                                      "duration_sec":  219,
-                                                      "singers":  "Inno Genga",
-                                                      "album":  "Karthikeya 2",
-                                                      "yt_id":  "W2oRLM5JGmA"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "krishna_trance",
-                      "canonical_title":  "Krishna Trance",
-                      "approx_duration_sec":  171,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Krishna Trance",
-                                                     "id":  "k_6ssyB_",
-                                                     "duration_sec":  171,
-                                                     "singers":  "Kala Bhairava",
-                                                     "album":  "Karthikeya 2 - Hindi",
-                                                     "yt_id":  "W8RNR5a5UAg"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Krishna Trance",
-                                                      "id":  "zlj3uHto",
-                                                      "duration_sec":  171,
-                                                      "singers":  "Kaala Bhairava",
-                                                      "album":  "Karthikeya 2",
-                                                      "yt_id":  "l0V4aoIEaIE"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kya_hoon_main",
-                      "canonical_title":  "Kya Hoon Main",
-                      "approx_duration_sec":  265,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Kya Hoon Main",
-                                                     "id":  "YJjEXc-B",
-                                                     "duration_sec":  265,
-                                                     "singers":  "Aditya Iyengar",
-                                                     "album":  "Karthikeya 2 - Hindi",
-                                                     "yt_id":  "8KeG1pamIHw"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Prathi Udhayam",
-                                                      "id":  "I65H8w46",
-                                                      "duration_sec":  266,
-                                                      "singers":  "Kala Bhairava",
-                                                      "album":  "Karthikeya 2",
-                                                      "yt_id":  "vwRwuVnSPuA"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Karthikeya 2",
+    "movie_slug": "karthikeya_2",
+    "year": 2022,
+    "music_director": "Kaala Bhairava",
+    "languages": [
+        "hindi",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "kya_hua",
+            "canonical_title": "Kya Hua",
+            "approx_duration_sec": 218,
+            "versions": {
+                "hindi": {
+                    "title": "Kya Hua",
+                    "id": "yD2MRO1B",
+                    "duration_sec": 218,
+                    "singers": "Hymath Mohammed",
+                    "album": "Karthikeya 2 - Hindi",
+                    "yt_id": "yieUXuGMkhk"
+                },
+                "telugu": {
+                    "title": "Adigaa",
+                    "id": "PstHFghW",
+                    "duration_sec": 219,
+                    "singers": "Inno Genga",
+                    "album": "Karthikeya 2",
+                    "yt_id": "W2oRLM5JGmA"
+                }
+            }
+        },
+        {
+            "slug": "krishna_trance",
+            "canonical_title": "Krishna Trance",
+            "approx_duration_sec": 171,
+            "versions": {
+                "hindi": {
+                    "title": "Krishna Trance",
+                    "id": "k_6ssyB_",
+                    "duration_sec": 171,
+                    "singers": "Kala Bhairava",
+                    "album": "Karthikeya 2 - Hindi",
+                    "yt_id": "W8RNR5a5UAg"
+                },
+                "telugu": {
+                    "title": "Krishna Trance",
+                    "id": "zlj3uHto",
+                    "duration_sec": 171,
+                    "singers": "Kaala Bhairava",
+                    "album": "Karthikeya 2",
+                    "yt_id": "l0V4aoIEaIE"
+                }
+            }
+        },
+        {
+            "slug": "kya_hoon_main",
+            "canonical_title": "Kya Hoon Main",
+            "approx_duration_sec": 265,
+            "versions": {
+                "hindi": {
+                    "title": "Kya Hoon Main",
+                    "id": "YJjEXc-B",
+                    "duration_sec": 265,
+                    "singers": "Aditya Iyengar",
+                    "album": "Karthikeya 2 - Hindi",
+                    "yt_id": "8KeG1pamIHw"
+                },
+                "telugu": {
+                    "title": "Prathi Udhayam",
+                    "id": "I65H8w46",
+                    "duration_sec": 266,
+                    "singers": "Kala Bhairava",
+                    "album": "Karthikeya 2",
+                    "yt_id": "vwRwuVnSPuA"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/ej1bwcXrRdJNUG843KIosu8srCg.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/fKKoQndNfbDOLfYM1Zogt7miGF1.jpg",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/zLMnO9W6V8pc2GJCKbkCxPEDexF.jpg",
+            "kannada": "https://image.tmdb.org/t/p/original/lnfnrfmzRf8loVSzCi6Ei7GDaun.jpg",
+            "malayalam": "https://image.tmdb.org/t/p/original/umqKs71TDoH2eBXjprgaE6PvChJ.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/XaYkQxCFledfKyPFdPXMXxDtW6.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/fKKoQndNfbDOLfYM1Zogt7miGF1.jpg"
+        }
+    }
 }

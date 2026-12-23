@@ -1,196 +1,204 @@
 {
-    "movie":  "Apoorva Sagodharargal",
-    "movie_slug":  "apoorva_sagodharargal",
-    "year":  1989,
-    "music_director":  "Ilaiyaraaja",
-    "languages":  [
-                      "tamil",
-                      "telugu",
-                      "hindi"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "puthu_maappillaikku",
-                      "canonical_title":  "Puthu Maappillaikku",
-                      "approx_duration_sec":  274,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Puthu Maappillaikku",
-                                                     "id":  "E5uN1Mwm",
-                                                     "duration_sec":  274,
-                                                     "singers":  "Ilaiyaraaja, S.P. Balasubrahmanyam, S.P. Sailaja",
-                                                     "album":  "Aboorva Sagodharargal",
-                                                     "yt_id":  "LSdtunCqNig"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Bujji Pelli Kodukki",
-                                                      "id":  "d2FETqFV",
-                                                      "duration_sec":  276,
-                                                      "singers":  "S.P. Balasubrahmanyam, S.P. Sailaja",
-                                                      "album":  "Vichitra Sodarulu",
-                                                      "yt_id":  "aUuiRabmq6I"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Matwale Yaar Teri Jai",
-                                                     "id":  "GcKxXD_3",
-                                                     "duration_sec":  274,
-                                                     "singers":  "Ilaiyaraaja, Asha Bhosle, S.P. Balasubrahmanyam",
-                                                     "album":  "Appu Raja",
-                                                     "yt_id":  "ZI7mD5s4Fd8"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "annaaththe_aaduraar",
-                      "canonical_title":  "Annaaththe Aaduraar",
-                      "approx_duration_sec":  279,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Annaaththe Aaduraar",
-                                                     "id":  "o7k-hAjv",
-                                                     "duration_sec":  279,
-                                                     "singers":  "Ilaiyaraaja, S.P. Balasubrahmanyam",
-                                                     "album":  "Aboorva Sagodharargal",
-                                                     "yt_id":  "c1ZCMElHGlk"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Vedi Vedi",
-                                                      "id":  "cGZHtuX1",
-                                                      "duration_sec":  280,
-                                                      "singers":  "S.P. Balasubrahmanyam, K. S. Chithra",
-                                                      "album":  "Vichitra Sodarulu",
-                                                      "yt_id":  "vh4AX6Pni1s"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Woh To Bana Apna",
-                                                     "id":  "Mw-VsA-D",
-                                                     "duration_sec":  275,
-                                                     "singers":  "Ilaiyaraaja, Asha Bhosle, S.P. Balasubrahmanyam",
-                                                     "album":  "Appu Raja",
-                                                     "yt_id":  "eOoDQGfJVZg"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "unna_nenachen",
-                      "canonical_title":  "Unna Nenachen",
-                      "approx_duration_sec":  278,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Unna Nenachen",
-                                                     "id":  "Dnvi9hht",
-                                                     "duration_sec":  278,
-                                                     "singers":  "Ilaiyaraaja, S.P. Balasubrahmanyam",
-                                                     "album":  "Aboorva Sagodharargal",
-                                                     "yt_id":  "ZEQLi8hmK2g"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Ninnu Telichi",
-                                                      "id":  "l1-6Szxr",
-                                                      "duration_sec":  277,
-                                                      "singers":  "S.P. Balasubrahmanyam",
-                                                      "album":  "Vichitra Sodarulu",
-                                                      "yt_id":  "KNQLTM_m8KI"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "raja_kaiya_vachchaa",
-                      "canonical_title":  "Raja Kaiya Vachchaa",
-                      "approx_duration_sec":  366,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Raja Kaiya Vachchaa",
-                                                     "id":  "So1q0sUf",
-                                                     "duration_sec":  366,
-                                                     "singers":  "Kamal Haasan, Ilaiyaraaja, Manorama",
-                                                     "album":  "Aboorva Sagodharargal",
-                                                     "yt_id":  "QXai-APjZNk"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "vaazhavaikum_kaathalukku",
-                      "canonical_title":  "Vaazhavaikum Kaathalukku",
-                      "approx_duration_sec":  280,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Vaazhavaikum Kaathalukku",
-                                                     "id":  "082KdFKF",
-                                                     "duration_sec":  280,
-                                                     "singers":  "Ilaiyaraaja, S.P. Balasubrahmanyam, S. Janaki",
-                                                     "album":  "Aboorva Sagodharargal",
-                                                     "yt_id":  "9bg5H6Ews3Q"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Aadedi Nenura",
-                                                      "id":  "au1MoFdk",
-                                                      "duration_sec":  281,
-                                                      "singers":  "S.P. Balasubrahmanyam",
-                                                      "album":  "Vichitra Sodarulu",
-                                                      "yt_id":  "RPN24Zi_A2Y"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "raja_cheyyaveste",
-                      "canonical_title":  "Raja Cheyyaveste",
-                      "approx_duration_sec":  295,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Raja Cheyyaveste",
-                                                      "id":  "-leRa0Y6",
-                                                      "duration_sec":  295,
-                                                      "singers":  "S.P. Balasubrahmanyam",
-                                                      "album":  "Vichitra Sodarulu",
-                                                      "yt_id":  "uI_byh304tA"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "tune_saathi_paya_apna_jag_mein",
-                      "canonical_title":  "Tune Saathi Paya Apna Jag Mein",
-                      "approx_duration_sec":  269,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Tune Saathi Paya Apna Jag Mein",
-                                                     "id":  "PnHYIEc8",
-                                                     "duration_sec":  269,
-                                                     "singers":  "Ilaiyaraaja, S.P. Balasubrahmanyam",
-                                                     "album":  "Appu Raja",
-                                                     "yt_id":  "1Jpt30rPKdI"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "aaya_hai_raja",
-                      "canonical_title":  "Aaya Hai Raja",
-                      "approx_duration_sec":  269,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Aaya Hai Raja",
-                                                     "id":  "qX-gBOBH",
-                                                     "duration_sec":  269,
-                                                     "singers":  "Ilaiyaraaja, S.P. Balasubrahmanyam",
-                                                     "album":  "Appu Raja",
-                                                     "yt_id":  "iLsXa2vk264"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "raja_naam_mera",
-                      "canonical_title":  "Raja Naam Mera",
-                      "approx_duration_sec":  294,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Raja Naam Mera",
-                                                     "id":  "SlAH5NOq",
-                                                     "duration_sec":  294,
-                                                     "singers":  "Ilaiyaraaja, Kamal Haasan",
-                                                     "album":  "Appu Raja",
-                                                     "yt_id":  "SqH3GeYtx_Y"
-                                                 }
-                                   }
-                  }
-              ]
+    "movie": "Apoorva Sagodharargal",
+    "movie_slug": "apoorva_sagodharargal",
+    "year": 1989,
+    "music_director": "Ilaiyaraaja",
+    "languages": [
+        "tamil",
+        "telugu",
+        "hindi"
+    ],
+    "songs": [
+        {
+            "slug": "puthu_maappillaikku",
+            "canonical_title": "Puthu Maappillaikku",
+            "approx_duration_sec": 274,
+            "versions": {
+                "tamil": {
+                    "title": "Puthu Maappillaikku",
+                    "id": "E5uN1Mwm",
+                    "duration_sec": 274,
+                    "singers": "Ilaiyaraaja, S.P. Balasubrahmanyam, S.P. Sailaja",
+                    "album": "Aboorva Sagodharargal",
+                    "yt_id": "LSdtunCqNig"
+                },
+                "telugu": {
+                    "title": "Bujji Pelli Kodukki",
+                    "id": "d2FETqFV",
+                    "duration_sec": 276,
+                    "singers": "S.P. Balasubrahmanyam, S.P. Sailaja",
+                    "album": "Vichitra Sodarulu",
+                    "yt_id": "aUuiRabmq6I"
+                },
+                "hindi": {
+                    "title": "Matwale Yaar Teri Jai",
+                    "id": "GcKxXD_3",
+                    "duration_sec": 274,
+                    "singers": "Ilaiyaraaja, Asha Bhosle, S.P. Balasubrahmanyam",
+                    "album": "Appu Raja",
+                    "yt_id": "ZI7mD5s4Fd8"
+                }
+            }
+        },
+        {
+            "slug": "annaaththe_aaduraar",
+            "canonical_title": "Annaaththe Aaduraar",
+            "approx_duration_sec": 279,
+            "versions": {
+                "tamil": {
+                    "title": "Annaaththe Aaduraar",
+                    "id": "o7k-hAjv",
+                    "duration_sec": 279,
+                    "singers": "Ilaiyaraaja, S.P. Balasubrahmanyam",
+                    "album": "Aboorva Sagodharargal",
+                    "yt_id": "c1ZCMElHGlk"
+                },
+                "telugu": {
+                    "title": "Vedi Vedi",
+                    "id": "cGZHtuX1",
+                    "duration_sec": 280,
+                    "singers": "S.P. Balasubrahmanyam, K. S. Chithra",
+                    "album": "Vichitra Sodarulu",
+                    "yt_id": "vh4AX6Pni1s"
+                },
+                "hindi": {
+                    "title": "Woh To Bana Apna",
+                    "id": "Mw-VsA-D",
+                    "duration_sec": 275,
+                    "singers": "Ilaiyaraaja, Asha Bhosle, S.P. Balasubrahmanyam",
+                    "album": "Appu Raja",
+                    "yt_id": "eOoDQGfJVZg"
+                }
+            }
+        },
+        {
+            "slug": "unna_nenachen",
+            "canonical_title": "Unna Nenachen",
+            "approx_duration_sec": 278,
+            "versions": {
+                "tamil": {
+                    "title": "Unna Nenachen",
+                    "id": "Dnvi9hht",
+                    "duration_sec": 278,
+                    "singers": "Ilaiyaraaja, S.P. Balasubrahmanyam",
+                    "album": "Aboorva Sagodharargal",
+                    "yt_id": "ZEQLi8hmK2g"
+                },
+                "telugu": {
+                    "title": "Ninnu Telichi",
+                    "id": "l1-6Szxr",
+                    "duration_sec": 277,
+                    "singers": "S.P. Balasubrahmanyam",
+                    "album": "Vichitra Sodarulu",
+                    "yt_id": "KNQLTM_m8KI"
+                }
+            }
+        },
+        {
+            "slug": "raja_kaiya_vachchaa",
+            "canonical_title": "Raja Kaiya Vachchaa",
+            "approx_duration_sec": 366,
+            "versions": {
+                "tamil": {
+                    "title": "Raja Kaiya Vachchaa",
+                    "id": "So1q0sUf",
+                    "duration_sec": 366,
+                    "singers": "Kamal Haasan, Ilaiyaraaja, Manorama",
+                    "album": "Aboorva Sagodharargal",
+                    "yt_id": "QXai-APjZNk"
+                }
+            }
+        },
+        {
+            "slug": "vaazhavaikum_kaathalukku",
+            "canonical_title": "Vaazhavaikum Kaathalukku",
+            "approx_duration_sec": 280,
+            "versions": {
+                "tamil": {
+                    "title": "Vaazhavaikum Kaathalukku",
+                    "id": "082KdFKF",
+                    "duration_sec": 280,
+                    "singers": "Ilaiyaraaja, S.P. Balasubrahmanyam, S. Janaki",
+                    "album": "Aboorva Sagodharargal",
+                    "yt_id": "9bg5H6Ews3Q"
+                },
+                "telugu": {
+                    "title": "Aadedi Nenura",
+                    "id": "au1MoFdk",
+                    "duration_sec": 281,
+                    "singers": "S.P. Balasubrahmanyam",
+                    "album": "Vichitra Sodarulu",
+                    "yt_id": "RPN24Zi_A2Y"
+                }
+            }
+        },
+        {
+            "slug": "raja_cheyyaveste",
+            "canonical_title": "Raja Cheyyaveste",
+            "approx_duration_sec": 295,
+            "versions": {
+                "telugu": {
+                    "title": "Raja Cheyyaveste",
+                    "id": "-leRa0Y6",
+                    "duration_sec": 295,
+                    "singers": "S.P. Balasubrahmanyam",
+                    "album": "Vichitra Sodarulu",
+                    "yt_id": "uI_byh304tA"
+                }
+            }
+        },
+        {
+            "slug": "tune_saathi_paya_apna_jag_mein",
+            "canonical_title": "Tune Saathi Paya Apna Jag Mein",
+            "approx_duration_sec": 269,
+            "versions": {
+                "hindi": {
+                    "title": "Tune Saathi Paya Apna Jag Mein",
+                    "id": "PnHYIEc8",
+                    "duration_sec": 269,
+                    "singers": "Ilaiyaraaja, S.P. Balasubrahmanyam",
+                    "album": "Appu Raja",
+                    "yt_id": "1Jpt30rPKdI"
+                }
+            }
+        },
+        {
+            "slug": "aaya_hai_raja",
+            "canonical_title": "Aaya Hai Raja",
+            "approx_duration_sec": 269,
+            "versions": {
+                "hindi": {
+                    "title": "Aaya Hai Raja",
+                    "id": "qX-gBOBH",
+                    "duration_sec": 269,
+                    "singers": "Ilaiyaraaja, S.P. Balasubrahmanyam",
+                    "album": "Appu Raja",
+                    "yt_id": "iLsXa2vk264"
+                }
+            }
+        },
+        {
+            "slug": "raja_naam_mera",
+            "canonical_title": "Raja Naam Mera",
+            "approx_duration_sec": 294,
+            "versions": {
+                "hindi": {
+                    "title": "Raja Naam Mera",
+                    "id": "SlAH5NOq",
+                    "duration_sec": 294,
+                    "singers": "Ilaiyaraaja, Kamal Haasan",
+                    "album": "Appu Raja",
+                    "yt_id": "SqH3GeYtx_Y"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/9NhzzEn0xJX6qJytgJSUBkzqe4A.jpg",
+        "phone_covers_by_lang": {
+            "tamil": "https://image.tmdb.org/t/p/original/9NhzzEn0xJX6qJytgJSUBkzqe4A.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/4R6j4OZDic9kmvAvCFteGwOTjcF.jpg",
+            "hindi": "https://image.tmdb.org/t/p/original/z5cL75ixz3dELAZbMPtJdNl4IzI.jpg"
+        }
+    }
 }

@@ -1,224 +1,229 @@
 {
-    "movie":  "Shyam Singha Roy",
-    "movie_slug":  "shyam_singha_roy",
-    "year":  2021,
-    "music_director":  "Mickey J. Meyer",
-    "languages":  [
-                      "kannada",
-                      "malayalam",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "rise_of_shyam",
-                      "canonical_title":  "Rise of Shyam",
-                      "approx_duration_sec":  232,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Rise of Shyam",
-                                                       "id":  "9_tpGI9p",
-                                                       "duration_sec":  232,
-                                                       "singers":  "Anurag Kulkarni, Vishal Dadlani, Rap-Cizzy",
-                                                       "album":  "Shyam Singha Roy - Kannada",
-                                                       "yt_id":  "FQ8vzp8A2r4"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Rise of Shyam",
-                                                         "id":  "-lgsoi9p",
-                                                         "duration_sec":  233,
-                                                         "singers":  "Anurag Kulkarni, Vishal Dadlani, Rap-Cizzy",
-                                                         "album":  "Shyam Singha Roy - Malayalam",
-                                                         "yt_id":  "3qCzIMaahQg"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Rise of Shyam",
-                                                     "id":  "o7t6IHYT",
-                                                     "duration_sec":  233,
-                                                     "singers":  "Anurag Kulkarni, Vishal Dadlani, Rap-Cizzy",
-                                                     "album":  "Shyam Singha Roy - Tamil",
-                                                     "yt_id":  "VKYDr3Ek9Kg"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Rise of Shyam",
-                                                      "id":  "T08QT4nT",
-                                                      "duration_sec":  233,
-                                                      "singers":  "Anurag Kulkarni, Vishal Dadlani, Rap-Cizzy",
-                                                      "album":  "Shyam Singha Roy - Telugu",
-                                                      "yt_id":  "60P5xR4GxvE"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "yeno_yeno",
-                      "canonical_title":  "Yeno Yeno",
-                      "approx_duration_sec":  204,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Yeno Yeno",
-                                                       "id":  "7lme7Gf5",
-                                                       "duration_sec":  204,
-                                                       "singers":  "Chaitra Ambadipudi",
-                                                       "album":  "Shyam Singha Roy - Kannada",
-                                                       "yt_id":  "o5aPlAT1BF8"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Thira Punarum",
-                                                         "id":  "TK1gTjti",
-                                                         "duration_sec":  203,
-                                                         "singers":  "Chaitra Ambadipudi",
-                                                         "album":  "Shyam Singha Roy - Malayalam",
-                                                         "yt_id":  "zwiy-2h9Y4I"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Yetho Yetho",
-                                                     "id":  "QKqQNdRw",
-                                                     "duration_sec":  204,
-                                                     "singers":  "Chaitra Ambadipudi",
-                                                     "album":  "Shyam Singha Roy - Tamil",
-                                                     "yt_id":  "ArNpI6rIEB8"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Edo Edo",
-                                                      "id":  "LCLJ-snk",
-                                                      "duration_sec":  203,
-                                                      "singers":  "Chaitra Ambadipudi",
-                                                      "album":  "Shyam Singha Roy - Telugu",
-                                                      "yt_id":  "YyuUDLAA8lM"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "thili_gaaliya",
-                      "canonical_title":  "Thili Gaaliya",
-                      "approx_duration_sec":  253,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Thili Gaaliya",
-                                                       "id":  "sU13DDnH",
-                                                       "duration_sec":  253,
-                                                       "singers":  "Nakul Abhyankar",
-                                                       "album":  "Shyam Singha Roy - Kannada",
-                                                       "yt_id":  "XeKxenzQRT4"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Oh Chandrika",
-                                                         "id":  "xGbKu1xA",
-                                                         "duration_sec":  253,
-                                                         "singers":  "Anurag Kulkarni",
-                                                         "album":  "Shyam Singha Roy - Malayalam",
-                                                         "yt_id":  "3kjdZA4b60Q"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Thoduvanandhaa",
-                                                     "id":  "fVY4bLZH",
-                                                     "duration_sec":  253,
-                                                     "singers":  "Nakul Abhyankar",
-                                                     "album":  "Shyam Singha Roy - Tamil",
-                                                     "yt_id":  "X9n64uFsp2o"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Sirivennela",
-                                                      "id":  "ecP8EX0Q",
-                                                      "duration_sec":  253,
-                                                      "singers":  "Anurag Kulkarni",
-                                                      "album":  "Shyam Singha Roy - Telugu",
-                                                      "yt_id":  "m2kU2b9PYcs"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "mugulu_naguvalle",
-                      "canonical_title":  "Mugulu Naguvalle",
-                      "approx_duration_sec":  261,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Mugulu Naguvalle",
-                                                       "id":  "ddJZd6WV",
-                                                       "duration_sec":  261,
-                                                       "singers":  "Anurag Kulkarni",
-                                                       "album":  "Shyam Singha Roy - Kannada",
-                                                       "yt_id":  "QCAf45ZIQG4"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Pranavamrutha",
-                                                         "id":  "a9h4LSCl",
-                                                         "duration_sec":  261,
-                                                         "singers":  "Anurag Kulkarni",
-                                                         "album":  "Shyam Singha Roy - Malayalam",
-                                                         "yt_id":  "NxgyR-kkqe0"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Jagadheeswara Devi",
-                                                     "id":  "c6HyAAHw",
-                                                     "duration_sec":  261,
-                                                     "singers":  "Anurag Kulkarni",
-                                                     "album":  "Shyam Singha Roy - Tamil",
-                                                     "yt_id":  "SRhQI2qLQNw"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Pranavalaya",
-                                                      "id":  "-lzzRBK1",
-                                                      "duration_sec":  261,
-                                                      "singers":  "Anurag Kulkarni",
-                                                      "album":  "Shyam Singha Roy - Telugu",
-                                                      "yt_id":  "4CKFAb1FNns"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "chaachi",
-                      "canonical_title":  "Chaachi",
-                      "approx_duration_sec":  171,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Chaachi",
-                                                       "id":  "PnpI64G4",
-                                                       "duration_sec":  171,
-                                                       "singers":  "Karthik",
-                                                       "album":  "Shyam Singha Roy - Kannada",
-                                                       "yt_id":  "8pxjq39ZriI"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Pokam",
-                                                         "id":  "DytDp461",
-                                                         "duration_sec":  171,
-                                                         "singers":  "Karthik",
-                                                         "album":  "Shyam Singha Roy - Malayalam",
-                                                         "yt_id":  "K0GwrT9YUys"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Pookum",
-                                                     "id":  "WUTadEjH",
-                                                     "duration_sec":  171,
-                                                     "singers":  "Karthik",
-                                                     "album":  "Shyam Singha Roy - Tamil",
-                                                     "yt_id":  "EmX-HyQFZqk"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Tara",
-                                                      "id":  "4p1whzyB",
-                                                      "duration_sec":  171,
-                                                      "singers":  "Karthik",
-                                                      "album":  "Shyam Singha Roy - Telugu",
-                                                      "yt_id":  "n4zjueDXYsE"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "sirivennela_female",
-                      "canonical_title":  "Sirivennela - Female",
-                      "approx_duration_sec":  180,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Sirivennela - Female",
-                                                      "id":  "VHJ2ZhMv",
-                                                      "duration_sec":  180,
-                                                      "singers":  "Chaitra Ambadipudi",
-                                                      "album":  "Shyam Singha Roy - Telugu",
-                                                      "yt_id":  "gIa-u_nFtgM"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Shyam Singha Roy",
+    "movie_slug": "shyam_singha_roy",
+    "year": 2021,
+    "music_director": "Mickey J. Meyer",
+    "languages": [
+        "kannada",
+        "malayalam",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "rise_of_shyam",
+            "canonical_title": "Rise of Shyam",
+            "approx_duration_sec": 232,
+            "versions": {
+                "kannada": {
+                    "title": "Rise of Shyam",
+                    "id": "9_tpGI9p",
+                    "duration_sec": 232,
+                    "singers": "Anurag Kulkarni, Vishal Dadlani, Rap-Cizzy",
+                    "album": "Shyam Singha Roy - Kannada",
+                    "yt_id": "FQ8vzp8A2r4"
+                },
+                "malayalam": {
+                    "title": "Rise of Shyam",
+                    "id": "-lgsoi9p",
+                    "duration_sec": 233,
+                    "singers": "Anurag Kulkarni, Vishal Dadlani, Rap-Cizzy",
+                    "album": "Shyam Singha Roy - Malayalam",
+                    "yt_id": "3qCzIMaahQg"
+                },
+                "tamil": {
+                    "title": "Rise of Shyam",
+                    "id": "o7t6IHYT",
+                    "duration_sec": 233,
+                    "singers": "Anurag Kulkarni, Vishal Dadlani, Rap-Cizzy",
+                    "album": "Shyam Singha Roy - Tamil",
+                    "yt_id": "VKYDr3Ek9Kg"
+                },
+                "telugu": {
+                    "title": "Rise of Shyam",
+                    "id": "T08QT4nT",
+                    "duration_sec": 233,
+                    "singers": "Anurag Kulkarni, Vishal Dadlani, Rap-Cizzy",
+                    "album": "Shyam Singha Roy - Telugu",
+                    "yt_id": "60P5xR4GxvE"
+                }
+            }
+        },
+        {
+            "slug": "yeno_yeno",
+            "canonical_title": "Yeno Yeno",
+            "approx_duration_sec": 204,
+            "versions": {
+                "kannada": {
+                    "title": "Yeno Yeno",
+                    "id": "7lme7Gf5",
+                    "duration_sec": 204,
+                    "singers": "Chaitra Ambadipudi",
+                    "album": "Shyam Singha Roy - Kannada",
+                    "yt_id": "o5aPlAT1BF8"
+                },
+                "malayalam": {
+                    "title": "Thira Punarum",
+                    "id": "TK1gTjti",
+                    "duration_sec": 203,
+                    "singers": "Chaitra Ambadipudi",
+                    "album": "Shyam Singha Roy - Malayalam",
+                    "yt_id": "zwiy-2h9Y4I"
+                },
+                "tamil": {
+                    "title": "Yetho Yetho",
+                    "id": "QKqQNdRw",
+                    "duration_sec": 204,
+                    "singers": "Chaitra Ambadipudi",
+                    "album": "Shyam Singha Roy - Tamil",
+                    "yt_id": "ArNpI6rIEB8"
+                },
+                "telugu": {
+                    "title": "Edo Edo",
+                    "id": "LCLJ-snk",
+                    "duration_sec": 203,
+                    "singers": "Chaitra Ambadipudi",
+                    "album": "Shyam Singha Roy - Telugu",
+                    "yt_id": "YyuUDLAA8lM"
+                }
+            }
+        },
+        {
+            "slug": "thili_gaaliya",
+            "canonical_title": "Thili Gaaliya",
+            "approx_duration_sec": 253,
+            "versions": {
+                "kannada": {
+                    "title": "Thili Gaaliya",
+                    "id": "sU13DDnH",
+                    "duration_sec": 253,
+                    "singers": "Nakul Abhyankar",
+                    "album": "Shyam Singha Roy - Kannada",
+                    "yt_id": "XeKxenzQRT4"
+                },
+                "malayalam": {
+                    "title": "Oh Chandrika",
+                    "id": "xGbKu1xA",
+                    "duration_sec": 253,
+                    "singers": "Anurag Kulkarni",
+                    "album": "Shyam Singha Roy - Malayalam",
+                    "yt_id": "3kjdZA4b60Q"
+                },
+                "tamil": {
+                    "title": "Thoduvanandhaa",
+                    "id": "fVY4bLZH",
+                    "duration_sec": 253,
+                    "singers": "Nakul Abhyankar",
+                    "album": "Shyam Singha Roy - Tamil",
+                    "yt_id": "X9n64uFsp2o"
+                },
+                "telugu": {
+                    "title": "Sirivennela",
+                    "id": "ecP8EX0Q",
+                    "duration_sec": 253,
+                    "singers": "Anurag Kulkarni",
+                    "album": "Shyam Singha Roy - Telugu",
+                    "yt_id": "m2kU2b9PYcs"
+                }
+            }
+        },
+        {
+            "slug": "mugulu_naguvalle",
+            "canonical_title": "Mugulu Naguvalle",
+            "approx_duration_sec": 261,
+            "versions": {
+                "kannada": {
+                    "title": "Mugulu Naguvalle",
+                    "id": "ddJZd6WV",
+                    "duration_sec": 261,
+                    "singers": "Anurag Kulkarni",
+                    "album": "Shyam Singha Roy - Kannada",
+                    "yt_id": "QCAf45ZIQG4"
+                },
+                "malayalam": {
+                    "title": "Pranavamrutha",
+                    "id": "a9h4LSCl",
+                    "duration_sec": 261,
+                    "singers": "Anurag Kulkarni",
+                    "album": "Shyam Singha Roy - Malayalam",
+                    "yt_id": "NxgyR-kkqe0"
+                },
+                "tamil": {
+                    "title": "Jagadheeswara Devi",
+                    "id": "c6HyAAHw",
+                    "duration_sec": 261,
+                    "singers": "Anurag Kulkarni",
+                    "album": "Shyam Singha Roy - Tamil",
+                    "yt_id": "SRhQI2qLQNw"
+                },
+                "telugu": {
+                    "title": "Pranavalaya",
+                    "id": "-lzzRBK1",
+                    "duration_sec": 261,
+                    "singers": "Anurag Kulkarni",
+                    "album": "Shyam Singha Roy - Telugu",
+                    "yt_id": "4CKFAb1FNns"
+                }
+            }
+        },
+        {
+            "slug": "chaachi",
+            "canonical_title": "Chaachi",
+            "approx_duration_sec": 171,
+            "versions": {
+                "kannada": {
+                    "title": "Chaachi",
+                    "id": "PnpI64G4",
+                    "duration_sec": 171,
+                    "singers": "Karthik",
+                    "album": "Shyam Singha Roy - Kannada",
+                    "yt_id": "8pxjq39ZriI"
+                },
+                "malayalam": {
+                    "title": "Pokam",
+                    "id": "DytDp461",
+                    "duration_sec": 171,
+                    "singers": "Karthik",
+                    "album": "Shyam Singha Roy - Malayalam",
+                    "yt_id": "K0GwrT9YUys"
+                },
+                "tamil": {
+                    "title": "Pookum",
+                    "id": "WUTadEjH",
+                    "duration_sec": 171,
+                    "singers": "Karthik",
+                    "album": "Shyam Singha Roy - Tamil",
+                    "yt_id": "EmX-HyQFZqk"
+                },
+                "telugu": {
+                    "title": "Tara",
+                    "id": "4p1whzyB",
+                    "duration_sec": 171,
+                    "singers": "Karthik",
+                    "album": "Shyam Singha Roy - Telugu",
+                    "yt_id": "n4zjueDXYsE"
+                }
+            }
+        },
+        {
+            "slug": "sirivennela_female",
+            "canonical_title": "Sirivennela - Female",
+            "approx_duration_sec": 180,
+            "versions": {
+                "telugu": {
+                    "title": "Sirivennela - Female",
+                    "id": "VHJ2ZhMv",
+                    "duration_sec": 180,
+                    "singers": "Chaitra Ambadipudi",
+                    "album": "Shyam Singha Roy - Telugu",
+                    "yt_id": "gIa-u_nFtgM"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/uPaQ0l7AFZY90K8lRDsbLUi0rWs.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/sBp9UD2CdpkSo9E0uDTPUq4aelF.jpg"
+    }
 }

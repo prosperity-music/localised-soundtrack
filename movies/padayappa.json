@@ -1,331 +1,336 @@
 {
-    "movie":  "Padayappa (Narasimha)",
-    "movie_slug":  "padayappa",
-    "year":  1999,
-    "music_director":  "A. R. Rahman",
-    "languages":  [
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "empearu_padaiyappa",
-                      "canonical_title":  "Empearu Padaiyappa",
-                      "approx_duration_sec":  326,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Empearu Padaiyappa",
-                                                     "id":  "agHk3FEb",
-                                                     "duration_sec":  326,
-                                                     "singers":  "S.P. Balasubrahmanyam",
-                                                     "album":  "Padayappa",
-                                                     "yt_id":  "pdlhKTl6niA"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kikku_aerudae",
-                      "canonical_title":  "Kikku Aerudae",
-                      "approx_duration_sec":  329,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kikku Aerudae",
-                                                     "id":  "Goj2x8NI",
-                                                     "duration_sec":  329,
-                                                     "singers":  "Mano, Febi",
-                                                     "album":  "Padayappa",
-                                                     "yt_id":  "l_xtVS5BUdY"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "minsara_kanna",
-                      "canonical_title":  "Minsara Kanna",
-                      "approx_duration_sec":  380,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Minsara Kanna",
-                                                     "id":  "t-si_N82",
-                                                     "duration_sec":  380,
-                                                     "singers":  "Srinivas, Nithyasree Mahadevan",
-                                                     "album":  "Padayappa",
-                                                     "yt_id":  "9RowRrqvH-k"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Meriseti Puvvaa",
-                                                      "id":  "cf_USt5g",
-                                                      "duration_sec":  377,
-                                                      "singers":  "P. B. Sreenivas, Nithyasree Mahadevan, Palakkad Sriram",
-                                                      "album":  "Narasimha",
-                                                      "yt_id":  "UkieZlWov2U"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "suthi_suthi_vandhiga",
-                      "canonical_title":  "Suthi Suthi Vandhiga",
-                      "approx_duration_sec":  388,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Suthi Suthi Vandhiga",
-                                                     "id":  "UzUpzoOT",
-                                                     "duration_sec":  388,
-                                                     "singers":  "S.P. Balasubrahmanyam, Harini",
-                                                     "album":  "Padayappa",
-                                                     "yt_id":  "siyu5iN1DCw"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Chuttu Chutti",
-                                                      "id":  "LWt2OFlS",
-                                                      "duration_sec":  385,
-                                                      "singers":  "S.P. Balasubrahmanyam, Harini",
-                                                      "album":  "Narasimha",
-                                                      "yt_id":  "MG1Qu50uI-o"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "theme_music",
-                      "canonical_title":  "Theme Music",
-                      "approx_duration_sec":  152,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Theme Music",
-                                                     "id":  "idlTPVt3",
-                                                     "duration_sec":  152,
-                                                     "singers":  "A.R. Rahman",
-                                                     "album":  "Padayappa",
-                                                     "yt_id":  "o3-Kp9cJxX4"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "vettrikkodi_kattu",
-                      "canonical_title":  "Vettrikkodi Kattu",
-                      "approx_duration_sec":  282,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Vettrikkodi Kattu",
-                                                     "id":  "TD4ohdrR",
-                                                     "duration_sec":  282,
-                                                     "singers":  "Palakkad Sriram",
-                                                     "album":  "Padayappa",
-                                                     "yt_id":  "IksbN_fxFXQ"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "narasimha",
-                      "canonical_title":  "Narasimha",
-                      "approx_duration_sec":  320,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Narasimha",
-                                                      "id":  "JIf459Mq",
-                                                      "duration_sec":  320,
-                                                      "singers":  "S.P. Balasubrahmanyam",
-                                                      "album":  "Narasimha",
-                                                      "yt_id":  "tMxDi81FaX0"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kikku_yekkele",
-                      "canonical_title":  "Kikku Yekkele",
-                      "approx_duration_sec":  321,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Kikku Yekkele",
-                                                      "id":  "yIRBoWL3",
-                                                      "duration_sec":  321,
-                                                      "singers":  "Mano, Febi Mani",
-                                                      "album":  "Narasimha",
-                                                      "yt_id":  "mnJsBnSF87U"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "yekku_tholi_mettu",
-                      "canonical_title":  "Yekku Tholi Mettu",
-                      "approx_duration_sec":  277,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Yekku Tholi Mettu",
-                                                      "id":  "F3NfpzEC",
-                                                      "duration_sec":  277,
-                                                      "singers":  "Palakkad Sriram",
-                                                      "album":  "Narasimha",
-                                                      "yt_id":  "GumG1b56yzI"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "films_story_and_dialogues_pt_1",
-                      "canonical_title":  "Films Story And Dialogues Pt. 1",
-                      "approx_duration_sec":  1881,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Films Story And Dialogues Pt. 1",
-                                                      "id":  "SNgjU4ir",
-                                                      "duration_sec":  1881,
-                                                      "singers":  "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
-                                                      "album":  "Narasimha"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "films_story_and_dialogues_pt_2",
-                      "canonical_title":  "Films Story And Dialogues Pt. 2",
-                      "approx_duration_sec":  1901,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Films Story And Dialogues Pt. 2",
-                                                      "id":  "prbA0PCM",
-                                                      "duration_sec":  1901,
-                                                      "singers":  "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
-                                                      "album":  "Narasimha"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "aadathantee_dialogue",
-                      "canonical_title":  "Aadathantee - Dialogue",
-                      "approx_duration_sec":  60,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Aadathantee - Dialogue",
-                                                      "id":  "kOQG9DZz",
-                                                      "duration_sec":  60,
-                                                      "singers":  "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
-                                                      "album":  "Narasimha"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "adhika_asa_pade_dialogue",
-                      "canonical_title":  "Adhika Asa Pade - Dialogue",
-                      "approx_duration_sec":  60,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Adhika Asa Pade - Dialogue",
-                                                      "id":  "BVumS62Y",
-                                                      "duration_sec":  60,
-                                                      "singers":  "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
-                                                      "album":  "Narasimha"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "babai_jeevithamlo_v1_dialogue",
-                      "canonical_title":  "Babai Jeevithamlo - V1 - Dialogue",
-                      "approx_duration_sec":  60,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Babai Jeevithamlo - V1 - Dialogue",
-                                                      "id":  "QTr9nmzN",
-                                                      "duration_sec":  60,
-                                                      "singers":  "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
-                                                      "album":  "Narasimha"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "babai_jeevithamlo_v2_dialogue",
-                      "canonical_title":  "Babai Jeevithamlo - V2 - Dialogue",
-                      "approx_duration_sec":  60,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Babai Jeevithamlo - V2 - Dialogue",
-                                                      "id":  "dPIeVqq_",
-                                                      "duration_sec":  60,
-                                                      "singers":  "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
-                                                      "album":  "Narasimha"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "naa_dhaari_raha_dhaari_dialogue",
-                      "canonical_title":  "Naa Dhaari Raha Dhaari - Dialogue",
-                      "approx_duration_sec":  60,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Naa Dhaari Raha Dhaari - Dialogue",
-                                                      "id":  "PzpXbvOd",
-                                                      "duration_sec":  60,
-                                                      "singers":  "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
-                                                      "album":  "Narasimha"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "naa_janma_verodhi_dialogue",
-                      "canonical_title":  "Naa Janma Verodhi - Dialogue",
-                      "approx_duration_sec":  60,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Naa Janma Verodhi - Dialogue",
-                                                      "id":  "vX6KxXPr",
-                                                      "duration_sec":  60,
-                                                      "singers":  "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
-                                                      "album":  "Narasimha"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "narasimha_ugra_narasimha_dialogue",
-                      "canonical_title":  "Narasimha - Ugra Narasimha - Dialogue",
-                      "approx_duration_sec":  60,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Narasimha - Ugra Narasimha - Dialogue",
-                                                      "id":  "w4eBWLHP",
-                                                      "duration_sec":  60,
-                                                      "singers":  "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
-                                                      "album":  "Narasimha"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "preminchetapadu_dialogue",
-                      "canonical_title":  "Preminchetapadu - Dialogue",
-                      "approx_duration_sec":  58,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Preminchetapadu - Dialogue",
-                                                      "id":  "p4J1S863",
-                                                      "duration_sec":  58,
-                                                      "singers":  "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
-                                                      "album":  "Narasimha"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "sattam_ventane_dialogue",
-                      "canonical_title":  "Sattam Ventane - Dialogue",
-                      "approx_duration_sec":  60,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Sattam Ventane - Dialogue",
-                                                      "id":  "Z4rf3wFA",
-                                                      "duration_sec":  60,
-                                                      "singers":  "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
-                                                      "album":  "Narasimha"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "shrungaara_veera_dialogue",
-                      "canonical_title":  "Shrungaara Veera - Dialogue",
-                      "approx_duration_sec":  60,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Shrungaara Veera - Dialogue",
-                                                      "id":  "oWof6d7I",
-                                                      "duration_sec":  60,
-                                                      "singers":  "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
-                                                      "album":  "Narasimha"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Padayappa (Narasimha)",
+    "movie_slug": "padayappa",
+    "year": 1999,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "empearu_padaiyappa",
+            "canonical_title": "Empearu Padaiyappa",
+            "approx_duration_sec": 326,
+            "versions": {
+                "tamil": {
+                    "title": "Empearu Padaiyappa",
+                    "id": "agHk3FEb",
+                    "duration_sec": 326,
+                    "singers": "S.P. Balasubrahmanyam",
+                    "album": "Padayappa",
+                    "yt_id": "pdlhKTl6niA"
+                }
+            }
+        },
+        {
+            "slug": "kikku_aerudae",
+            "canonical_title": "Kikku Aerudae",
+            "approx_duration_sec": 329,
+            "versions": {
+                "tamil": {
+                    "title": "Kikku Aerudae",
+                    "id": "Goj2x8NI",
+                    "duration_sec": 329,
+                    "singers": "Mano, Febi",
+                    "album": "Padayappa",
+                    "yt_id": "l_xtVS5BUdY"
+                }
+            }
+        },
+        {
+            "slug": "minsara_kanna",
+            "canonical_title": "Minsara Kanna",
+            "approx_duration_sec": 380,
+            "versions": {
+                "tamil": {
+                    "title": "Minsara Kanna",
+                    "id": "t-si_N82",
+                    "duration_sec": 380,
+                    "singers": "Srinivas, Nithyasree Mahadevan",
+                    "album": "Padayappa",
+                    "yt_id": "9RowRrqvH-k"
+                },
+                "telugu": {
+                    "title": "Meriseti Puvvaa",
+                    "id": "cf_USt5g",
+                    "duration_sec": 377,
+                    "singers": "P. B. Sreenivas, Nithyasree Mahadevan, Palakkad Sriram",
+                    "album": "Narasimha",
+                    "yt_id": "UkieZlWov2U"
+                }
+            }
+        },
+        {
+            "slug": "suthi_suthi_vandhiga",
+            "canonical_title": "Suthi Suthi Vandhiga",
+            "approx_duration_sec": 388,
+            "versions": {
+                "tamil": {
+                    "title": "Suthi Suthi Vandhiga",
+                    "id": "UzUpzoOT",
+                    "duration_sec": 388,
+                    "singers": "S.P. Balasubrahmanyam, Harini",
+                    "album": "Padayappa",
+                    "yt_id": "siyu5iN1DCw"
+                },
+                "telugu": {
+                    "title": "Chuttu Chutti",
+                    "id": "LWt2OFlS",
+                    "duration_sec": 385,
+                    "singers": "S.P. Balasubrahmanyam, Harini",
+                    "album": "Narasimha",
+                    "yt_id": "MG1Qu50uI-o"
+                }
+            }
+        },
+        {
+            "slug": "theme_music",
+            "canonical_title": "Theme Music",
+            "approx_duration_sec": 152,
+            "versions": {
+                "tamil": {
+                    "title": "Theme Music",
+                    "id": "idlTPVt3",
+                    "duration_sec": 152,
+                    "singers": "A.R. Rahman",
+                    "album": "Padayappa",
+                    "yt_id": "o3-Kp9cJxX4"
+                }
+            }
+        },
+        {
+            "slug": "vettrikkodi_kattu",
+            "canonical_title": "Vettrikkodi Kattu",
+            "approx_duration_sec": 282,
+            "versions": {
+                "tamil": {
+                    "title": "Vettrikkodi Kattu",
+                    "id": "TD4ohdrR",
+                    "duration_sec": 282,
+                    "singers": "Palakkad Sriram",
+                    "album": "Padayappa",
+                    "yt_id": "IksbN_fxFXQ"
+                }
+            }
+        },
+        {
+            "slug": "narasimha",
+            "canonical_title": "Narasimha",
+            "approx_duration_sec": 320,
+            "versions": {
+                "telugu": {
+                    "title": "Narasimha",
+                    "id": "JIf459Mq",
+                    "duration_sec": 320,
+                    "singers": "S.P. Balasubrahmanyam",
+                    "album": "Narasimha",
+                    "yt_id": "tMxDi81FaX0"
+                }
+            }
+        },
+        {
+            "slug": "kikku_yekkele",
+            "canonical_title": "Kikku Yekkele",
+            "approx_duration_sec": 321,
+            "versions": {
+                "telugu": {
+                    "title": "Kikku Yekkele",
+                    "id": "yIRBoWL3",
+                    "duration_sec": 321,
+                    "singers": "Mano, Febi Mani",
+                    "album": "Narasimha",
+                    "yt_id": "mnJsBnSF87U"
+                }
+            }
+        },
+        {
+            "slug": "yekku_tholi_mettu",
+            "canonical_title": "Yekku Tholi Mettu",
+            "approx_duration_sec": 277,
+            "versions": {
+                "telugu": {
+                    "title": "Yekku Tholi Mettu",
+                    "id": "F3NfpzEC",
+                    "duration_sec": 277,
+                    "singers": "Palakkad Sriram",
+                    "album": "Narasimha",
+                    "yt_id": "GumG1b56yzI"
+                }
+            }
+        },
+        {
+            "slug": "films_story_and_dialogues_pt_1",
+            "canonical_title": "Films Story And Dialogues Pt. 1",
+            "approx_duration_sec": 1881,
+            "versions": {
+                "telugu": {
+                    "title": "Films Story And Dialogues Pt. 1",
+                    "id": "SNgjU4ir",
+                    "duration_sec": 1881,
+                    "singers": "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
+                    "album": "Narasimha"
+                }
+            }
+        },
+        {
+            "slug": "films_story_and_dialogues_pt_2",
+            "canonical_title": "Films Story And Dialogues Pt. 2",
+            "approx_duration_sec": 1901,
+            "versions": {
+                "telugu": {
+                    "title": "Films Story And Dialogues Pt. 2",
+                    "id": "prbA0PCM",
+                    "duration_sec": 1901,
+                    "singers": "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
+                    "album": "Narasimha"
+                }
+            }
+        },
+        {
+            "slug": "aadathantee_dialogue",
+            "canonical_title": "Aadathantee - Dialogue",
+            "approx_duration_sec": 60,
+            "versions": {
+                "telugu": {
+                    "title": "Aadathantee - Dialogue",
+                    "id": "kOQG9DZz",
+                    "duration_sec": 60,
+                    "singers": "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
+                    "album": "Narasimha"
+                }
+            }
+        },
+        {
+            "slug": "adhika_asa_pade_dialogue",
+            "canonical_title": "Adhika Asa Pade - Dialogue",
+            "approx_duration_sec": 60,
+            "versions": {
+                "telugu": {
+                    "title": "Adhika Asa Pade - Dialogue",
+                    "id": "BVumS62Y",
+                    "duration_sec": 60,
+                    "singers": "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
+                    "album": "Narasimha"
+                }
+            }
+        },
+        {
+            "slug": "babai_jeevithamlo_v1_dialogue",
+            "canonical_title": "Babai Jeevithamlo - V1 - Dialogue",
+            "approx_duration_sec": 60,
+            "versions": {
+                "telugu": {
+                    "title": "Babai Jeevithamlo - V1 - Dialogue",
+                    "id": "QTr9nmzN",
+                    "duration_sec": 60,
+                    "singers": "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
+                    "album": "Narasimha"
+                }
+            }
+        },
+        {
+            "slug": "babai_jeevithamlo_v2_dialogue",
+            "canonical_title": "Babai Jeevithamlo - V2 - Dialogue",
+            "approx_duration_sec": 60,
+            "versions": {
+                "telugu": {
+                    "title": "Babai Jeevithamlo - V2 - Dialogue",
+                    "id": "dPIeVqq_",
+                    "duration_sec": 60,
+                    "singers": "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
+                    "album": "Narasimha"
+                }
+            }
+        },
+        {
+            "slug": "naa_dhaari_raha_dhaari_dialogue",
+            "canonical_title": "Naa Dhaari Raha Dhaari - Dialogue",
+            "approx_duration_sec": 60,
+            "versions": {
+                "telugu": {
+                    "title": "Naa Dhaari Raha Dhaari - Dialogue",
+                    "id": "PzpXbvOd",
+                    "duration_sec": 60,
+                    "singers": "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
+                    "album": "Narasimha"
+                }
+            }
+        },
+        {
+            "slug": "naa_janma_verodhi_dialogue",
+            "canonical_title": "Naa Janma Verodhi - Dialogue",
+            "approx_duration_sec": 60,
+            "versions": {
+                "telugu": {
+                    "title": "Naa Janma Verodhi - Dialogue",
+                    "id": "vX6KxXPr",
+                    "duration_sec": 60,
+                    "singers": "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
+                    "album": "Narasimha"
+                }
+            }
+        },
+        {
+            "slug": "narasimha_ugra_narasimha_dialogue",
+            "canonical_title": "Narasimha - Ugra Narasimha - Dialogue",
+            "approx_duration_sec": 60,
+            "versions": {
+                "telugu": {
+                    "title": "Narasimha - Ugra Narasimha - Dialogue",
+                    "id": "w4eBWLHP",
+                    "duration_sec": 60,
+                    "singers": "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
+                    "album": "Narasimha"
+                }
+            }
+        },
+        {
+            "slug": "preminchetapadu_dialogue",
+            "canonical_title": "Preminchetapadu - Dialogue",
+            "approx_duration_sec": 58,
+            "versions": {
+                "telugu": {
+                    "title": "Preminchetapadu - Dialogue",
+                    "id": "p4J1S863",
+                    "duration_sec": 58,
+                    "singers": "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
+                    "album": "Narasimha"
+                }
+            }
+        },
+        {
+            "slug": "sattam_ventane_dialogue",
+            "canonical_title": "Sattam Ventane - Dialogue",
+            "approx_duration_sec": 60,
+            "versions": {
+                "telugu": {
+                    "title": "Sattam Ventane - Dialogue",
+                    "id": "Z4rf3wFA",
+                    "duration_sec": 60,
+                    "singers": "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
+                    "album": "Narasimha"
+                }
+            }
+        },
+        {
+            "slug": "shrungaara_veera_dialogue",
+            "canonical_title": "Shrungaara Veera - Dialogue",
+            "approx_duration_sec": 60,
+            "versions": {
+                "telugu": {
+                    "title": "Shrungaara Veera - Dialogue",
+                    "id": "oWof6d7I",
+                    "duration_sec": 60,
+                    "singers": "Rajinikanth, Soundarya, Ramya Krishna, Sitara, Nazar",
+                    "album": "Narasimha"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/7prTQefXdKWK8eohmvp7c7gz7dN.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/sPLMaCueDqHhyscJ0zIGTPSiDsl.jpg"
+    }
 }

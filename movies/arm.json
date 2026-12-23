@@ -1,172 +1,181 @@
-﻿{
-    "movie":  "ARM (Ajayante Randam Moshanam)",
-    "movie_slug":  "arm",
-    "year":  2024,
-    "music_director":  "Dhibu Ninan Thomas",
-    "languages":  [
-                      "malayalam",
-                      "tamil"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "kooriruttilu_kaalkulambadi",
-                      "canonical_title":  "Kooriruttilu Kaalkulambadi",
-                      "approx_duration_sec":  106,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Kooriruttilu Kaalkulambadi",
-                                                         "id":  "AyKeOQxW",
-                                                         "duration_sec":  106,
-                                                         "singers":  "Dhibu Ninan Thomas, Charu Hariharan",
-                                                         "album":  "ARM (Original Motion Picture Soundtrack)",
-                                                         "yt_id":  "957sE8XFQc8"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Kaariruttinil Oar Kolamboli",
-                                                     "id":  "CHaGFIhE",
-                                                     "duration_sec":  106,
-                                                     "singers":  "Deepak Blue, Charu Hariharan",
-                                                     "album":  "ARM (Tamil) (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "yMRDPcGIdwY"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "angu_vaana_konilu",
-                      "canonical_title":  "Angu Vaana Konilu",
-                      "approx_duration_sec":  249,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Angu Vaana Konilu",
-                                                         "id":  "7uHqS8QR",
-                                                         "duration_sec":  249,
-                                                         "singers":  "Vaikom Vijayalakshmi",
-                                                         "album":  "ARM (Original Motion Picture Soundtrack)",
-                                                         "yt_id":  "J-TWZ3LRUBk"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Andhi Vaanil",
-                                                     "id":  "EZXaecqj",
-                                                     "duration_sec":  249,
-                                                     "singers":  "Sinduri Vishal",
-                                                     "album":  "ARM (Tamil) (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "XRNju2nXkH4"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "maniya",
-                      "canonical_title":  "Maniya",
-                      "approx_duration_sec":  65,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Maniya",
-                                                         "id":  "32fbDLz4",
-                                                         "duration_sec":  65,
-                                                         "singers":  "Aravind Srinivas",
-                                                         "album":  "ARM (Original Motion Picture Soundtrack)",
-                                                         "yt_id":  "uTkY4E_PQXI"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Kaattarin Magane",
-                                                     "id":  "_ClPGpi2",
-                                                     "duration_sec":  64,
-                                                     "singers":  "Shenbagaraj Ganesalingam",
-                                                     "album":  "ARM (Tamil) (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "_C1byjIFpDw"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kiliye",
-                      "canonical_title":  "Kiliye",
-                      "approx_duration_sec":  271,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Kiliye",
-                                                         "id":  "rGy4j80J",
-                                                         "duration_sec":  271,
-                                                         "singers":  "KS Harisankar, Anila Rajeev",
-                                                         "album":  "ARM (Original Motion Picture Soundtrack)",
-                                                         "yt_id":  "OWAgnqa4IyU"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Kiliye",
-                                                     "id":  "ADF_fOCM",
-                                                     "duration_sec":  271,
-                                                     "singers":  "Kapil Kapilan, Anila Rajeev",
-                                                     "album":  "ARM (Tamil) (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "qT0MOytkT3A"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "bhairavan_pattu",
-                      "canonical_title":  " Bhairavan Pattu",
-                      "approx_duration_sec":  281,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  " Bhairavan Pattu",
-                                                         "id":  "w5YQrN72",
-                                                         "duration_sec":  281,
-                                                         "singers":  "Adithya K N, Adarsh P A",
-                                                         "album":  "ARM (Original Motion Picture Soundtrack)",
-                                                         "yt_id":  "WjpPCtMX59M"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Bhairavan Pattu",
-                                                     "id":  "kBVjrd_R",
-                                                     "duration_sec":  281,
-                                                     "singers":  "Dhibu Ninan Thomas",
-                                                     "album":  "ARM (Tamil) (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "0So6hWlprZU",
-                                                     "alt_ids":  [
-                                                                     "R1ILV_ek"
-                                                                 ]
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "angu_vaana_konilu_instrumental",
-                      "canonical_title":  "Angu Vaana Konilu (Instrumental)",
-                      "approx_duration_sec":  249,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Angu Vaana Konilu (Instrumental)",
-                                                         "id":  "TjQgOmcP",
-                                                         "duration_sec":  249,
-                                                         "singers":  "Dhibu Ninan Thomas",
-                                                         "album":  "ARM (Original Motion Picture Soundtrack)"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "kiliye_instrumental",
-                      "canonical_title":  "Kiliye Instrumental",
-                      "approx_duration_sec":  274,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Kiliye Instrumental",
-                                                         "id":  "aZCVUX3-",
-                                                         "duration_sec":  274,
-                                                         "singers":  "Dhibu Ninan Thomas",
-                                                         "album":  "ARM (Original Motion Picture Soundtrack)"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "angu_vaana_konilu_flute_version",
-                      "canonical_title":  "Angu Vaana Konilu - Flute Version",
-                      "approx_duration_sec":  90,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Angu Vaana Konilu - Flute Version",
-                                                         "id":  "MDT2iIda",
-                                                         "duration_sec":  90,
-                                                         "singers":  "KS Harisankar",
-                                                         "album":  "ARM (Original Motion Picture Soundtrack)"
-                                                     }
-                                   }
-                  }
-              ]
+{
+    "movie": "ARM (Ajayante Randam Moshanam)",
+    "movie_slug": "arm",
+    "year": 2024,
+    "music_director": "Dhibu Ninan Thomas",
+    "languages": [
+        "malayalam",
+        "tamil"
+    ],
+    "songs": [
+        {
+            "slug": "kooriruttilu_kaalkulambadi",
+            "canonical_title": "Kooriruttilu Kaalkulambadi",
+            "approx_duration_sec": 106,
+            "versions": {
+                "malayalam": {
+                    "title": "Kooriruttilu Kaalkulambadi",
+                    "id": "AyKeOQxW",
+                    "duration_sec": 106,
+                    "singers": "Dhibu Ninan Thomas, Charu Hariharan",
+                    "album": "ARM (Original Motion Picture Soundtrack)",
+                    "yt_id": "957sE8XFQc8"
+                },
+                "tamil": {
+                    "title": "Kaariruttinil Oar Kolamboli",
+                    "id": "CHaGFIhE",
+                    "duration_sec": 106,
+                    "singers": "Deepak Blue, Charu Hariharan",
+                    "album": "ARM (Tamil) (Original Motion Picture Soundtrack)",
+                    "yt_id": "yMRDPcGIdwY"
+                }
+            }
+        },
+        {
+            "slug": "angu_vaana_konilu",
+            "canonical_title": "Angu Vaana Konilu",
+            "approx_duration_sec": 249,
+            "versions": {
+                "malayalam": {
+                    "title": "Angu Vaana Konilu",
+                    "id": "7uHqS8QR",
+                    "duration_sec": 249,
+                    "singers": "Vaikom Vijayalakshmi",
+                    "album": "ARM (Original Motion Picture Soundtrack)",
+                    "yt_id": "J-TWZ3LRUBk"
+                },
+                "tamil": {
+                    "title": "Andhi Vaanil",
+                    "id": "EZXaecqj",
+                    "duration_sec": 249,
+                    "singers": "Sinduri Vishal",
+                    "album": "ARM (Tamil) (Original Motion Picture Soundtrack)",
+                    "yt_id": "XRNju2nXkH4"
+                }
+            }
+        },
+        {
+            "slug": "maniya",
+            "canonical_title": "Maniya",
+            "approx_duration_sec": 65,
+            "versions": {
+                "malayalam": {
+                    "title": "Maniya",
+                    "id": "32fbDLz4",
+                    "duration_sec": 65,
+                    "singers": "Aravind Srinivas",
+                    "album": "ARM (Original Motion Picture Soundtrack)",
+                    "yt_id": "uTkY4E_PQXI"
+                },
+                "tamil": {
+                    "title": "Kaattarin Magane",
+                    "id": "_ClPGpi2",
+                    "duration_sec": 64,
+                    "singers": "Shenbagaraj Ganesalingam",
+                    "album": "ARM (Tamil) (Original Motion Picture Soundtrack)",
+                    "yt_id": "_C1byjIFpDw"
+                }
+            }
+        },
+        {
+            "slug": "kiliye",
+            "canonical_title": "Kiliye",
+            "approx_duration_sec": 271,
+            "versions": {
+                "malayalam": {
+                    "title": "Kiliye",
+                    "id": "rGy4j80J",
+                    "duration_sec": 271,
+                    "singers": "KS Harisankar, Anila Rajeev",
+                    "album": "ARM (Original Motion Picture Soundtrack)",
+                    "yt_id": "OWAgnqa4IyU"
+                },
+                "tamil": {
+                    "title": "Kiliye",
+                    "id": "ADF_fOCM",
+                    "duration_sec": 271,
+                    "singers": "Kapil Kapilan, Anila Rajeev",
+                    "album": "ARM (Tamil) (Original Motion Picture Soundtrack)",
+                    "yt_id": "qT0MOytkT3A"
+                }
+            }
+        },
+        {
+            "slug": "bhairavan_pattu",
+            "canonical_title": " Bhairavan Pattu",
+            "approx_duration_sec": 281,
+            "versions": {
+                "malayalam": {
+                    "title": " Bhairavan Pattu",
+                    "id": "w5YQrN72",
+                    "duration_sec": 281,
+                    "singers": "Adithya K N, Adarsh P A",
+                    "album": "ARM (Original Motion Picture Soundtrack)",
+                    "yt_id": "WjpPCtMX59M"
+                },
+                "tamil": {
+                    "title": "Bhairavan Pattu",
+                    "id": "kBVjrd_R",
+                    "duration_sec": 281,
+                    "singers": "Dhibu Ninan Thomas",
+                    "album": "ARM (Tamil) (Original Motion Picture Soundtrack)",
+                    "yt_id": "0So6hWlprZU",
+                    "alt_ids": [
+                        "R1ILV_ek"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "angu_vaana_konilu_instrumental",
+            "canonical_title": "Angu Vaana Konilu (Instrumental)",
+            "approx_duration_sec": 249,
+            "versions": {
+                "malayalam": {
+                    "title": "Angu Vaana Konilu (Instrumental)",
+                    "id": "TjQgOmcP",
+                    "duration_sec": 249,
+                    "singers": "Dhibu Ninan Thomas",
+                    "album": "ARM (Original Motion Picture Soundtrack)"
+                }
+            }
+        },
+        {
+            "slug": "kiliye_instrumental",
+            "canonical_title": "Kiliye Instrumental",
+            "approx_duration_sec": 274,
+            "versions": {
+                "malayalam": {
+                    "title": "Kiliye Instrumental",
+                    "id": "aZCVUX3-",
+                    "duration_sec": 274,
+                    "singers": "Dhibu Ninan Thomas",
+                    "album": "ARM (Original Motion Picture Soundtrack)"
+                }
+            }
+        },
+        {
+            "slug": "angu_vaana_konilu_flute_version",
+            "canonical_title": "Angu Vaana Konilu - Flute Version",
+            "approx_duration_sec": 90,
+            "versions": {
+                "malayalam": {
+                    "title": "Angu Vaana Konilu - Flute Version",
+                    "id": "MDT2iIda",
+                    "duration_sec": 90,
+                    "singers": "KS Harisankar",
+                    "album": "ARM (Original Motion Picture Soundtrack)"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/4VMaNlyZg7HNCTwkAIdi39j8463.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/bkLAHp7KuRooo166cJZ9PxwyV7x.jpg",
+        "phone_covers_by_lang": {
+            "tamil": "https://image.tmdb.org/t/p/original/bkLAHp7KuRooo166cJZ9PxwyV7x.jpg",
+            "malayalam": "https://image.tmdb.org/t/p/original/bkLAHp7KuRooo166cJZ9PxwyV7x.jpg"
+        }
+    }
 }

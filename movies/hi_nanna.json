@@ -1,242 +1,247 @@
-﻿{
-    "movie":  "Hi Nanna",
-    "movie_slug":  "hi_nanna",
-    "year":  2023,
-    "music_director":  "Hesham Abdul Wahab",
-    "languages":  [
-                      "telugu",
-                      "tamil"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "gaaju_bomma",
-                      "canonical_title":  "Gaaju Bomma",
-                      "approx_duration_sec":  266,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Gaaju Bomma",
-                                                      "id":  "imFwWCQ_",
-                                                      "duration_sec":  266,
-                                                      "singers":  "Hesham Abdul Wahab",
-                                                      "album":  "Hi Nanna - Telugu",
-                                                      "yt_id":  "gJcqJ-NgvU0"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Kannaadi Kannaadi",
-                                                     "id":  "lUDIqAp0",
-                                                     "duration_sec":  266,
-                                                     "singers":  "Hesham Abdul Wahab",
-                                                     "album":  "Hi Nanna - Tamil",
-                                                     "yt_id":  "lH1IwZNEXWM"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "samayama",
-                      "canonical_title":  "Samayama",
-                      "approx_duration_sec":  204,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Samayama",
-                                                      "id":  "RDDzrHUe",
-                                                      "duration_sec":  204,
-                                                      "singers":  "Anurag Kulkarni, Sithara Krishnakumar",
-                                                      "album":  "Hi Nanna - Telugu",
-                                                      "yt_id":  "Zz1M1iVEkwM"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Nizhaliyae",
-                                                     "id":  "RiarjvTt",
-                                                     "duration_sec":  204,
-                                                     "singers":  "Anurag Kulkarni, Chinmayi Sripada",
-                                                     "album":  "Hi Nanna - Tamil",
-                                                     "yt_id":  "ZHt4PkkC1qc"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "asalelaa",
-                      "canonical_title":  "Asalelaa",
-                      "approx_duration_sec":  65,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Asalelaa",
-                                                      "id":  "Y4qOgIF4",
-                                                      "duration_sec":  65,
-                                                      "singers":  "Shakthisree Gopalan, Anurag Kulkarni",
-                                                      "album":  "Hi Nanna - Telugu",
-                                                      "yt_id":  "-KfOM-YBzBM"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Nyamaliye",
-                                                     "id":  "qi4wvVDv",
-                                                     "duration_sec":  65,
-                                                     "singers":  "Chinmayi Sripada, Anurag Kulkarni",
-                                                     "album":  "Hi Nanna - Tamil",
-                                                     "yt_id":  "meVmNoKRIjk"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "ammaadi",
-                      "canonical_title":  "Ammaadi",
-                      "approx_duration_sec":  219,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Ammaadi",
-                                                      "id":  "_KrgKThv",
-                                                      "duration_sec":  219,
-                                                      "singers":  "Shakthisree Gopalan, Kaala Bhairava",
-                                                      "album":  "Hi Nanna - Telugu",
-                                                      "yt_id":  "lWV6jM-2DvE"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Maiyal",
-                                                     "id":  "hpbgoN82",
-                                                     "duration_sec":  219,
-                                                     "singers":  "Shakthisree Gopalan, Kaala Bhairava",
-                                                     "album":  "Hi Nanna - Tamil",
-                                                     "yt_id":  "x6MTfQ0qkOA"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "enno_enno",
-                      "canonical_title":  "Enno Enno",
-                      "approx_duration_sec":  65,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Enno Enno",
-                                                      "id":  "SSAqjWk0",
-                                                      "duration_sec":  65,
-                                                      "singers":  "Bhavana Isvi",
-                                                      "album":  "Hi Nanna - Telugu",
-                                                      "yt_id":  "4Kdqi7mlASo"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Vaanam Pookkal",
-                                                     "id":  "B1WOMXWb",
-                                                     "duration_sec":  65,
-                                                     "singers":  "Bhavana Isvi",
-                                                     "album":  "Hi Nanna - Tamil",
-                                                     "yt_id":  "282a6_W89fQ"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "adigaa",
-                      "canonical_title":  "Adigaa",
-                      "approx_duration_sec":  210,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Adigaa",
-                                                      "id":  "jcGCfHbX",
-                                                      "duration_sec":  210,
-                                                      "singers":  "Karthik, Ayshath Safa",
-                                                      "album":  "Hi Nanna - Telugu",
-                                                      "yt_id":  "3pGAEyVtlwM"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Amizhdhe Nee",
-                                                     "id":  "oxcNlw99",
-                                                     "duration_sec":  210,
-                                                     "singers":  "Karthik",
-                                                     "album":  "Hi Nanna - Tamil",
-                                                     "yt_id":  "hAEdZpsod44"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "idhe_idhe",
-                      "canonical_title":  "Idhe Idhe",
-                      "approx_duration_sec":  215,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Idhe Idhe",
-                                                      "id":  "TQJIKJMr",
-                                                      "duration_sec":  215,
-                                                      "singers":  "Hesham Abdul Wahab",
-                                                      "album":  "Hi Nanna - Telugu",
-                                                      "yt_id":  "x4FMuibY5JM"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Anbe Anbe",
-                                                     "id":  "6eDl2xBJ",
-                                                     "duration_sec":  215,
-                                                     "singers":  "Hesham Abdul Wahab",
-                                                     "album":  "Hi Nanna - Tamil",
-                                                     "yt_id":  "6JN9XosOP7Y"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "odiyamma",
-                      "canonical_title":  "Odiyamma",
-                      "approx_duration_sec":  195,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Odiyamma",
-                                                      "id":  "tPcm2VLw",
-                                                      "duration_sec":  195,
-                                                      "singers":  "Dhruv Vikram, Shruti Haasan, Chinmayi Sripada",
-                                                      "album":  "Hi Nanna - Telugu",
-                                                      "yt_id":  "AOIeoPwpe6E"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Odiyamma",
-                                                     "id":  "8KAdp4oc",
-                                                     "duration_sec":  195,
-                                                     "singers":  "Dhruv Vikram, Shruti Haasan, Chinmayi Sripada",
-                                                     "album":  "Hi Nanna - Tamil",
-                                                     "yt_id":  "0-ezZ5WJl8c"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "chedhu_nijam",
-                      "canonical_title":  "Chedhu Nijam",
-                      "approx_duration_sec":  257,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Chedhu Nijam",
-                                                      "id":  "jl2f3BMx",
-                                                      "duration_sec":  257,
-                                                      "singers":  "Geetha Madhuri, Vineeth Sreenivasan",
-                                                      "album":  "Hi Nanna - Telugu",
-                                                      "yt_id":  "x29ZFVnmX2g"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Nee Maaya Nizhal",
-                                                     "id":  "U7-vdmrZ",
-                                                     "duration_sec":  257,
-                                                     "singers":  "Bhadra Rajin, Vineeth Sreenivasan",
-                                                     "album":  "Hi Nanna - Tamil",
-                                                     "yt_id":  "NffCtIWolH8"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "needhe_needhe",
-                      "canonical_title":  "Needhe Needhe",
-                      "approx_duration_sec":  195,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Needhe Needhe",
-                                                      "id":  "fzrNIqbt",
-                                                      "duration_sec":  195,
-                                                      "singers":  "Aavani Malhar",
-                                                      "album":  "Hi Nanna - Telugu",
-                                                      "yt_id":  "L-SiUKcVe2s"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Vaazhvin Doorame",
-                                                     "id":  "opeY_LD8",
-                                                     "duration_sec":  195,
-                                                     "singers":  "Aavani Malhar",
-                                                     "album":  "Hi Nanna - Tamil",
-                                                     "yt_id":  "gSme-eMxspE"
-                                                 }
-                                   }
-                  }
-              ]
+{
+    "movie": "Hi Nanna",
+    "movie_slug": "hi_nanna",
+    "year": 2023,
+    "music_director": "Hesham Abdul Wahab",
+    "languages": [
+        "telugu",
+        "tamil"
+    ],
+    "songs": [
+        {
+            "slug": "gaaju_bomma",
+            "canonical_title": "Gaaju Bomma",
+            "approx_duration_sec": 266,
+            "versions": {
+                "telugu": {
+                    "title": "Gaaju Bomma",
+                    "id": "imFwWCQ_",
+                    "duration_sec": 266,
+                    "singers": "Hesham Abdul Wahab",
+                    "album": "Hi Nanna - Telugu",
+                    "yt_id": "gJcqJ-NgvU0"
+                },
+                "tamil": {
+                    "title": "Kannaadi Kannaadi",
+                    "id": "lUDIqAp0",
+                    "duration_sec": 266,
+                    "singers": "Hesham Abdul Wahab",
+                    "album": "Hi Nanna - Tamil",
+                    "yt_id": "lH1IwZNEXWM"
+                }
+            }
+        },
+        {
+            "slug": "samayama",
+            "canonical_title": "Samayama",
+            "approx_duration_sec": 204,
+            "versions": {
+                "telugu": {
+                    "title": "Samayama",
+                    "id": "RDDzrHUe",
+                    "duration_sec": 204,
+                    "singers": "Anurag Kulkarni, Sithara Krishnakumar",
+                    "album": "Hi Nanna - Telugu",
+                    "yt_id": "Zz1M1iVEkwM"
+                },
+                "tamil": {
+                    "title": "Nizhaliyae",
+                    "id": "RiarjvTt",
+                    "duration_sec": 204,
+                    "singers": "Anurag Kulkarni, Chinmayi Sripada",
+                    "album": "Hi Nanna - Tamil",
+                    "yt_id": "ZHt4PkkC1qc"
+                }
+            }
+        },
+        {
+            "slug": "asalelaa",
+            "canonical_title": "Asalelaa",
+            "approx_duration_sec": 65,
+            "versions": {
+                "telugu": {
+                    "title": "Asalelaa",
+                    "id": "Y4qOgIF4",
+                    "duration_sec": 65,
+                    "singers": "Shakthisree Gopalan, Anurag Kulkarni",
+                    "album": "Hi Nanna - Telugu",
+                    "yt_id": "-KfOM-YBzBM"
+                },
+                "tamil": {
+                    "title": "Nyamaliye",
+                    "id": "qi4wvVDv",
+                    "duration_sec": 65,
+                    "singers": "Chinmayi Sripada, Anurag Kulkarni",
+                    "album": "Hi Nanna - Tamil",
+                    "yt_id": "meVmNoKRIjk"
+                }
+            }
+        },
+        {
+            "slug": "ammaadi",
+            "canonical_title": "Ammaadi",
+            "approx_duration_sec": 219,
+            "versions": {
+                "telugu": {
+                    "title": "Ammaadi",
+                    "id": "_KrgKThv",
+                    "duration_sec": 219,
+                    "singers": "Shakthisree Gopalan, Kaala Bhairava",
+                    "album": "Hi Nanna - Telugu",
+                    "yt_id": "lWV6jM-2DvE"
+                },
+                "tamil": {
+                    "title": "Maiyal",
+                    "id": "hpbgoN82",
+                    "duration_sec": 219,
+                    "singers": "Shakthisree Gopalan, Kaala Bhairava",
+                    "album": "Hi Nanna - Tamil",
+                    "yt_id": "x6MTfQ0qkOA"
+                }
+            }
+        },
+        {
+            "slug": "enno_enno",
+            "canonical_title": "Enno Enno",
+            "approx_duration_sec": 65,
+            "versions": {
+                "telugu": {
+                    "title": "Enno Enno",
+                    "id": "SSAqjWk0",
+                    "duration_sec": 65,
+                    "singers": "Bhavana Isvi",
+                    "album": "Hi Nanna - Telugu",
+                    "yt_id": "4Kdqi7mlASo"
+                },
+                "tamil": {
+                    "title": "Vaanam Pookkal",
+                    "id": "B1WOMXWb",
+                    "duration_sec": 65,
+                    "singers": "Bhavana Isvi",
+                    "album": "Hi Nanna - Tamil",
+                    "yt_id": "282a6_W89fQ"
+                }
+            }
+        },
+        {
+            "slug": "adigaa",
+            "canonical_title": "Adigaa",
+            "approx_duration_sec": 210,
+            "versions": {
+                "telugu": {
+                    "title": "Adigaa",
+                    "id": "jcGCfHbX",
+                    "duration_sec": 210,
+                    "singers": "Karthik, Ayshath Safa",
+                    "album": "Hi Nanna - Telugu",
+                    "yt_id": "3pGAEyVtlwM"
+                },
+                "tamil": {
+                    "title": "Amizhdhe Nee",
+                    "id": "oxcNlw99",
+                    "duration_sec": 210,
+                    "singers": "Karthik",
+                    "album": "Hi Nanna - Tamil",
+                    "yt_id": "hAEdZpsod44"
+                }
+            }
+        },
+        {
+            "slug": "idhe_idhe",
+            "canonical_title": "Idhe Idhe",
+            "approx_duration_sec": 215,
+            "versions": {
+                "telugu": {
+                    "title": "Idhe Idhe",
+                    "id": "TQJIKJMr",
+                    "duration_sec": 215,
+                    "singers": "Hesham Abdul Wahab",
+                    "album": "Hi Nanna - Telugu",
+                    "yt_id": "x4FMuibY5JM"
+                },
+                "tamil": {
+                    "title": "Anbe Anbe",
+                    "id": "6eDl2xBJ",
+                    "duration_sec": 215,
+                    "singers": "Hesham Abdul Wahab",
+                    "album": "Hi Nanna - Tamil",
+                    "yt_id": "6JN9XosOP7Y"
+                }
+            }
+        },
+        {
+            "slug": "odiyamma",
+            "canonical_title": "Odiyamma",
+            "approx_duration_sec": 195,
+            "versions": {
+                "telugu": {
+                    "title": "Odiyamma",
+                    "id": "tPcm2VLw",
+                    "duration_sec": 195,
+                    "singers": "Dhruv Vikram, Shruti Haasan, Chinmayi Sripada",
+                    "album": "Hi Nanna - Telugu",
+                    "yt_id": "AOIeoPwpe6E"
+                },
+                "tamil": {
+                    "title": "Odiyamma",
+                    "id": "8KAdp4oc",
+                    "duration_sec": 195,
+                    "singers": "Dhruv Vikram, Shruti Haasan, Chinmayi Sripada",
+                    "album": "Hi Nanna - Tamil",
+                    "yt_id": "0-ezZ5WJl8c"
+                }
+            }
+        },
+        {
+            "slug": "chedhu_nijam",
+            "canonical_title": "Chedhu Nijam",
+            "approx_duration_sec": 257,
+            "versions": {
+                "telugu": {
+                    "title": "Chedhu Nijam",
+                    "id": "jl2f3BMx",
+                    "duration_sec": 257,
+                    "singers": "Geetha Madhuri, Vineeth Sreenivasan",
+                    "album": "Hi Nanna - Telugu",
+                    "yt_id": "x29ZFVnmX2g"
+                },
+                "tamil": {
+                    "title": "Nee Maaya Nizhal",
+                    "id": "U7-vdmrZ",
+                    "duration_sec": 257,
+                    "singers": "Bhadra Rajin, Vineeth Sreenivasan",
+                    "album": "Hi Nanna - Tamil",
+                    "yt_id": "NffCtIWolH8"
+                }
+            }
+        },
+        {
+            "slug": "needhe_needhe",
+            "canonical_title": "Needhe Needhe",
+            "approx_duration_sec": 195,
+            "versions": {
+                "telugu": {
+                    "title": "Needhe Needhe",
+                    "id": "fzrNIqbt",
+                    "duration_sec": 195,
+                    "singers": "Aavani Malhar",
+                    "album": "Hi Nanna - Telugu",
+                    "yt_id": "L-SiUKcVe2s"
+                },
+                "tamil": {
+                    "title": "Vaazhvin Doorame",
+                    "id": "opeY_LD8",
+                    "duration_sec": 195,
+                    "singers": "Aavani Malhar",
+                    "album": "Hi Nanna - Tamil",
+                    "yt_id": "gSme-eMxspE"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/cbZWpztBewq80hbCrTtTcuiLJ1W.jpg",
+        "tv_position": "right",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/hhMLtq9m1aK0dpY9Wcq26XeDH2z.jpg"
+    }
 }

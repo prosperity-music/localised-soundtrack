@@ -1,205 +1,210 @@
-﻿{
-    "movie":  "Jeans",
-    "movie_slug":  "jeans",
-    "year":  1998,
-    "music_director":  "A. R. Rahman",
-    "languages":  [
-                      "tamil",
-                      "hindi",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "anbae_anbae",
-                      "canonical_title":  "Anbae Anbae",
-                      "approx_duration_sec":  333,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Anbae Anbae",
-                                                     "id":  "yUZ3NR9R",
-                                                     "duration_sec":  333,
-                                                     "singers":  "A.R. Rahman, Hariharan, Anuradha Sriram",
-                                                     "album":  "Jeans",
-                                                     "yt_id":  "CWj7jT3nR5E"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Tauba Tauba",
-                                                     "id":  "TqFUVMic",
-                                                     "duration_sec":  332,
-                                                     "singers":  "Hariharan, Anuradha Sriram",
-                                                     "album":  "Jeans",
-                                                     "yt_id":  "UNxyOPcVYzg"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Priya",
-                                                      "id":  "sdR2_FU-",
-                                                      "duration_sec":  333,
-                                                      "singers":  "Srinivas",
-                                                      "album":  "Jeans",
-                                                      "yt_id":  "CAyvx_OLI_Q",
-                                                      "alt_yt_ids":  [
-                                                                         "96IhVBLMAE8"
-                                                                     ]
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "columbus_columbus",
-                      "canonical_title":  "Columbus Columbus",
-                      "approx_duration_sec":  293,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Columbus Columbus",
-                                                     "id":  "z9PvpYPa",
-                                                     "duration_sec":  293,
-                                                     "singers":  "A.R. Rahman",
-                                                     "album":  "Jeans",
-                                                     "yt_id":  "uPe6WMo55WU"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Columbaus",
-                                                     "id":  "2T4-G5by",
-                                                     "duration_sec":  294,
-                                                     "singers":  "Sonu Nigam",
-                                                     "album":  "Jeans",
-                                                     "yt_id":  "WIlyI9U3PbQ"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Columbus",
-                                                      "id":  "CKRKjM6e",
-                                                      "duration_sec":  296,
-                                                      "singers":  "Siva Ganesh",
-                                                      "album":  "Jeans",
-                                                      "yt_id":  "pcriSRHbYfg"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "enakke_enakkaa",
-                      "canonical_title":  "Enakke Enakkaa",
-                      "approx_duration_sec":  430,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Enakke Enakkaa",
-                                                     "id":  "ICPthMKw",
-                                                     "duration_sec":  430,
-                                                     "singers":  "P. Unnikrishnan, Pallavi, A.R. Rahman",
-                                                     "album":  "Jeans",
-                                                     "yt_id":  "8haXxnwWCBs"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Hai Rabba",
-                                                     "id":  "pkXshM5s",
-                                                     "duration_sec":  434,
-                                                     "singers":  "Udit Narayan, Kavita Krishnamurthy",
-                                                     "album":  "Jeans",
-                                                     "yt_id":  "ZbmHjwlGSjI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Hayirabba",
-                                                      "id":  "tPQ5bg-9",
-                                                      "duration_sec":  434,
-                                                      "singers":  "P. Unnikrishnan, S.P. Pallavi",
-                                                      "album":  "Jeans",
-                                                      "yt_id":  "1v4itfYmpEY"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kannuodu_kaanbadhalam",
-                      "canonical_title":  "Kannuodu Kaanbadhalam",
-                      "approx_duration_sec":  310,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kannuodu Kaanbadhalam",
-                                                     "id":  "UuVlE2Dm",
-                                                     "duration_sec":  310,
-                                                     "singers":  "A.R. Rahman, Nithyasree Mahadevan",
-                                                     "album":  "Jeans",
-                                                     "yt_id":  "QCBRrOKsiH8"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Kehta Hai Dil Mera",
-                                                     "id":  "qI_F4fvq",
-                                                     "duration_sec":  313,
-                                                     "singers":  "Kavita Krishnamurthy",
-                                                     "album":  "Jeans",
-                                                     "yt_id":  "IkxWgayMzXk",
-                                                     "alt_yt_ids":  [
-                                                                        "suzV_wXe_Y0"
-                                                                    ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kannulatho Choseve",
-                                                      "id":  "340DUs6P",
-                                                      "duration_sec":  313,
-                                                      "singers":  "Nithyasree Mahadevan",
-                                                      "album":  "Jeans",
-                                                      "yt_id":  "_cHZsELTwzI"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "poovukkul",
-                      "canonical_title":  "Poovukkul",
-                      "approx_duration_sec":  414,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Poovukkul",
-                                                     "id":  "jUr6yI7F",
-                                                     "duration_sec":  414,
-                                                     "singers":  "A.R. Rahman, Sujatha Mohan, P. Unnikrishnan",
-                                                     "album":  "Jeans",
-                                                     "yt_id":  "QmeNUVWir-k"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Ajooba",
-                                                     "id":  "WgiGGnsv",
-                                                     "duration_sec":  415,
-                                                     "singers":  "Hariharan, Sadhana Sargam",
-                                                     "album":  "Jeans",
-                                                     "yt_id":  "QBxol6H70S4"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Poovullo Daagunna",
-                                                      "id":  "GPk_8OBf",
-                                                      "duration_sec":  417,
-                                                      "singers":  "P. Unnikrishnan, Sujatha Mohan",
-                                                      "album":  "Jeans",
-                                                      "yt_id":  "2ddx2jlPPjw"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "varayo_thozhi",
-                      "canonical_title":  "Varayo Thozhi",
-                      "approx_duration_sec":  349,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Varayo Thozhi",
-                                                     "id":  "NFw5zipx",
-                                                     "duration_sec":  349,
-                                                     "singers":  "A.R. Rahman, Harini, Sonu Nigam, Shahul Hameed, Sangeetha Rajeshwaran",
-                                                     "album":  "Jeans",
-                                                     "yt_id":  "QNjCPC0VAf4"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Kehne Do Dadi",
-                                                     "id":  "IRBDEjIu",
-                                                     "duration_sec":  351,
-                                                     "singers":  "Sonu Nigam, Kavita Paudwal, Sukhwinder Singh, Sangeeta",
-                                                     "album":  "Jeans",
-                                                     "yt_id":  "2A6nJ-x62Lk"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Raave Naa Chaliyaa",
-                                                      "id":  "Nl3Ekl3A",
-                                                      "duration_sec":  350,
-                                                      "singers":  "Sonu Nigam, Harini",
-                                                      "album":  "Jeans",
-                                                      "yt_id":  "Bjk1ThOAYSQ"
-                                                  }
-                                   }
-                  }
-              ]
+{
+    "movie": "Jeans",
+    "movie_slug": "jeans",
+    "year": 1998,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "tamil",
+        "hindi",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "anbae_anbae",
+            "canonical_title": "Anbae Anbae",
+            "approx_duration_sec": 333,
+            "versions": {
+                "tamil": {
+                    "title": "Anbae Anbae",
+                    "id": "yUZ3NR9R",
+                    "duration_sec": 333,
+                    "singers": "A.R. Rahman, Hariharan, Anuradha Sriram",
+                    "album": "Jeans",
+                    "yt_id": "CWj7jT3nR5E"
+                },
+                "hindi": {
+                    "title": "Tauba Tauba",
+                    "id": "TqFUVMic",
+                    "duration_sec": 332,
+                    "singers": "Hariharan, Anuradha Sriram",
+                    "album": "Jeans",
+                    "yt_id": "UNxyOPcVYzg"
+                },
+                "telugu": {
+                    "title": "Priya",
+                    "id": "sdR2_FU-",
+                    "duration_sec": 333,
+                    "singers": "Srinivas",
+                    "album": "Jeans",
+                    "yt_id": "CAyvx_OLI_Q",
+                    "alt_yt_ids": [
+                        "96IhVBLMAE8"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "columbus_columbus",
+            "canonical_title": "Columbus Columbus",
+            "approx_duration_sec": 293,
+            "versions": {
+                "tamil": {
+                    "title": "Columbus Columbus",
+                    "id": "z9PvpYPa",
+                    "duration_sec": 293,
+                    "singers": "A.R. Rahman",
+                    "album": "Jeans",
+                    "yt_id": "uPe6WMo55WU"
+                },
+                "hindi": {
+                    "title": "Columbaus",
+                    "id": "2T4-G5by",
+                    "duration_sec": 294,
+                    "singers": "Sonu Nigam",
+                    "album": "Jeans",
+                    "yt_id": "WIlyI9U3PbQ"
+                },
+                "telugu": {
+                    "title": "Columbus",
+                    "id": "CKRKjM6e",
+                    "duration_sec": 296,
+                    "singers": "Siva Ganesh",
+                    "album": "Jeans",
+                    "yt_id": "pcriSRHbYfg"
+                }
+            }
+        },
+        {
+            "slug": "enakke_enakkaa",
+            "canonical_title": "Enakke Enakkaa",
+            "approx_duration_sec": 430,
+            "versions": {
+                "tamil": {
+                    "title": "Enakke Enakkaa",
+                    "id": "ICPthMKw",
+                    "duration_sec": 430,
+                    "singers": "P. Unnikrishnan, Pallavi, A.R. Rahman",
+                    "album": "Jeans",
+                    "yt_id": "8haXxnwWCBs"
+                },
+                "hindi": {
+                    "title": "Hai Rabba",
+                    "id": "pkXshM5s",
+                    "duration_sec": 434,
+                    "singers": "Udit Narayan, Kavita Krishnamurthy",
+                    "album": "Jeans",
+                    "yt_id": "ZbmHjwlGSjI"
+                },
+                "telugu": {
+                    "title": "Hayirabba",
+                    "id": "tPQ5bg-9",
+                    "duration_sec": 434,
+                    "singers": "P. Unnikrishnan, S.P. Pallavi",
+                    "album": "Jeans",
+                    "yt_id": "1v4itfYmpEY"
+                }
+            }
+        },
+        {
+            "slug": "kannuodu_kaanbadhalam",
+            "canonical_title": "Kannuodu Kaanbadhalam",
+            "approx_duration_sec": 310,
+            "versions": {
+                "tamil": {
+                    "title": "Kannuodu Kaanbadhalam",
+                    "id": "UuVlE2Dm",
+                    "duration_sec": 310,
+                    "singers": "A.R. Rahman, Nithyasree Mahadevan",
+                    "album": "Jeans",
+                    "yt_id": "QCBRrOKsiH8"
+                },
+                "hindi": {
+                    "title": "Kehta Hai Dil Mera",
+                    "id": "qI_F4fvq",
+                    "duration_sec": 313,
+                    "singers": "Kavita Krishnamurthy",
+                    "album": "Jeans",
+                    "yt_id": "IkxWgayMzXk",
+                    "alt_yt_ids": [
+                        "suzV_wXe_Y0"
+                    ]
+                },
+                "telugu": {
+                    "title": "Kannulatho Choseve",
+                    "id": "340DUs6P",
+                    "duration_sec": 313,
+                    "singers": "Nithyasree Mahadevan",
+                    "album": "Jeans",
+                    "yt_id": "_cHZsELTwzI"
+                }
+            }
+        },
+        {
+            "slug": "poovukkul",
+            "canonical_title": "Poovukkul",
+            "approx_duration_sec": 414,
+            "versions": {
+                "tamil": {
+                    "title": "Poovukkul",
+                    "id": "jUr6yI7F",
+                    "duration_sec": 414,
+                    "singers": "A.R. Rahman, Sujatha Mohan, P. Unnikrishnan",
+                    "album": "Jeans",
+                    "yt_id": "QmeNUVWir-k"
+                },
+                "hindi": {
+                    "title": "Ajooba",
+                    "id": "WgiGGnsv",
+                    "duration_sec": 415,
+                    "singers": "Hariharan, Sadhana Sargam",
+                    "album": "Jeans",
+                    "yt_id": "QBxol6H70S4"
+                },
+                "telugu": {
+                    "title": "Poovullo Daagunna",
+                    "id": "GPk_8OBf",
+                    "duration_sec": 417,
+                    "singers": "P. Unnikrishnan, Sujatha Mohan",
+                    "album": "Jeans",
+                    "yt_id": "2ddx2jlPPjw"
+                }
+            }
+        },
+        {
+            "slug": "varayo_thozhi",
+            "canonical_title": "Varayo Thozhi",
+            "approx_duration_sec": 349,
+            "versions": {
+                "tamil": {
+                    "title": "Varayo Thozhi",
+                    "id": "NFw5zipx",
+                    "duration_sec": 349,
+                    "singers": "A.R. Rahman, Harini, Sonu Nigam, Shahul Hameed, Sangeetha Rajeshwaran",
+                    "album": "Jeans",
+                    "yt_id": "QNjCPC0VAf4"
+                },
+                "hindi": {
+                    "title": "Kehne Do Dadi",
+                    "id": "IRBDEjIu",
+                    "duration_sec": 351,
+                    "singers": "Sonu Nigam, Kavita Paudwal, Sukhwinder Singh, Sangeeta",
+                    "album": "Jeans",
+                    "yt_id": "2A6nJ-x62Lk"
+                },
+                "telugu": {
+                    "title": "Raave Naa Chaliyaa",
+                    "id": "Nl3Ekl3A",
+                    "duration_sec": 350,
+                    "singers": "Sonu Nigam, Harini",
+                    "album": "Jeans",
+                    "yt_id": "Bjk1ThOAYSQ"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/fQZXSRTvK2vd8WMOhP6VrjWPPdD.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/uICyDD1FuQIjAm0M0gL6wq5RgPZ.jpg"
+    }
 }

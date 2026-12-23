@@ -7,6 +7,11 @@
                       "tamil",
                       "telugu"
                   ],
+    "artwork":  {
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/27oCLd162rDaqBrtOVZ6091wcDl.jpg",
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/7SaemP7orK8rREdl7MpATNQ3szY.jpg",
+                    "tv_position":  "right"
+                },
     "songs":  [
                   {
                       "slug":  "naan_un",

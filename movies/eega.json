@@ -1,236 +1,241 @@
 {
-    "movie":  "Eega (Makkhi)",
-    "movie_slug":  "eega",
-    "year":  2012,
-    "music_director":  "M. M. Keeravani",
-    "languages":  [
-                      "telugu",
-                      "hindi",
-                      "malayalam",
-                      "tamil"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "ne_ne_nani_ne",
-                      "canonical_title":  "Ne Ne Nani Ne",
-                      "approx_duration_sec":  253,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Ne Ne Nani Ne",
-                                                      "id":  "ctI_047Q",
-                                                      "duration_sec":  253,
-                                                      "singers":  "M.M. Keeravani, Deepu, G. Sahithi",
-                                                      "album":  "Eega",
-                                                      "yt_id":  "enSDuuxhPvY"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Are Are Are",
-                                                     "id":  "DFx6TqtW",
-                                                     "duration_sec":  251,
-                                                     "singers":  "KK, G. Sahithi",
-                                                     "album":  "Makkhi",
-                                                     "yt_id":  "Xry7b2yX2kM"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Ada Adadadadaa",
-                                                         "id":  "EOggH1Es",
-                                                         "duration_sec":  186,
-                                                         "singers":  "M.M. Keeravani, Vidhu Prathap, Sahithi",
-                                                         "album":  "Eecha",
-                                                         "yt_id":  "KH_WxeLYldY"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Veesum Velichathile",
-                                                     "id":  "",
-                                                     "duration_sec":  186,
-                                                     "singers":  "M.M. Keeravani",
-                                                     "album":  "Naan Ee",
-                                                     "yt_id":  "1pPTmgP37ho"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "ga_ee_ga_ee_ga_ee",
-                      "canonical_title":  "Ga Ee Ga Ee Ga Ee",
-                      "approx_duration_sec":  287,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Ga Ee Ga Ee Ga Ee",
-                                                      "id":  "aQ-W_gVo",
-                                                      "duration_sec":  287,
-                                                      "singers":  "M.M. Keeravani, Deepu, Rahul Sipligunj, Sravana Bhargavi, Chaitra",
-                                                      "album":  "Eega",
-                                                      "yt_id":  "b_iY05yarww"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Naam Apun Ka Jaani",
-                                                     "id":  "AMqAiIM3",
-                                                     "duration_sec":  286,
-                                                     "singers":  "Deepu, Rahul Sipligunj",
-                                                     "album":  "Makkhi",
-                                                     "yt_id":  "QUdcKaGm8CI",
-                                                     "alt_yt_ids":  [
-                                                                        "SQjASaMjBEc"
-                                                                    ]
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Eecha Eecha",
-                                                         "id":  "je6ctMYx",
-                                                         "duration_sec":  287,
-                                                         "singers":  "M.M. Keeravani, K.G. Ranganath",
-                                                         "album":  "Eecha",
-                                                         "yt_id":  "7YDS0ER5xCw"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Eedaa Eedaa",
-                                                     "id":  "",
-                                                     "duration_sec":  287,
-                                                     "singers":  "M.M. Keeravani",
-                                                     "album":  "Naan Ee",
-                                                     "yt_id":  "sCpLh2B2A-o"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "konchem_konchem",
-                      "canonical_title":  "Konchem Konchem",
-                      "approx_duration_sec":  246,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Konchem Konchem",
-                                                      "id":  "GgEyV2G2",
-                                                      "duration_sec":  246,
-                                                      "singers":  "M.M. Keeravani, Vijay Prakash, Deepu, Revanth, Anantha Sriram",
-                                                      "album":  "Eega",
-                                                      "yt_id":  "Ha9stsbmreI",
-                                                      "alt_yt_ids":  [
-                                                                         "rITYGpveYtg"
-                                                                     ]
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Thoda Hans Ke",
-                                                     "id":  "xSfaAPRE",
-                                                     "duration_sec":  245,
-                                                     "singers":  "Anuj Gurwara",
-                                                     "album":  "Makkhi",
-                                                     "yt_id":  "2TT8O803TRE",
-                                                     "alt_yt_ids":  [
-                                                                        "KgUTvXcIngs"
-                                                                    ]
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Konjam",
-                                                         "id":  "ET-P5d4T",
-                                                         "duration_sec":  242,
-                                                         "singers":  "M.M. Keeravani, Sudeep Kumar",
-                                                         "album":  "Eecha",
-                                                         "yt_id":  "h7V0xXIFXXQ"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Konjam Konjam",
-                                                     "id":  "",
-                                                     "duration_sec":  242,
-                                                     "singers":  "M.M. Keeravani",
-                                                     "album":  "Naan Ee",
-                                                     "yt_id":  "9rKM8dqHvtk"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "lava_lava",
-                      "canonical_title":  "Lava Lava",
-                      "approx_duration_sec":  234,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Lava Lava",
-                                                      "id":  "6KP_hg0t",
-                                                      "duration_sec":  234,
-                                                      "singers":  "M.M. Keeravani, Anuj Gurwara, Shivani",
-                                                      "album":  "Eega",
-                                                      "yt_id":  "b1MjBfLA4XE",
-                                                      "alt_yt_ids":  [
-                                                                         "E6M-_6LBxv8"
-                                                                     ]
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Lava Lava",
-                                                     "id":  "lOAbPIkr",
-                                                     "duration_sec":  232,
-                                                     "singers":  "Anuj Gurwara",
-                                                     "album":  "Makkhi",
-                                                     "yt_id":  "m1wj-ONBSDA"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Laava",
-                                                         "id":  "FoZ87_e1",
-                                                         "duration_sec":  231,
-                                                         "singers":  "M.M. Keeravani, Achu",
-                                                         "album":  "Eecha",
-                                                         "yt_id":  "Oc-7aPuT0ig"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Lava Lava",
-                                                     "id":  "",
-                                                     "duration_sec":  231,
-                                                     "singers":  "M.M. Keeravani",
-                                                     "album":  "Naan Ee",
-                                                     "yt_id":  "Sps-o0wcnrs"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "ga_ee_ga_ee_ga_ee_remix",
-                      "canonical_title":  "Ga Ee Ga Ee Ga Ee (Remix)",
-                      "approx_duration_sec":  260,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Ga Ee Ga Ee Ga Ee (Remix)",
-                                                      "id":  "5aV1QfGv",
-                                                      "duration_sec":  260,
-                                                      "singers":  "M.M. Keeravani, Deepu, Rahul Sipligunj, Sravana Bhargavi, Chaitra",
-                                                      "album":  "Eega",
-                                                      "yt_id":  "eToQtLP6jm0"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Naam Apun Ka Jaani (Remix By G. Jeevan Babu)",
-                                                     "id":  "VlFOyoxP",
-                                                     "duration_sec":  259,
-                                                     "singers":  "Deepu, Rahul Sipligunj",
-                                                     "album":  "Makkhi",
-                                                     "yt_id":  "g20Pt32KBrU"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Eecha Eecha (Remix)",
-                                                         "id":  "zyyJLpQ0",
-                                                         "duration_sec":  259,
-                                                         "singers":  "M.M. Keeravani, K.G. Ranjith",
-                                                         "album":  "Eecha",
-                                                         "yt_id":  "E7cH4vraP_g"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Eedaa Eedaa Remix",
-                                                     "id":  "",
-                                                     "duration_sec":  259,
-                                                     "singers":  "M.M. Keeravani",
-                                                     "album":  "Naan Ee",
-                                                     "yt_id":  "o32hZ5cWw2Q"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "sapnon_ki_ek_duniya_hai",
-                      "canonical_title":  "Sapnon Ki Ek Duniya Hai",
-                      "approx_duration_sec":  168,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Sapnon Ki Ek Duniya Hai",
-                                                     "id":  "dh60110j",
-                                                     "duration_sec":  168,
-                                                     "singers":  "Kaala Bhairava",
-                                                     "album":  "Makkhi",
-                                                     "yt_id":  "Nr1Ho1am3S0"
-                                                 }
-                                   }
-                  }
-              ]
+    "movie": "Eega (Makkhi)",
+    "movie_slug": "eega",
+    "year": 2012,
+    "music_director": "M. M. Keeravani",
+    "languages": [
+        "telugu",
+        "hindi",
+        "malayalam",
+        "tamil"
+    ],
+    "songs": [
+        {
+            "slug": "ne_ne_nani_ne",
+            "canonical_title": "Ne Ne Nani Ne",
+            "approx_duration_sec": 253,
+            "versions": {
+                "telugu": {
+                    "title": "Ne Ne Nani Ne",
+                    "id": "ctI_047Q",
+                    "duration_sec": 253,
+                    "singers": "M.M. Keeravani, Deepu, G. Sahithi",
+                    "album": "Eega",
+                    "yt_id": "enSDuuxhPvY"
+                },
+                "hindi": {
+                    "title": "Are Are Are",
+                    "id": "DFx6TqtW",
+                    "duration_sec": 251,
+                    "singers": "KK, G. Sahithi",
+                    "album": "Makkhi",
+                    "yt_id": "Xry7b2yX2kM"
+                },
+                "malayalam": {
+                    "title": "Ada Adadadadaa",
+                    "id": "EOggH1Es",
+                    "duration_sec": 186,
+                    "singers": "M.M. Keeravani, Vidhu Prathap, Sahithi",
+                    "album": "Eecha",
+                    "yt_id": "KH_WxeLYldY"
+                },
+                "tamil": {
+                    "title": "Veesum Velichathile",
+                    "id": "",
+                    "duration_sec": 186,
+                    "singers": "M.M. Keeravani",
+                    "album": "Naan Ee",
+                    "yt_id": "1pPTmgP37ho"
+                }
+            }
+        },
+        {
+            "slug": "ga_ee_ga_ee_ga_ee",
+            "canonical_title": "Ga Ee Ga Ee Ga Ee",
+            "approx_duration_sec": 287,
+            "versions": {
+                "telugu": {
+                    "title": "Ga Ee Ga Ee Ga Ee",
+                    "id": "aQ-W_gVo",
+                    "duration_sec": 287,
+                    "singers": "M.M. Keeravani, Deepu, Rahul Sipligunj, Sravana Bhargavi, Chaitra",
+                    "album": "Eega",
+                    "yt_id": "b_iY05yarww"
+                },
+                "hindi": {
+                    "title": "Naam Apun Ka Jaani",
+                    "id": "AMqAiIM3",
+                    "duration_sec": 286,
+                    "singers": "Deepu, Rahul Sipligunj",
+                    "album": "Makkhi",
+                    "yt_id": "QUdcKaGm8CI",
+                    "alt_yt_ids": [
+                        "SQjASaMjBEc"
+                    ]
+                },
+                "malayalam": {
+                    "title": "Eecha Eecha",
+                    "id": "je6ctMYx",
+                    "duration_sec": 287,
+                    "singers": "M.M. Keeravani, K.G. Ranganath",
+                    "album": "Eecha",
+                    "yt_id": "7YDS0ER5xCw"
+                },
+                "tamil": {
+                    "title": "Eedaa Eedaa",
+                    "id": "",
+                    "duration_sec": 287,
+                    "singers": "M.M. Keeravani",
+                    "album": "Naan Ee",
+                    "yt_id": "sCpLh2B2A-o"
+                }
+            }
+        },
+        {
+            "slug": "konchem_konchem",
+            "canonical_title": "Konchem Konchem",
+            "approx_duration_sec": 246,
+            "versions": {
+                "telugu": {
+                    "title": "Konchem Konchem",
+                    "id": "GgEyV2G2",
+                    "duration_sec": 246,
+                    "singers": "M.M. Keeravani, Vijay Prakash, Deepu, Revanth, Anantha Sriram",
+                    "album": "Eega",
+                    "yt_id": "Ha9stsbmreI",
+                    "alt_yt_ids": [
+                        "rITYGpveYtg"
+                    ]
+                },
+                "hindi": {
+                    "title": "Thoda Hans Ke",
+                    "id": "xSfaAPRE",
+                    "duration_sec": 245,
+                    "singers": "Anuj Gurwara",
+                    "album": "Makkhi",
+                    "yt_id": "2TT8O803TRE",
+                    "alt_yt_ids": [
+                        "KgUTvXcIngs"
+                    ]
+                },
+                "malayalam": {
+                    "title": "Konjam",
+                    "id": "ET-P5d4T",
+                    "duration_sec": 242,
+                    "singers": "M.M. Keeravani, Sudeep Kumar",
+                    "album": "Eecha",
+                    "yt_id": "h7V0xXIFXXQ"
+                },
+                "tamil": {
+                    "title": "Konjam Konjam",
+                    "id": "",
+                    "duration_sec": 242,
+                    "singers": "M.M. Keeravani",
+                    "album": "Naan Ee",
+                    "yt_id": "9rKM8dqHvtk"
+                }
+            }
+        },
+        {
+            "slug": "lava_lava",
+            "canonical_title": "Lava Lava",
+            "approx_duration_sec": 234,
+            "versions": {
+                "telugu": {
+                    "title": "Lava Lava",
+                    "id": "6KP_hg0t",
+                    "duration_sec": 234,
+                    "singers": "M.M. Keeravani, Anuj Gurwara, Shivani",
+                    "album": "Eega",
+                    "yt_id": "b1MjBfLA4XE",
+                    "alt_yt_ids": [
+                        "E6M-_6LBxv8"
+                    ]
+                },
+                "hindi": {
+                    "title": "Lava Lava",
+                    "id": "lOAbPIkr",
+                    "duration_sec": 232,
+                    "singers": "Anuj Gurwara",
+                    "album": "Makkhi",
+                    "yt_id": "m1wj-ONBSDA"
+                },
+                "malayalam": {
+                    "title": "Laava",
+                    "id": "FoZ87_e1",
+                    "duration_sec": 231,
+                    "singers": "M.M. Keeravani, Achu",
+                    "album": "Eecha",
+                    "yt_id": "Oc-7aPuT0ig"
+                },
+                "tamil": {
+                    "title": "Lava Lava",
+                    "id": "",
+                    "duration_sec": 231,
+                    "singers": "M.M. Keeravani",
+                    "album": "Naan Ee",
+                    "yt_id": "Sps-o0wcnrs"
+                }
+            }
+        },
+        {
+            "slug": "ga_ee_ga_ee_ga_ee_remix",
+            "canonical_title": "Ga Ee Ga Ee Ga Ee (Remix)",
+            "approx_duration_sec": 260,
+            "versions": {
+                "telugu": {
+                    "title": "Ga Ee Ga Ee Ga Ee (Remix)",
+                    "id": "5aV1QfGv",
+                    "duration_sec": 260,
+                    "singers": "M.M. Keeravani, Deepu, Rahul Sipligunj, Sravana Bhargavi, Chaitra",
+                    "album": "Eega",
+                    "yt_id": "eToQtLP6jm0"
+                },
+                "hindi": {
+                    "title": "Naam Apun Ka Jaani (Remix By G. Jeevan Babu)",
+                    "id": "VlFOyoxP",
+                    "duration_sec": 259,
+                    "singers": "Deepu, Rahul Sipligunj",
+                    "album": "Makkhi",
+                    "yt_id": "g20Pt32KBrU"
+                },
+                "malayalam": {
+                    "title": "Eecha Eecha (Remix)",
+                    "id": "zyyJLpQ0",
+                    "duration_sec": 259,
+                    "singers": "M.M. Keeravani, K.G. Ranjith",
+                    "album": "Eecha",
+                    "yt_id": "E7cH4vraP_g"
+                },
+                "tamil": {
+                    "title": "Eedaa Eedaa Remix",
+                    "id": "",
+                    "duration_sec": 259,
+                    "singers": "M.M. Keeravani",
+                    "album": "Naan Ee",
+                    "yt_id": "o32hZ5cWw2Q"
+                }
+            }
+        },
+        {
+            "slug": "sapnon_ki_ek_duniya_hai",
+            "canonical_title": "Sapnon Ki Ek Duniya Hai",
+            "approx_duration_sec": 168,
+            "versions": {
+                "hindi": {
+                    "title": "Sapnon Ki Ek Duniya Hai",
+                    "id": "dh60110j",
+                    "duration_sec": 168,
+                    "singers": "Kaala Bhairava",
+                    "album": "Makkhi",
+                    "yt_id": "Nr1Ho1am3S0"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/6R8wSenjcaoiQS56qmOP7XhtfL5.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/pX7fn4EZrg2YFlV4GNMIfHDOQZ6.jpg"
+    }
 }

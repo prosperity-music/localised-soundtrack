@@ -7,6 +7,11 @@
                       "telugu",
                       "tamil"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/c6xFOO0i6eIAUWZpzXTlhdQ5KiO.jpg",
+                    "tv_position":  "center",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/1GhfRT7xrzp65ZnFt0wA60MlK69.jpg"
+                },
     "songs":  [
                   {
                       "slug":  "rama_rama",

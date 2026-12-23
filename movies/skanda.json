@@ -10,6 +10,11 @@
                       "tamil",
                       "telugu"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/5BMyIaxQJzKbARtryKTXazDYfbh.jpg",
+                    "tv_position":  "center",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/1pr6QETPbmxTwrK4lWobJtfJk7h.jpg"
+                },
     "songs":  [
                   {
                       "slug":  "main_peeche_peeche",

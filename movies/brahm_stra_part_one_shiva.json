@@ -1,302 +1,314 @@
-﻿{
-    "movie":  "Brahmāstra: Part One – Shiva",
-    "movie_slug":  "brahm_stra_part_one_shiva",
-    "year":  2022,
-    "music_director":  "Pritam",
-    "languages":  [
-                      "hindi",
-                      "telugu",
-                      "tamil",
-                      "kannada",
-                      "malayalam"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "kesariya",
-                      "canonical_title":  "Kesariya",
-                      "approx_duration_sec":  268,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Kesariya",
-                                                     "id":  "rjkrTnma",
-                                                     "duration_sec":  268,
-                                                     "singers":  "Pritam, Arijit Singh, Amitabh Bhattacharya",
-                                                     "album":  "Brahmastra",
-                                                     "yt_id":  "BddP6PYo2gs"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "deva_deva",
-                      "canonical_title":  "Deva Deva",
-                      "approx_duration_sec":  279,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Deva Deva",
-                                                     "id":  "L5fP3C94",
-                                                     "duration_sec":  279,
-                                                     "singers":  "Pritam, Arijit Singh, Amitabh Bhattacharya, Jonita Gandhi",
-                                                     "album":  "Brahmastra",
-                                                     "yt_id":  "mNuhKUOD_A0"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Deva Deva (Telugu)",
-                                                      "id":  "grcS7fzK",
-                                                      "duration_sec":  276,
-                                                      "singers":  "Pritam, Sreerama Chandra, Arijit Singh, Jonita Gandhi",
-                                                      "album":  "Brahmastra (Telugu)",
-                                                      "yt_id":  "CBmCiB9oODg"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Deva Deva (Tamil)",
-                                                     "id":  "3dIKGAZ3",
-                                                     "duration_sec":  276,
-                                                     "singers":  "Pritam, Sid Sriram, Arijit Singh, Jonita Gandhi",
-                                                     "album":  "Brahmastra (Tamil)",
-                                                     "yt_id":  "PoshQzX6s_w"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Deva Deva (Kannada)",
-                                                       "id":  "Lmnj-Y_l",
-                                                       "duration_sec":  276,
-                                                       "singers":  "Pritam, Sanjith Hegde, Arijit Singh, Jonita Gandhi",
-                                                       "album":  "Brahmastra (Kannada)",
-                                                       "yt_id":  "diuAWuvayws"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Deva Deva (Malayalam)",
-                                                         "id":  "0rUt15O-",
-                                                         "duration_sec":  276,
-                                                         "singers":  "Pritam, Hesham Abdul Wahab, Arijit Singh, Arya Dhayal",
-                                                         "album":  "Brahmastra (Malayalam)",
-                                                         "yt_id":  "oGn0sKtJcC4"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "dance_ka_bhoot",
-                      "canonical_title":  "Dance Ka Bhoot",
-                      "approx_duration_sec":  245,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Dance Ka Bhoot",
-                                                     "id":  "IpFsfoBC",
-                                                     "duration_sec":  245,
-                                                     "singers":  "Pritam, Arijit Singh, Amitabh Bhattacharya",
-                                                     "album":  "Brahmastra",
-                                                     "yt_id":  "xfMN4SpIxIA"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "rasiya",
-                      "canonical_title":  "Rasiya",
-                      "approx_duration_sec":  267,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Rasiya",
-                                                     "id":  "aQBswbAi",
-                                                     "duration_sec":  267,
-                                                     "singers":  "Pritam, Shreya Ghoshal, Tushar Joshi",
-                                                     "album":  "Brahmastra",
-                                                     "yt_id":  "ZIihoTi4pzI"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "shiva_theme",
-                      "canonical_title":  "Shiva Theme",
-                      "approx_duration_sec":  191,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Shiva Theme",
-                                                     "id":  "2bZMybwB",
-                                                     "duration_sec":  191,
-                                                     "singers":  "Pritam, Javed Ali",
-                                                     "album":  "Brahmastra",
-                                                     "yt_id":  "0gJyJRzKBBI"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kesariya_dance_mix",
-                      "canonical_title":  "Kesariya (Dance Mix)",
-                      "approx_duration_sec":  197,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Kesariya (Dance Mix)",
-                                                     "id":  "p-IVNEqy",
-                                                     "duration_sec":  197,
-                                                     "singers":  "Pritam, Shashwat Singh, Antara Mitra, Arijit Singh",
-                                                     "album":  "Brahmastra",
-                                                     "yt_id":  "wwVqYEF1tTg"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "deva_deva_film_version_ganpati_2026",
-                      "canonical_title":  "Deva Deva (Film Version Ganpati 2026)",
-                      "approx_duration_sec":  374,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Deva Deva (Film Version Ganpati 2026)",
-                                                     "id":  "TP5shuHc",
-                                                     "duration_sec":  374,
-                                                     "singers":  "Pritam, Arijit Singh, Jonita Gandhi, Amitabh Bhattacharya",
-                                                     "album":  "Brahmastra",
-                                                     "yt_id":  "mNuhKUOD_A0"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "rasiya_reprise",
-                      "canonical_title":  "Rasiya Reprise",
-                      "approx_duration_sec":  285,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Rasiya Reprise",
-                                                     "id":  "uUWMFZAS",
-                                                     "duration_sec":  285,
-                                                     "singers":  "Pritam, Arijit Singh, Amitabh Bhattacharya",
-                                                     "album":  "Brahmastra",
-                                                     "yt_id":  "aDOs442shYU"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "dev_theme",
-                      "canonical_title":  "Dev Theme",
-                      "approx_duration_sec":  174,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Dev Theme",
-                                                     "id":  "F1JcGEwv",
-                                                     "duration_sec":  174,
-                                                     "singers":  "Pritam, SlowCheeta",
-                                                     "album":  "Brahmastra",
-                                                     "yt_id":  "E2JWXoxsPkk"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kumkumala",
-                      "canonical_title":  "Kumkumala",
-                      "approx_duration_sec":  278,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Kumkumala",
-                                                      "id":  "gfZ4vKNM",
-                                                      "duration_sec":  278,
-                                                      "singers":  "Pritam, Sid Sriram, Chandra Bose",
-                                                      "album":  "Brahmastra (Telugu)",
-                                                      "yt_id":  "E4lQ7wHeoH0"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "allari_motha",
-                      "canonical_title":  "Allari Motha",
-                      "approx_duration_sec":  240,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Allari Motha",
-                                                      "id":  "Y0fSVwvP",
-                                                      "duration_sec":  240,
-                                                      "singers":  "Pritam, Nakash Aziz",
-                                                      "album":  "Brahmastra (Telugu)",
-                                                      "yt_id":  "yhb4DZCXcOg"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "theethiriyaai",
-                      "canonical_title":  "Theethiriyaai",
-                      "approx_duration_sec":  278,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Theethiriyaai",
-                                                     "id":  "OlSgfpkK",
-                                                     "duration_sec":  278,
-                                                     "singers":  "Pritam, Sid Sriram",
-                                                     "album":  "Brahmastra (Tamil)",
-                                                     "yt_id":  "GLCFJoKjXB0"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "dancela_bodha_yethuda",
-                      "canonical_title":  "Dancela Bodha Yethuda",
-                      "approx_duration_sec":  240,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Dancela Bodha Yethuda",
-                                                     "id":  "RmQ6rXLC",
-                                                     "duration_sec":  240,
-                                                     "singers":  "Pritam, Anirudh Ravichander",
-                                                     "album":  "Brahmastra (Tamil)",
-                                                     "yt_id":  "U2eNVYqJmIU"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kesariya_rangu",
-                      "canonical_title":  "Kesariya Rangu",
-                      "approx_duration_sec":  278,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Kesariya Rangu",
-                                                       "id":  "0xVIENY1",
-                                                       "duration_sec":  278,
-                                                       "singers":  "Pritam, Sanjith Hegde, Sid Sriram",
-                                                       "album":  "Brahmastra (Kannada)",
-                                                       "yt_id":  "C3KL01WaK_o"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "dancina_huchchu",
-                      "canonical_title":  "Dancina Huchchu",
-                      "approx_duration_sec":  240,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Dancina Huchchu",
-                                                       "id":  "svZpN4Ek",
-                                                       "duration_sec":  240,
-                                                       "singers":  "Pritam, Nakash Aziz",
-                                                       "album":  "Brahmastra (Kannada)",
-                                                       "yt_id":  "imwaU2_okHM"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "kunkumamaake",
-                      "canonical_title":  "Kunkumamaake",
-                      "approx_duration_sec":  278,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Kunkumamaake",
-                                                         "id":  "EjP05KH-",
-                                                         "duration_sec":  278,
-                                                         "singers":  "Pritam, Hesham Abdul Wahab, Sid Sriram",
-                                                         "album":  "Brahmastra (Malayalam)",
-                                                         "yt_id":  "hlnt3opKi-c"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "piri_ilaki_aadi",
-                      "canonical_title":  "Piri Ilaki Aadi",
-                      "approx_duration_sec":  240,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Piri Ilaki Aadi",
-                                                         "id":  "E7tja5cH",
-                                                         "duration_sec":  240,
-                                                         "singers":  "Pritam, Benny Dayal",
-                                                         "album":  "Brahmastra (Malayalam)",
-                                                         "yt_id":  "fb10E5YfNg4"
-                                                     }
-                                   }
-                  }
-              ]
+{
+    "movie": "Brahmāstra: Part One – Shiva",
+    "movie_slug": "brahm_stra_part_one_shiva",
+    "year": 2022,
+    "music_director": "Pritam",
+    "languages": [
+        "hindi",
+        "telugu",
+        "tamil",
+        "kannada",
+        "malayalam"
+    ],
+    "songs": [
+        {
+            "slug": "kesariya",
+            "canonical_title": "Kesariya",
+            "approx_duration_sec": 268,
+            "versions": {
+                "hindi": {
+                    "title": "Kesariya",
+                    "id": "rjkrTnma",
+                    "duration_sec": 268,
+                    "singers": "Pritam, Arijit Singh, Amitabh Bhattacharya",
+                    "album": "Brahmastra",
+                    "yt_id": "BddP6PYo2gs"
+                }
+            }
+        },
+        {
+            "slug": "deva_deva",
+            "canonical_title": "Deva Deva",
+            "approx_duration_sec": 279,
+            "versions": {
+                "hindi": {
+                    "title": "Deva Deva",
+                    "id": "L5fP3C94",
+                    "duration_sec": 279,
+                    "singers": "Pritam, Arijit Singh, Amitabh Bhattacharya, Jonita Gandhi",
+                    "album": "Brahmastra",
+                    "yt_id": "mNuhKUOD_A0"
+                },
+                "telugu": {
+                    "title": "Deva Deva (Telugu)",
+                    "id": "grcS7fzK",
+                    "duration_sec": 276,
+                    "singers": "Pritam, Sreerama Chandra, Arijit Singh, Jonita Gandhi",
+                    "album": "Brahmastra (Telugu)",
+                    "yt_id": "CBmCiB9oODg"
+                },
+                "tamil": {
+                    "title": "Deva Deva (Tamil)",
+                    "id": "3dIKGAZ3",
+                    "duration_sec": 276,
+                    "singers": "Pritam, Sid Sriram, Arijit Singh, Jonita Gandhi",
+                    "album": "Brahmastra (Tamil)",
+                    "yt_id": "PoshQzX6s_w"
+                },
+                "kannada": {
+                    "title": "Deva Deva (Kannada)",
+                    "id": "Lmnj-Y_l",
+                    "duration_sec": 276,
+                    "singers": "Pritam, Sanjith Hegde, Arijit Singh, Jonita Gandhi",
+                    "album": "Brahmastra (Kannada)",
+                    "yt_id": "diuAWuvayws"
+                },
+                "malayalam": {
+                    "title": "Deva Deva (Malayalam)",
+                    "id": "0rUt15O-",
+                    "duration_sec": 276,
+                    "singers": "Pritam, Hesham Abdul Wahab, Arijit Singh, Arya Dhayal",
+                    "album": "Brahmastra (Malayalam)",
+                    "yt_id": "oGn0sKtJcC4"
+                }
+            }
+        },
+        {
+            "slug": "dance_ka_bhoot",
+            "canonical_title": "Dance Ka Bhoot",
+            "approx_duration_sec": 245,
+            "versions": {
+                "hindi": {
+                    "title": "Dance Ka Bhoot",
+                    "id": "IpFsfoBC",
+                    "duration_sec": 245,
+                    "singers": "Pritam, Arijit Singh, Amitabh Bhattacharya",
+                    "album": "Brahmastra",
+                    "yt_id": "xfMN4SpIxIA"
+                }
+            }
+        },
+        {
+            "slug": "rasiya",
+            "canonical_title": "Rasiya",
+            "approx_duration_sec": 267,
+            "versions": {
+                "hindi": {
+                    "title": "Rasiya",
+                    "id": "aQBswbAi",
+                    "duration_sec": 267,
+                    "singers": "Pritam, Shreya Ghoshal, Tushar Joshi",
+                    "album": "Brahmastra",
+                    "yt_id": "ZIihoTi4pzI"
+                }
+            }
+        },
+        {
+            "slug": "shiva_theme",
+            "canonical_title": "Shiva Theme",
+            "approx_duration_sec": 191,
+            "versions": {
+                "hindi": {
+                    "title": "Shiva Theme",
+                    "id": "2bZMybwB",
+                    "duration_sec": 191,
+                    "singers": "Pritam, Javed Ali",
+                    "album": "Brahmastra",
+                    "yt_id": "0gJyJRzKBBI"
+                }
+            }
+        },
+        {
+            "slug": "kesariya_dance_mix",
+            "canonical_title": "Kesariya (Dance Mix)",
+            "approx_duration_sec": 197,
+            "versions": {
+                "hindi": {
+                    "title": "Kesariya (Dance Mix)",
+                    "id": "p-IVNEqy",
+                    "duration_sec": 197,
+                    "singers": "Pritam, Shashwat Singh, Antara Mitra, Arijit Singh",
+                    "album": "Brahmastra",
+                    "yt_id": "wwVqYEF1tTg"
+                }
+            }
+        },
+        {
+            "slug": "deva_deva_film_version_ganpati_2026",
+            "canonical_title": "Deva Deva (Film Version Ganpati 2026)",
+            "approx_duration_sec": 374,
+            "versions": {
+                "hindi": {
+                    "title": "Deva Deva (Film Version Ganpati 2026)",
+                    "id": "TP5shuHc",
+                    "duration_sec": 374,
+                    "singers": "Pritam, Arijit Singh, Jonita Gandhi, Amitabh Bhattacharya",
+                    "album": "Brahmastra",
+                    "yt_id": "mNuhKUOD_A0"
+                }
+            }
+        },
+        {
+            "slug": "rasiya_reprise",
+            "canonical_title": "Rasiya Reprise",
+            "approx_duration_sec": 285,
+            "versions": {
+                "hindi": {
+                    "title": "Rasiya Reprise",
+                    "id": "uUWMFZAS",
+                    "duration_sec": 285,
+                    "singers": "Pritam, Arijit Singh, Amitabh Bhattacharya",
+                    "album": "Brahmastra",
+                    "yt_id": "aDOs442shYU"
+                }
+            }
+        },
+        {
+            "slug": "dev_theme",
+            "canonical_title": "Dev Theme",
+            "approx_duration_sec": 174,
+            "versions": {
+                "hindi": {
+                    "title": "Dev Theme",
+                    "id": "F1JcGEwv",
+                    "duration_sec": 174,
+                    "singers": "Pritam, SlowCheeta",
+                    "album": "Brahmastra",
+                    "yt_id": "E2JWXoxsPkk"
+                }
+            }
+        },
+        {
+            "slug": "kumkumala",
+            "canonical_title": "Kumkumala",
+            "approx_duration_sec": 278,
+            "versions": {
+                "telugu": {
+                    "title": "Kumkumala",
+                    "id": "gfZ4vKNM",
+                    "duration_sec": 278,
+                    "singers": "Pritam, Sid Sriram, Chandra Bose",
+                    "album": "Brahmastra (Telugu)",
+                    "yt_id": "E4lQ7wHeoH0"
+                }
+            }
+        },
+        {
+            "slug": "allari_motha",
+            "canonical_title": "Allari Motha",
+            "approx_duration_sec": 240,
+            "versions": {
+                "telugu": {
+                    "title": "Allari Motha",
+                    "id": "Y0fSVwvP",
+                    "duration_sec": 240,
+                    "singers": "Pritam, Nakash Aziz",
+                    "album": "Brahmastra (Telugu)",
+                    "yt_id": "yhb4DZCXcOg"
+                }
+            }
+        },
+        {
+            "slug": "theethiriyaai",
+            "canonical_title": "Theethiriyaai",
+            "approx_duration_sec": 278,
+            "versions": {
+                "tamil": {
+                    "title": "Theethiriyaai",
+                    "id": "OlSgfpkK",
+                    "duration_sec": 278,
+                    "singers": "Pritam, Sid Sriram",
+                    "album": "Brahmastra (Tamil)",
+                    "yt_id": "GLCFJoKjXB0"
+                }
+            }
+        },
+        {
+            "slug": "dancela_bodha_yethuda",
+            "canonical_title": "Dancela Bodha Yethuda",
+            "approx_duration_sec": 240,
+            "versions": {
+                "tamil": {
+                    "title": "Dancela Bodha Yethuda",
+                    "id": "RmQ6rXLC",
+                    "duration_sec": 240,
+                    "singers": "Pritam, Anirudh Ravichander",
+                    "album": "Brahmastra (Tamil)",
+                    "yt_id": "U2eNVYqJmIU"
+                }
+            }
+        },
+        {
+            "slug": "kesariya_rangu",
+            "canonical_title": "Kesariya Rangu",
+            "approx_duration_sec": 278,
+            "versions": {
+                "kannada": {
+                    "title": "Kesariya Rangu",
+                    "id": "0xVIENY1",
+                    "duration_sec": 278,
+                    "singers": "Pritam, Sanjith Hegde, Sid Sriram",
+                    "album": "Brahmastra (Kannada)",
+                    "yt_id": "C3KL01WaK_o"
+                }
+            }
+        },
+        {
+            "slug": "dancina_huchchu",
+            "canonical_title": "Dancina Huchchu",
+            "approx_duration_sec": 240,
+            "versions": {
+                "kannada": {
+                    "title": "Dancina Huchchu",
+                    "id": "svZpN4Ek",
+                    "duration_sec": 240,
+                    "singers": "Pritam, Nakash Aziz",
+                    "album": "Brahmastra (Kannada)",
+                    "yt_id": "imwaU2_okHM"
+                }
+            }
+        },
+        {
+            "slug": "kunkumamaake",
+            "canonical_title": "Kunkumamaake",
+            "approx_duration_sec": 278,
+            "versions": {
+                "malayalam": {
+                    "title": "Kunkumamaake",
+                    "id": "EjP05KH-",
+                    "duration_sec": 278,
+                    "singers": "Pritam, Hesham Abdul Wahab, Sid Sriram",
+                    "album": "Brahmastra (Malayalam)",
+                    "yt_id": "hlnt3opKi-c"
+                }
+            }
+        },
+        {
+            "slug": "piri_ilaki_aadi",
+            "canonical_title": "Piri Ilaki Aadi",
+            "approx_duration_sec": 240,
+            "versions": {
+                "malayalam": {
+                    "title": "Piri Ilaki Aadi",
+                    "id": "E7tja5cH",
+                    "duration_sec": 240,
+                    "singers": "Pritam, Benny Dayal",
+                    "album": "Brahmastra (Malayalam)",
+                    "yt_id": "fb10E5YfNg4"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/syURdedVIyLKkDg2nrXM5XWvYSC.jpg",
+        "tv_position": "right",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/hhZIAirjM8kIEhx0azJesRW2lko.jpg",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/hhZIAirjM8kIEhx0azJesRW2lko.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/p54hP30TjSODMKRkvNJblFGQ8w4.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/x61qdvHIsr9U53FwoLVDQqAGur0.jpg",
+            "kannada": "https://image.tmdb.org/t/p/original/x61qdvHIsr9U53FwoLVDQqAGur0.jpg",
+            "malayalam": "https://image.tmdb.org/t/p/original/x61qdvHIsr9U53FwoLVDQqAGur0.jpg"
+        }
+    }
 }

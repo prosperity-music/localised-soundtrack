@@ -1,648 +1,659 @@
 {
-    "movie":  "Jailer 2",
-    "movie_slug":  "jailer_2",
-    "year":  2026,
-    "music_director":  "Anirudh Ravichander",
-    "languages":  [
-                      "hindi",
-                      "kannada",
-                      "malayalam",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "ala_bolelo",
-                      "canonical_title":  "Ala Bolelo",
-                      "approx_duration_sec":  240,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Ala Bolelo",
-                                                     "id":  "sacKgVcm",
-                                                     "alt_ids":  [
-                                                                     "M-4aspTU"
-                                                                 ],
-                                                     "duration_sec":  240,
-                                                     "singers":  "Anirudh Ravichander, Ritesh G Rao, Deepthi Suresh",
-                                                     "album":  "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "2u6hWYH1qmU",
-                                                     "alt_yt_ids":  [
-                                                                        "G0JLu2ziTLA"
-                                                                    ]
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Ala Bolelo",
-                                                       "id":  "tfz1SCfH",
-                                                       "duration_sec":  240,
-                                                       "singers":  "Anirudh Ravichander, Deepthi Suresh, Nagarjun Sharma",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "hd2dRrIDT0Y"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Ala Bolelo",
-                                                         "id":  "Mmn5SVwh",
-                                                         "duration_sec":  240,
-                                                         "singers":  "Anirudh Ravichander, Deepthi Suresh, Deepak Ram",
-                                                         "album":  "Jailer 2",
-                                                         "yt_id":  "yxcDQ_NNSJA"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Ala Bolelo",
-                                                     "id":  "ofkIhrUs",
-                                                     "alt_ids":  [
-                                                                     "3h6F8ui8"
-                                                                 ],
-                                                     "duration_sec":  240,
-                                                     "singers":  "Anirudh Ravichander, Arunraja Kamaraj",
-                                                     "album":  "Jailer 2",
-                                                     "yt_id":  "fJfLObwjno0",
-                                                     "alt_yt_ids":  [
-                                                                        "KCMCPsUpD3w"
-                                                                    ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Ala Bolelo",
-                                                      "id":  "tlGEeeYS",
-                                                      "alt_ids":  [
-                                                                      "-D0EECa0"
-                                                                  ],
-                                                      "duration_sec":  240,
-                                                      "singers":  "Anirudh Ravichander, Deepthi Suresh, Srinivasa Mouli",
-                                                      "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "n5bs_B-BFsI",
-                                                      "alt_yt_ids":  [
-                                                                         "U9YLuVV61Qc"
-                                                                     ]
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "one_sun_one_moon",
-                      "canonical_title":  "One Sun One Moon",
-                      "approx_duration_sec":  217,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "One Sun One Moon",
-                                                     "id":  "fiDqRmfG",
-                                                     "duration_sec":  217,
-                                                     "singers":  "Anirudh Ravichander, Inno Genga, M.S Krsna, Heisenberg, Ritesh G Rao",
-                                                     "album":  "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "BRlF4LEc_f4",
-                                                     "alt_yt_ids":  [
-                                                                        "F4oJfL34EmQ"
-                                                                    ],
-                                                     "alt_ids":  [
-                                                                     "KJiREtDk"
-                                                                 ]
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "One Sun One Moon",
-                                                       "id":  "QIaaAomj",
-                                                       "duration_sec":  217,
-                                                       "singers":  "Anirudh Ravichander, Inno Genga, M.S Krsna",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "se2DOdP0ht4"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "One Sun One Moon",
-                                                         "id":  "C-Tu1wjR",
-                                                         "duration_sec":  217,
-                                                         "singers":  "Anirudh Ravichander, Inno Genga, M.S Krsna, Deepak Ram",
-                                                         "album":  "Jailer 2",
-                                                         "yt_id":  "I7EifhkNsNE"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "One Sun One Moon",
-                                                     "id":  "bWAryKJA",
-                                                     "duration_sec":  217,
-                                                     "singers":  "Anirudh Ravichander, Super Subu, M.S Krsna, Heisenberg",
-                                                     "album":  "Jailer 2",
-                                                     "yt_id":  "kH0AWxsE7rI",
-                                                     "alt_yt_ids":  [
-                                                                        "Achx9QyD13E"
-                                                                    ],
-                                                     "alt_ids":  [
-                                                                     "GGqUD2RU"
-                                                                 ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "One Sun One Moon",
-                                                      "id":  "wgTxdDWv",
-                                                      "duration_sec":  217,
-                                                      "singers":  "Anirudh Ravichander, Inno Genga, M.S Krsna, Heisenberg, Bhaskara Bhatla",
-                                                      "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "pZbikrLYelM",
-                                                      "alt_yt_ids":  [
-                                                                         "-xoVniQbg1Q"
-                                                                     ],
-                                                      "alt_ids":  [
-                                                                      "aZtaN2FJ"
-                                                                  ]
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "beete_lamhe",
-                      "canonical_title":  "Beete Lamhe",
-                      "approx_duration_sec":  264,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Beete Lamhe",
-                                                     "id":  "GfM7fhnN",
-                                                     "duration_sec":  264,
-                                                     "singers":  "Anirudh Ravichander, Shankar Mahadevan, Ritesh G Rao",
-                                                     "album":  "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "mhi0Wz7oRBw"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Kannu Annuva",
-                                                       "id":  "h2nMuD_r",
-                                                       "duration_sec":  264,
-                                                       "singers":  "Anirudh Ravichander, Swaraag Keerthan",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "vtrme3PgCbY"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Poya Kalame",
-                                                         "id":  "f0WgpoLv",
-                                                         "duration_sec":  264,
-                                                         "singers":  "Anirudh Ravichander, Swaraag Keerthan, Deepak Ram",
-                                                         "album":  "Jailer 2",
-                                                         "yt_id":  "usZ2zUS1Oes"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Netru Ponavai",
-                                                     "id":  "jO2Y5xny",
-                                                     "duration_sec":  264,
-                                                     "singers":  "Anirudh Ravichander, Shankar Mahadevan, Vignesh Shivan",
-                                                     "album":  "Jailer 2",
-                                                     "yt_id":  "LMS-DT9frh0"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Marichipo",
-                                                      "id":  "vA_8C-ON",
-                                                      "duration_sec":  264,
-                                                      "singers":  "Anirudh Ravichander, Shankar Mahadevan, Krishna Kanth",
-                                                      "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "Yx3aC86vGow"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "dada_giri",
-                      "canonical_title":  "Dada Giri",
-                      "approx_duration_sec":  152,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Dada Giri",
-                                                     "id":  "iF06gyq7",
-                                                     "duration_sec":  152,
-                                                     "singers":  "Anirudh Ravichander, 100RBH",
-                                                     "album":  "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "b_W3THFdzm0"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Beda Mari",
-                                                       "id":  "8KewNqA9",
-                                                       "duration_sec":  152,
-                                                       "singers":  "Anirudh Ravichander, Asura",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "-jpl7n39GCg"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Veramaari",
-                                                         "id":  "uBOWLW7w",
-                                                         "duration_sec":  152,
-                                                         "singers":  "Anirudh Ravichander, Arjun Vijay, Deepak Ram",
-                                                         "album":  "Jailer 2",
-                                                         "yt_id":  "QLPvcoHzhh8"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Veramaari",
-                                                     "id":  "XCgP1cik",
-                                                     "duration_sec":  152,
-                                                     "singers":  "Anirudh Ravichander, Thamizh Aadhavan",
-                                                     "album":  "Jailer 2",
-                                                     "yt_id":  "JW7w654vDHA"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Dhadha Giri",
-                                                      "id":  "A7T0r8Fj",
-                                                      "duration_sec":  152,
-                                                      "singers":  "Anirudh Ravichander, Asura",
-                                                      "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "oJ3RskTv1sM"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "jailer_2_theme",
-                      "canonical_title":  "Jailer 2 Theme",
-                      "approx_duration_sec":  107,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Jailer 2 Theme",
-                                                     "id":  "MosrxAFz",
-                                                     "duration_sec":  107,
-                                                     "singers":  "Anirudh Ravichander, Inno Genga, M.S Krsna, Ritesh G Rao",
-                                                     "album":  "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "VEcJZNSaRsQ"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Jailer 2 Theme",
-                                                       "id":  "ayAVh5Lp",
-                                                       "duration_sec":  107,
-                                                       "singers":  "Anirudh Ravichander, M.S Krsna",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "FOjRY3UJn7M"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Jailer 2 Theme",
-                                                         "id":  "PX7DY7Qp",
-                                                         "duration_sec":  107,
-                                                         "singers":  "Anirudh Ravichander, M.S Krsna, Deepak Ram",
-                                                         "album":  "Jailer 2",
-                                                         "yt_id":  "pdHtjPYg5G0"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Jailer 2 Theme",
-                                                     "id":  "iRFJJeqr",
-                                                     "duration_sec":  107,
-                                                     "singers":  "Anirudh Ravichander, M.S Krsna, Super Subu",
-                                                     "album":  "Jailer 2",
-                                                     "yt_id":  "u-FGA9AiTNk"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Jailer 2 Theme",
-                                                      "id":  "TqtWNCyB",
-                                                      "duration_sec":  107,
-                                                      "singers":  "Anirudh Ravichander, Inno Genga, M.S Krsna, Bhaskara Bhatla",
-                                                      "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "pfnPzEagVyY"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "bindaas",
-                      "canonical_title":  "Bindaas",
-                      "approx_duration_sec":  254,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Bindaas",
-                                                     "id":  "iG3NVf3w",
-                                                     "duration_sec":  254,
-                                                     "singers":  "Madhubanti Bagchi, Anirudh Ravichander, Ritesh G Rao",
-                                                     "album":  "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "8Qxf5IVok-I",
-                                                     "alt_yt_ids":  [
-                                                                        "5B1sJybYMcU"
-                                                                    ],
-                                                     "alt_ids":  [
-                                                                     "ym37oHbZ"
-                                                                 ]
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Bindaas",
-                                                       "id":  "4M_ILvKH",
-                                                       "duration_sec":  254,
-                                                       "singers":  "Anirudh Ravichander, Deepthi Suresh, Nagarjun Sharma",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "1uMQjN7PQew"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Bindaas",
-                                                         "id":  "MbSeekWj",
-                                                         "duration_sec":  254,
-                                                         "singers":  "Anirudh Ravichander, Deepthi Suresh, Deepak Ram",
-                                                         "album":  "Jailer 2",
-                                                         "yt_id":  "vW25e7ZlqVs"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Bindaas",
-                                                     "id":  "JPJ6pL-U",
-                                                     "duration_sec":  254,
-                                                     "singers":  "Deepthi Suresh, Anirudh Ravichander, Super Subu",
-                                                     "album":  "Jailer 2",
-                                                     "yt_id":  "TKV9C7xa8CA",
-                                                     "alt_yt_ids":  [
-                                                                        "4fJRk-5ENmU"
-                                                                    ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Bindaas",
-                                                      "id":  "tKdiv47J",
-                                                      "duration_sec":  254,
-                                                      "singers":  "Deepthi Suresh, Anirudh Ravichander, Srinivasa Mouli",
-                                                      "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "veKfUUOWMtI",
-                                                      "alt_yt_ids":  [
-                                                                         "m4xMTll2QSA"
-                                                                     ],
-                                                      "alt_ids":  [
-                                                                      "fz3kVu89"
-                                                                  ]
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "pathhar_ya_ret",
-                      "canonical_title":  "Pathhar Ya Ret",
-                      "approx_duration_sec":  160,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Pathhar Ya Ret",
-                                                     "id":  "c21qvfgZ",
-                                                     "duration_sec":  160,
-                                                     "singers":  "Anirudh Ravichander, 100RBH",
-                                                     "album":  "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "C6aPmKYxlJw"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Jilla Jitaango",
-                                                       "id":  "EQzn5R_o",
-                                                       "duration_sec":  160,
-                                                       "singers":  "Asura, Anirudh Ravichander",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "jAXZo8IMzeA"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Killadi Gang",
-                                                         "id":  "tunXQb-0",
-                                                         "duration_sec":  160,
-                                                         "singers":  "Anirudh Ravichander, Arjun Vijay, Deepak Ram",
-                                                         "album":  "Jailer 2",
-                                                         "yt_id":  "NSmSFTkQyWY"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Putaapu Gang",
-                                                     "id":  "_C23SgA9",
-                                                     "duration_sec":  160,
-                                                     "singers":  "Anirudh Ravichander, Thamizh Aadhavan",
-                                                     "album":  "Jailer 2",
-                                                     "yt_id":  "t8Udy3Qm7LI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Allam Bellam Po",
-                                                      "id":  "lxJLew7z",
-                                                      "duration_sec":  160,
-                                                      "singers":  "Anirudh Ravichander, Asura",
-                                                      "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "rnAaDqA9QL4"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "shaitaan",
-                      "canonical_title":  "Shaitaan",
-                      "approx_duration_sec":  175,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Shaitaan",
-                                                     "id":  "zzqpVj8j",
-                                                     "duration_sec":  175,
-                                                     "singers":  "Anirudh Ravichander, Romy, Raqueeb Alam, Super Subu",
-                                                     "album":  "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "B_ijTxtps-c"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Shaitaan",
-                                                       "id":  "aWd-0dKC",
-                                                       "duration_sec":  175,
-                                                       "singers":  "Anirudh Ravichander, Vinayak",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "YZniIWRMavo"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Shaitaan",
-                                                         "id":  "CPprcWD8",
-                                                         "duration_sec":  175,
-                                                         "singers":  "Anirudh Ravichander, Vinayak, Super Subu, Deepak Ram",
-                                                         "album":  "Jailer 2",
-                                                         "yt_id":  "9oNieKbpopc"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Shaitaan",
-                                                     "id":  "9LT1Sk4o",
-                                                     "duration_sec":  175,
-                                                     "singers":  "Anirudh Ravichander, Romy, Vivek, Super Subu",
-                                                     "album":  "Jailer 2",
-                                                     "yt_id":  "WYiHfQW6s20"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Shaitaan",
-                                                      "id":  "wsQZK6Zm",
-                                                      "duration_sec":  175,
-                                                      "singers":  "Anirudh Ravichander, Romy, Rambabu Gosala",
-                                                      "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "ka2k-6BOaRg"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "one_name",
-                      "canonical_title":  "One Name",
-                      "approx_duration_sec":  204,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "One Name",
-                                                     "id":  "fLJ8wajt",
-                                                     "duration_sec":  204,
-                                                     "singers":  "J.V. Sudhanshu, Saatvik G Rao, Lakshmi Meghana",
-                                                     "album":  "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "rCuWpcLxiE8",
-                                                     "alt_yt_ids":  [
-                                                                        "jYgJED7J_XI"
-                                                                    ],
-                                                     "alt_ids":  [
-                                                                     "uIhS5yOi"
-                                                                 ]
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "One Name",
-                                                       "id":  "J76xNyrZ",
-                                                       "duration_sec":  204,
-                                                       "singers":  "Anirudh Ravichander, Sri Krishna, Nanda Kishore, Sahithi Chaganti",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "aDZoefnkqc0"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "One Name",
-                                                         "id":  "0i2HitPV",
-                                                         "duration_sec":  204,
-                                                         "singers":  "Anirudh Ravichander, Arun Kaundinya, Arjun Vijay, Sahithi Chaganti",
-                                                         "album":  "Jailer 2",
-                                                         "yt_id":  "B_TmD9l4bns"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "One Name",
-                                                     "id":  "3-acMgK2",
-                                                     "duration_sec":  204,
-                                                     "singers":  "Anirudh Ravichander, Super Subu",
-                                                     "album":  "Jailer 2",
-                                                     "yt_id":  "mRwT54HKuxw",
-                                                     "alt_yt_ids":  [
-                                                                        "MUIzn5TAkXE"
-                                                                    ],
-                                                     "alt_ids":  [
-                                                                     "MR9vBb1t"
-                                                                 ]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "One Name",
-                                                      "id":  "HjW1YjSe",
-                                                      "duration_sec":  204,
-                                                      "singers":  "Anirudh Ravichander, Srinivasa Mouli, Bhaskara Bhatla, Sri Krishna, Arun Kaundinya, Sahithi Chaganti",
-                                                      "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "tWqLGeU9wBk",
-                                                      "alt_yt_ids":  [
-                                                                         "hI9DPsd4Nfk"
-                                                                     ],
-                                                      "alt_ids":  [
-                                                                      "ftbKeeZs"
-                                                                  ]
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "dileep_theme_instrumental",
-                      "canonical_title":  "Dileep Theme (Instrumental)",
-                      "approx_duration_sec":  72,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Dileep Theme (Instrumental)",
-                                                     "id":  "6W3HbxNf",
-                                                     "duration_sec":  72,
-                                                     "singers":  "Anirudh Ravichander",
-                                                     "album":  "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "L6wGZOysrDs"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Dileep Theme (Instrumental)",
-                                                       "id":  "-YNZ6XR5",
-                                                       "duration_sec":  72,
-                                                       "singers":  "Anirudh Ravichander",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "HbAhD3ZRhyk"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Dileep Theme (Instrumental)",
-                                                         "id":  "3iUaqFtV",
-                                                         "duration_sec":  72,
-                                                         "singers":  "Anirudh Ravichander",
-                                                         "album":  "Jailer 2",
-                                                         "yt_id":  "Hyc8hkm05-c"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Dileep Theme (Instrumental)",
-                                                     "id":  "312ev1Dx",
-                                                     "duration_sec":  72,
-                                                     "singers":  "Anirudh Ravichander",
-                                                     "album":  "Jailer 2",
-                                                     "yt_id":  "vGZYZN5VL8Y"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Dileep Theme (Instrumental)",
-                                                      "id":  "ODNkVC3U",
-                                                      "duration_sec":  72,
-                                                      "singers":  "Anirudh Ravichander",
-                                                      "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "tUJ7V8yHJzg"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "dil_haareya",
-                      "canonical_title":  "Dil Haareya",
-                      "approx_duration_sec":  178,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Dil Haareya",
-                                                     "id":  "7Yj2cTJ8",
-                                                     "duration_sec":  178,
-                                                     "singers":  "Anirudh Ravichander, Ritesh G Rao",
-                                                     "album":  "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "KqQGAHL5i7c"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Dil Haareya",
-                                                       "id":  "csOef2-o",
-                                                       "duration_sec":  178,
-                                                       "singers":  "Anirudh Ravichander, Ritesh G Rao",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "f-S2SV2_HOo"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Dil Haareya",
-                                                         "id":  "TuiR32Pa",
-                                                         "duration_sec":  178,
-                                                         "singers":  "Ritesh G Rao, Anirudh Ravichander",
-                                                         "album":  "Jailer 2",
-                                                         "yt_id":  "psHWC9HvpLs"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Dil Haareya",
-                                                     "id":  "VqA5yK2a",
-                                                     "duration_sec":  178,
-                                                     "singers":  "Anirudh Ravichander, Ritesh G Rao",
-                                                     "album":  "Jailer 2",
-                                                     "yt_id":  "O9wpgvUwpGQ"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Dil Haareya",
-                                                      "id":  "6Fjt6Va_",
-                                                      "duration_sec":  178,
-                                                      "singers":  "Anirudh Ravichander, Ritesh G Rao",
-                                                      "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "sR1Naj8AEz4"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "hukum_reloaded",
-                      "canonical_title":  "Hukum Reloaded",
-                      "approx_duration_sec":  91,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Hukum Reloaded",
-                                                     "id":  "QvwKZZzL",
-                                                     "duration_sec":  91,
-                                                     "singers":  "Anirudh Ravichander, Raqueeb Alam, Ritesh G Rao",
-                                                     "album":  "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "48l3bwiX3Ow"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Hukum Reloaded",
-                                                       "id":  "8g23Cf02",
-                                                       "duration_sec":  94,
-                                                       "singers":  "Anirudh Ravichander, Lokeshwar Edara",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "YQfumgN4_E4"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Hukum Reloaded",
-                                                         "id":  "4gRNmaJx",
-                                                         "duration_sec":  94,
-                                                         "singers":  "Anirudh Ravichander, Arjun Vijay, Deepak Ram",
-                                                         "album":  "Jailer 2",
-                                                         "yt_id":  "rhkQndrxmQ8"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Hukum Reloaded",
-                                                     "id":  "haBhsw5G",
-                                                     "duration_sec":  94,
-                                                     "singers":  "Anirudh Ravichander, Super Subu",
-                                                     "album":  "Jailer 2",
-                                                     "yt_id":  "GyaKR1ax_Pw"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Hukum Reloaded",
-                                                      "id":  "dVctPtvH",
-                                                      "duration_sec":  91,
-                                                      "singers":  "Anirudh Ravichander, Bhaskara Bhatla, Dinker kalvala",
-                                                      "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "5HlLyntxvh0"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Jailer 2",
+    "movie_slug": "jailer_2",
+    "year": 2026,
+    "music_director": "Anirudh Ravichander",
+    "languages": [
+        "hindi",
+        "kannada",
+        "malayalam",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "ala_bolelo",
+            "canonical_title": "Ala Bolelo",
+            "approx_duration_sec": 240,
+            "versions": {
+                "hindi": {
+                    "title": "Ala Bolelo",
+                    "id": "sacKgVcm",
+                    "alt_ids": [
+                        "M-4aspTU"
+                    ],
+                    "duration_sec": 240,
+                    "singers": "Anirudh Ravichander, Ritesh G Rao, Deepthi Suresh",
+                    "album": "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "2u6hWYH1qmU",
+                    "alt_yt_ids": [
+                        "G0JLu2ziTLA"
+                    ]
+                },
+                "kannada": {
+                    "title": "Ala Bolelo",
+                    "id": "tfz1SCfH",
+                    "duration_sec": 240,
+                    "singers": "Anirudh Ravichander, Deepthi Suresh, Nagarjun Sharma",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "hd2dRrIDT0Y"
+                },
+                "malayalam": {
+                    "title": "Ala Bolelo",
+                    "id": "Mmn5SVwh",
+                    "duration_sec": 240,
+                    "singers": "Anirudh Ravichander, Deepthi Suresh, Deepak Ram",
+                    "album": "Jailer 2",
+                    "yt_id": "yxcDQ_NNSJA"
+                },
+                "tamil": {
+                    "title": "Ala Bolelo",
+                    "id": "ofkIhrUs",
+                    "alt_ids": [
+                        "3h6F8ui8"
+                    ],
+                    "duration_sec": 240,
+                    "singers": "Anirudh Ravichander, Arunraja Kamaraj",
+                    "album": "Jailer 2",
+                    "yt_id": "fJfLObwjno0",
+                    "alt_yt_ids": [
+                        "KCMCPsUpD3w"
+                    ]
+                },
+                "telugu": {
+                    "title": "Ala Bolelo",
+                    "id": "tlGEeeYS",
+                    "alt_ids": [
+                        "-D0EECa0"
+                    ],
+                    "duration_sec": 240,
+                    "singers": "Anirudh Ravichander, Deepthi Suresh, Srinivasa Mouli",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "n5bs_B-BFsI",
+                    "alt_yt_ids": [
+                        "U9YLuVV61Qc"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "one_sun_one_moon",
+            "canonical_title": "One Sun One Moon",
+            "approx_duration_sec": 217,
+            "versions": {
+                "hindi": {
+                    "title": "One Sun One Moon",
+                    "id": "fiDqRmfG",
+                    "duration_sec": 217,
+                    "singers": "Anirudh Ravichander, Inno Genga, M.S Krsna, Heisenberg, Ritesh G Rao",
+                    "album": "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "BRlF4LEc_f4",
+                    "alt_yt_ids": [
+                        "F4oJfL34EmQ"
+                    ],
+                    "alt_ids": [
+                        "KJiREtDk"
+                    ]
+                },
+                "kannada": {
+                    "title": "One Sun One Moon",
+                    "id": "QIaaAomj",
+                    "duration_sec": 217,
+                    "singers": "Anirudh Ravichander, Inno Genga, M.S Krsna",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "se2DOdP0ht4"
+                },
+                "malayalam": {
+                    "title": "One Sun One Moon",
+                    "id": "C-Tu1wjR",
+                    "duration_sec": 217,
+                    "singers": "Anirudh Ravichander, Inno Genga, M.S Krsna, Deepak Ram",
+                    "album": "Jailer 2",
+                    "yt_id": "I7EifhkNsNE"
+                },
+                "tamil": {
+                    "title": "One Sun One Moon",
+                    "id": "bWAryKJA",
+                    "duration_sec": 217,
+                    "singers": "Anirudh Ravichander, Super Subu, M.S Krsna, Heisenberg",
+                    "album": "Jailer 2",
+                    "yt_id": "kH0AWxsE7rI",
+                    "alt_yt_ids": [
+                        "Achx9QyD13E"
+                    ],
+                    "alt_ids": [
+                        "GGqUD2RU"
+                    ]
+                },
+                "telugu": {
+                    "title": "One Sun One Moon",
+                    "id": "wgTxdDWv",
+                    "duration_sec": 217,
+                    "singers": "Anirudh Ravichander, Inno Genga, M.S Krsna, Heisenberg, Bhaskara Bhatla",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "pZbikrLYelM",
+                    "alt_yt_ids": [
+                        "-xoVniQbg1Q"
+                    ],
+                    "alt_ids": [
+                        "aZtaN2FJ"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "beete_lamhe",
+            "canonical_title": "Beete Lamhe",
+            "approx_duration_sec": 264,
+            "versions": {
+                "hindi": {
+                    "title": "Beete Lamhe",
+                    "id": "GfM7fhnN",
+                    "duration_sec": 264,
+                    "singers": "Anirudh Ravichander, Shankar Mahadevan, Ritesh G Rao",
+                    "album": "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "mhi0Wz7oRBw"
+                },
+                "kannada": {
+                    "title": "Kannu Annuva",
+                    "id": "h2nMuD_r",
+                    "duration_sec": 264,
+                    "singers": "Anirudh Ravichander, Swaraag Keerthan",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "vtrme3PgCbY"
+                },
+                "malayalam": {
+                    "title": "Poya Kalame",
+                    "id": "f0WgpoLv",
+                    "duration_sec": 264,
+                    "singers": "Anirudh Ravichander, Swaraag Keerthan, Deepak Ram",
+                    "album": "Jailer 2",
+                    "yt_id": "usZ2zUS1Oes"
+                },
+                "tamil": {
+                    "title": "Netru Ponavai",
+                    "id": "jO2Y5xny",
+                    "duration_sec": 264,
+                    "singers": "Anirudh Ravichander, Shankar Mahadevan, Vignesh Shivan",
+                    "album": "Jailer 2",
+                    "yt_id": "LMS-DT9frh0"
+                },
+                "telugu": {
+                    "title": "Marichipo",
+                    "id": "vA_8C-ON",
+                    "duration_sec": 264,
+                    "singers": "Anirudh Ravichander, Shankar Mahadevan, Krishna Kanth",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "Yx3aC86vGow"
+                }
+            }
+        },
+        {
+            "slug": "dada_giri",
+            "canonical_title": "Dada Giri",
+            "approx_duration_sec": 152,
+            "versions": {
+                "hindi": {
+                    "title": "Dada Giri",
+                    "id": "iF06gyq7",
+                    "duration_sec": 152,
+                    "singers": "Anirudh Ravichander, 100RBH",
+                    "album": "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "b_W3THFdzm0"
+                },
+                "kannada": {
+                    "title": "Beda Mari",
+                    "id": "8KewNqA9",
+                    "duration_sec": 152,
+                    "singers": "Anirudh Ravichander, Asura",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "-jpl7n39GCg"
+                },
+                "malayalam": {
+                    "title": "Veramaari",
+                    "id": "uBOWLW7w",
+                    "duration_sec": 152,
+                    "singers": "Anirudh Ravichander, Arjun Vijay, Deepak Ram",
+                    "album": "Jailer 2",
+                    "yt_id": "QLPvcoHzhh8"
+                },
+                "tamil": {
+                    "title": "Veramaari",
+                    "id": "XCgP1cik",
+                    "duration_sec": 152,
+                    "singers": "Anirudh Ravichander, Thamizh Aadhavan",
+                    "album": "Jailer 2",
+                    "yt_id": "JW7w654vDHA"
+                },
+                "telugu": {
+                    "title": "Dhadha Giri",
+                    "id": "A7T0r8Fj",
+                    "duration_sec": 152,
+                    "singers": "Anirudh Ravichander, Asura",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "oJ3RskTv1sM"
+                }
+            }
+        },
+        {
+            "slug": "jailer_2_theme",
+            "canonical_title": "Jailer 2 Theme",
+            "approx_duration_sec": 107,
+            "versions": {
+                "hindi": {
+                    "title": "Jailer 2 Theme",
+                    "id": "MosrxAFz",
+                    "duration_sec": 107,
+                    "singers": "Anirudh Ravichander, Inno Genga, M.S Krsna, Ritesh G Rao",
+                    "album": "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "VEcJZNSaRsQ"
+                },
+                "kannada": {
+                    "title": "Jailer 2 Theme",
+                    "id": "ayAVh5Lp",
+                    "duration_sec": 107,
+                    "singers": "Anirudh Ravichander, M.S Krsna",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "FOjRY3UJn7M"
+                },
+                "malayalam": {
+                    "title": "Jailer 2 Theme",
+                    "id": "PX7DY7Qp",
+                    "duration_sec": 107,
+                    "singers": "Anirudh Ravichander, M.S Krsna, Deepak Ram",
+                    "album": "Jailer 2",
+                    "yt_id": "pdHtjPYg5G0"
+                },
+                "tamil": {
+                    "title": "Jailer 2 Theme",
+                    "id": "iRFJJeqr",
+                    "duration_sec": 107,
+                    "singers": "Anirudh Ravichander, M.S Krsna, Super Subu",
+                    "album": "Jailer 2",
+                    "yt_id": "u-FGA9AiTNk"
+                },
+                "telugu": {
+                    "title": "Jailer 2 Theme",
+                    "id": "TqtWNCyB",
+                    "duration_sec": 107,
+                    "singers": "Anirudh Ravichander, Inno Genga, M.S Krsna, Bhaskara Bhatla",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "pfnPzEagVyY"
+                }
+            }
+        },
+        {
+            "slug": "bindaas",
+            "canonical_title": "Bindaas",
+            "approx_duration_sec": 254,
+            "versions": {
+                "hindi": {
+                    "title": "Bindaas",
+                    "id": "iG3NVf3w",
+                    "duration_sec": 254,
+                    "singers": "Madhubanti Bagchi, Anirudh Ravichander, Ritesh G Rao",
+                    "album": "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "8Qxf5IVok-I",
+                    "alt_yt_ids": [
+                        "5B1sJybYMcU"
+                    ],
+                    "alt_ids": [
+                        "ym37oHbZ"
+                    ]
+                },
+                "kannada": {
+                    "title": "Bindaas",
+                    "id": "4M_ILvKH",
+                    "duration_sec": 254,
+                    "singers": "Anirudh Ravichander, Deepthi Suresh, Nagarjun Sharma",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "1uMQjN7PQew"
+                },
+                "malayalam": {
+                    "title": "Bindaas",
+                    "id": "MbSeekWj",
+                    "duration_sec": 254,
+                    "singers": "Anirudh Ravichander, Deepthi Suresh, Deepak Ram",
+                    "album": "Jailer 2",
+                    "yt_id": "vW25e7ZlqVs"
+                },
+                "tamil": {
+                    "title": "Bindaas",
+                    "id": "JPJ6pL-U",
+                    "duration_sec": 254,
+                    "singers": "Deepthi Suresh, Anirudh Ravichander, Super Subu",
+                    "album": "Jailer 2",
+                    "yt_id": "TKV9C7xa8CA",
+                    "alt_yt_ids": [
+                        "4fJRk-5ENmU"
+                    ]
+                },
+                "telugu": {
+                    "title": "Bindaas",
+                    "id": "tKdiv47J",
+                    "duration_sec": 254,
+                    "singers": "Deepthi Suresh, Anirudh Ravichander, Srinivasa Mouli",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "veKfUUOWMtI",
+                    "alt_yt_ids": [
+                        "m4xMTll2QSA"
+                    ],
+                    "alt_ids": [
+                        "fz3kVu89"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "pathhar_ya_ret",
+            "canonical_title": "Pathhar Ya Ret",
+            "approx_duration_sec": 160,
+            "versions": {
+                "hindi": {
+                    "title": "Pathhar Ya Ret",
+                    "id": "c21qvfgZ",
+                    "duration_sec": 160,
+                    "singers": "Anirudh Ravichander, 100RBH",
+                    "album": "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "C6aPmKYxlJw"
+                },
+                "kannada": {
+                    "title": "Jilla Jitaango",
+                    "id": "EQzn5R_o",
+                    "duration_sec": 160,
+                    "singers": "Asura, Anirudh Ravichander",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "jAXZo8IMzeA"
+                },
+                "malayalam": {
+                    "title": "Killadi Gang",
+                    "id": "tunXQb-0",
+                    "duration_sec": 160,
+                    "singers": "Anirudh Ravichander, Arjun Vijay, Deepak Ram",
+                    "album": "Jailer 2",
+                    "yt_id": "NSmSFTkQyWY"
+                },
+                "tamil": {
+                    "title": "Putaapu Gang",
+                    "id": "_C23SgA9",
+                    "duration_sec": 160,
+                    "singers": "Anirudh Ravichander, Thamizh Aadhavan",
+                    "album": "Jailer 2",
+                    "yt_id": "t8Udy3Qm7LI"
+                },
+                "telugu": {
+                    "title": "Allam Bellam Po",
+                    "id": "lxJLew7z",
+                    "duration_sec": 160,
+                    "singers": "Anirudh Ravichander, Asura",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "rnAaDqA9QL4"
+                }
+            }
+        },
+        {
+            "slug": "shaitaan",
+            "canonical_title": "Shaitaan",
+            "approx_duration_sec": 175,
+            "versions": {
+                "hindi": {
+                    "title": "Shaitaan",
+                    "id": "zzqpVj8j",
+                    "duration_sec": 175,
+                    "singers": "Anirudh Ravichander, Romy, Raqueeb Alam, Super Subu",
+                    "album": "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "B_ijTxtps-c"
+                },
+                "kannada": {
+                    "title": "Shaitaan",
+                    "id": "aWd-0dKC",
+                    "duration_sec": 175,
+                    "singers": "Anirudh Ravichander, Vinayak",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "YZniIWRMavo"
+                },
+                "malayalam": {
+                    "title": "Shaitaan",
+                    "id": "CPprcWD8",
+                    "duration_sec": 175,
+                    "singers": "Anirudh Ravichander, Vinayak, Super Subu, Deepak Ram",
+                    "album": "Jailer 2",
+                    "yt_id": "9oNieKbpopc"
+                },
+                "tamil": {
+                    "title": "Shaitaan",
+                    "id": "9LT1Sk4o",
+                    "duration_sec": 175,
+                    "singers": "Anirudh Ravichander, Romy, Vivek, Super Subu",
+                    "album": "Jailer 2",
+                    "yt_id": "WYiHfQW6s20"
+                },
+                "telugu": {
+                    "title": "Shaitaan",
+                    "id": "wsQZK6Zm",
+                    "duration_sec": 175,
+                    "singers": "Anirudh Ravichander, Romy, Rambabu Gosala",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "ka2k-6BOaRg"
+                }
+            }
+        },
+        {
+            "slug": "one_name",
+            "canonical_title": "One Name",
+            "approx_duration_sec": 204,
+            "versions": {
+                "hindi": {
+                    "title": "One Name",
+                    "id": "fLJ8wajt",
+                    "duration_sec": 204,
+                    "singers": "J.V. Sudhanshu, Saatvik G Rao, Lakshmi Meghana",
+                    "album": "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "rCuWpcLxiE8",
+                    "alt_yt_ids": [
+                        "jYgJED7J_XI"
+                    ],
+                    "alt_ids": [
+                        "uIhS5yOi"
+                    ]
+                },
+                "kannada": {
+                    "title": "One Name",
+                    "id": "J76xNyrZ",
+                    "duration_sec": 204,
+                    "singers": "Anirudh Ravichander, Sri Krishna, Nanda Kishore, Sahithi Chaganti",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "aDZoefnkqc0"
+                },
+                "malayalam": {
+                    "title": "One Name",
+                    "id": "0i2HitPV",
+                    "duration_sec": 204,
+                    "singers": "Anirudh Ravichander, Arun Kaundinya, Arjun Vijay, Sahithi Chaganti",
+                    "album": "Jailer 2",
+                    "yt_id": "B_TmD9l4bns"
+                },
+                "tamil": {
+                    "title": "One Name",
+                    "id": "3-acMgK2",
+                    "duration_sec": 204,
+                    "singers": "Anirudh Ravichander, Super Subu",
+                    "album": "Jailer 2",
+                    "yt_id": "mRwT54HKuxw",
+                    "alt_yt_ids": [
+                        "MUIzn5TAkXE"
+                    ],
+                    "alt_ids": [
+                        "MR9vBb1t"
+                    ]
+                },
+                "telugu": {
+                    "title": "One Name",
+                    "id": "HjW1YjSe",
+                    "duration_sec": 204,
+                    "singers": "Anirudh Ravichander, Srinivasa Mouli, Bhaskara Bhatla, Sri Krishna, Arun Kaundinya, Sahithi Chaganti",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "tWqLGeU9wBk",
+                    "alt_yt_ids": [
+                        "hI9DPsd4Nfk"
+                    ],
+                    "alt_ids": [
+                        "ftbKeeZs"
+                    ]
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/gDWrAgh4sRWLdskok8FwBYrEfIw.jpg",
+            "tv_position": "right"
+        },
+        {
+            "slug": "dileep_theme_instrumental",
+            "canonical_title": "Dileep Theme (Instrumental)",
+            "approx_duration_sec": 72,
+            "versions": {
+                "hindi": {
+                    "title": "Dileep Theme (Instrumental)",
+                    "id": "6W3HbxNf",
+                    "duration_sec": 72,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "L6wGZOysrDs"
+                },
+                "kannada": {
+                    "title": "Dileep Theme (Instrumental)",
+                    "id": "-YNZ6XR5",
+                    "duration_sec": 72,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "HbAhD3ZRhyk"
+                },
+                "malayalam": {
+                    "title": "Dileep Theme (Instrumental)",
+                    "id": "3iUaqFtV",
+                    "duration_sec": 72,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Jailer 2",
+                    "yt_id": "Hyc8hkm05-c"
+                },
+                "tamil": {
+                    "title": "Dileep Theme (Instrumental)",
+                    "id": "312ev1Dx",
+                    "duration_sec": 72,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Jailer 2",
+                    "yt_id": "vGZYZN5VL8Y"
+                },
+                "telugu": {
+                    "title": "Dileep Theme (Instrumental)",
+                    "id": "ODNkVC3U",
+                    "duration_sec": 72,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "tUJ7V8yHJzg"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/ceclu0D2psC5VTIkhcHJ3a4iBsI.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "dil_haareya",
+            "canonical_title": "Dil Haareya",
+            "approx_duration_sec": 178,
+            "versions": {
+                "hindi": {
+                    "title": "Dil Haareya",
+                    "id": "7Yj2cTJ8",
+                    "duration_sec": 178,
+                    "singers": "Anirudh Ravichander, Ritesh G Rao",
+                    "album": "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "KqQGAHL5i7c"
+                },
+                "kannada": {
+                    "title": "Dil Haareya",
+                    "id": "csOef2-o",
+                    "duration_sec": 178,
+                    "singers": "Anirudh Ravichander, Ritesh G Rao",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "f-S2SV2_HOo"
+                },
+                "malayalam": {
+                    "title": "Dil Haareya",
+                    "id": "TuiR32Pa",
+                    "duration_sec": 178,
+                    "singers": "Ritesh G Rao, Anirudh Ravichander",
+                    "album": "Jailer 2",
+                    "yt_id": "psHWC9HvpLs"
+                },
+                "tamil": {
+                    "title": "Dil Haareya",
+                    "id": "VqA5yK2a",
+                    "duration_sec": 178,
+                    "singers": "Anirudh Ravichander, Ritesh G Rao",
+                    "album": "Jailer 2",
+                    "yt_id": "O9wpgvUwpGQ"
+                },
+                "telugu": {
+                    "title": "Dil Haareya",
+                    "id": "6Fjt6Va_",
+                    "duration_sec": 178,
+                    "singers": "Anirudh Ravichander, Ritesh G Rao",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "sR1Naj8AEz4"
+                }
+            }
+        },
+        {
+            "slug": "hukum_reloaded",
+            "canonical_title": "Hukum Reloaded",
+            "approx_duration_sec": 91,
+            "versions": {
+                "hindi": {
+                    "title": "Hukum Reloaded",
+                    "id": "QvwKZZzL",
+                    "duration_sec": 91,
+                    "singers": "Anirudh Ravichander, Raqueeb Alam, Ritesh G Rao",
+                    "album": "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "48l3bwiX3Ow"
+                },
+                "kannada": {
+                    "title": "Hukum Reloaded",
+                    "id": "8g23Cf02",
+                    "duration_sec": 94,
+                    "singers": "Anirudh Ravichander, Lokeshwar Edara",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "YQfumgN4_E4"
+                },
+                "malayalam": {
+                    "title": "Hukum Reloaded",
+                    "id": "4gRNmaJx",
+                    "duration_sec": 94,
+                    "singers": "Anirudh Ravichander, Arjun Vijay, Deepak Ram",
+                    "album": "Jailer 2",
+                    "yt_id": "rhkQndrxmQ8"
+                },
+                "tamil": {
+                    "title": "Hukum Reloaded",
+                    "id": "haBhsw5G",
+                    "duration_sec": 94,
+                    "singers": "Anirudh Ravichander, Super Subu",
+                    "album": "Jailer 2",
+                    "yt_id": "GyaKR1ax_Pw"
+                },
+                "telugu": {
+                    "title": "Hukum Reloaded",
+                    "id": "dVctPtvH",
+                    "duration_sec": 91,
+                    "singers": "Anirudh Ravichander, Bhaskara Bhatla, Dinker kalvala",
+                    "album": "Jailer 2 (Original Motion Picture Soundtrack)",
+                    "yt_id": "5HlLyntxvh0"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/qoHhsetUS2wnGM5SlohO7UxYUjR.jpg",
+            "tv_position": "center"
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/3Zgr2ksOrehFTzjSKNADvU37CCZ.jpg"
+    }
 }

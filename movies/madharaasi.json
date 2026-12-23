@@ -1,0 +1,443 @@
+{
+    "movie": "Madharaasi",
+    "movie_slug": "madharaasi",
+    "year": 2025,
+    "music_director": "Various Artists",
+    "languages": [
+        "tamil",
+        "telugu",
+        "malayalam",
+        "kannada",
+        "hindi"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/pHPNigeOvsNEv0g30UUhY1ylQh1.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/dJiZVJKdXDbYYo7ONyv7wxAU4H3.jpg"
+    },
+    "songs": [
+        {
+            "slug": "salambala",
+            "canonical_title": "Salambala",
+            "approx_duration_sec": 207,
+            "versions": {
+                "tamil": {
+                    "title": "Salambala",
+                    "id": "7MF7RpB9",
+                    "duration_sec": 207,
+                    "singers": "Sai Abhyankkar",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack)",
+                    "yt_id": "kXUY2xhX_rc"
+                },
+                "telugu": {
+                    "title": "Selavika",
+                    "id": "jR-Cbyi1",
+                    "duration_sec": 207,
+                    "singers": "Srinivasa Mouli, Anirudh Ravichander, Dhanunjay Seepana",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Telugu)",
+                    "yt_id": "Z5W_6JFvgkE"
+                },
+                "malayalam": {
+                    "title": "Kudukkilu Kudukkalle",
+                    "id": "g3QNZ_EE",
+                    "duration_sec": 210,
+                    "singers": "Deepak Ram, Anirudh Ravichander, Dhanunjay Seepana",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Malayalam)",
+                    "yt_id": "Fou1YpQ-6kk"
+                },
+                "kannada": {
+                    "title": "Sari Illa Sari Illa",
+                    "id": "UKqeE0VX",
+                    "duration_sec": 209,
+                    "singers": "Nagarjun Sharma, Anirudh Ravichander, Dhanunjay Seepana",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Kannada)",
+                    "yt_id": "KIE9faLgYgg"
+                },
+                "hindi": {
+                    "title": "Tadapaa",
+                    "id": "T1eU1qkk",
+                    "duration_sec": 207,
+                    "singers": "Ritesh G Rao, Anirudh Ravichander, Dhanunjay Seepana",
+                    "album": "Dil Madharaasi (Original Motion Picture Soundtrack)",
+                    "yt_id": "kXUY2xhX_rc"
+                }
+            }
+        },
+        {
+            "slug": "vazhiyiraen",
+            "canonical_title": "Vazhiyiraen",
+            "approx_duration_sec": 235,
+            "versions": {
+                "tamil": {
+                    "title": "Vazhiyiraen",
+                    "id": "JPsonZqc",
+                    "duration_sec": 235,
+                    "singers": "Vignesh Shivan, Anirudh Ravichander, Kwame Fyah",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack)",
+                    "yt_id": "RbxYZOmyQgI"
+                },
+                "telugu": {
+                    "title": "Ningi Thaaraa",
+                    "id": "3YoX8bOx",
+                    "duration_sec": 235,
+                    "singers": "Ramajogayya Sastry, Anirudh Ravichander, Ravi G",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Telugu)",
+                    "yt_id": "QyOlGj6tIng"
+                },
+                "malayalam": {
+                    "title": "Ullake Odippoyi",
+                    "id": "K5MeqZw-",
+                    "duration_sec": 234,
+                    "singers": "Deepak Ram, Anirudh Ravichander, Adithya RK",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Malayalam)",
+                    "yt_id": "ZUIEiAc1JnU"
+                },
+                "kannada": {
+                    "title": "Malle Hoove",
+                    "id": "nEnoidy2",
+                    "duration_sec": 235,
+                    "singers": "Nagarjun Sharma, Anirudh Ravichander, Ravi G",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Kannada)",
+                    "yt_id": "1galphYOSQU"
+                },
+                "hindi": {
+                    "title": "Kaise Karu",
+                    "id": "GNKKUHeO",
+                    "duration_sec": 235,
+                    "singers": "Ritesh G Rao, Anirudh Ravichander, Adithya RK",
+                    "album": "Dil Madharaasi (Original Motion Picture Soundtrack)",
+                    "yt_id": "IgeqEfygh-g"
+                }
+            }
+        },
+        {
+            "slug": "madharaasi_theme",
+            "canonical_title": "Madharaasi Theme",
+            "approx_duration_sec": 72,
+            "versions": {
+                "tamil": {
+                    "title": "Madharaasi Theme",
+                    "id": "yJc84MWg",
+                    "duration_sec": 72,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack)",
+                    "yt_id": "_ex8tbYsxBc"
+                },
+                "telugu": {
+                    "title": "Madharaasi Theme",
+                    "id": "cIoxHADK",
+                    "duration_sec": 73,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Telugu)",
+                    "yt_id": "_ex8tbYsxBc"
+                },
+                "malayalam": {
+                    "title": "Madharaasi Theme",
+                    "id": "EBLMEVJI",
+                    "duration_sec": 74,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Malayalam)",
+                    "yt_id": "_ex8tbYsxBc"
+                },
+                "kannada": {
+                    "title": "Madharaasi Theme",
+                    "id": "hyibGytC",
+                    "duration_sec": 73,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Kannada)",
+                    "yt_id": "_ex8tbYsxBc"
+                },
+                "hindi": {
+                    "title": "Madharaasi Theme",
+                    "id": "-2Hr1bLa",
+                    "duration_sec": 73,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Dil Madharaasi (Original Motion Picture Soundtrack)",
+                    "yt_id": "_ex8tbYsxBc"
+                }
+            }
+        },
+        {
+            "slug": "unadhu_enadhu",
+            "canonical_title": "Unadhu Enadhu",
+            "approx_duration_sec": 260,
+            "versions": {
+                "tamil": {
+                    "title": "Unadhu Enadhu",
+                    "id": "t3v44Xws",
+                    "duration_sec": 260,
+                    "singers": "Adesh Krishna, Anirudh Ravichander, Shilpa Rao, Ravi G",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack)",
+                    "yt_id": "0Fj1wMgJWUU"
+                },
+                "telugu": {
+                    "title": "Happy Street",
+                    "id": "MHqo_pXY",
+                    "duration_sec": 260,
+                    "singers": "Ramajogayya Sastry, Anirudh Ravichander, Priya Mali",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Telugu)",
+                    "yt_id": "j9P9uLrazJU"
+                },
+                "malayalam": {
+                    "title": "Happy Street",
+                    "id": "M2hUSkHL",
+                    "duration_sec": 265,
+                    "singers": "Deepak Ram, Anirudh Ravichander, Priya Mali",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Malayalam)",
+                    "yt_id": "vICBsDG2LFg"
+                },
+                "kannada": {
+                    "title": "Happy Street",
+                    "id": "QLR4ck13",
+                    "duration_sec": 260,
+                    "singers": "Nagarjun Sharma, Anirudh Ravichander, Priya Mali",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Kannada)",
+                    "yt_id": "vICBsDG2LFg"
+                },
+                "hindi": {
+                    "title": "Happy Street",
+                    "id": "MP6Qr7lc",
+                    "duration_sec": 260,
+                    "singers": "Ritesh G Rao, Anirudh Ravichander, Priya Mali",
+                    "album": "Dil Madharaasi (Original Motion Picture Soundtrack)",
+                    "yt_id": "auwaZNc2n14"
+                }
+            }
+        },
+        {
+            "slug": "animal_instinct",
+            "canonical_title": "Animal Instinct",
+            "approx_duration_sec": 37,
+            "versions": {
+                "tamil": {
+                    "title": "Animal Instinct",
+                    "id": "wwcRw0il",
+                    "duration_sec": 37,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack)",
+                    "yt_id": "j9P9uLrazJU"
+                },
+                "telugu": {
+                    "title": "Animal Instinct",
+                    "id": "Pa9qi3rw",
+                    "duration_sec": 37,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Telugu)",
+                    "yt_id": "j9P9uLrazJU"
+                },
+                "malayalam": {
+                    "title": "Animal Instinct",
+                    "id": "qFbwGPZX",
+                    "duration_sec": 37,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Malayalam)",
+                    "yt_id": "j9P9uLrazJU"
+                },
+                "kannada": {
+                    "title": "Animal Instinct",
+                    "id": "3ro66G5f",
+                    "duration_sec": 37,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Kannada)",
+                    "yt_id": "j9P9uLrazJU"
+                },
+                "hindi": {
+                    "title": "Animal Instinct",
+                    "id": "lofRBz-I",
+                    "duration_sec": 37,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Dil Madharaasi (Original Motion Picture Soundtrack)",
+                    "yt_id": "j9P9uLrazJU"
+                }
+            }
+        },
+        {
+            "slug": "usara_uruvi",
+            "canonical_title": "Usara Uruvi",
+            "approx_duration_sec": 203,
+            "versions": {
+                "tamil": {
+                    "title": "Usara Uruvi",
+                    "id": "AICWVGl_",
+                    "duration_sec": 203,
+                    "singers": "Vishnu Edavan, Anirudh Ravichander, Ravi G",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack)",
+                    "yt_id": "GpurLZ0j9us"
+                },
+                "telugu": {
+                    "title": "Maare Kaalam",
+                    "id": "-5qj1IJd",
+                    "duration_sec": 203,
+                    "singers": "Ramajogayya Sastry, Anirudh Ravichander, Deepu",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Telugu)",
+                    "yt_id": "qUlbvDyvmxM"
+                },
+                "malayalam": {
+                    "title": "Uyironnuruki",
+                    "id": "OkLODr63",
+                    "duration_sec": 203,
+                    "singers": "Deepak Ram, Anirudh Ravichander, Deepu",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Malayalam)",
+                    "yt_id": "5POVDdrdy_4"
+                },
+                "kannada": {
+                    "title": "Matthe Baa",
+                    "id": "_pOLFUDI",
+                    "duration_sec": 204,
+                    "singers": "Nagarjun Sharma, Anirudh Ravichander, Deepu",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Kannada)",
+                    "yt_id": "Unp4ugRG37Q"
+                },
+                "hindi": {
+                    "title": "Teri Judaai",
+                    "id": "TS3Iddcu",
+                    "duration_sec": 202,
+                    "singers": "Ritesh G Rao, Anirudh Ravichander, Deepu",
+                    "album": "Dil Madharaasi (Original Motion Picture Soundtrack)",
+                    "yt_id": "b1bEJmZ50Io"
+                }
+            }
+        },
+        {
+            "slug": "madharaasi_flow",
+            "canonical_title": "Madharaasi Flow",
+            "approx_duration_sec": 40,
+            "versions": {
+                "tamil": {
+                    "title": "Madharaasi Flow",
+                    "id": "K6v7w7NA",
+                    "duration_sec": 40,
+                    "singers": "Kwame Fyah, Anirudh Ravichander",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack)",
+                    "yt_id": "kXUY2xhX_rc"
+                },
+                "telugu": {
+                    "title": "Madharaasi Flow",
+                    "id": "mDrD6iSf",
+                    "duration_sec": 40,
+                    "singers": "Kwame Fyah, Anirudh Ravichander",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Telugu)",
+                    "yt_id": "ykL08gNtN-U"
+                },
+                "malayalam": {
+                    "title": "Madharaasi Flow",
+                    "id": "za6KyeCQ",
+                    "duration_sec": 40,
+                    "singers": "Kwame Fyah, Anirudh Ravichander",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Malayalam)",
+                    "yt_id": "kXUY2xhX_rc"
+                },
+                "kannada": {
+                    "title": "Madharaasi Flow",
+                    "id": "Hwbmk-Fb",
+                    "duration_sec": 40,
+                    "singers": "Kwame Fyah, Anirudh Ravichander",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Kannada)",
+                    "yt_id": "fGBWb16_idM"
+                },
+                "hindi": {
+                    "title": "Madharaasi Flow",
+                    "id": "Ll3y4epq",
+                    "duration_sec": 40,
+                    "singers": "Kwame Fyah, Anirudh Ravichander",
+                    "album": "Dil Madharaasi (Original Motion Picture Soundtrack)",
+                    "yt_id": "HdIjnTzVPCQ"
+                }
+            }
+        },
+        {
+            "slug": "thangapoovey",
+            "canonical_title": "Thangapoovey",
+            "approx_duration_sec": 240,
+            "versions": {
+                "tamil": {
+                    "title": "Thangapoovey",
+                    "id": "72tZg2GW",
+                    "duration_sec": 240,
+                    "singers": "Ravi G",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack)",
+                    "yt_id": "Rev9xjajSlM"
+                },
+                "telugu": {
+                    "title": "Varadhalle",
+                    "id": "o7Xx4gQy",
+                    "duration_sec": 236,
+                    "singers": "Ramajogayya Sastry, Anirudh Ravichander, Adithya RK",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Telugu)",
+                    "yt_id": "5CGhWsYzQl4"
+                },
+                "malayalam": {
+                    "title": "Thangapoove",
+                    "id": "tqYICjWy",
+                    "duration_sec": 237,
+                    "singers": "Deepak Ram, Anirudh Ravichander, Jishnu Vijayan",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Malayalam)",
+                    "yt_id": "Rev9xjajSlM"
+                },
+                "kannada": {
+                    "title": "Thara Thara",
+                    "id": "a_J5BOIB",
+                    "duration_sec": 234,
+                    "singers": "Nagarjun Sharma, Anirudh Ravichander, Adithya RK",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Kannada)",
+                    "yt_id": "2nsr8xKvJJQ"
+                },
+                "hindi": {
+                    "title": "Naina Tere",
+                    "id": "UnTxIfi_",
+                    "duration_sec": 237,
+                    "singers": "Ritesh G Rao, Anirudh Ravichander",
+                    "album": "Dil Madharaasi (Original Motion Picture Soundtrack)",
+                    "yt_id": "aekzRmZeiJA"
+                }
+            }
+        },
+        {
+            "slug": "mudinja_thodra",
+            "canonical_title": "Mudinja Thodra",
+            "approx_duration_sec": 117,
+            "versions": {
+                "tamil": {
+                    "title": "Mudinja Thodra",
+                    "id": "YHKFYo4l",
+                    "duration_sec": 117,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack)",
+                    "yt_id": "-JBn5_FlSHw"
+                },
+                "telugu": {
+                    "title": "Trailer Theme",
+                    "id": "FQmAzEQd",
+                    "duration_sec": 118,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Telugu)",
+                    "yt_id": "lEdAlK6zeKo"
+                },
+                "malayalam": {
+                    "title": "Madharaasi Trailer Theme",
+                    "id": "NXyY7N72",
+                    "duration_sec": 118,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Malayalam)",
+                    "yt_id": "lEdAlK6zeKo"
+                },
+                "kannada": {
+                    "title": "Madharaasi Trailer Theme",
+                    "id": "7HycS6sL",
+                    "duration_sec": 118,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Madharaasi (Original Motion Picture Soundtrack) (Kannada)",
+                    "yt_id": "lEdAlK6zeKo"
+                },
+                "hindi": {
+                    "title": "Trailer Theme",
+                    "id": "L0ldbRuz",
+                    "duration_sec": 118,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Dil Madharaasi (Original Motion Picture Soundtrack)",
+                    "yt_id": "Imwxvff15kg"
+                }
+            }
+        }
+    ]
+}

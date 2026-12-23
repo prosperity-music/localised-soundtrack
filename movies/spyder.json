@@ -8,6 +8,11 @@
                       "tamil",
                       "malayalam"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/ipUOnB2LtIJeqhg0qZK5vEPYhCd.jpg",
+                    "tv_position":  "right",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/q2Zi6JTS3K9V0kQz3HB9LPEHF16.jpg"
+                },
     "songs":  [
                   {
                       "slug":  "boom_boom",

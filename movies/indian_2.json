@@ -1,199 +1,209 @@
-﻿{
-    "movie":  "Indian 2 (Hindustani 2)",
-    "movie_slug":  "indian_2",
-    "year":  2024,
-    "music_director":  "Anirudh Ravichander",
-    "languages":  [
-                      "tamil",
-                      "telugu",
-                      "hindi"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "paaraa",
-                      "canonical_title":  "Paaraa",
-                      "approx_duration_sec":  252,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Paaraa",
-                                                     "id":  "XcxJsT62",
-                                                     "duration_sec":  252,
-                                                     "singers":  "Anirudh Ravichander, Shruthika Samudhrala",
-                                                     "album":  "Indian 2",
-                                                     "yt_id":  "XKsnXHURDk0"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Souraa",
-                                                      "id":  "fyqoozZh",
-                                                      "duration_sec":  252,
-                                                      "singers":  "Anirudh Ravichander, Ritesh G Rao, Shruthika Samudhrala",
-                                                      "album":  "Bharateeyudu 2",
-                                                      "yt_id":  "4oX0kq1D4Ao"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Jaago",
-                                                     "id":  "YnlCkRS6",
-                                                     "duration_sec":  252,
-                                                     "singers":  "Anirudh Ravichander, Ritesh G Rao, Shruthika Samudhrala, Manoj Muntashir",
-                                                     "album":  "Hindustani 2",
-                                                     "yt_id":  "a1TCkfg4Z0w"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "calendar_song",
-                      "canonical_title":  "Calendar Song",
-                      "approx_duration_sec":  214,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Calendar Song",
-                                                     "id":  "VHavSJaF",
-                                                     "duration_sec":  214,
-                                                     "singers":  "Anirudh Ravichander, SuVi, Aishwarya Suresh",
-                                                     "album":  "Indian 2",
-                                                     "yt_id":  "POav-Yvuei4"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Calendar Song",
-                                                      "id":  "Cv4xentu",
-                                                      "duration_sec":  220,
-                                                      "singers":  "Anirudh Ravichander, Sravana Bhargavi",
-                                                      "album":  "Bharateeyudu 2",
-                                                      "yt_id":  "iYYF5xmyur4"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Calendar Song",
-                                                     "id":  "1CUnLMiU",
-                                                     "duration_sec":  220,
-                                                     "singers":  "Anirudh Ravichander, Kausar Munir, Sravana Bhargavi",
-                                                     "album":  "Hindustani 2",
-                                                     "yt_id":  "89NkEDibhq8"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "neelorpam",
-                      "canonical_title":  "Neelorpam",
-                      "approx_duration_sec":  308,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Neelorpam",
-                                                     "id":  "WjoeOa80",
-                                                     "duration_sec":  308,
-                                                     "singers":  "Anirudh Ravichander, Abby V, Shruthika Samudhrala",
-                                                     "album":  "Indian 2",
-                                                     "yt_id":  "kaOlEMDMMgI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Chengaluva",
-                                                      "id":  "lWSLYxjk",
-                                                      "duration_sec":  308,
-                                                      "singers":  "Anirudh Ravichander, Abby V, Shruthika Samudhrala",
-                                                      "album":  "Bharateeyudu 2",
-                                                      "yt_id":  "i4O8aIA8_dY"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Dhaage",
-                                                     "id":  "wYKNjaJ-",
-                                                     "duration_sec":  308,
-                                                     "singers":  "Anirudh Ravichander, Manoj Muntashir, Abby V, Shruthika Samudhrala",
-                                                     "album":  "Hindustani 2",
-                                                     "yt_id":  "ytAnVq-b7RA"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "zagazaga",
-                      "canonical_title":  "ZagaZaga",
-                      "approx_duration_sec":  120,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "ZagaZaga",
-                                                     "id":  "YL2Yvu8b",
-                                                     "duration_sec":  120,
-                                                     "singers":  "Anirudh Ravichander",
-                                                     "album":  "Indian 2",
-                                                     "yt_id":  "g6zY_IWa2qk"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "ZagaZaga",
-                                                      "id":  "VO7iFRma",
-                                                      "duration_sec":  120,
-                                                      "singers":  "Anirudh Ravichander",
-                                                      "album":  "Bharateeyudu 2",
-                                                      "yt_id":  "ttyk2nkT8Y0"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "ZagaZaga",
-                                                     "id":  "ZJI3GARP",
-                                                     "duration_sec":  120,
-                                                     "singers":  "Anirudh Ravichander",
-                                                     "album":  "Hindustani 2",
-                                                     "yt_id":  "KHB2p16Mogk"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "come_back_indian",
-                      "canonical_title":  "Come Back Indian",
-                      "approx_duration_sec":  214,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Come Back Indian",
-                                                     "id":  "kPOhb1W3",
-                                                     "duration_sec":  214,
-                                                     "singers":  "Anirudh Ravichander",
-                                                     "album":  "Indian 2",
-                                                     "yt_id":  "jzWCynyFzSU"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Come Back Indian",
-                                                      "id":  "EBvbomhm",
-                                                      "duration_sec":  217,
-                                                      "singers":  "Anirudh Ravichander, Sri Krishna",
-                                                      "album":  "Bharateeyudu 2",
-                                                      "yt_id":  "uqbk6Qm56Rc"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Come Back Indian",
-                                                     "id":  "XRfAiEix",
-                                                     "duration_sec":  217,
-                                                     "singers":  "Anirudh Ravichander, Kumaar, Sri Krishna",
-                                                     "album":  "Hindustani 2",
-                                                     "yt_id":  "RxUtho9iFgU"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kadharalz",
-                      "canonical_title":  "Kadharalz",
-                      "approx_duration_sec":  239,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kadharalz",
-                                                     "id":  "TK0_1n9e",
-                                                     "duration_sec":  239,
-                                                     "singers":  "Anirudh Ravichander",
-                                                     "album":  "Indian 2",
-                                                     "yt_id":  "RPL67Fb_LfA"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Thatha Vasthaade",
-                                                      "id":  "kTehID4o",
-                                                      "duration_sec":  234,
-                                                      "singers":  "Anirudh Ravichander, Arun Kaundinya",
-                                                      "album":  "Bharateeyudu 2",
-                                                      "yt_id":  "7CmcwzpnIJU"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Dada Aara Re",
-                                                     "id":  "heEuEimW",
-                                                     "duration_sec":  234,
-                                                     "singers":  "Anirudh Ravichander, Kumaar",
-                                                     "album":  "Hindustani 2",
-                                                     "yt_id":  "8ZbKWy6q4B8"
-                                                 }
-                                   }
-                  }
-              ]
+{
+    "movie": "Indian 2 (Hindustani 2)",
+    "movie_slug": "indian_2",
+    "year": 2024,
+    "music_director": "Anirudh Ravichander",
+    "languages": [
+        "tamil",
+        "telugu",
+        "hindi"
+    ],
+    "songs": [
+        {
+            "slug": "paaraa",
+            "canonical_title": "Paaraa",
+            "approx_duration_sec": 252,
+            "versions": {
+                "tamil": {
+                    "title": "Paaraa",
+                    "id": "XcxJsT62",
+                    "duration_sec": 252,
+                    "singers": "Anirudh Ravichander, Shruthika Samudhrala",
+                    "album": "Indian 2",
+                    "yt_id": "XKsnXHURDk0"
+                },
+                "telugu": {
+                    "title": "Souraa",
+                    "id": "fyqoozZh",
+                    "duration_sec": 252,
+                    "singers": "Anirudh Ravichander, Ritesh G Rao, Shruthika Samudhrala",
+                    "album": "Bharateeyudu 2",
+                    "yt_id": "4oX0kq1D4Ao"
+                },
+                "hindi": {
+                    "title": "Jaago",
+                    "id": "YnlCkRS6",
+                    "duration_sec": 252,
+                    "singers": "Anirudh Ravichander, Ritesh G Rao, Shruthika Samudhrala, Manoj Muntashir",
+                    "album": "Hindustani 2",
+                    "yt_id": "a1TCkfg4Z0w"
+                }
+            }
+        },
+        {
+            "slug": "calendar_song",
+            "canonical_title": "Calendar Song",
+            "approx_duration_sec": 214,
+            "versions": {
+                "tamil": {
+                    "title": "Calendar Song",
+                    "id": "VHavSJaF",
+                    "duration_sec": 214,
+                    "singers": "Anirudh Ravichander, SuVi, Aishwarya Suresh",
+                    "album": "Indian 2",
+                    "yt_id": "POav-Yvuei4"
+                },
+                "telugu": {
+                    "title": "Calendar Song",
+                    "id": "Cv4xentu",
+                    "duration_sec": 220,
+                    "singers": "Anirudh Ravichander, Sravana Bhargavi",
+                    "album": "Bharateeyudu 2",
+                    "yt_id": "iYYF5xmyur4"
+                },
+                "hindi": {
+                    "title": "Calendar Song",
+                    "id": "1CUnLMiU",
+                    "duration_sec": 220,
+                    "singers": "Anirudh Ravichander, Kausar Munir, Sravana Bhargavi",
+                    "album": "Hindustani 2",
+                    "yt_id": "89NkEDibhq8"
+                }
+            }
+        },
+        {
+            "slug": "neelorpam",
+            "canonical_title": "Neelorpam",
+            "approx_duration_sec": 308,
+            "versions": {
+                "tamil": {
+                    "title": "Neelorpam",
+                    "id": "WjoeOa80",
+                    "duration_sec": 308,
+                    "singers": "Anirudh Ravichander, Abby V, Shruthika Samudhrala",
+                    "album": "Indian 2",
+                    "yt_id": "kaOlEMDMMgI"
+                },
+                "telugu": {
+                    "title": "Chengaluva",
+                    "id": "lWSLYxjk",
+                    "duration_sec": 308,
+                    "singers": "Anirudh Ravichander, Abby V, Shruthika Samudhrala",
+                    "album": "Bharateeyudu 2",
+                    "yt_id": "i4O8aIA8_dY"
+                },
+                "hindi": {
+                    "title": "Dhaage",
+                    "id": "wYKNjaJ-",
+                    "duration_sec": 308,
+                    "singers": "Anirudh Ravichander, Manoj Muntashir, Abby V, Shruthika Samudhrala",
+                    "album": "Hindustani 2",
+                    "yt_id": "ytAnVq-b7RA"
+                }
+            }
+        },
+        {
+            "slug": "zagazaga",
+            "canonical_title": "ZagaZaga",
+            "approx_duration_sec": 120,
+            "versions": {
+                "tamil": {
+                    "title": "ZagaZaga",
+                    "id": "YL2Yvu8b",
+                    "duration_sec": 120,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Indian 2",
+                    "yt_id": "g6zY_IWa2qk"
+                },
+                "telugu": {
+                    "title": "ZagaZaga",
+                    "id": "VO7iFRma",
+                    "duration_sec": 120,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Bharateeyudu 2",
+                    "yt_id": "ttyk2nkT8Y0"
+                },
+                "hindi": {
+                    "title": "ZagaZaga",
+                    "id": "ZJI3GARP",
+                    "duration_sec": 120,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Hindustani 2",
+                    "yt_id": "KHB2p16Mogk"
+                }
+            }
+        },
+        {
+            "slug": "come_back_indian",
+            "canonical_title": "Come Back Indian",
+            "approx_duration_sec": 214,
+            "versions": {
+                "tamil": {
+                    "title": "Come Back Indian",
+                    "id": "kPOhb1W3",
+                    "duration_sec": 214,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Indian 2",
+                    "yt_id": "jzWCynyFzSU"
+                },
+                "telugu": {
+                    "title": "Come Back Indian",
+                    "id": "EBvbomhm",
+                    "duration_sec": 217,
+                    "singers": "Anirudh Ravichander, Sri Krishna",
+                    "album": "Bharateeyudu 2",
+                    "yt_id": "uqbk6Qm56Rc"
+                },
+                "hindi": {
+                    "title": "Come Back Indian",
+                    "id": "XRfAiEix",
+                    "duration_sec": 217,
+                    "singers": "Anirudh Ravichander, Kumaar, Sri Krishna",
+                    "album": "Hindustani 2",
+                    "yt_id": "RxUtho9iFgU"
+                }
+            }
+        },
+        {
+            "slug": "kadharalz",
+            "canonical_title": "Kadharalz",
+            "approx_duration_sec": 239,
+            "versions": {
+                "tamil": {
+                    "title": "Kadharalz",
+                    "id": "TK0_1n9e",
+                    "duration_sec": 239,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Indian 2",
+                    "yt_id": "RPL67Fb_LfA"
+                },
+                "telugu": {
+                    "title": "Thatha Vasthaade",
+                    "id": "kTehID4o",
+                    "duration_sec": 234,
+                    "singers": "Anirudh Ravichander, Arun Kaundinya",
+                    "album": "Bharateeyudu 2",
+                    "yt_id": "7CmcwzpnIJU"
+                },
+                "hindi": {
+                    "title": "Dada Aara Re",
+                    "id": "heEuEimW",
+                    "duration_sec": 234,
+                    "singers": "Anirudh Ravichander, Kumaar",
+                    "album": "Hindustani 2",
+                    "yt_id": "8ZbKWy6q4B8"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/muj95CIr2K9mWy2yIj7CsvzOm7C.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/fPoiIfqmVfNYZRVUtfTSyuAj8Tw.jpg",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/oruZacIC4zKzeXhVon8SN2fdlK.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/fPoiIfqmVfNYZRVUtfTSyuAj8Tw.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/uKH0fgcF2gRaqepwSwMCG1vEjX4.jpg"
+        }
+    }
 }

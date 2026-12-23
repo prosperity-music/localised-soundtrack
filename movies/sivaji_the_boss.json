@@ -8,6 +8,11 @@
                       "telugu",
                       "hindi"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/3h4KD8FCVTZWKlnTnQi5De5U61s.jpg",
+                    "tv_position":  "center",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/yBvsYnhrrTs1ZgHQNQTSdVA6uo8.jpg"
+                },
     "songs":  [
                   {
                       "slug":  "balleilakka",

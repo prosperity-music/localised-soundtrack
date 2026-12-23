@@ -10,6 +10,11 @@
                       "kannada",
                       "malayalam"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/fy5Ea8h75FZX1q9F03lScxnE1Wf.jpg",
+                    "tv_position":  "center",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/hDurhc7rFaQHSdFuwEbwiobd5Fa.jpg"
+                },
     "songs":  [
                   {
                       "slug":  "sye_raa",

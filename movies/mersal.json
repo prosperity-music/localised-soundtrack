@@ -1,104 +1,109 @@
-﻿{
-    "movie":  "Mersal",
-    "movie_slug":  "mersal",
-    "year":  2017,
-    "music_director":  "A. R. Rahman",
-    "languages":  [
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "maacho",
-                      "canonical_title":  "Maacho",
-                      "approx_duration_sec":  275,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Maacho",
-                                                     "id":  "aPUTe4sb",
-                                                     "duration_sec":  275,
-                                                     "singers":  "A.R. Rahman, Sid Sriram, Shweta Mohan, Vivek",
-                                                     "album":  "Mersal",
-                                                     "yt_id":  "MmvpbLdaIRs"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Maayo",
-                                                      "id":  "vRnkDt9u",
-                                                      "duration_sec":  279,
-                                                      "singers":  "A.R. Rahman, Sid Sriram, Shweta Mohan",
-                                                      "album":  "Adirindhi",
-                                                      "yt_id":  "jJz_OL5ZhcA"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "mersal_arasan",
-                      "canonical_title":  "Mersal Arasan",
-                      "approx_duration_sec":  256,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Mersal Arasan",
-                                                     "id":  "vg4u5TIU",
-                                                     "duration_sec":  256,
-                                                     "singers":  "A.R. Rahman, G.V. Prakash Kumar, Naresh Iyer, Sharanya Srinivas, Vishwaprasadh",
-                                                     "album":  "Mersal",
-                                                     "yt_id":  "Wxqu1eVJ4Vs"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Villu Villu",
-                                                      "id":  "S9NUcbl9",
-                                                      "duration_sec":  256,
-                                                      "singers":  "A.R. Rahman, G.V. Prakash Kumar, Naresh Iyer, Sharanya Srinivas, Vishwaprasadh",
-                                                      "album":  "Adirindhi",
-                                                      "yt_id":  "-f8bIy1FSZQ"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "neethanae",
-                      "canonical_title":  "Neethanae",
-                      "approx_duration_sec":  267,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Neethanae",
-                                                     "id":  "BJdYur1d",
-                                                     "duration_sec":  267,
-                                                     "singers":  "A.R. Rahman, Shreya Ghoshal, Vivek",
-                                                     "album":  "Mersal",
-                                                     "yt_id":  "fWajtP80g54"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Neeveyley Neeveyley",
-                                                      "id":  "x6QYSy02",
-                                                      "duration_sec":  267,
-                                                      "singers":  "A.R. Rahman, Shreya Ghoshal",
-                                                      "album":  "Adirindhi",
-                                                      "yt_id":  "hz0LA69yXBc"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "aalaporaan_thamizhan",
-                      "canonical_title":  "Aalaporaan Thamizhan",
-                      "approx_duration_sec":  348,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Aalaporaan Thamizhan",
-                                                     "id":  "yYDStxbl",
-                                                     "duration_sec":  348,
-                                                     "singers":  "A.R. Rahman, Kailash Kher, Sathyaprakash D, Deepak, Pooja Av, Vivek",
-                                                     "album":  "Mersal",
-                                                     "yt_id":  "xsbLtHql4g8"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Paalinchara Pilloda",
-                                                      "id":  "cKLnGi27",
-                                                      "duration_sec":  348,
-                                                      "singers":  "A.R. Rahman, Kailash Kher, Sathyaprakash D, Deepak, Pooja Av",
-                                                      "album":  "Adirindhi",
-                                                      "yt_id":  "4o9yRVd7its"
-                                                  }
-                                   }
-                  }
-              ]
+{
+    "movie": "Mersal",
+    "movie_slug": "mersal",
+    "year": 2017,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "maacho",
+            "canonical_title": "Maacho",
+            "approx_duration_sec": 275,
+            "versions": {
+                "tamil": {
+                    "title": "Maacho",
+                    "id": "aPUTe4sb",
+                    "duration_sec": 275,
+                    "singers": "A.R. Rahman, Sid Sriram, Shweta Mohan, Vivek",
+                    "album": "Mersal",
+                    "yt_id": "MmvpbLdaIRs"
+                },
+                "telugu": {
+                    "title": "Maayo",
+                    "id": "vRnkDt9u",
+                    "duration_sec": 279,
+                    "singers": "A.R. Rahman, Sid Sriram, Shweta Mohan",
+                    "album": "Adirindhi",
+                    "yt_id": "jJz_OL5ZhcA"
+                }
+            }
+        },
+        {
+            "slug": "mersal_arasan",
+            "canonical_title": "Mersal Arasan",
+            "approx_duration_sec": 256,
+            "versions": {
+                "tamil": {
+                    "title": "Mersal Arasan",
+                    "id": "vg4u5TIU",
+                    "duration_sec": 256,
+                    "singers": "A.R. Rahman, G.V. Prakash Kumar, Naresh Iyer, Sharanya Srinivas, Vishwaprasadh",
+                    "album": "Mersal",
+                    "yt_id": "Wxqu1eVJ4Vs"
+                },
+                "telugu": {
+                    "title": "Villu Villu",
+                    "id": "S9NUcbl9",
+                    "duration_sec": 256,
+                    "singers": "A.R. Rahman, G.V. Prakash Kumar, Naresh Iyer, Sharanya Srinivas, Vishwaprasadh",
+                    "album": "Adirindhi",
+                    "yt_id": "-f8bIy1FSZQ"
+                }
+            }
+        },
+        {
+            "slug": "neethanae",
+            "canonical_title": "Neethanae",
+            "approx_duration_sec": 267,
+            "versions": {
+                "tamil": {
+                    "title": "Neethanae",
+                    "id": "BJdYur1d",
+                    "duration_sec": 267,
+                    "singers": "A.R. Rahman, Shreya Ghoshal, Vivek",
+                    "album": "Mersal",
+                    "yt_id": "fWajtP80g54"
+                },
+                "telugu": {
+                    "title": "Neeveyley Neeveyley",
+                    "id": "x6QYSy02",
+                    "duration_sec": 267,
+                    "singers": "A.R. Rahman, Shreya Ghoshal",
+                    "album": "Adirindhi",
+                    "yt_id": "hz0LA69yXBc"
+                }
+            }
+        },
+        {
+            "slug": "aalaporaan_thamizhan",
+            "canonical_title": "Aalaporaan Thamizhan",
+            "approx_duration_sec": 348,
+            "versions": {
+                "tamil": {
+                    "title": "Aalaporaan Thamizhan",
+                    "id": "yYDStxbl",
+                    "duration_sec": 348,
+                    "singers": "A.R. Rahman, Kailash Kher, Sathyaprakash D, Deepak, Pooja Av, Vivek",
+                    "album": "Mersal",
+                    "yt_id": "xsbLtHql4g8"
+                },
+                "telugu": {
+                    "title": "Paalinchara Pilloda",
+                    "id": "cKLnGi27",
+                    "duration_sec": 348,
+                    "singers": "A.R. Rahman, Kailash Kher, Sathyaprakash D, Deepak, Pooja Av",
+                    "album": "Adirindhi",
+                    "yt_id": "4o9yRVd7its"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/ehVpXII9VhdKuJ9ySNxEc4njYZJ.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/65Q1wpRPZ5E3UVUv2V5JBbJQCcj.jpg"
+    }
 }

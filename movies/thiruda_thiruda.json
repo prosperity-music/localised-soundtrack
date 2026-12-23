@@ -8,6 +8,11 @@
                       "telugu",
                       "hindi"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/mckbk3xnCXr12b0KQ4BHcrtibWM.jpg",
+                    "tv_position":  "center",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/fp3lShOxm8iHZG7bp53r00JGCDx.jpg"
+                },
     "songs":  [
                   {
                       "slug":  "kannum_kannum",

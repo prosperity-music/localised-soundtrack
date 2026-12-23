@@ -1,345 +1,358 @@
-﻿{
-    "movie":  "Baahubali: The Beginning",
-    "movie_slug":  "baahubali_the_beginning",
-    "year":  2015,
-    "music_director":  "M. M. Keeravani",
-    "languages":  [
-                      "hindi",
-                      "malayalam",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "mamta_se_bhari",
-                      "canonical_title":  "Mamta Se Bhari",
-                      "approx_duration_sec":  228,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Mamta Se Bhari",
-                                                     "id":  "US0o97yr",
-                                                     "duration_sec":  228,
-                                                     "singers":  "Manoj Muntashir, Bombay Jayashri",
-                                                     "album":  "Baahubali - The Beginning",
-                                                     "yt_id":  "RFWpina-VCA"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Irul Thingum Vaanil",
-                                                         "id":  "gHn_WCYL",
-                                                         "duration_sec":  227,
-                                                         "singers":  "Yamini",
-                                                         "album":  "Baahubali The Beginning (Malayalam)",
-                                                         "yt_id":  "mfFDC6MAezc"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Irul Konda Vaanil",
-                                                     "id":  "yhEw0E2B",
-                                                     "duration_sec":  228,
-                                                     "singers":  "Deepika",
-                                                     "album":  "Baahubali - The Beginning (Tamil)",
-                                                     "yt_id":  "uGH1Qf64FYI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Mamatala Talli",
-                                                      "id":  "UoT_nev9",
-                                                      "duration_sec":  228,
-                                                      "singers":  "Surya Yamini",
-                                                      "album":  "Baahubali - The Beginning (Telugu)",
-                                                      "yt_id":  "pxYnuxtn6zQ"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "swapn_sunehere",
-                      "canonical_title":  "Swapn Sunehere",
-                      "approx_duration_sec":  100,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Swapn Sunehere",
-                                                     "id":  "0SxujXqZ",
-                                                     "duration_sec":  100,
-                                                     "singers":  "Manoj Muntashir, Shweta Raj, Bombay Jayashri",
-                                                     "album":  "Baahubali - The Beginning",
-                                                     "yt_id":  "Oa31UzJC5oQ"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Punnara Kanavine",
-                                                         "id":  "z2fG_Drr",
-                                                         "duration_sec":  100,
-                                                         "singers":  "M.M.Keeravani, Geetha Madhuri",
-                                                         "album":  "Baahubali The Beginning (Malayalam)",
-                                                         "yt_id":  "UdXFtFb3ork"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Jeeva Nadhi (Tamil)",
-                                                     "id":  "lTP3OgR1",
-                                                     "duration_sec":  99,
-                                                     "singers":  "Geetha Madhuri, Shweta Raj",
-                                                     "album":  "Baahubali - The Beginning (Tamil)",
-                                                     "yt_id":  "52EeFdVmYOo"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Jeeva Nadhi (Telugu)",
-                                                      "id":  "AuXHr5aS",
-                                                      "duration_sec":  99,
-                                                      "singers":  "Geetha Madhuri",
-                                                      "album":  "Baahubali - The Beginning (Telugu)",
-                                                      "yt_id":  "dW0tfaNpdo4"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "khoya_hain",
-                      "canonical_title":  "Khoya Hain",
-                      "approx_duration_sec":  331,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Khoya Hain",
-                                                     "id":  "qj774V-S",
-                                                     "duration_sec":  331,
-                                                     "singers":  "Manoj Muntashir, Neeti Mohan, Kaala Bhairava",
-                                                     "album":  "Baahubali - The Beginning",
-                                                     "yt_id":  "_2clW8Zxq88"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Njan Chendena",
-                                                         "id":  "jOdbFplE",
-                                                         "duration_sec":  330,
-                                                         "singers":  "Vijay Yesudas, Swetha Mohan",
-                                                         "album":  "Baahubali The Beginning (Malayalam)",
-                                                         "yt_id":  "aSMT7c7Q3Rc"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Deerane",
-                                                     "id":  "D8SAWmQk",
-                                                     "duration_sec":  327,
-                                                     "singers":  "Ramya Behara, Deepu",
-                                                     "album":  "Baahubali - The Beginning (Tamil)",
-                                                     "yt_id":  "YAMNFIj9NwU"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Dhivara",
-                                                      "id":  "0xpQY8-t",
-                                                      "duration_sec":  327,
-                                                      "singers":  "Ramya Behara, Deepu",
-                                                      "album":  "Baahubali - The Beginning (Telugu)",
-                                                      "yt_id":  "UdAHSDxmfDs"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kaun_hain_voh",
-                      "canonical_title":  "Kaun Hain Voh",
-                      "approx_duration_sec":  197,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Kaun Hain Voh",
-                                                     "id":  "ZLW8GCUw",
-                                                     "duration_sec":  197,
-                                                     "singers":  "Manoj Muntashir, Mounima, Kailash Kher",
-                                                     "album":  "Baahubali - The Beginning",
-                                                     "yt_id":  "rZHUkYa4UBE"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Aarivan Aarivan",
-                                                         "id":  "3tGSNRBj",
-                                                         "duration_sec":  197,
-                                                         "singers":  "Vaikom Vijayalakshmi",
-                                                         "album":  "Baahubali The Beginning (Malayalam)",
-                                                         "yt_id":  "A_DgQicp-aE"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Siva Sivaya Potri",
-                                                     "id":  "yrrUQkF9",
-                                                     "duration_sec":  197,
-                                                     "singers":  "Vaikkam Vijaya Lakshmi, Maragadamani",
-                                                     "album":  "Baahubali - The Beginning (Tamil)",
-                                                     "yt_id":  "SF7OI9Bzgbo"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Sivuni Aana",
-                                                      "id":  "c1kH2SKT",
-                                                      "duration_sec":  197,
-                                                      "singers":  "M.M. Keeravaani, Mounima",
-                                                      "album":  "Baahubali - The Beginning (Telugu)",
-                                                      "yt_id":  "CSilIG31UW0"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "panchhi_bole",
-                      "canonical_title":  "Panchhi Bole",
-                      "approx_duration_sec":  259,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Panchhi Bole",
-                                                     "id":  "-ZqB7glb",
-                                                     "duration_sec":  259,
-                                                     "singers":  "Manoj Muntashir, Palak Muchhal, M. M. Keeravani",
-                                                     "album":  "Baahubali - The Beginning",
-                                                     "yt_id":  "-MQyj91CS1k"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Pachchai Thee",
-                                                     "id":  "OwJMKeLj",
-                                                     "duration_sec":  258,
-                                                     "singers":  "Karthik, Damini Bhatla",
-                                                     "album":  "Baahubali - The Beginning (Tamil)",
-                                                     "yt_id":  "N71fNkR9WBI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Pacha Bottasi",
-                                                      "id":  "F_PGOwTV",
-                                                      "duration_sec":  257,
-                                                      "singers":  "Karthik, Damini Bhatla",
-                                                      "album":  "Baahubali - The Beginning (Telugu)",
-                                                      "yt_id":  "UD9pscklQPE"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "manohari",
-                      "canonical_title":  "Manohari",
-                      "approx_duration_sec":  216,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Manohari",
-                                                     "id":  "-pNUy45A",
-                                                     "duration_sec":  216,
-                                                     "singers":  "Manoj Muntashir, Neeti Mohan, Divya Kumar",
-                                                     "album":  "Baahubali - The Beginning",
-                                                     "yt_id":  "snpV6awcBPo"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Manohari",
-                                                         "id":  "0whc28F_",
-                                                         "duration_sec":  216,
-                                                         "singers":  "Vijay Yesudas, Sayanora",
-                                                         "album":  "Baahubali The Beginning (Malayalam)",
-                                                         "yt_id":  "rpC1B9831dQ"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Manogari",
-                                                     "id":  "nqqJKQ3B",
-                                                     "duration_sec":  215,
-                                                     "singers":  "Haricharan, Mohana",
-                                                     "album":  "Baahubali - The Beginning (Tamil)",
-                                                     "yt_id":  "eZb_3kC1txI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Manohari",
-                                                      "id":  "WOVjbSrV",
-                                                      "duration_sec":  216,
-                                                      "singers":  "Mohana Bhogaraju, Revanth",
-                                                      "album":  "Baahubali - The Beginning (Telugu)",
-                                                      "yt_id":  "dXO5p6QRG7A"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "jal_rahin_hain",
-                      "canonical_title":  "Jal Rahin Hain",
-                      "approx_duration_sec":  210,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Jal Rahin Hain",
-                                                     "id":  "Dn9g4HD9",
-                                                     "duration_sec":  210,
-                                                     "singers":  "Manoj Muntashir, Kailash Kher",
-                                                     "album":  "Baahubali - The Beginning",
-                                                     "yt_id":  "qEvoYABG-FM"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "pacha_theeyanu_nee",
-                      "canonical_title":  "Pacha Theeyanu Nee",
-                      "approx_duration_sec":  181,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Pacha Theeyanu Nee",
-                                                         "id":  "cVCIs_KM",
-                                                         "duration_sec":  181,
-                                                         "singers":  "Vijay Yesudas, Swetha Mohan",
-                                                         "album":  "Baahubali The Beginning (Malayalam)",
-                                                         "yt_id":  "fs0K6LxjcZw"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "theekkanal_swasamai",
-                      "canonical_title":  "Theekkanal Swasamai",
-                      "approx_duration_sec":  189,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Theekkanal Swasamai",
-                                                         "id":  "e-NHnOO8",
-                                                         "duration_sec":  189,
-                                                         "singers":  "Sachin Warrier",
-                                                         "album":  "Baahubali The Beginning (Malayalam)",
-                                                         "yt_id":  "qLuXIrnfrGw"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "moochile_theeyumaay",
-                      "canonical_title":  "Moochile Theeyumaay",
-                      "approx_duration_sec":  191,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Moochile Theeyumaay",
-                                                     "id":  "zTiF8--D",
-                                                     "duration_sec":  191,
-                                                     "singers":  "Kailash Kher",
-                                                     "album":  "Baahubali - The Beginning (Tamil)",
-                                                     "yt_id":  "slpLnU3NB20"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "theeranae_english_version",
-                      "canonical_title":  "Theeranae (English Version)",
-                      "approx_duration_sec":  190,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Theeranae (English Version)",
-                                                     "id":  "19Epzv5L",
-                                                     "duration_sec":  190,
-                                                     "singers":  "Ramya Behara, Adithya",
-                                                     "album":  "Baahubali - The Beginning (Tamil)",
-                                                     "yt_id":  "JO8lAB9mbZY"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "nippulaa_swasa_ga",
-                      "canonical_title":  "Nippulaa Swasa Ga",
-                      "approx_duration_sec":  191,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Nippulaa Swasa Ga",
-                                                      "id":  "J2o1nrh6",
-                                                      "duration_sec":  191,
-                                                      "singers":  "M.M. Keeravaani",
-                                                      "album":  "Baahubali - The Beginning (Telugu)",
-                                                      "yt_id":  "295SjZ9R14g"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "dheevara_english_version",
-                      "canonical_title":  "Dheevara (English Version)",
-                      "approx_duration_sec":  190,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Dheevara (English Version)",
-                                                      "id":  "48VSLyyC",
-                                                      "duration_sec":  190,
-                                                      "singers":  "Ramya Behara, Adithya",
-                                                      "album":  "Baahubali - The Beginning (Telugu)",
-                                                      "yt_id":  "JO8lAB9mbZY"
-                                                  }
-                                   }
-                  }
-              ]
+{
+    "movie": "Baahubali: The Beginning",
+    "movie_slug": "baahubali_the_beginning",
+    "year": 2015,
+    "music_director": "M. M. Keeravani",
+    "languages": [
+        "hindi",
+        "malayalam",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "mamta_se_bhari",
+            "canonical_title": "Mamta Se Bhari",
+            "approx_duration_sec": 228,
+            "versions": {
+                "hindi": {
+                    "title": "Mamta Se Bhari",
+                    "id": "US0o97yr",
+                    "duration_sec": 228,
+                    "singers": "Manoj Muntashir, Bombay Jayashri",
+                    "album": "Baahubali - The Beginning",
+                    "yt_id": "RFWpina-VCA"
+                },
+                "malayalam": {
+                    "title": "Irul Thingum Vaanil",
+                    "id": "gHn_WCYL",
+                    "duration_sec": 227,
+                    "singers": "Yamini",
+                    "album": "Baahubali The Beginning (Malayalam)",
+                    "yt_id": "mfFDC6MAezc"
+                },
+                "tamil": {
+                    "title": "Irul Konda Vaanil",
+                    "id": "yhEw0E2B",
+                    "duration_sec": 228,
+                    "singers": "Deepika",
+                    "album": "Baahubali - The Beginning (Tamil)",
+                    "yt_id": "uGH1Qf64FYI"
+                },
+                "telugu": {
+                    "title": "Mamatala Talli",
+                    "id": "UoT_nev9",
+                    "duration_sec": 228,
+                    "singers": "Surya Yamini",
+                    "album": "Baahubali - The Beginning (Telugu)",
+                    "yt_id": "pxYnuxtn6zQ"
+                }
+            }
+        },
+        {
+            "slug": "swapn_sunehere",
+            "canonical_title": "Swapn Sunehere",
+            "approx_duration_sec": 100,
+            "versions": {
+                "hindi": {
+                    "title": "Swapn Sunehere",
+                    "id": "0SxujXqZ",
+                    "duration_sec": 100,
+                    "singers": "Manoj Muntashir, Shweta Raj, Bombay Jayashri",
+                    "album": "Baahubali - The Beginning",
+                    "yt_id": "Oa31UzJC5oQ"
+                },
+                "malayalam": {
+                    "title": "Punnara Kanavine",
+                    "id": "z2fG_Drr",
+                    "duration_sec": 100,
+                    "singers": "M.M.Keeravani, Geetha Madhuri",
+                    "album": "Baahubali The Beginning (Malayalam)",
+                    "yt_id": "UdXFtFb3ork"
+                },
+                "tamil": {
+                    "title": "Jeeva Nadhi (Tamil)",
+                    "id": "lTP3OgR1",
+                    "duration_sec": 99,
+                    "singers": "Geetha Madhuri, Shweta Raj",
+                    "album": "Baahubali - The Beginning (Tamil)",
+                    "yt_id": "52EeFdVmYOo"
+                },
+                "telugu": {
+                    "title": "Jeeva Nadhi (Telugu)",
+                    "id": "AuXHr5aS",
+                    "duration_sec": 99,
+                    "singers": "Geetha Madhuri",
+                    "album": "Baahubali - The Beginning (Telugu)",
+                    "yt_id": "dW0tfaNpdo4"
+                }
+            }
+        },
+        {
+            "slug": "khoya_hain",
+            "canonical_title": "Khoya Hain",
+            "approx_duration_sec": 331,
+            "versions": {
+                "hindi": {
+                    "title": "Khoya Hain",
+                    "id": "qj774V-S",
+                    "duration_sec": 331,
+                    "singers": "Manoj Muntashir, Neeti Mohan, Kaala Bhairava",
+                    "album": "Baahubali - The Beginning",
+                    "yt_id": "_2clW8Zxq88"
+                },
+                "malayalam": {
+                    "title": "Njan Chendena",
+                    "id": "jOdbFplE",
+                    "duration_sec": 330,
+                    "singers": "Vijay Yesudas, Swetha Mohan",
+                    "album": "Baahubali The Beginning (Malayalam)",
+                    "yt_id": "aSMT7c7Q3Rc"
+                },
+                "tamil": {
+                    "title": "Deerane",
+                    "id": "D8SAWmQk",
+                    "duration_sec": 327,
+                    "singers": "Ramya Behara, Deepu",
+                    "album": "Baahubali - The Beginning (Tamil)",
+                    "yt_id": "YAMNFIj9NwU"
+                },
+                "telugu": {
+                    "title": "Dhivara",
+                    "id": "0xpQY8-t",
+                    "duration_sec": 327,
+                    "singers": "Ramya Behara, Deepu",
+                    "album": "Baahubali - The Beginning (Telugu)",
+                    "yt_id": "UdAHSDxmfDs"
+                }
+            }
+        },
+        {
+            "slug": "kaun_hain_voh",
+            "canonical_title": "Kaun Hain Voh",
+            "approx_duration_sec": 197,
+            "versions": {
+                "hindi": {
+                    "title": "Kaun Hain Voh",
+                    "id": "ZLW8GCUw",
+                    "duration_sec": 197,
+                    "singers": "Manoj Muntashir, Mounima, Kailash Kher",
+                    "album": "Baahubali - The Beginning",
+                    "yt_id": "rZHUkYa4UBE"
+                },
+                "malayalam": {
+                    "title": "Aarivan Aarivan",
+                    "id": "3tGSNRBj",
+                    "duration_sec": 197,
+                    "singers": "Vaikom Vijayalakshmi",
+                    "album": "Baahubali The Beginning (Malayalam)",
+                    "yt_id": "A_DgQicp-aE"
+                },
+                "tamil": {
+                    "title": "Siva Sivaya Potri",
+                    "id": "yrrUQkF9",
+                    "duration_sec": 197,
+                    "singers": "Vaikkam Vijaya Lakshmi, Maragadamani",
+                    "album": "Baahubali - The Beginning (Tamil)",
+                    "yt_id": "SF7OI9Bzgbo"
+                },
+                "telugu": {
+                    "title": "Sivuni Aana",
+                    "id": "c1kH2SKT",
+                    "duration_sec": 197,
+                    "singers": "M.M. Keeravaani, Mounima",
+                    "album": "Baahubali - The Beginning (Telugu)",
+                    "yt_id": "CSilIG31UW0"
+                }
+            }
+        },
+        {
+            "slug": "panchhi_bole",
+            "canonical_title": "Panchhi Bole",
+            "approx_duration_sec": 259,
+            "versions": {
+                "hindi": {
+                    "title": "Panchhi Bole",
+                    "id": "-ZqB7glb",
+                    "duration_sec": 259,
+                    "singers": "Manoj Muntashir, Palak Muchhal, M. M. Keeravani",
+                    "album": "Baahubali - The Beginning",
+                    "yt_id": "-MQyj91CS1k"
+                },
+                "tamil": {
+                    "title": "Pachchai Thee",
+                    "id": "OwJMKeLj",
+                    "duration_sec": 258,
+                    "singers": "Karthik, Damini Bhatla",
+                    "album": "Baahubali - The Beginning (Tamil)",
+                    "yt_id": "N71fNkR9WBI"
+                },
+                "telugu": {
+                    "title": "Pacha Bottasi",
+                    "id": "F_PGOwTV",
+                    "duration_sec": 257,
+                    "singers": "Karthik, Damini Bhatla",
+                    "album": "Baahubali - The Beginning (Telugu)",
+                    "yt_id": "UD9pscklQPE"
+                }
+            }
+        },
+        {
+            "slug": "manohari",
+            "canonical_title": "Manohari",
+            "approx_duration_sec": 216,
+            "versions": {
+                "hindi": {
+                    "title": "Manohari",
+                    "id": "-pNUy45A",
+                    "duration_sec": 216,
+                    "singers": "Manoj Muntashir, Neeti Mohan, Divya Kumar",
+                    "album": "Baahubali - The Beginning",
+                    "yt_id": "snpV6awcBPo"
+                },
+                "malayalam": {
+                    "title": "Manohari",
+                    "id": "0whc28F_",
+                    "duration_sec": 216,
+                    "singers": "Vijay Yesudas, Sayanora",
+                    "album": "Baahubali The Beginning (Malayalam)",
+                    "yt_id": "rpC1B9831dQ"
+                },
+                "tamil": {
+                    "title": "Manogari",
+                    "id": "nqqJKQ3B",
+                    "duration_sec": 215,
+                    "singers": "Haricharan, Mohana",
+                    "album": "Baahubali - The Beginning (Tamil)",
+                    "yt_id": "eZb_3kC1txI"
+                },
+                "telugu": {
+                    "title": "Manohari",
+                    "id": "WOVjbSrV",
+                    "duration_sec": 216,
+                    "singers": "Mohana Bhogaraju, Revanth",
+                    "album": "Baahubali - The Beginning (Telugu)",
+                    "yt_id": "dXO5p6QRG7A"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/yCRYYGldFGVa4cmZVpTVCRQMfjA.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "jal_rahin_hain",
+            "canonical_title": "Jal Rahin Hain",
+            "approx_duration_sec": 210,
+            "versions": {
+                "hindi": {
+                    "title": "Jal Rahin Hain",
+                    "id": "Dn9g4HD9",
+                    "duration_sec": 210,
+                    "singers": "Manoj Muntashir, Kailash Kher",
+                    "album": "Baahubali - The Beginning",
+                    "yt_id": "qEvoYABG-FM"
+                }
+            }
+        },
+        {
+            "slug": "pacha_theeyanu_nee",
+            "canonical_title": "Pacha Theeyanu Nee",
+            "approx_duration_sec": 181,
+            "versions": {
+                "malayalam": {
+                    "title": "Pacha Theeyanu Nee",
+                    "id": "cVCIs_KM",
+                    "duration_sec": 181,
+                    "singers": "Vijay Yesudas, Swetha Mohan",
+                    "album": "Baahubali The Beginning (Malayalam)",
+                    "yt_id": "fs0K6LxjcZw"
+                }
+            }
+        },
+        {
+            "slug": "theekkanal_swasamai",
+            "canonical_title": "Theekkanal Swasamai",
+            "approx_duration_sec": 189,
+            "versions": {
+                "malayalam": {
+                    "title": "Theekkanal Swasamai",
+                    "id": "e-NHnOO8",
+                    "duration_sec": 189,
+                    "singers": "Sachin Warrier",
+                    "album": "Baahubali The Beginning (Malayalam)",
+                    "yt_id": "qLuXIrnfrGw"
+                }
+            }
+        },
+        {
+            "slug": "moochile_theeyumaay",
+            "canonical_title": "Moochile Theeyumaay",
+            "approx_duration_sec": 191,
+            "versions": {
+                "tamil": {
+                    "title": "Moochile Theeyumaay",
+                    "id": "zTiF8--D",
+                    "duration_sec": 191,
+                    "singers": "Kailash Kher",
+                    "album": "Baahubali - The Beginning (Tamil)",
+                    "yt_id": "slpLnU3NB20"
+                }
+            }
+        },
+        {
+            "slug": "theeranae_english_version",
+            "canonical_title": "Theeranae (English Version)",
+            "approx_duration_sec": 190,
+            "versions": {
+                "tamil": {
+                    "title": "Theeranae (English Version)",
+                    "id": "19Epzv5L",
+                    "duration_sec": 190,
+                    "singers": "Ramya Behara, Adithya",
+                    "album": "Baahubali - The Beginning (Tamil)",
+                    "yt_id": "JO8lAB9mbZY"
+                }
+            }
+        },
+        {
+            "slug": "nippulaa_swasa_ga",
+            "canonical_title": "Nippulaa Swasa Ga",
+            "approx_duration_sec": 191,
+            "versions": {
+                "telugu": {
+                    "title": "Nippulaa Swasa Ga",
+                    "id": "J2o1nrh6",
+                    "duration_sec": 191,
+                    "singers": "M.M. Keeravaani",
+                    "album": "Baahubali - The Beginning (Telugu)",
+                    "yt_id": "295SjZ9R14g"
+                }
+            }
+        },
+        {
+            "slug": "dheevara_english_version",
+            "canonical_title": "Dheevara (English Version)",
+            "approx_duration_sec": 190,
+            "versions": {
+                "telugu": {
+                    "title": "Dheevara (English Version)",
+                    "id": "48VSLyyC",
+                    "duration_sec": 190,
+                    "singers": "Ramya Behara, Adithya",
+                    "album": "Baahubali - The Beginning (Telugu)",
+                    "yt_id": "JO8lAB9mbZY"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/e9ZEuHGHZ06AToHlfN1L7nejJ7W.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/1YKuFL3glscCunQgVPQY5o3Rlpc.jpg",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/9BAjt8nSSms62uOVYn1t3C3dVto.jpg",
+            "malayalam": "https://image.tmdb.org/t/p/original/jW2Mj21RBnBM3cOmg2byVuCamcZ.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/r2yelglD0gYMLkLOTnH96YRR51F.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/1YKuFL3glscCunQgVPQY5o3Rlpc.jpg"
+        }
+    }
 }

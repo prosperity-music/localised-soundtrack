@@ -1,127 +1,132 @@
-﻿{
-    "movie":  "Raja Shivaji",
-    "movie_slug":  "raja_shivaji",
-    "year":  2026,
-    "music_director":  "Ajay–Atul",
-    "languages":  [
-                      "hindi",
-                      "marathi"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "raja_shivaji_anthem_chhatrapati_hindi_from_raja_shivaji",
-                      "canonical_title":  "Raja Shivaji Anthem \u0027Chhatrapati\u0027 (Hindi) [From \"Raja Shivaji\"]",
-                      "approx_duration_sec":  364,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Raja Shivaji Anthem \u0027Chhatrapati\u0027 (Hindi) [From \"Raja Shivaji\"]",
-                                                     "id":  "HGvJpUW5",
-                                                     "duration_sec":  364,
-                                                     "singers":  "Manoj Muntashir, Ajay-Atul, Ajay Gogavale",
-                                                     "album":  "Raja Shivaji (Hindi) [Original Motion Picture Soundtrack]",
-                                                     "yt_id":  "fCZnEjxMFKE"
-                                                 },
-                                       "marathi":  {
-                                                       "title":  "Raja Shivaji Anthem \u0027Chhatrapati\u0027 (From \"Raja Shivaji\")",
-                                                       "id":  "QOdaplD8",
-                                                       "duration_sec":  364,
-                                                       "singers":  "Ajay-Atul, Ajay Gogavale",
-                                                       "album":  "Raja Shivaji",
-                                                       "yt_id":  "AYxP_QsoHDs"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "phool_parijaat_hindi_from_raja_shivaji",
-                      "canonical_title":  "Phool Parijaat (Hindi) [From \"Raja Shivaji\"]",
-                      "approx_duration_sec":  308,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Phool Parijaat (Hindi) [From \"Raja Shivaji\"]",
-                                                     "id":  "eZOrSacN",
-                                                     "duration_sec":  308,
-                                                     "singers":  "Manoj Muntashir, Ajay-Atul, Shreya Ghoshal",
-                                                     "album":  "Raja Shivaji (Hindi) [Original Motion Picture Soundtrack]",
-                                                     "yt_id":  "Y0YSuIS8MmY"
-                                                 },
-                                       "marathi":  {
-                                                       "title":  "Phool Parijaat (From \"Raja Shivaji\")",
-                                                       "id":  "HD5Kx85U",
-                                                       "duration_sec":  308,
-                                                       "singers":  "Ajay-Atul, Shreya Ghoshal, Ajay Gogavale",
-                                                       "album":  "Raja Shivaji",
-                                                       "yt_id":  "vqM3sYzDgcQ"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "jai_shivrai_hindi_from_raja_shivaji",
-                      "canonical_title":  "Jai Shivrai (Hindi) [From \"Raja Shivaji\"]",
-                      "approx_duration_sec":  247,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Jai Shivrai (Hindi) [From \"Raja Shivaji\"]",
-                                                     "id":  "F4EYj0bc",
-                                                     "duration_sec":  247,
-                                                     "singers":  "Manoj Muntashir, Ajay-Atul, Ajay Gogavale",
-                                                     "album":  "Raja Shivaji (Hindi) [Original Motion Picture Soundtrack]",
-                                                     "yt_id":  "jMo6sejlKpM"
-                                                 },
-                                       "marathi":  {
-                                                       "title":  "Jai Shivrai (From \"Raja Shivaji\")",
-                                                       "id":  "uEjrSELU",
-                                                       "duration_sec":  247,
-                                                       "singers":  "Ajay-Atul, Ajay Gogavale",
-                                                       "album":  "Raja Shivaji",
-                                                       "yt_id":  "OFYMBF_wHjU"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "bhau_sambha_hindi_from_raja_shivaji",
-                      "canonical_title":  "Bhau Sambha (Hindi) [From \"Raja Shivaji\"]",
-                      "approx_duration_sec":  187,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Bhau Sambha (Hindi) [From \"Raja Shivaji\"]",
-                                                     "id":  "ACq_EUFr",
-                                                     "duration_sec":  187,
-                                                     "singers":  "Ajay-Atul, Ajay Gogavale",
-                                                     "album":  "Raja Shivaji (Hindi) [Original Motion Picture Soundtrack]",
-                                                     "yt_id":  "BVhFl_f9eSg"
-                                                 },
-                                       "marathi":  {
-                                                       "title":  "Bhau Sambha (From \"Raja Shivaji\")",
-                                                       "id":  "ceG_8JgR",
-                                                       "duration_sec":  187,
-                                                       "singers":  "Ajay-Atul, Ajay Gogavale",
-                                                       "album":  "Raja Shivaji",
-                                                       "yt_id":  "cAakeciZD1o"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "bandhan_ye_saat_janmo_ka_hindi_from_raja_shivaji",
-                      "canonical_title":  "Bandhan Ye Saat Janmo Ka (Hindi) [From \"Raja Shivaji\"]",
-                      "approx_duration_sec":  153,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Bandhan Ye Saat Janmo Ka (Hindi) [From \"Raja Shivaji\"]",
-                                                     "id":  "pRI9MskB",
-                                                     "duration_sec":  153,
-                                                     "singers":  "Ajay-Atul, Ajay Gogavale",
-                                                     "album":  "Raja Shivaji (Hindi) [Original Motion Picture Soundtrack]",
-                                                     "yt_id":  "Tk9vYpLWd24"
-                                                 },
-                                       "marathi":  {
-                                                       "title":  "Sata Janmachi Gaath (From \"Raja Shivaji\")",
-                                                       "id":  "rHnfX7ic",
-                                                       "duration_sec":  153,
-                                                       "singers":  "Ajay-Atul, Ajay Gogavale",
-                                                       "album":  "Raja Shivaji",
-                                                       "yt_id":  "XUhElF0bht4"
-                                                   }
-                                   }
-                  }
-              ]
+{
+    "movie": "Raja Shivaji",
+    "movie_slug": "raja_shivaji",
+    "year": 2026,
+    "music_director": "Ajay–Atul",
+    "languages": [
+        "hindi",
+        "marathi"
+    ],
+    "songs": [
+        {
+            "slug": "raja_shivaji_anthem_chhatrapati_hindi_from_raja_shivaji",
+            "canonical_title": "Raja Shivaji Anthem 'Chhatrapati' (Hindi) [From \"Raja Shivaji\"]",
+            "approx_duration_sec": 364,
+            "versions": {
+                "hindi": {
+                    "title": "Raja Shivaji Anthem 'Chhatrapati' (Hindi) [From \"Raja Shivaji\"]",
+                    "id": "HGvJpUW5",
+                    "duration_sec": 364,
+                    "singers": "Manoj Muntashir, Ajay-Atul, Ajay Gogavale",
+                    "album": "Raja Shivaji (Hindi) [Original Motion Picture Soundtrack]",
+                    "yt_id": "fCZnEjxMFKE"
+                },
+                "marathi": {
+                    "title": "Raja Shivaji Anthem 'Chhatrapati' (From \"Raja Shivaji\")",
+                    "id": "QOdaplD8",
+                    "duration_sec": 364,
+                    "singers": "Ajay-Atul, Ajay Gogavale",
+                    "album": "Raja Shivaji",
+                    "yt_id": "AYxP_QsoHDs"
+                }
+            }
+        },
+        {
+            "slug": "phool_parijaat_hindi_from_raja_shivaji",
+            "canonical_title": "Phool Parijaat (Hindi) [From \"Raja Shivaji\"]",
+            "approx_duration_sec": 308,
+            "versions": {
+                "hindi": {
+                    "title": "Phool Parijaat (Hindi) [From \"Raja Shivaji\"]",
+                    "id": "eZOrSacN",
+                    "duration_sec": 308,
+                    "singers": "Manoj Muntashir, Ajay-Atul, Shreya Ghoshal",
+                    "album": "Raja Shivaji (Hindi) [Original Motion Picture Soundtrack]",
+                    "yt_id": "Y0YSuIS8MmY"
+                },
+                "marathi": {
+                    "title": "Phool Parijaat (From \"Raja Shivaji\")",
+                    "id": "HD5Kx85U",
+                    "duration_sec": 308,
+                    "singers": "Ajay-Atul, Shreya Ghoshal, Ajay Gogavale",
+                    "album": "Raja Shivaji",
+                    "yt_id": "vqM3sYzDgcQ"
+                }
+            }
+        },
+        {
+            "slug": "jai_shivrai_hindi_from_raja_shivaji",
+            "canonical_title": "Jai Shivrai (Hindi) [From \"Raja Shivaji\"]",
+            "approx_duration_sec": 247,
+            "versions": {
+                "hindi": {
+                    "title": "Jai Shivrai (Hindi) [From \"Raja Shivaji\"]",
+                    "id": "F4EYj0bc",
+                    "duration_sec": 247,
+                    "singers": "Manoj Muntashir, Ajay-Atul, Ajay Gogavale",
+                    "album": "Raja Shivaji (Hindi) [Original Motion Picture Soundtrack]",
+                    "yt_id": "jMo6sejlKpM"
+                },
+                "marathi": {
+                    "title": "Jai Shivrai (From \"Raja Shivaji\")",
+                    "id": "uEjrSELU",
+                    "duration_sec": 247,
+                    "singers": "Ajay-Atul, Ajay Gogavale",
+                    "album": "Raja Shivaji",
+                    "yt_id": "OFYMBF_wHjU"
+                }
+            }
+        },
+        {
+            "slug": "bhau_sambha_hindi_from_raja_shivaji",
+            "canonical_title": "Bhau Sambha (Hindi) [From \"Raja Shivaji\"]",
+            "approx_duration_sec": 187,
+            "versions": {
+                "hindi": {
+                    "title": "Bhau Sambha (Hindi) [From \"Raja Shivaji\"]",
+                    "id": "ACq_EUFr",
+                    "duration_sec": 187,
+                    "singers": "Ajay-Atul, Ajay Gogavale",
+                    "album": "Raja Shivaji (Hindi) [Original Motion Picture Soundtrack]",
+                    "yt_id": "BVhFl_f9eSg"
+                },
+                "marathi": {
+                    "title": "Bhau Sambha (From \"Raja Shivaji\")",
+                    "id": "ceG_8JgR",
+                    "duration_sec": 187,
+                    "singers": "Ajay-Atul, Ajay Gogavale",
+                    "album": "Raja Shivaji",
+                    "yt_id": "cAakeciZD1o"
+                }
+            }
+        },
+        {
+            "slug": "bandhan_ye_saat_janmo_ka_hindi_from_raja_shivaji",
+            "canonical_title": "Bandhan Ye Saat Janmo Ka (Hindi) [From \"Raja Shivaji\"]",
+            "approx_duration_sec": 153,
+            "versions": {
+                "hindi": {
+                    "title": "Bandhan Ye Saat Janmo Ka (Hindi) [From \"Raja Shivaji\"]",
+                    "id": "pRI9MskB",
+                    "duration_sec": 153,
+                    "singers": "Ajay-Atul, Ajay Gogavale",
+                    "album": "Raja Shivaji (Hindi) [Original Motion Picture Soundtrack]",
+                    "yt_id": "Tk9vYpLWd24"
+                },
+                "marathi": {
+                    "title": "Sata Janmachi Gaath (From \"Raja Shivaji\")",
+                    "id": "rHnfX7ic",
+                    "duration_sec": 153,
+                    "singers": "Ajay-Atul, Ajay Gogavale",
+                    "album": "Raja Shivaji",
+                    "yt_id": "XUhElF0bht4"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/gGKJfvLGPxL6Y9rDfh3lkU13H25.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/fy2hG0kSdl9eYS7OEn372dIJJxw.jpg"
+    }
 }

@@ -1,294 +1,320 @@
-﻿{
-    "movie":  "Anjali",
-    "movie_slug":  "anjali",
-    "year":  1990,
-    "music_director":  "Ilaiyaraaja",
-    "languages":  [
-                      "tamil",
-                      "telugu",
-                      "hindi"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "anjali_anjali",
-                      "canonical_title":  "Anjali Anjali",
-                      "approx_duration_sec":  340,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Anjali Anjali",
-                                                     "id":  "Zv2pVNGA",
-                                                     "duration_sec":  340,
-                                                     "singers":  "Ilaiyaraaja, Sathya, Karthik Raja, Yuvan Shankar Raja, Bhavatharini, Venkat Prabhu, Premji, Parthi Bhaskar, Hari Bhaskar, Vaishnavi",
-                                                     "album":  "Anjali",
-                                                     "yt_id":  "5-hK6XbkxNM",
-                                                     "alt_yt_ids":  ["j2qZwdzzJRo"]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Anjali Anjali",
-                                                      "id":  "yL4xKcfg",
-                                                      "duration_sec":  378,
-                                                      "singers":  "Kousalya, Lalitha, Subhasri, R Prasanna, Sharmila, Jama, R Sulochana, B Padma, R Suchitra, R Mahalakshmi, S N Hemamalini, R Kalpana",
-                                                      "album":  "Anjali",
-                                                      "yt_id":  "NoKUvf_cbUY",
-                                                      "alt_yt_ids":  ["kEJP9ilaYqA"]
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Anjali Anjali",
-                                                     "id":  "3xBf7sES",
-                                                     "duration_sec":  341,
-                                                     "singers":  "Ilaiyaraaja",
-                                                     "album":  "Anjali",
-                                                     "yt_id":  "Mv7IJb35Tk8"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "something_something",
-                      "canonical_title":  "Something Something",
-                      "approx_duration_sec":  309,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Something Something",
-                                                     "id":  "r8oO94Mm",
-                                                     "duration_sec":  309,
-                                                     "singers":  "Ilaiyaraaja, Karthik Raja, Yuvan Shankar Raja, Bhavatharini, Venkat Prabhu, Premji, Parthi Bhaskar, Hari Bhaskar, Bala",
-                                                     "album":  "Anjali",
-                                                     "yt_id":  "0g9Hn9F51II",
-                                                     "alt_yt_ids":  ["x5hovgQhUNk"]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Chanda Mama",
-                                                      "id":  "jgq-f4po",
-                                                      "duration_sec":  313,
-                                                      "singers":  "S.Janaki",
-                                                      "album":  "Anjali",
-                                                      "yt_id":  "uXJ6rgZcrFc"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "motta_maadi",
-                      "canonical_title":  "Motta Maadi",
-                      "approx_duration_sec":  278,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Motta Maadi",
-                                                     "id":  "21FtsEF6",
-                                                     "duration_sec":  278,
-                                                     "singers":  "Ilaiyaraaja, Karthik Raja, Yuvan Shankar Raja, Bhavatharini, Venkat Prabhu, Premji, Parthi Bhaskar, Hari Bhaskar",
-                                                     "album":  "Anjali",
-                                                     "yt_id":  "eTooMbjRCU8",
-                                                     "alt_yt_ids":  ["ErgEZWhXVp0"]
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "vegam_vegam",
-                      "canonical_title":  "Vegam Vegam",
-                      "approx_duration_sec":  302,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Vegam Vegam",
-                                                     "id":  "m9ZD8CGa",
-                                                     "duration_sec":  302,
-                                                     "singers":  "Ilaiyaraaja, Usha Uthup",
-                                                     "album":  "Anjali",
-                                                     "yt_id":  "zFxzdCA1nLI",
-                                                     "alt_yt_ids":  ["JGI1-vpBkK4"]
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Vegam Vegam",
-                                                      "id":  "SMbUgHV9",
-                                                      "duration_sec":  330,
-                                                      "singers":  "Anitha Reddy",
-                                                      "album":  "Anjali",
-                                                      "yt_id":  "T3Oy_2gGxE0"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "raathiri_nerathil",
-                      "canonical_title":  "Raathiri Nerathil",
-                      "approx_duration_sec":  305,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Raathiri Nerathil",
-                                                     "id":  "33Uh9R2w",
-                                                     "duration_sec":  305,
-                                                     "singers":  "Ilaiyaraaja, S.P. Balasubrahmanyam",
-                                                     "album":  "Anjali",
-                                                     "yt_id":  "RLjfiQveBFI",
-                                                     "alt_yt_ids":  ["gsCN84hJ7Uo"]
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "vaanam_namakku",
-                      "canonical_title":  "Vaanam Namakku",
-                      "approx_duration_sec":  298,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Vaanam Namakku",
-                                                     "id":  "22jps_pK",
-                                                     "duration_sec":  298,
-                                                     "singers":  "Ilaiyaraaja, Karthik Raja, Yuvan Shankar Raja, Bhavatharini, Venkat Prabhu, Premji, Parthi Bhaskar, Hari Bhaskar",
-                                                     "album":  "Anjali",
-                                                     "yt_id":  "sbN1QQO1UsU",
-                                                     "alt_yt_ids":  ["bJK9E3DRpY8"]
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "I Want Something",
-                                                     "id":  "LGA-9hAl",
-                                                     "duration_sec":  292,
-                                                     "singers":  "Ilaiyaraaja",
-                                                     "album":  "Anjali",
-                                                     "yt_id":  "hvQj8VSLyBE"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "iravu_nilavu",
-                      "canonical_title":  "Iravu Nilavu",
-                      "approx_duration_sec":  283,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Iravu Nilavu",
-                                                     "id":  "_L8XreBz",
-                                                     "duration_sec":  283,
-                                                     "singers":  "Ilaiyaraaja, S. Janaki, Karthik Raja, Yuvan Shankar Raja, Bhavatharini, Venkat Prabhu, Premji, Parthi Bhaskar, Hari Bhaskar",
-                                                     "album":  "Anjali",
-                                                     "yt_id":  "qUqA991bud8",
-                                                     "alt_yt_ids":  ["vZWZS7QBkzo"]
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Amber Hamara Rasta",
-                                                     "id":  "GHxBBs1t",
-                                                     "duration_sec":  286,
-                                                     "singers":  "Ilaiyaraaja",
-                                                     "album":  "Anjali",
-                                                     "yt_id":  "x2VGBtgoY9U"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "paattakku",
-                      "canonical_title":  "Paattakku",
-                      "approx_duration_sec":  323,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Paattakku",
-                                                      "id":  "CoNw16IT",
-                                                      "duration_sec":  323,
-                                                      "singers":  "Kousalya, Lalitha, Subhasri, R Prasanna, Sharmila, Jama, R Sulochana, B Padma, R Suchitra, R Mahalakshmi, S N Hemamalini, R Kalpana",
-                                                      "album":  "Anjali",
-                                                      "yt_id":  "N1DCEKAWoTs"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "meda_paina",
-                      "canonical_title":  "Meda Paina",
-                      "approx_duration_sec":  292,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Meda Paina",
-                                                      "id":  "hKWYnT73",
-                                                      "duration_sec":  292,
-                                                      "singers":  "Kousalya, Lalitha, Subhasri, R Prasanna, Sharmila, Jama, R Sulochana, B Padma, R Suchitra, R Mahalakshmi, S N Hemamalini, R Kalpana",
-                                                      "album":  "Anjali",
-                                                      "yt_id":  "t6wYRRHrwkM"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "raathiri_vella",
-                      "canonical_title":  "Raathiri Vella",
-                      "approx_duration_sec":  336,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Raathiri Vella",
-                                                      "id":  "_ec32K-1",
-                                                      "duration_sec":  336,
-                                                      "singers":  "S.P.Balasubrahmanyam",
-                                                      "album":  "Anjali",
-                                                      "yt_id":  "PSJZ39S4-Es"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "gaganam",
-                      "canonical_title":  "Gaganam",
-                      "approx_duration_sec":  317,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Gaganam",
-                                                      "id":  "-Q_r7bog",
-                                                      "duration_sec":  317,
-                                                      "singers":  "Kousalya, Lalitha, Subhasri, R Prasanna, Sharmila, Jama, R Sulochana, B Padma, R Suchitra, R Mahalakshmi, S N Hemamalini, R Kalpana",
-                                                      "album":  "Anjali",
-                                                      "yt_id":  "igROre-5DZo"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "aayega_aayega_1991",
-                      "canonical_title":  "Aayega Aayega 1991",
-                      "approx_duration_sec":  283,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Aayega Aayega 1991",
-                                                     "id":  "Du9wXsyE",
-                                                     "duration_sec":  283,
-                                                     "singers":  "Kavita Krishnamurthy, Ilaiyaraaja",
-                                                     "album":  "Anjali",
-                                                     "yt_id":  "qjFcphUCrn8"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "ek_love_jodi",
-                      "canonical_title":  "Ek Love Jodi",
-                      "approx_duration_sec":  267,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Ek Love Jodi",
-                                                     "id":  "EDSt7D6h",
-                                                     "duration_sec":  267,
-                                                     "singers":  "Ilaiyaraaja",
-                                                     "album":  "Anjali",
-                                                     "yt_id":  "3K50lhOHUAY"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "magic_journey",
-                      "canonical_title":  "Magic Journey",
-                      "approx_duration_sec":  293,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Magic Journey",
-                                                     "id":  "CQJxZ_KK",
-                                                     "duration_sec":  293,
-                                                     "singers":  "Amit Kumar, Ilaiyaraaja",
-                                                     "album":  "Anjali",
-                                                     "yt_id":  "D1M0koGobSU"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "star_wars",
-                      "canonical_title":  "Star Wars",
-                      "approx_duration_sec":  297,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Star Wars",
-                                                     "id":  "19gOctqW",
-                                                     "duration_sec":  297,
-                                                     "singers":  "Abhijeet, Ilaiyaraaja",
-                                                     "album":  "Anjali",
-                                                     "yt_id":  "eAjblqdPh34"
-                                                 }
-                                   }
-                  }
-              ]
+{
+    "movie": "Anjali",
+    "movie_slug": "anjali",
+    "year": 1990,
+    "music_director": "Ilaiyaraaja",
+    "languages": [
+        "tamil",
+        "telugu",
+        "hindi"
+    ],
+    "songs": [
+        {
+            "slug": "anjali_anjali",
+            "canonical_title": "Anjali Anjali",
+            "approx_duration_sec": 340,
+            "versions": {
+                "tamil": {
+                    "title": "Anjali Anjali",
+                    "id": "Zv2pVNGA",
+                    "duration_sec": 340,
+                    "singers": "Ilaiyaraaja, Sathya, Karthik Raja, Yuvan Shankar Raja, Bhavatharini, Venkat Prabhu, Premji, Parthi Bhaskar, Hari Bhaskar, Vaishnavi",
+                    "album": "Anjali",
+                    "yt_id": "5-hK6XbkxNM",
+                    "alt_yt_ids": [
+                        "j2qZwdzzJRo"
+                    ]
+                },
+                "telugu": {
+                    "title": "Anjali Anjali",
+                    "id": "yL4xKcfg",
+                    "duration_sec": 378,
+                    "singers": "Kousalya, Lalitha, Subhasri, R Prasanna, Sharmila, Jama, R Sulochana, B Padma, R Suchitra, R Mahalakshmi, S N Hemamalini, R Kalpana",
+                    "album": "Anjali",
+                    "yt_id": "NoKUvf_cbUY",
+                    "alt_yt_ids": [
+                        "kEJP9ilaYqA"
+                    ]
+                },
+                "hindi": {
+                    "title": "Anjali Anjali",
+                    "id": "3xBf7sES",
+                    "duration_sec": 341,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Anjali",
+                    "yt_id": "Mv7IJb35Tk8"
+                }
+            }
+        },
+        {
+            "slug": "something_something",
+            "canonical_title": "Something Something",
+            "approx_duration_sec": 309,
+            "versions": {
+                "tamil": {
+                    "title": "Something Something",
+                    "id": "r8oO94Mm",
+                    "duration_sec": 309,
+                    "singers": "Ilaiyaraaja, Karthik Raja, Yuvan Shankar Raja, Bhavatharini, Venkat Prabhu, Premji, Parthi Bhaskar, Hari Bhaskar, Bala",
+                    "album": "Anjali",
+                    "yt_id": "0g9Hn9F51II",
+                    "alt_yt_ids": [
+                        "x5hovgQhUNk"
+                    ]
+                },
+                "telugu": {
+                    "title": "Chanda Mama",
+                    "id": "jgq-f4po",
+                    "duration_sec": 313,
+                    "singers": "S.Janaki",
+                    "album": "Anjali",
+                    "yt_id": "uXJ6rgZcrFc"
+                }
+            }
+        },
+        {
+            "slug": "motta_maadi",
+            "canonical_title": "Motta Maadi",
+            "approx_duration_sec": 278,
+            "versions": {
+                "tamil": {
+                    "title": "Motta Maadi",
+                    "id": "21FtsEF6",
+                    "duration_sec": 278,
+                    "singers": "Ilaiyaraaja, Karthik Raja, Yuvan Shankar Raja, Bhavatharini, Venkat Prabhu, Premji, Parthi Bhaskar, Hari Bhaskar",
+                    "album": "Anjali",
+                    "yt_id": "eTooMbjRCU8",
+                    "alt_yt_ids": [
+                        "ErgEZWhXVp0"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "vegam_vegam",
+            "canonical_title": "Vegam Vegam",
+            "approx_duration_sec": 302,
+            "versions": {
+                "tamil": {
+                    "title": "Vegam Vegam",
+                    "id": "m9ZD8CGa",
+                    "duration_sec": 302,
+                    "singers": "Ilaiyaraaja, Usha Uthup",
+                    "album": "Anjali",
+                    "yt_id": "zFxzdCA1nLI",
+                    "alt_yt_ids": [
+                        "JGI1-vpBkK4"
+                    ]
+                },
+                "telugu": {
+                    "title": "Vegam Vegam",
+                    "id": "SMbUgHV9",
+                    "duration_sec": 330,
+                    "singers": "Anitha Reddy",
+                    "album": "Anjali",
+                    "yt_id": "T3Oy_2gGxE0"
+                }
+            }
+        },
+        {
+            "slug": "raathiri_nerathil",
+            "canonical_title": "Raathiri Nerathil",
+            "approx_duration_sec": 305,
+            "versions": {
+                "tamil": {
+                    "title": "Raathiri Nerathil",
+                    "id": "33Uh9R2w",
+                    "duration_sec": 305,
+                    "singers": "Ilaiyaraaja, S.P. Balasubrahmanyam",
+                    "album": "Anjali",
+                    "yt_id": "RLjfiQveBFI",
+                    "alt_yt_ids": [
+                        "gsCN84hJ7Uo"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "vaanam_namakku",
+            "canonical_title": "Vaanam Namakku",
+            "approx_duration_sec": 298,
+            "versions": {
+                "tamil": {
+                    "title": "Vaanam Namakku",
+                    "id": "22jps_pK",
+                    "duration_sec": 298,
+                    "singers": "Ilaiyaraaja, Karthik Raja, Yuvan Shankar Raja, Bhavatharini, Venkat Prabhu, Premji, Parthi Bhaskar, Hari Bhaskar",
+                    "album": "Anjali",
+                    "yt_id": "sbN1QQO1UsU",
+                    "alt_yt_ids": [
+                        "bJK9E3DRpY8"
+                    ]
+                },
+                "hindi": {
+                    "title": "I Want Something",
+                    "id": "LGA-9hAl",
+                    "duration_sec": 292,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Anjali",
+                    "yt_id": "hvQj8VSLyBE"
+                }
+            }
+        },
+        {
+            "slug": "iravu_nilavu",
+            "canonical_title": "Iravu Nilavu",
+            "approx_duration_sec": 283,
+            "versions": {
+                "tamil": {
+                    "title": "Iravu Nilavu",
+                    "id": "_L8XreBz",
+                    "duration_sec": 283,
+                    "singers": "Ilaiyaraaja, S. Janaki, Karthik Raja, Yuvan Shankar Raja, Bhavatharini, Venkat Prabhu, Premji, Parthi Bhaskar, Hari Bhaskar",
+                    "album": "Anjali",
+                    "yt_id": "qUqA991bud8",
+                    "alt_yt_ids": [
+                        "vZWZS7QBkzo"
+                    ]
+                },
+                "hindi": {
+                    "title": "Amber Hamara Rasta",
+                    "id": "GHxBBs1t",
+                    "duration_sec": 286,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Anjali",
+                    "yt_id": "x2VGBtgoY9U"
+                }
+            }
+        },
+        {
+            "slug": "paattakku",
+            "canonical_title": "Paattakku",
+            "approx_duration_sec": 323,
+            "versions": {
+                "telugu": {
+                    "title": "Paattakku",
+                    "id": "CoNw16IT",
+                    "duration_sec": 323,
+                    "singers": "Kousalya, Lalitha, Subhasri, R Prasanna, Sharmila, Jama, R Sulochana, B Padma, R Suchitra, R Mahalakshmi, S N Hemamalini, R Kalpana",
+                    "album": "Anjali",
+                    "yt_id": "N1DCEKAWoTs"
+                }
+            }
+        },
+        {
+            "slug": "meda_paina",
+            "canonical_title": "Meda Paina",
+            "approx_duration_sec": 292,
+            "versions": {
+                "telugu": {
+                    "title": "Meda Paina",
+                    "id": "hKWYnT73",
+                    "duration_sec": 292,
+                    "singers": "Kousalya, Lalitha, Subhasri, R Prasanna, Sharmila, Jama, R Sulochana, B Padma, R Suchitra, R Mahalakshmi, S N Hemamalini, R Kalpana",
+                    "album": "Anjali",
+                    "yt_id": "t6wYRRHrwkM"
+                }
+            }
+        },
+        {
+            "slug": "raathiri_vella",
+            "canonical_title": "Raathiri Vella",
+            "approx_duration_sec": 336,
+            "versions": {
+                "telugu": {
+                    "title": "Raathiri Vella",
+                    "id": "_ec32K-1",
+                    "duration_sec": 336,
+                    "singers": "S.P.Balasubrahmanyam",
+                    "album": "Anjali",
+                    "yt_id": "PSJZ39S4-Es"
+                }
+            }
+        },
+        {
+            "slug": "gaganam",
+            "canonical_title": "Gaganam",
+            "approx_duration_sec": 317,
+            "versions": {
+                "telugu": {
+                    "title": "Gaganam",
+                    "id": "-Q_r7bog",
+                    "duration_sec": 317,
+                    "singers": "Kousalya, Lalitha, Subhasri, R Prasanna, Sharmila, Jama, R Sulochana, B Padma, R Suchitra, R Mahalakshmi, S N Hemamalini, R Kalpana",
+                    "album": "Anjali",
+                    "yt_id": "igROre-5DZo"
+                }
+            }
+        },
+        {
+            "slug": "aayega_aayega_1991",
+            "canonical_title": "Aayega Aayega 1991",
+            "approx_duration_sec": 283,
+            "versions": {
+                "hindi": {
+                    "title": "Aayega Aayega 1991",
+                    "id": "Du9wXsyE",
+                    "duration_sec": 283,
+                    "singers": "Kavita Krishnamurthy, Ilaiyaraaja",
+                    "album": "Anjali",
+                    "yt_id": "qjFcphUCrn8"
+                }
+            }
+        },
+        {
+            "slug": "ek_love_jodi",
+            "canonical_title": "Ek Love Jodi",
+            "approx_duration_sec": 267,
+            "versions": {
+                "hindi": {
+                    "title": "Ek Love Jodi",
+                    "id": "EDSt7D6h",
+                    "duration_sec": 267,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Anjali",
+                    "yt_id": "3K50lhOHUAY"
+                }
+            }
+        },
+        {
+            "slug": "magic_journey",
+            "canonical_title": "Magic Journey",
+            "approx_duration_sec": 293,
+            "versions": {
+                "hindi": {
+                    "title": "Magic Journey",
+                    "id": "CQJxZ_KK",
+                    "duration_sec": 293,
+                    "singers": "Amit Kumar, Ilaiyaraaja",
+                    "album": "Anjali",
+                    "yt_id": "D1M0koGobSU"
+                }
+            }
+        },
+        {
+            "slug": "star_wars",
+            "canonical_title": "Star Wars",
+            "approx_duration_sec": 297,
+            "versions": {
+                "hindi": {
+                    "title": "Star Wars",
+                    "id": "19gOctqW",
+                    "duration_sec": 297,
+                    "singers": "Abhijeet, Ilaiyaraaja",
+                    "album": "Anjali",
+                    "yt_id": "eAjblqdPh34"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/6IcgPtqOBQXp158CZxr3iGm9G2b.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/be5s9hrsQfwnnlG5jkAN2vRF0Uq.jpg",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/6IcgPtqOBQXp158CZxr3iGm9G2b.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/XERzyTGndHiMmCFffsr8BfjbpE.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/be5s9hrsQfwnnlG5jkAN2vRF0Uq.jpg"
+        }
+    }
 }

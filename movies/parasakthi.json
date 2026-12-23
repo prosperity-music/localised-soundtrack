@@ -1,0 +1,155 @@
+{
+    "movie": "Parasakthi",
+    "movie_slug": "parasakthi",
+    "year": 2026,
+    "music_director": "G.V. Prakash, Sean Roldan, Dhee, Ekadesi",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/rVJDVwHo6KZtdWLclqeDbupuePJ.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/pAKdSGUjqvZHq4xYZ4PICHtf3W4.jpg"
+    },
+    "songs": [
+        {
+            "slug": "adi_alaye",
+            "canonical_title": "Adi Alaye",
+            "approx_duration_sec": 250,
+            "versions": {
+                "tamil": {
+                    "title": "Adi Alaye",
+                    "id": "Azn7O7z_",
+                    "duration_sec": 250,
+                    "singers": "Ekadesi, G.V. Prakash, Sean Roldan, Dhee",
+                    "album": "Parasakthi (Tamil)",
+                    "yt_id": "MpkXUeZCk1Y"
+                },
+                "telugu": {
+                    "title": "Singaaraala Seethaakoka",
+                    "id": "4oboSgXz",
+                    "duration_sec": 250,
+                    "singers": "Bhaskarabhatla, G.V. Prakash Kumar, Revanth, Dhee",
+                    "album": "Parasakthi (Telugu)",
+                    "yt_id": "wLziADHx7y4"
+                }
+            }
+        },
+        {
+            "slug": "ratnamala",
+            "canonical_title": "Ratnamala",
+            "approx_duration_sec": 279,
+            "versions": {
+                "tamil": {
+                    "title": "Ratnamala",
+                    "id": "sXJzLP5V",
+                    "duration_sec": 279,
+                    "singers": "Jayashree Mathimaran, G.V. Prakash, Sivakarthikeyan, Sreeleela",
+                    "album": "Parasakthi (Tamil)",
+                    "yt_id": "T_aqaECIWI0"
+                },
+                "telugu": {
+                    "title": "Ratnamala",
+                    "id": "KUO84mel",
+                    "duration_sec": 279,
+                    "singers": "Ramajogayya Sastry, G.V. Prakash Kumar, Sivakarthikeyan, Sreeleela",
+                    "album": "Parasakthi (Telugu)",
+                    "yt_id": "T_aqaECIWI0"
+                }
+            }
+        },
+        {
+            "slug": "namakkana_kaalam",
+            "canonical_title": "Namakkana Kaalam",
+            "approx_duration_sec": 244,
+            "versions": {
+                "tamil": {
+                    "title": "Namakkana Kaalam",
+                    "id": "Qnq68UtH",
+                    "duration_sec": 244,
+                    "singers": "Arivu, G.V. Prakash, Haricharan, Nakash Aziz, Velmurugan",
+                    "album": "Parasakthi (Tamil)",
+                    "yt_id": "g-KaidDRDcA"
+                },
+                "telugu": {
+                    "title": "Janjara Janjaraja",
+                    "id": "achr9GJj",
+                    "duration_sec": 244,
+                    "singers": "Rambabu Gosala, G.V. Prakash Kumar, Nakash Aziz",
+                    "album": "Parasakthi (Telugu)",
+                    "yt_id": "kOSKzzIG3Dw"
+                }
+            }
+        },
+        {
+            "slug": "muthaarame",
+            "canonical_title": "Muthaarame",
+            "approx_duration_sec": 257,
+            "versions": {
+                "tamil": {
+                    "title": "Muthaarame",
+                    "id": "qFupVQps",
+                    "duration_sec": 257,
+                    "singers": "Jayashree Mathimaran, G.V. Prakash, Saindhavi",
+                    "album": "Parasakthi (Tamil)",
+                    "yt_id": "tahm7238_VU"
+                },
+                "telugu": {
+                    "title": "Thaaraamani",
+                    "id": "qQNPlca9",
+                    "duration_sec": 257,
+                    "singers": "Ramajogayya Sastry, G.V. Prakash Kumar, Krishna Tejasvi, Saindhavi",
+                    "album": "Parasakthi (Telugu)",
+                    "yt_id": "VcG8CZ0m-p4"
+                }
+            }
+        },
+        {
+            "slug": "senai_koottam",
+            "canonical_title": "Senai Koottam",
+            "approx_duration_sec": 260,
+            "versions": {
+                "tamil": {
+                    "title": "Senai Koottam",
+                    "id": "Fb8uZFrQ",
+                    "duration_sec": 260,
+                    "singers": "Yugabharathi, G.V. Prakash, Yuvan Shankar Raja",
+                    "album": "Parasakthi (Tamil)",
+                    "yt_id": "cYNVfYMvCMY"
+                },
+                "telugu": {
+                    "title": "Koodey Sainyam",
+                    "id": "asBv0QY6",
+                    "duration_sec": 260,
+                    "singers": "Rakendu Mouli, G.V. Prakash Kumar, Yuvan Shankar Raja",
+                    "album": "Parasakthi (Telugu)",
+                    "yt_id": "wLziADHx7y4"
+                }
+            }
+        },
+        {
+            "slug": "tharakku_tharakku",
+            "canonical_title": "Tharakku Tharakku",
+            "approx_duration_sec": 197,
+            "versions": {
+                "tamil": {
+                    "title": "Tharakku Tharakku",
+                    "id": "Rf2hL6BR",
+                    "duration_sec": 197,
+                    "singers": "Kaber Vasuki, G.V. Prakash, Sivakarthikeyan, A. R. Ameen",
+                    "album": "Parasakthi (Tamil)",
+                    "yt_id": "RlIQlw2d-jQ"
+                },
+                "telugu": {
+                    "title": "Saraku Saraku Sara",
+                    "id": "LaiFzBB3",
+                    "duration_sec": 197,
+                    "singers": "Rehman, G.V. Prakash Kumar, Nakul Abhyankar, Sarath Santosh",
+                    "album": "Parasakthi (Telugu)",
+                    "yt_id": "rDb_qXGI8IU"
+                }
+            }
+        }
+    ]
+}

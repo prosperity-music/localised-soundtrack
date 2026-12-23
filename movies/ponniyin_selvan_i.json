@@ -1,167 +1,187 @@
-﻿{
-    "movie":  "Ponniyin Selvan: I",
-    "movie_slug":  "ponniyin_selvan_i",
-    "year":  2022,
-    "music_director":  "A. R. Rahman",
-    "languages":  [
-                      "tamil",
-                      "hindi",
-                      "telugu",
-                      "kannada"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "alaikadal",
-                      "canonical_title":  "Alaikadal (From \"Ponniyin Selvan Part - 1\")",
-                      "approx_duration_sec":  314,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Alaikadal (From \"Ponniyin Selvan Part - 1\")",
-                                                     "id":  "rxzIO4qW",
-                                                     "duration_sec":  314,
-                                                     "singers":  "Siva Ananth, A.R. Rahman, Antara Nandy",
-                                                     "album":  "Ponniyin Selvan Part - 1",
-                                                     "yt_id":  "tbOTt08zZsE"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Baradane Chandra - Kannada",
-                                                       "id":  "gq_6zuTy",
-                                                       "duration_sec":  314,
-                                                       "singers":  "Jayanth Kaikini, A.R. Rahman, Antara Nandy",
-                                                       "album":  "PS - 1 (Kannada) [Original Motion Picture Soundtrack]"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "chola_chola",
-                      "canonical_title":  "Chola Chola (From \"Ponniyin Selvan Part - 1\")",
-                      "approx_duration_sec":  219,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Chola Chola (From \"Ponniyin Selvan Part - 1\")",
-                                                     "id":  "6nfJR592",
-                                                     "duration_sec":  219,
-                                                     "singers":  "Ilango Krishnan, A.R. Rahman, Sathyaprakash, V.M. Mahalingam, Nakul Abhyankar",
-                                                     "album":  "Ponniyin Selvan Part - 1",
-                                                     "yt_id":  "PxQDCighQUY"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Chola Chola [From “PS-1\") [Kannada]",
-                                                       "id":  "G2Tyv_VT",
-                                                       "duration_sec":  219,
-                                                       "singers":  "Jayanth Kaikini, A.R. Rahman, Ravi Basrur, Nakul Abhyankar",
-                                                       "album":  "PS - 1 (Kannada) [Original Motion Picture Soundtrack]",
-                                                       "yt_id":  "dyc8aTJCsNg"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "devaralan_aattam",
-                      "canonical_title":  "Devaralan Aattam (From \"Ponniyin Selvan Part - 1\")",
-                      "approx_duration_sec":  273,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Devaralan Aattam (From \"Ponniyin Selvan Part - 1\")",
-                                                     "id":  "H4_G7Xjx",
-                                                     "duration_sec":  273,
-                                                     "singers":  "Ilango Krishnan, A.R. Rahman, Yogi Sekar",
-                                                     "album":  "Ponniyin Selvan Part - 1",
-                                                     "yt_id":  "gCdjwxySmXc"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Devaralan Aattaa - Kannada",
-                                                       "id":  "vk4TDL2p",
-                                                       "duration_sec":  272,
-                                                       "singers":  "Jayanth Kaikini, A.R. Rahman, Yogi Sekar",
-                                                       "album":  "PS - 1 (Kannada) [Original Motion Picture Soundtrack]",
-                                                       "yt_id":  "zH5rHouX5vs"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "ponni_nadhi",
-                      "canonical_title":  "Ponni Nadhi (From \"Ponniyin Selvan Part - 1\")",
-                      "approx_duration_sec":  290,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Ponni Nadhi (From \"Ponniyin Selvan Part - 1\")",
-                                                     "id":  "1ORhfVzc",
-                                                     "duration_sec":  290,
-                                                     "singers":  "Ilango Krishnan, A.R. Rahman, A. R. Reihana, Bamba Bakya",
-                                                     "album":  "Ponniyin Selvan Part - 1",
-                                                     "yt_id":  "OmypbHpenMw"
-                                                 },
-                                       "hindi":  {
-                                                     "title":  "Kaveri Se Milne (From \"PS-1\") [Hindi]",
-                                                     "id":  "ZzAZbELT",
-                                                     "duration_sec":  290,
-                                                     "singers":  "A. R. Rahman, Swagat Rathod, Pooja Tiwari, Sanah Moidutty",
-                                                     "album":  "Kaveri Se Milne (From \"PS-1\") [Hindi]",
-                                                     "yt_id":  "rkfa3ZLnxys"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Ponge Nadhi (From \"PS-1\") [Telugu]",
-                                                      "id":  "6uzQBmPS",
-                                                      "duration_sec":  290,
-                                                      "singers":  "Anantha Sriram, A.R. Rahman, A. R. Reihana, Bamba Bakya",
-                                                      "album":  "Ponge Nadhi (From \"PS-1\") [Telugu]",
-                                                      "yt_id":  "qEplAR6q73w"
-                                                  },
-                                       "kannada":  {
-                                                       "title":  "Ponni Nadhi (From \"PS-1\") [Kannada]",
-                                                       "id":  "UyEn8oi6",
-                                                       "duration_sec":  290,
-                                                       "singers":  "Jayanth Kaikini, A.R. Rahman, Nakul Abhyankar, A. R. Reihana, Bamba Bakya",
-                                                       "album":  "PS - 1 (Kannada) [Original Motion Picture Soundtrack]",
-                                                       "yt_id":  "UyusmhDEpkQ"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "ratchasa_maamaney",
-                      "canonical_title":  "Ratchasa Maamaney (From \"Ponniyin Selvan Part - 1\")",
-                      "approx_duration_sec":  289,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Ratchasa Maamaney (From \"Ponniyin Selvan Part - 1\")",
-                                                     "id":  "CPjRQiuz",
-                                                     "duration_sec":  289,
-                                                     "singers":  "Kabilan, A.R. Rahman, Shreya Ghoshal, Palakkad Sriram, Mahesh Vinayakram",
-                                                     "album":  "Ponniyin Selvan Part - 1",
-                                                     "yt_id":  "NGj_l6LOMxw"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Rakshasa Maamane - Kannada",
-                                                       "id":  "yzffzVyw",
-                                                       "duration_sec":  289,
-                                                       "singers":  "Jayanth Kaikini, A.R. Rahman, Shreya Ghoshal, Vijay Prakash, Mahesh Vinayakram",
-                                                       "album":  "PS - 1 (Kannada) [Original Motion Picture Soundtrack]",
-                                                       "yt_id":  "4pazh1Fe-U0"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "sol",
-                      "canonical_title":  "Sol (From \"Ponniyin Selvan Part - 1\")",
-                      "approx_duration_sec":  134,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Sol (From \"Ponniyin Selvan Part - 1\")",
-                                                     "id":  "PQWjfOMS",
-                                                     "duration_sec":  134,
-                                                     "singers":  "Madrashe, A.R. Rahman, Rakshita Suresh",
-                                                     "album":  "Ponniyin Selvan Part - 1",
-                                                     "yt_id":  "Q_3llmkOZts"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Helhe Neenu - Kannada",
-                                                       "id":  "aL8qB-h-",
-                                                       "duration_sec":  134,
-                                                       "singers":  "Jayanth Kaikini, A.R. Rahman, Sivasri Skandaprasad",
-                                                       "album":  "PS - 1 (Kannada) [Original Motion Picture Soundtrack]",
-                                                       "yt_id":  "ux1CLPhK8JY"
-                                                   }
-                                   }
-                  }
-              ]
+{
+    "movie": "Ponniyin Selvan: I",
+    "movie_slug": "ponniyin_selvan_i",
+    "year": 2022,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "tamil",
+        "hindi",
+        "telugu",
+        "kannada"
+    ],
+    "songs": [
+        {
+            "slug": "alaikadal",
+            "canonical_title": "Alaikadal (From \"Ponniyin Selvan Part - 1\")",
+            "approx_duration_sec": 314,
+            "versions": {
+                "tamil": {
+                    "title": "Alaikadal (From \"Ponniyin Selvan Part - 1\")",
+                    "id": "rxzIO4qW",
+                    "duration_sec": 314,
+                    "singers": "Siva Ananth, A.R. Rahman, Antara Nandy",
+                    "album": "Ponniyin Selvan Part - 1",
+                    "yt_id": "tbOTt08zZsE"
+                },
+                "kannada": {
+                    "title": "Baradane Chandra - Kannada",
+                    "id": "gq_6zuTy",
+                    "duration_sec": 314,
+                    "singers": "Jayanth Kaikini, A.R. Rahman, Antara Nandy",
+                    "album": "PS - 1 (Kannada) [Original Motion Picture Soundtrack]"
+                }
+            }
+        },
+        {
+            "slug": "chola_chola",
+            "canonical_title": "Chola Chola (From \"Ponniyin Selvan Part - 1\")",
+            "approx_duration_sec": 219,
+            "versions": {
+                "tamil": {
+                    "title": "Chola Chola (From \"Ponniyin Selvan Part - 1\")",
+                    "id": "6nfJR592",
+                    "duration_sec": 219,
+                    "singers": "Ilango Krishnan, A.R. Rahman, Sathyaprakash, V.M. Mahalingam, Nakul Abhyankar",
+                    "album": "Ponniyin Selvan Part - 1",
+                    "yt_id": "PxQDCighQUY"
+                },
+                "kannada": {
+                    "title": "Chola Chola [From “PS-1\") [Kannada]",
+                    "id": "G2Tyv_VT",
+                    "duration_sec": 219,
+                    "singers": "Jayanth Kaikini, A.R. Rahman, Ravi Basrur, Nakul Abhyankar",
+                    "album": "PS - 1 (Kannada) [Original Motion Picture Soundtrack]",
+                    "yt_id": "dyc8aTJCsNg"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/ogXDkfgeiqedFjwtwD0ULxBIo6f.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "devaralan_aattam",
+            "canonical_title": "Devaralan Aattam (From \"Ponniyin Selvan Part - 1\")",
+            "approx_duration_sec": 273,
+            "versions": {
+                "tamil": {
+                    "title": "Devaralan Aattam (From \"Ponniyin Selvan Part - 1\")",
+                    "id": "H4_G7Xjx",
+                    "duration_sec": 273,
+                    "singers": "Ilango Krishnan, A.R. Rahman, Yogi Sekar",
+                    "album": "Ponniyin Selvan Part - 1",
+                    "yt_id": "gCdjwxySmXc"
+                },
+                "kannada": {
+                    "title": "Devaralan Aattaa - Kannada",
+                    "id": "vk4TDL2p",
+                    "duration_sec": 272,
+                    "singers": "Jayanth Kaikini, A.R. Rahman, Yogi Sekar",
+                    "album": "PS - 1 (Kannada) [Original Motion Picture Soundtrack]",
+                    "yt_id": "zH5rHouX5vs"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/kjcmUzKMr4laPUWUJ33rr2FVV1Z.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "ponni_nadhi",
+            "canonical_title": "Ponni Nadhi (From \"Ponniyin Selvan Part - 1\")",
+            "approx_duration_sec": 290,
+            "versions": {
+                "tamil": {
+                    "title": "Ponni Nadhi (From \"Ponniyin Selvan Part - 1\")",
+                    "id": "1ORhfVzc",
+                    "duration_sec": 290,
+                    "singers": "Ilango Krishnan, A.R. Rahman, A. R. Reihana, Bamba Bakya",
+                    "album": "Ponniyin Selvan Part - 1",
+                    "yt_id": "OmypbHpenMw"
+                },
+                "hindi": {
+                    "title": "Kaveri Se Milne (From \"PS-1\") [Hindi]",
+                    "id": "ZzAZbELT",
+                    "duration_sec": 290,
+                    "singers": "A. R. Rahman, Swagat Rathod, Pooja Tiwari, Sanah Moidutty",
+                    "album": "Kaveri Se Milne (From \"PS-1\") [Hindi]",
+                    "yt_id": "rkfa3ZLnxys"
+                },
+                "telugu": {
+                    "title": "Ponge Nadhi (From \"PS-1\") [Telugu]",
+                    "id": "6uzQBmPS",
+                    "duration_sec": 290,
+                    "singers": "Anantha Sriram, A.R. Rahman, A. R. Reihana, Bamba Bakya",
+                    "album": "Ponge Nadhi (From \"PS-1\") [Telugu]",
+                    "yt_id": "qEplAR6q73w"
+                },
+                "kannada": {
+                    "title": "Ponni Nadhi (From \"PS-1\") [Kannada]",
+                    "id": "UyEn8oi6",
+                    "duration_sec": 290,
+                    "singers": "Jayanth Kaikini, A.R. Rahman, Nakul Abhyankar, A. R. Reihana, Bamba Bakya",
+                    "album": "PS - 1 (Kannada) [Original Motion Picture Soundtrack]",
+                    "yt_id": "UyusmhDEpkQ"
+                }
+            }
+        },
+        {
+            "slug": "ratchasa_maamaney",
+            "canonical_title": "Ratchasa Maamaney (From \"Ponniyin Selvan Part - 1\")",
+            "approx_duration_sec": 289,
+            "versions": {
+                "tamil": {
+                    "title": "Ratchasa Maamaney (From \"Ponniyin Selvan Part - 1\")",
+                    "id": "CPjRQiuz",
+                    "duration_sec": 289,
+                    "singers": "Kabilan, A.R. Rahman, Shreya Ghoshal, Palakkad Sriram, Mahesh Vinayakram",
+                    "album": "Ponniyin Selvan Part - 1",
+                    "yt_id": "NGj_l6LOMxw"
+                },
+                "kannada": {
+                    "title": "Rakshasa Maamane - Kannada",
+                    "id": "yzffzVyw",
+                    "duration_sec": 289,
+                    "singers": "Jayanth Kaikini, A.R. Rahman, Shreya Ghoshal, Vijay Prakash, Mahesh Vinayakram",
+                    "album": "PS - 1 (Kannada) [Original Motion Picture Soundtrack]",
+                    "yt_id": "4pazh1Fe-U0"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/90YI5oHh8dXQnciOTnj7IOPQG4F.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "sol",
+            "canonical_title": "Sol (From \"Ponniyin Selvan Part - 1\")",
+            "approx_duration_sec": 134,
+            "versions": {
+                "tamil": {
+                    "title": "Sol (From \"Ponniyin Selvan Part - 1\")",
+                    "id": "PQWjfOMS",
+                    "duration_sec": 134,
+                    "singers": "Madrashe, A.R. Rahman, Rakshita Suresh",
+                    "album": "Ponniyin Selvan Part - 1",
+                    "yt_id": "Q_3llmkOZts"
+                },
+                "kannada": {
+                    "title": "Helhe Neenu - Kannada",
+                    "id": "aL8qB-h-",
+                    "duration_sec": 134,
+                    "singers": "Jayanth Kaikini, A.R. Rahman, Sivasri Skandaprasad",
+                    "album": "PS - 1 (Kannada) [Original Motion Picture Soundtrack]",
+                    "yt_id": "ux1CLPhK8JY"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/fQ1RrMc7wIedJjtWmdyVd8Bi4ch.jpg",
+            "tv_position": "center"
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/f8suDsQeK23s1YVsKbvCjzCy7dL.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/j01rO3Vs9mn7wFfvD5QO5QiexGz.jpg",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/zhxachzWkI1rPQ9qRbw5wwOfpjB.jpg",
+            "kannada": "https://image.tmdb.org/t/p/original/l1uxCgvuhujl7nFVEhnCOHy2qD6.jpg",
+            "malayalam": "https://image.tmdb.org/t/p/original/dUGn5hrk5Z4LdOJlTEGvDVOcS4R.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/bA7RUxvyr09HBdDsj4uhlYCytNz.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/j01rO3Vs9mn7wFfvD5QO5QiexGz.jpg"
+        }
+    }
 }

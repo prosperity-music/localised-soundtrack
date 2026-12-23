@@ -8,6 +8,11 @@
                       "tamil",
                       "telugu"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/of9YQ9XE2aUVbiorECRnFCu5iIn.jpg",
+                    "tv_position":  "center",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/9dyknXpb1hEgsYoVxFuovAEg5vT.jpg"
+                },
     "songs":  [
                   {
                       "slug":  "jinguchaa",

@@ -7,6 +7,11 @@
                       "tamil",
                       "telugu"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/d46BbYcRI1A30rRVmCMRp7bmqj3.jpg",
+                    "tv_position":  "center",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/18Hvx5MDIVnoexyehnGmMQE1lod.jpg"
+                },
     "songs":  [
                   {
                       "slug":  "alaikaa_laikaa",

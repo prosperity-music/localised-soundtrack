@@ -1,0 +1,132 @@
+{
+    "movie": "Indira",
+    "movie_slug": "indira",
+    "year": 1995,
+    "music_director": "A.R. Rahman",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/3nc7b7A90mlqYwVGAF12NH1BS3m.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/fs0XbOPlGj8kEhYveiO8OmvMnJq.jpg"
+    },
+    "songs": [
+        {
+            "slug": "acham_acham_illai",
+            "canonical_title": "Acham Acham Illai",
+            "approx_duration_sec": 322,
+            "versions": {
+                "tamil": {
+                    "title": "Acham Acham Illai",
+                    "id": "0LjCfhPP",
+                    "duration_sec": 322,
+                    "singers": "G.V. Prakash, Sujatha Mohan, Anuradha Sriram, Swetha, Esther",
+                    "album": "Indira",
+                    "yt_id": "LQxsPkDVNM4"
+                },
+                "telugu": {
+                    "title": "Tholi Tholi",
+                    "id": "uE8v5cmA",
+                    "duration_sec": 321,
+                    "singers": "S.P. Balasubrahmanyam, K. S. Chithra",
+                    "album": "Indira",
+                    "yt_id": "Zm4vKToosBQ"
+                }
+            }
+        },
+        {
+            "slug": "odakaara",
+            "canonical_title": "Odakaara",
+            "approx_duration_sec": 261,
+            "versions": {
+                "tamil": {
+                    "title": "Odakaara",
+                    "id": "dJ1DxQu7",
+                    "duration_sec": 261,
+                    "singers": "S.P. Balasubrahmanyam, Seerkazhi Sivachidambaram",
+                    "album": "Indira",
+                    "yt_id": "-Hh2w0C4VCE"
+                },
+                "telugu": {
+                    "title": "Laali Laali",
+                    "id": "nKGeG9_u",
+                    "duration_sec": 261,
+                    "singers": "Hariharan",
+                    "album": "Indira",
+                    "yt_id": "2N1K9G9uozo"
+                }
+            }
+        },
+        {
+            "slug": "nila_kaaigiradhu",
+            "canonical_title": "Nila Kaaigiradhu",
+            "approx_duration_sec": 205,
+            "versions": {
+                "tamil": {
+                    "title": "Nila Kaaigiradhu",
+                    "id": "wmJ5N64X",
+                    "duration_sec": 205,
+                    "singers": "Harini",
+                    "album": "Indira",
+                    "yt_id": "LfKq8NIYp0c"
+                },
+                "telugu": {
+                    "title": "Laali Laali",
+                    "id": "o9AQhLFA",
+                    "duration_sec": 209,
+                    "singers": "Harini",
+                    "album": "Indira",
+                    "yt_id": "2N1K9G9uozo"
+                }
+            }
+        },
+        {
+            "slug": "munnerudhan",
+            "canonical_title": "Munnerudhan",
+            "approx_duration_sec": 122,
+            "versions": {
+                "tamil": {
+                    "title": "Munnerudhan",
+                    "id": "Ly_RYwL0",
+                    "duration_sec": 122,
+                    "singers": "T L Maharajan, Swarnalatha",
+                    "album": "Indira",
+                    "yt_id": "Wtg8ZSU9Ws4"
+                },
+                "telugu": {
+                    "title": "Earuvaka",
+                    "id": "NiG3kFmk",
+                    "duration_sec": 125,
+                    "singers": "T.L. Maharajan, Swarnalatha",
+                    "album": "Indira",
+                    "yt_id": "bzQBAkXiunE"
+                }
+            }
+        },
+        {
+            "slug": "nila_kaaigiradhu_6",
+            "canonical_title": "Nila Kaaigiradhu",
+            "approx_duration_sec": 255,
+            "versions": {
+                "tamil": {
+                    "title": "Nila Kaaigiradhu",
+                    "id": "mDTo_BmO",
+                    "duration_sec": 255,
+                    "singers": "Hariharan",
+                    "album": "Indira",
+                    "yt_id": "LfKq8NIYp0c"
+                },
+                "telugu": {
+                    "title": "Ea Balla Kattu",
+                    "id": "MI7BTRGJ",
+                    "duration_sec": 265,
+                    "singers": "S.P. Balasubrahmanyam",
+                    "album": "Indira",
+                    "yt_id": "AbdsNFOfBxI"
+                }
+            }
+        }
+    ]
+}

@@ -1,4 +1,4 @@
-﻿{
+{
     "movie": "K.G.F: Chapter 1",
     "movie_slug": "kgf_chapter_1",
     "year": 2018,
@@ -335,5 +335,10 @@
                 }
             }
         }
-    ]
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/itGgI9EcHQIuGGcYzcSLADrfO8j.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/yTbs8g4S9PArro4XcIYfTuMbaVu.jpg"
+    }
 }

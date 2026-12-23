@@ -1,354 +1,363 @@
 {
-    "movie":  "Hum Aapke Hain Koun..!",
-    "movie_slug":  "hum_aapke_hain_koun",
-    "year":  1994,
-    "music_director":  "Raamlaxman",
-    "languages":  [
-                      "hindi",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "dhiktana_pt_2",
-                      "canonical_title":  "Dhiktana - Pt. 2",
-                      "approx_duration_sec":  487,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Dhiktana - Pt. 2",
-                                                     "id":  "E49cYQzW",
-                                                     "duration_sec":  487,
-                                                     "singers":  "Lata Mangeshkar, S. P. Balasubrahmanyam, Udit Narayan, Shailendra Singh",
-                                                     "album":  "Hum Aapke Hain Koun",
-                                                     "yt_id":  "LMfxvd9w3Uc"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Akka Nee Maridentho",
-                                                      "id":  "ahu0HCTM",
-                                                      "duration_sec":  486,
-                                                      "singers":  "S.P. Balasubrahmanyam, K. S. Chithra, Raam-Laxman",
-                                                      "album":  "Premalayam",
-                                                      "yt_id":  "4--_qGLZj3E"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "dialogues_hum_aapke_hain_koun",
-                      "canonical_title":  "Dialogues - Hum Aapke Hain Koun",
-                      "approx_duration_sec":  60,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Dialogues - Hum Aapke Hain Koun",
-                                                     "id":  "J7LAU3rW",
-                                                     "duration_sec":  60,
-                                                     "singers":  "Madhuri Dixit, Salman Khan, Renuka Sahane",
-                                                     "album":  "Hum Aapke Hain Koun",
-                                                     "yt_id":  "-oJP-_IN7rs"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "hum_apke_hain_kaun_theme",
-                      "canonical_title":  "HUM APKE HAIN KAUN THEME",
-                      "approx_duration_sec":  28,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "HUM APKE HAIN KAUN THEME",
-                                                     "id":  "FObvQELM",
-                                                     "duration_sec":  28,
-                                                     "singers":  "Raamlaxman",
-                                                     "album":  "Hum Aapke Hain Koun",
-                                                     "yt_id":  "VBuJvxHU3wM"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "didi_tera_devar_deewana",
-                      "canonical_title":  "Didi Tera Devar Deewana",
-                      "approx_duration_sec":  485,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Didi Tera Devar Deewana",
-                                                     "id":  "cEUbv_FU",
-                                                     "duration_sec":  485,
-                                                     "singers":  "Lata Mangeshkar, S. P. Balasubrahmanyam",
-                                                     "album":  "Hum Aapke Hain Koun",
-                                                     "yt_id":  "YuBv3Qbo_hE"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "pehla_pehla_pyar_p_balasubrahmanyam",
-                      "canonical_title":  "Pehla Pehla Pyar-.P. Balasubrahmanyam",
-                      "approx_duration_sec":  264,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Pehla Pehla Pyar-.P. Balasubrahmanyam",
-                                                     "id":  "jrYztmcz",
-                                                     "duration_sec":  264,
-                                                     "singers":  "S. P. Balasubrahmanyam",
-                                                     "album":  "Hum Aapke Hain Koun",
-                                                     "yt_id":  "oiXwfxxHlDo"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Amma Amma",
-                                                      "id":  "9-rC7LNt",
-                                                      "duration_sec":  263,
-                                                      "singers":  "K. S. Chithra, Raam-Laxman",
-                                                      "album":  "Premalayam",
-                                                      "yt_id":  "dnphf6cmwI4"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "samdhi_samdhan_aaj_hamare_dil_mein",
-                      "canonical_title":  "Samdhi Samdhan - Aaj Hamare Dil Mein",
-                      "approx_duration_sec":  351,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Samdhi Samdhan - Aaj Hamare Dil Mein",
-                                                     "id":  "6tLevxPe",
-                                                     "duration_sec":  351,
-                                                     "singers":  "Lata Mangeshkar, Kumar Sanu",
-                                                     "album":  "Hum Aapke Hain Koun",
-                                                     "yt_id":  "dNITay3bI50"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Yemi Paadanu Nenu",
-                                                      "id":  "Q4tGEpxZ",
-                                                      "duration_sec":  355,
-                                                      "singers":  "Mano, K. S. Chithra, Raam-Laxman",
-                                                      "album":  "Premalayam",
-                                                      "yt_id":  "IamkcIxopbA"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "mausam_ka_jaadu",
-                      "canonical_title":  "Mausam Ka Jaadu",
-                      "approx_duration_sec":  303,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Mausam Ka Jaadu",
-                                                     "id":  "jVGkLnb9",
-                                                     "duration_sec":  303,
-                                                     "singers":  "Lata Mangeshkar, S. P. Balasubrahmanyam",
-                                                     "album":  "Hum Aapke Hain Koun",
-                                                     "yt_id":  "fSrDXwIN02Q"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Ee Pillagaali",
-                                                      "id":  "QayHitHt",
-                                                      "duration_sec":  304,
-                                                      "singers":  "S.P. Balasubrahmanyam, K. S. Chithra, Raam-Laxman",
-                                                      "album":  "Premalayam",
-                                                      "yt_id":  "K-2ImFaRB-Y"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "dhiktana_pt_1",
-                      "canonical_title":  "Dhiktana - Pt. 1",
-                      "approx_duration_sec":  321,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Dhiktana - Pt. 1",
-                                                     "id":  "4-L2E8IF",
-                                                     "duration_sec":  321,
-                                                     "singers":  "S. P. Balasubrahmanyam",
-                                                     "album":  "Hum Aapke Hain Koun",
-                                                     "yt_id":  "j_6o6GVbEEU"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Dhiktana Dhiktana",
-                                                      "id":  "RFew0NO9",
-                                                      "duration_sec":  318,
-                                                      "singers":  "S.P. Balasubrahmanyam, Raam-Laxman",
-                                                      "album":  "Premalayam",
-                                                      "yt_id":  "mmmsg0XNvJA"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "wah_wah_ramji",
-                      "canonical_title":  "Wah Wah Ramji",
-                      "approx_duration_sec":  255,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Wah Wah Ramji",
-                                                     "id":  "4JU8RxS1",
-                                                     "duration_sec":  255,
-                                                     "singers":  "Lata Mangeshkar, S. P. Balasubrahmanyam",
-                                                     "album":  "Hum Aapke Hain Koun",
-                                                     "yt_id":  "WQzVpTnI8yQ"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Vareva Ramayya",
-                                                      "id":  "Q1ATPVwF",
-                                                      "duration_sec":  259,
-                                                      "singers":  "S.P. Balasubrahmanyam, K. S. Chithra, Raam-Laxman",
-                                                      "album":  "Premalayam",
-                                                      "yt_id":  "ZOc-L_fxzHw"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "babul_jo_tum_ne_sikhaya",
-                      "canonical_title":  "Babul Jo Tum Ne Sikhaya",
-                      "approx_duration_sec":  225,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Babul Jo Tum Ne Sikhaya",
-                                                     "id":  "ATrOH3kX",
-                                                     "duration_sec":  225,
-                                                     "singers":  "Sharda Sinha",
-                                                     "album":  "Hum Aapke Hain Koun",
-                                                     "yt_id":  "FIo_RRh1MoA"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Puttille Veedevu Thalli",
-                                                      "id":  "8omJFGwx",
-                                                      "duration_sec":  221,
-                                                      "singers":  "Mano, Raam-Laxman",
-                                                      "album":  "Premalayam",
-                                                      "yt_id":  "s18aIULUmkY"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "hum_aapke_hain_koun",
-                      "canonical_title":  "Hum Aapke Hain Koun",
-                      "approx_duration_sec":  240,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Hum Aapke Hain Koun",
-                                                     "id":  "Tbk-tmqK",
-                                                     "duration_sec":  240,
-                                                     "singers":  "Lata Mangeshkar, S. P. Balasubrahmanyam",
-                                                     "album":  "Hum Aapke Hain Koun",
-                                                     "yt_id":  "xfhLltbHOMg"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "mujhse_juda_hokar",
-                      "canonical_title":  "Mujhse Juda Hokar",
-                      "approx_duration_sec":  362,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Mujhse Juda Hokar",
-                                                     "id":  "qe58z4wI",
-                                                     "duration_sec":  362,
-                                                     "singers":  "Lata Mangeshkar, S. P. Balasubrahmanyam",
-                                                     "album":  "Hum Aapke Hain Koun",
-                                                     "yt_id":  "otp9R7QkcjE"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "maye_ni_maye_lata_mangeshkar",
-                      "canonical_title":  "Maye Ni Maye-Lata Mangeshkar",
-                      "approx_duration_sec":  261,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Maye Ni Maye-Lata Mangeshkar",
-                                                     "id":  "3jy528rf",
-                                                     "duration_sec":  261,
-                                                     "singers":  "Lata Mangeshkar",
-                                                     "album":  "Hum Aapke Hain Koun",
-                                                     "yt_id":  "JAMd2qNM-XQ"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "chocolate_lime_juice",
-                      "canonical_title":  "Chocolate Lime Juice",
-                      "approx_duration_sec":  268,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Chocolate Lime Juice",
-                                                     "id":  "PxdV1lYU",
-                                                     "duration_sec":  268,
-                                                     "singers":  "Lata Mangeshkar",
-                                                     "album":  "Hum Aapke Hain Koun",
-                                                     "yt_id":  "1pd9Dq5rcQg"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Madilo Medile",
-                                                      "id":  "ul7DNr4S",
-                                                      "duration_sec":  268,
-                                                      "singers":  "S.P. Balasubrahmanyam, Raam-Laxman",
-                                                      "album":  "Premalayam",
-                                                      "yt_id":  "enXpLOxm9JU"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "joote_de_do_paise_le_lo",
-                      "canonical_title":  "Joote De Do Paise Le Lo",
-                      "approx_duration_sec":  276,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Joote De Do Paise Le Lo",
-                                                     "id":  "bK-XNody",
-                                                     "duration_sec":  276,
-                                                     "singers":  "Lata Mangeshkar, S. P. Balasubrahmanyam",
-                                                     "album":  "Hum Aapke Hain Koun",
-                                                     "yt_id":  "uLhGOUtPfFQ"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Poteeki Kasuko",
-                                                      "id":  "Lu2K8AVE",
-                                                      "duration_sec":  276,
-                                                      "singers":  "S.P. Balasubrahmanyam, K. S. Chithra, Raam-Laxman",
-                                                      "album":  "Premalayam",
-                                                      "yt_id":  "w2SZ8wnfaL8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "lo_chali_main",
-                      "canonical_title":  "Lo Chali Main",
-                      "approx_duration_sec":  173,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Lo Chali Main",
-                                                     "id":  "i2wr0WiG",
-                                                     "duration_sec":  173,
-                                                     "singers":  "Lata Mangeshkar",
-                                                     "album":  "Hum Aapke Hain Koun",
-                                                     "yt_id":  "4YL-GJSXCKU"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "dorike_namma",
-                      "canonical_title":  "Dorike Namma",
-                      "approx_duration_sec":  182,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Dorike Namma",
-                                                      "id":  "ber4Aw2M",
-                                                      "duration_sec":  182,
-                                                      "singers":  "K. S. Chithra, Raam-Laxman",
-                                                      "album":  "Premalayam",
-                                                      "yt_id":  "VsY_Fr7KJ9M"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "ee_premaley_yenduko",
-                      "canonical_title":  "Ee Premaley Yenduko",
-                      "approx_duration_sec":  246,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Ee Premaley Yenduko",
-                                                      "id":  "xFF_OAbI",
-                                                      "duration_sec":  246,
-                                                      "singers":  "S.P. Balasubrahmanyam, K. S. Chithra, Raam-Laxman",
-                                                      "album":  "Premalayam",
-                                                      "yt_id":  "x9EBunUkQAk"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Hum Aapke Hain Koun..!",
+    "movie_slug": "hum_aapke_hain_koun",
+    "year": 1994,
+    "music_director": "Raamlaxman",
+    "languages": [
+        "hindi",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "dhiktana_pt_2",
+            "canonical_title": "Dhiktana - Pt. 2",
+            "approx_duration_sec": 487,
+            "versions": {
+                "hindi": {
+                    "title": "Dhiktana - Pt. 2",
+                    "id": "E49cYQzW",
+                    "duration_sec": 487,
+                    "singers": "Lata Mangeshkar, S. P. Balasubrahmanyam, Udit Narayan, Shailendra Singh",
+                    "album": "Hum Aapke Hain Koun",
+                    "yt_id": "LMfxvd9w3Uc"
+                },
+                "telugu": {
+                    "title": "Akka Nee Maridentho",
+                    "id": "ahu0HCTM",
+                    "duration_sec": 486,
+                    "singers": "S.P. Balasubrahmanyam, K. S. Chithra, Raam-Laxman",
+                    "album": "Premalayam",
+                    "yt_id": "4--_qGLZj3E"
+                }
+            }
+        },
+        {
+            "slug": "dialogues_hum_aapke_hain_koun",
+            "canonical_title": "Dialogues - Hum Aapke Hain Koun",
+            "approx_duration_sec": 60,
+            "versions": {
+                "hindi": {
+                    "title": "Dialogues - Hum Aapke Hain Koun",
+                    "id": "J7LAU3rW",
+                    "duration_sec": 60,
+                    "singers": "Madhuri Dixit, Salman Khan, Renuka Sahane",
+                    "album": "Hum Aapke Hain Koun",
+                    "yt_id": "-oJP-_IN7rs"
+                }
+            }
+        },
+        {
+            "slug": "hum_apke_hain_kaun_theme",
+            "canonical_title": "HUM APKE HAIN KAUN THEME",
+            "approx_duration_sec": 28,
+            "versions": {
+                "hindi": {
+                    "title": "HUM APKE HAIN KAUN THEME",
+                    "id": "FObvQELM",
+                    "duration_sec": 28,
+                    "singers": "Raamlaxman",
+                    "album": "Hum Aapke Hain Koun",
+                    "yt_id": "VBuJvxHU3wM"
+                }
+            }
+        },
+        {
+            "slug": "didi_tera_devar_deewana",
+            "canonical_title": "Didi Tera Devar Deewana",
+            "approx_duration_sec": 485,
+            "versions": {
+                "hindi": {
+                    "title": "Didi Tera Devar Deewana",
+                    "id": "cEUbv_FU",
+                    "duration_sec": 485,
+                    "singers": "Lata Mangeshkar, S. P. Balasubrahmanyam",
+                    "album": "Hum Aapke Hain Koun",
+                    "yt_id": "YuBv3Qbo_hE"
+                }
+            }
+        },
+        {
+            "slug": "pehla_pehla_pyar_p_balasubrahmanyam",
+            "canonical_title": "Pehla Pehla Pyar-.P. Balasubrahmanyam",
+            "approx_duration_sec": 264,
+            "versions": {
+                "hindi": {
+                    "title": "Pehla Pehla Pyar-.P. Balasubrahmanyam",
+                    "id": "jrYztmcz",
+                    "duration_sec": 264,
+                    "singers": "S. P. Balasubrahmanyam",
+                    "album": "Hum Aapke Hain Koun",
+                    "yt_id": "oiXwfxxHlDo"
+                },
+                "telugu": {
+                    "title": "Amma Amma",
+                    "id": "9-rC7LNt",
+                    "duration_sec": 263,
+                    "singers": "K. S. Chithra, Raam-Laxman",
+                    "album": "Premalayam",
+                    "yt_id": "dnphf6cmwI4"
+                }
+            }
+        },
+        {
+            "slug": "samdhi_samdhan_aaj_hamare_dil_mein",
+            "canonical_title": "Samdhi Samdhan - Aaj Hamare Dil Mein",
+            "approx_duration_sec": 351,
+            "versions": {
+                "hindi": {
+                    "title": "Samdhi Samdhan - Aaj Hamare Dil Mein",
+                    "id": "6tLevxPe",
+                    "duration_sec": 351,
+                    "singers": "Lata Mangeshkar, Kumar Sanu",
+                    "album": "Hum Aapke Hain Koun",
+                    "yt_id": "dNITay3bI50"
+                },
+                "telugu": {
+                    "title": "Yemi Paadanu Nenu",
+                    "id": "Q4tGEpxZ",
+                    "duration_sec": 355,
+                    "singers": "Mano, K. S. Chithra, Raam-Laxman",
+                    "album": "Premalayam",
+                    "yt_id": "IamkcIxopbA"
+                }
+            }
+        },
+        {
+            "slug": "mausam_ka_jaadu",
+            "canonical_title": "Mausam Ka Jaadu",
+            "approx_duration_sec": 303,
+            "versions": {
+                "hindi": {
+                    "title": "Mausam Ka Jaadu",
+                    "id": "jVGkLnb9",
+                    "duration_sec": 303,
+                    "singers": "Lata Mangeshkar, S. P. Balasubrahmanyam",
+                    "album": "Hum Aapke Hain Koun",
+                    "yt_id": "fSrDXwIN02Q"
+                },
+                "telugu": {
+                    "title": "Ee Pillagaali",
+                    "id": "QayHitHt",
+                    "duration_sec": 304,
+                    "singers": "S.P. Balasubrahmanyam, K. S. Chithra, Raam-Laxman",
+                    "album": "Premalayam",
+                    "yt_id": "K-2ImFaRB-Y"
+                }
+            }
+        },
+        {
+            "slug": "dhiktana_pt_1",
+            "canonical_title": "Dhiktana - Pt. 1",
+            "approx_duration_sec": 321,
+            "versions": {
+                "hindi": {
+                    "title": "Dhiktana - Pt. 1",
+                    "id": "4-L2E8IF",
+                    "duration_sec": 321,
+                    "singers": "S. P. Balasubrahmanyam",
+                    "album": "Hum Aapke Hain Koun",
+                    "yt_id": "j_6o6GVbEEU"
+                },
+                "telugu": {
+                    "title": "Dhiktana Dhiktana",
+                    "id": "RFew0NO9",
+                    "duration_sec": 318,
+                    "singers": "S.P. Balasubrahmanyam, Raam-Laxman",
+                    "album": "Premalayam",
+                    "yt_id": "mmmsg0XNvJA"
+                }
+            }
+        },
+        {
+            "slug": "wah_wah_ramji",
+            "canonical_title": "Wah Wah Ramji",
+            "approx_duration_sec": 255,
+            "versions": {
+                "hindi": {
+                    "title": "Wah Wah Ramji",
+                    "id": "4JU8RxS1",
+                    "duration_sec": 255,
+                    "singers": "Lata Mangeshkar, S. P. Balasubrahmanyam",
+                    "album": "Hum Aapke Hain Koun",
+                    "yt_id": "WQzVpTnI8yQ"
+                },
+                "telugu": {
+                    "title": "Vareva Ramayya",
+                    "id": "Q1ATPVwF",
+                    "duration_sec": 259,
+                    "singers": "S.P. Balasubrahmanyam, K. S. Chithra, Raam-Laxman",
+                    "album": "Premalayam",
+                    "yt_id": "ZOc-L_fxzHw"
+                }
+            }
+        },
+        {
+            "slug": "babul_jo_tum_ne_sikhaya",
+            "canonical_title": "Babul Jo Tum Ne Sikhaya",
+            "approx_duration_sec": 225,
+            "versions": {
+                "hindi": {
+                    "title": "Babul Jo Tum Ne Sikhaya",
+                    "id": "ATrOH3kX",
+                    "duration_sec": 225,
+                    "singers": "Sharda Sinha",
+                    "album": "Hum Aapke Hain Koun",
+                    "yt_id": "FIo_RRh1MoA"
+                },
+                "telugu": {
+                    "title": "Puttille Veedevu Thalli",
+                    "id": "8omJFGwx",
+                    "duration_sec": 221,
+                    "singers": "Mano, Raam-Laxman",
+                    "album": "Premalayam",
+                    "yt_id": "s18aIULUmkY"
+                }
+            }
+        },
+        {
+            "slug": "hum_aapke_hain_koun",
+            "canonical_title": "Hum Aapke Hain Koun",
+            "approx_duration_sec": 240,
+            "versions": {
+                "hindi": {
+                    "title": "Hum Aapke Hain Koun",
+                    "id": "Tbk-tmqK",
+                    "duration_sec": 240,
+                    "singers": "Lata Mangeshkar, S. P. Balasubrahmanyam",
+                    "album": "Hum Aapke Hain Koun",
+                    "yt_id": "xfhLltbHOMg"
+                }
+            }
+        },
+        {
+            "slug": "mujhse_juda_hokar",
+            "canonical_title": "Mujhse Juda Hokar",
+            "approx_duration_sec": 362,
+            "versions": {
+                "hindi": {
+                    "title": "Mujhse Juda Hokar",
+                    "id": "qe58z4wI",
+                    "duration_sec": 362,
+                    "singers": "Lata Mangeshkar, S. P. Balasubrahmanyam",
+                    "album": "Hum Aapke Hain Koun",
+                    "yt_id": "otp9R7QkcjE"
+                }
+            }
+        },
+        {
+            "slug": "maye_ni_maye_lata_mangeshkar",
+            "canonical_title": "Maye Ni Maye-Lata Mangeshkar",
+            "approx_duration_sec": 261,
+            "versions": {
+                "hindi": {
+                    "title": "Maye Ni Maye-Lata Mangeshkar",
+                    "id": "3jy528rf",
+                    "duration_sec": 261,
+                    "singers": "Lata Mangeshkar",
+                    "album": "Hum Aapke Hain Koun",
+                    "yt_id": "JAMd2qNM-XQ"
+                }
+            }
+        },
+        {
+            "slug": "chocolate_lime_juice",
+            "canonical_title": "Chocolate Lime Juice",
+            "approx_duration_sec": 268,
+            "versions": {
+                "hindi": {
+                    "title": "Chocolate Lime Juice",
+                    "id": "PxdV1lYU",
+                    "duration_sec": 268,
+                    "singers": "Lata Mangeshkar",
+                    "album": "Hum Aapke Hain Koun",
+                    "yt_id": "1pd9Dq5rcQg"
+                },
+                "telugu": {
+                    "title": "Madilo Medile",
+                    "id": "ul7DNr4S",
+                    "duration_sec": 268,
+                    "singers": "S.P. Balasubrahmanyam, Raam-Laxman",
+                    "album": "Premalayam",
+                    "yt_id": "enXpLOxm9JU"
+                }
+            }
+        },
+        {
+            "slug": "joote_de_do_paise_le_lo",
+            "canonical_title": "Joote De Do Paise Le Lo",
+            "approx_duration_sec": 276,
+            "versions": {
+                "hindi": {
+                    "title": "Joote De Do Paise Le Lo",
+                    "id": "bK-XNody",
+                    "duration_sec": 276,
+                    "singers": "Lata Mangeshkar, S. P. Balasubrahmanyam",
+                    "album": "Hum Aapke Hain Koun",
+                    "yt_id": "uLhGOUtPfFQ"
+                },
+                "telugu": {
+                    "title": "Poteeki Kasuko",
+                    "id": "Lu2K8AVE",
+                    "duration_sec": 276,
+                    "singers": "S.P. Balasubrahmanyam, K. S. Chithra, Raam-Laxman",
+                    "album": "Premalayam",
+                    "yt_id": "w2SZ8wnfaL8"
+                }
+            }
+        },
+        {
+            "slug": "lo_chali_main",
+            "canonical_title": "Lo Chali Main",
+            "approx_duration_sec": 173,
+            "versions": {
+                "hindi": {
+                    "title": "Lo Chali Main",
+                    "id": "i2wr0WiG",
+                    "duration_sec": 173,
+                    "singers": "Lata Mangeshkar",
+                    "album": "Hum Aapke Hain Koun",
+                    "yt_id": "4YL-GJSXCKU"
+                }
+            }
+        },
+        {
+            "slug": "dorike_namma",
+            "canonical_title": "Dorike Namma",
+            "approx_duration_sec": 182,
+            "versions": {
+                "telugu": {
+                    "title": "Dorike Namma",
+                    "id": "ber4Aw2M",
+                    "duration_sec": 182,
+                    "singers": "K. S. Chithra, Raam-Laxman",
+                    "album": "Premalayam",
+                    "yt_id": "VsY_Fr7KJ9M"
+                }
+            }
+        },
+        {
+            "slug": "ee_premaley_yenduko",
+            "canonical_title": "Ee Premaley Yenduko",
+            "approx_duration_sec": 246,
+            "versions": {
+                "telugu": {
+                    "title": "Ee Premaley Yenduko",
+                    "id": "xFF_OAbI",
+                    "duration_sec": 246,
+                    "singers": "S.P. Balasubrahmanyam, K. S. Chithra, Raam-Laxman",
+                    "album": "Premalayam",
+                    "yt_id": "x9EBunUkQAk"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/hZB1ke21feNJ7yJRGiyVlnanvin.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/o5AQ96EuBB3AZxBBFd1j0g62lAa.jpg",
+        "phone_covers_by_lang": {
+            "telugu": "https://image.tmdb.org/t/p/original/eH7x3AzGG2pXyJFb2ZPPPq9OlUT.jpg",
+            "hindi": "https://image.tmdb.org/t/p/original/o5AQ96EuBB3AZxBBFd1j0g62lAa.jpg"
+        }
+    }
 }

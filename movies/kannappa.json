@@ -948,5 +948,17 @@
                 }
             }
         }
-    ]
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/a6jSOdGCSK3Rdx76KhrcIT0RNCq.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/6LhE7IwhXgaNi33l0ltYahIB91i.jpg",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/orxZctKHCuAetIU1FAAtseNEa0B.jpg",
+            "kannada": "https://image.tmdb.org/t/p/original/wjTzcfqGN3TZv7siCH5yJyC6HyQ.jpg",
+            "malayalam": "https://image.tmdb.org/t/p/original/4m5WSXEzpi87OSQxX6xCQnE1eM7.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/lpr4hxEGvaBueM63Bi9MRY7ujOL.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/6LhE7IwhXgaNi33l0ltYahIB91i.jpg"
+        }
+    }
 }

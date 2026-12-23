@@ -1,119 +1,134 @@
-﻿{
-    "movie":  "Premalu",
-    "movie_slug":  "premalu",
-    "year":  2024,
-    "music_director":  "Vishnu Vijay",
-    "languages":  [
-                      "malayalam",
-                      "tamil"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "chalo_hyderabad",
-                      "canonical_title":  "Chalo Hyderabad (From \"Premalu\")",
-                      "approx_duration_sec":  55,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Chalo Hyderabad (From \"Premalu\")",
-                                                         "id":  "X-yKTAmU",
-                                                         "duration_sec":  55,
-                                                         "singers":  "Vishnu Vijay",
-                                                         "album":  "Premalu",
-                                                         "yt_id":  "yZ08PX89ydc"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "kutty_kudiye",
-                      "canonical_title":  "Kutty Kudiye (From \"Premalu\")",
-                      "approx_duration_sec":  184,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Kutty Kudiye (From \"Premalu\")",
-                                                         "id":  "TAZr_dKN",
-                                                         "duration_sec":  184,
-                                                         "singers":  "Suhail Koya, Vishnu Vijay, Sanjith Hegde",
-                                                         "album":  "Premalu",
-                                                         "yt_id":  "u85XPdcbHuI"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Kutty Kudiye",
-                                                     "id":  "SRGQwY8E",
-                                                     "duration_sec":  187,
-                                                     "singers":  "Naveen Bharathi, Vishnu Vijay, Sarath Santhosh",
-                                                     "album":  "Premalu - Tamil",
-                                                     "yt_id":  "fGJFmiYrNWc"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "mini_maharani",
-                      "canonical_title":  "Mini Maharani (From \"Premalu\")",
-                      "approx_duration_sec":  245,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Mini Maharani (From \"Premalu\")",
-                                                         "id":  "AA6FzsBW",
-                                                         "duration_sec":  245,
-                                                         "singers":  "Suhail Koya, Vishnu Vijay, Kapil Kapilan, Vagu Mazan",
-                                                         "album":  "Premalu",
-                                                         "yt_id":  "1nsSCZz-Aio"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Mini Maharani",
-                                                     "id":  "43ptn8uT",
-                                                     "duration_sec":  245,
-                                                     "singers":  "Naveen Bharathi, Suhail Koya, Vishnu Vijay, Kapil Kapilan, Vagu Mazan",
-                                                     "album":  "Premalu - Tamil",
-                                                     "yt_id":  "O_PNl5VB6P8"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "telangana_bommalu",
-                      "canonical_title":  "Telangana Bommalu (From \"Premalu\")",
-                      "approx_duration_sec":  267,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Telangana Bommalu (From \"Premalu\")",
-                                                         "id":  "u-wkPJUd",
-                                                         "duration_sec":  267,
-                                                         "singers":  "Suhail Koya, Vishnu Vijay, K. G. Markose",
-                                                         "album":  "Premalu",
-                                                         "yt_id":  "XyUu3Rj-YPo"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Telangana Bommalu",
-                                                     "id":  "62lTASps",
-                                                     "duration_sec":  268,
-                                                     "singers":  "Naveen Bharathi, Vishnu Vijay, Rakesh Brahmanandan",
-                                                     "album":  "Premalu - Tamil",
-                                                     "yt_id":  "DLcGeB4ffiU"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "welcome_to_hyderabad",
-                      "canonical_title":  "Welcome To Hyderabad (From \"Premalu\")",
-                      "approx_duration_sec":  221,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Welcome To Hyderabad (From \"Premalu\")",
-                                                         "id":  "MoynxvGN",
-                                                         "duration_sec":  221,
-                                                         "singers":  "Suhail Koya, Vishnu Vijay, Kapil Kapilan, Shakthisree Gopalan",
-                                                         "album":  "Premalu",
-                                                         "yt_id":  "NZWYBrYRo-4"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Welcome To Hyderabad",
-                                                     "id":  "KBSzNqqF",
-                                                     "duration_sec":  222,
-                                                     "singers":  "Naveen Bharathi, Suhail Koya, Vishnu Vijay, Shakthisree Gopalan, Kapil Kapilan",
-                                                     "album":  "Premalu - Tamil",
-                                                     "yt_id":  "Y0rOk3_iAdc"
-                                                 }
-                                   }
-                  }
-              ]
+{
+    "movie": "Premalu",
+    "movie_slug": "premalu",
+    "year": 2024,
+    "music_director": "Vishnu Vijay",
+    "languages": [
+        "malayalam",
+        "tamil"
+    ],
+    "songs": [
+        {
+            "slug": "chalo_hyderabad",
+            "canonical_title": "Chalo Hyderabad (From \"Premalu\")",
+            "approx_duration_sec": 55,
+            "versions": {
+                "malayalam": {
+                    "title": "Chalo Hyderabad (From \"Premalu\")",
+                    "id": "X-yKTAmU",
+                    "duration_sec": 55,
+                    "singers": "Vishnu Vijay",
+                    "album": "Premalu",
+                    "yt_id": "yZ08PX89ydc"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/2tD4XNPJxHckfTKD1iGuGS7rpFj.jpg",
+            "tv_position": "left"
+        },
+        {
+            "slug": "kutty_kudiye",
+            "canonical_title": "Kutty Kudiye (From \"Premalu\")",
+            "approx_duration_sec": 184,
+            "versions": {
+                "malayalam": {
+                    "title": "Kutty Kudiye (From \"Premalu\")",
+                    "id": "TAZr_dKN",
+                    "duration_sec": 184,
+                    "singers": "Suhail Koya, Vishnu Vijay, Sanjith Hegde",
+                    "album": "Premalu",
+                    "yt_id": "u85XPdcbHuI"
+                },
+                "tamil": {
+                    "title": "Kutty Kudiye",
+                    "id": "SRGQwY8E",
+                    "duration_sec": 187,
+                    "singers": "Naveen Bharathi, Vishnu Vijay, Sarath Santhosh",
+                    "album": "Premalu - Tamil",
+                    "yt_id": "fGJFmiYrNWc"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/uqVkPh1WA5nkQWTqkQvl1ecSzTL.jpg",
+            "tv_position": "right"
+        },
+        {
+            "slug": "mini_maharani",
+            "canonical_title": "Mini Maharani (From \"Premalu\")",
+            "approx_duration_sec": 245,
+            "versions": {
+                "malayalam": {
+                    "title": "Mini Maharani (From \"Premalu\")",
+                    "id": "AA6FzsBW",
+                    "duration_sec": 245,
+                    "singers": "Suhail Koya, Vishnu Vijay, Kapil Kapilan, Vagu Mazan",
+                    "album": "Premalu",
+                    "yt_id": "1nsSCZz-Aio"
+                },
+                "tamil": {
+                    "title": "Mini Maharani",
+                    "id": "43ptn8uT",
+                    "duration_sec": 245,
+                    "singers": "Naveen Bharathi, Suhail Koya, Vishnu Vijay, Kapil Kapilan, Vagu Mazan",
+                    "album": "Premalu - Tamil",
+                    "yt_id": "O_PNl5VB6P8"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/6NrIyFOWTuxK55LI1gsAJn47CP5.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "telangana_bommalu",
+            "canonical_title": "Telangana Bommalu (From \"Premalu\")",
+            "approx_duration_sec": 267,
+            "versions": {
+                "malayalam": {
+                    "title": "Telangana Bommalu (From \"Premalu\")",
+                    "id": "u-wkPJUd",
+                    "duration_sec": 267,
+                    "singers": "Suhail Koya, Vishnu Vijay, K. G. Markose",
+                    "album": "Premalu",
+                    "yt_id": "XyUu3Rj-YPo"
+                },
+                "tamil": {
+                    "title": "Telangana Bommalu",
+                    "id": "62lTASps",
+                    "duration_sec": 268,
+                    "singers": "Naveen Bharathi, Vishnu Vijay, Rakesh Brahmanandan",
+                    "album": "Premalu - Tamil",
+                    "yt_id": "DLcGeB4ffiU"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/poviqzM14EYSribGAjvdiqNYD5q.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "welcome_to_hyderabad",
+            "canonical_title": "Welcome To Hyderabad (From \"Premalu\")",
+            "approx_duration_sec": 221,
+            "versions": {
+                "malayalam": {
+                    "title": "Welcome To Hyderabad (From \"Premalu\")",
+                    "id": "MoynxvGN",
+                    "duration_sec": 221,
+                    "singers": "Suhail Koya, Vishnu Vijay, Kapil Kapilan, Shakthisree Gopalan",
+                    "album": "Premalu",
+                    "yt_id": "NZWYBrYRo-4"
+                },
+                "tamil": {
+                    "title": "Welcome To Hyderabad",
+                    "id": "KBSzNqqF",
+                    "duration_sec": 222,
+                    "singers": "Naveen Bharathi, Suhail Koya, Vishnu Vijay, Shakthisree Gopalan, Kapil Kapilan",
+                    "album": "Premalu - Tamil",
+                    "yt_id": "Y0rOk3_iAdc"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/2tD4XNPJxHckfTKD1iGuGS7rpFj.jpg",
+            "tv_position": "left"
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/w4rz6QrljM6KpZDmDYIyX21hnuA.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/uPpmBjY3znUqGY8kYwI5xvOrSc0.jpg"
+    }
 }

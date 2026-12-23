@@ -1,4 +1,4 @@
-﻿{
+{
     "movie": "Saaho",
     "movie_slug": "saaho",
     "year": 2019,
@@ -110,7 +110,9 @@
                     "album": "Saaho",
                     "yt_id": "S2bh7cM9XsU"
                 }
-            }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/2kg1Q5FGIMSJ6ODtKufHibTCJfV.jpg",
+            "tv_position": "center"
         },
         {
             "slug": "bad_boy",
@@ -212,7 +214,14 @@
                     "album": "Saaho",
                     "yt_id": "WUOMaci3wjM"
                 }
-            }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/2DEnDirYwmvZ3gTfM7tdbTbqZ0I.jpg",
+            "tv_position": "center"
         }
-    ]
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/fdfUUTrIyb19shYz6PhYvUFMwGt.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/rWXIpR2uPkwb1Hrhjj2FA62FGdu.jpg"
+    }
 }

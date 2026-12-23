@@ -1,0 +1,132 @@
+{
+    "movie": "Ayan",
+    "movie_slug": "ayan",
+    "year": 2009,
+    "music_director": "Harris Jayaraj",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/clO55zV5agATUPFH7FUwqqAS56B.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/49UwEe5U1GuRC6W7difviwCgde2.jpg"
+    },
+    "songs": [
+        {
+            "slug": "pala_pala",
+            "canonical_title": "Pala Pala",
+            "approx_duration_sec": 325,
+            "versions": {
+                "tamil": {
+                    "title": "Pala Pala",
+                    "id": "vYLV3DoU",
+                    "duration_sec": 325,
+                    "singers": "Hariharan, Harris Jayaraj",
+                    "album": "Ayan",
+                    "yt_id": "MIr1BGfFx2w"
+                },
+                "telugu": {
+                    "title": "Pela Pela",
+                    "id": "M06QUapL",
+                    "duration_sec": 324,
+                    "singers": "Hariharan",
+                    "album": "Veedokkade",
+                    "yt_id": "xM3xNHWvAqY"
+                }
+            }
+        },
+        {
+            "slug": "nenje_nenje",
+            "canonical_title": "Nenje Nenje",
+            "approx_duration_sec": 344,
+            "versions": {
+                "tamil": {
+                    "title": "Nenje Nenje",
+                    "id": "6GCt_2Ss",
+                    "duration_sec": 344,
+                    "singers": "Harish Raghavan, Mahathi, Harris Jayaraj, Vairamuthu",
+                    "album": "Ayan",
+                    "yt_id": "T5tDmD2U4kI"
+                },
+                "telugu": {
+                    "title": "Nene Nene Needhanne",
+                    "id": "KHDrOYvd",
+                    "duration_sec": 344,
+                    "singers": "Harish Raghavendra, Mahathi",
+                    "album": "Veedokkade",
+                    "yt_id": "MzhQrm09VdE"
+                }
+            }
+        },
+        {
+            "slug": "honey_honey",
+            "canonical_title": "Honey Honey",
+            "approx_duration_sec": 319,
+            "versions": {
+                "tamil": {
+                    "title": "Honey Honey",
+                    "id": "AUdJSJoB",
+                    "duration_sec": 319,
+                    "singers": "Sayanora Philip, Devan Ekambaram, Harris Jayaraj",
+                    "album": "Ayan",
+                    "yt_id": "0pl_M_KYt5c"
+                },
+                "telugu": {
+                    "title": "Honey Honey",
+                    "id": "6QYzwUFB",
+                    "duration_sec": 318,
+                    "singers": "Sayanora Philip, Devan Ekambaram",
+                    "album": "Veedokkade",
+                    "yt_id": "mQho6VHSzXQ"
+                }
+            }
+        },
+        {
+            "slug": "vizhi_moodi",
+            "canonical_title": "Vizhi Moodi",
+            "approx_duration_sec": 332,
+            "versions": {
+                "tamil": {
+                    "title": "Vizhi Moodi",
+                    "id": "WF1JiGLY",
+                    "duration_sec": 332,
+                    "singers": "Karthik, Prashanthini, Harris Jayaraj",
+                    "album": "Ayan",
+                    "yt_id": "ZlRqAJpqj30"
+                },
+                "telugu": {
+                    "title": "Oyaayiye aayiye",
+                    "id": "qkmIs8np",
+                    "duration_sec": 339,
+                    "singers": "Benny Dayal, Haricharan, Chinmayi Sripada",
+                    "album": "Veedokkade",
+                    "yt_id": "hDYjPoNtUbI"
+                }
+            }
+        },
+        {
+            "slug": "oh_super_nova",
+            "canonical_title": "Oh Super Nova",
+            "approx_duration_sec": 149,
+            "versions": {
+                "tamil": {
+                    "title": "Oh Super Nova",
+                    "id": "ze9h60bP",
+                    "duration_sec": 149,
+                    "singers": "Krish, Harris Jayaraj",
+                    "album": "Ayan",
+                    "yt_id": "1Opl_u9GFus"
+                },
+                "telugu": {
+                    "title": "Oh Super Nova",
+                    "id": "QyZhA9Qy",
+                    "duration_sec": 150,
+                    "singers": "Krish",
+                    "album": "Veedokkade",
+                    "yt_id": "cVnCJ-lGoZk"
+                }
+            }
+        }
+    ]
+}

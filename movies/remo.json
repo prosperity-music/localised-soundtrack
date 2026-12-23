@@ -1,0 +1,155 @@
+{
+    "movie": "Remo",
+    "movie_slug": "remo",
+    "year": 2016,
+    "music_director": "Anirudh Ravichander",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/t1VDCUayWT128fU6AWOSc6P8jIC.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/sACb5UVRdVbgEZklS5Wu5gNlmVF.jpg"
+    },
+    "songs": [
+        {
+            "slug": "remo_nee_kadhalan",
+            "canonical_title": "Remo Nee Kadhalan",
+            "approx_duration_sec": 243,
+            "versions": {
+                "tamil": {
+                    "title": "Remo Nee Kadhalan",
+                    "id": "tooOiysG",
+                    "duration_sec": 243,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Remo",
+                    "yt_id": "tiLsbtU6KLo"
+                },
+                "telugu": {
+                    "title": "Remo Nee Styleki",
+                    "id": "1vZSate4",
+                    "duration_sec": 243,
+                    "singers": "Anirudh Ravichander",
+                    "album": "Remo (Telugu) [Original Motion Picture Soundtrack]",
+                    "yt_id": "ioFexGX5sgo"
+                }
+            }
+        },
+        {
+            "slug": "senjitaley",
+            "canonical_title": "Senjitaley",
+            "approx_duration_sec": 251,
+            "versions": {
+                "tamil": {
+                    "title": "Senjitaley",
+                    "id": "e-lwADOf",
+                    "duration_sec": 251,
+                    "singers": "Anirudh Ravichander, Vignesh Shivan",
+                    "album": "Remo",
+                    "yt_id": "EThWWliR63w"
+                },
+                "telugu": {
+                    "title": "Kollagottey",
+                    "id": "K29POdbr",
+                    "duration_sec": 251,
+                    "singers": "Anirudh Ravichander, Srimani",
+                    "album": "Remo (Telugu) [Original Motion Picture Soundtrack]",
+                    "yt_id": "hU8IfRTMqsQ"
+                }
+            }
+        },
+        {
+            "slug": "sirikkadhey",
+            "canonical_title": "Sirikkadhey",
+            "approx_duration_sec": 245,
+            "versions": {
+                "tamil": {
+                    "title": "Sirikkadhey",
+                    "id": "_g-pWk9j",
+                    "duration_sec": 245,
+                    "singers": "Anirudh Ravichander, Arjun Kanungo, Srinidhi Venkatesh, Vignesh Shivan",
+                    "album": "Remo",
+                    "yt_id": "tiPOguEO5RA"
+                },
+                "telugu": {
+                    "title": "Kathakaadhey",
+                    "id": "YO4Xautp",
+                    "duration_sec": 245,
+                    "singers": "Anirudh Ravichander, Ajesh, Srinidhi Venkatesh",
+                    "album": "Remo (Telugu) [Original Motion Picture Soundtrack]",
+                    "yt_id": "28IIB0qbiAw"
+                }
+            }
+        },
+        {
+            "slug": "meesa_beauty",
+            "canonical_title": "Meesa Beauty",
+            "approx_duration_sec": 250,
+            "versions": {
+                "tamil": {
+                    "title": "Meesa Beauty",
+                    "id": "qHEsRVf6",
+                    "duration_sec": 250,
+                    "singers": "Anirudh Ravichander, Richard",
+                    "album": "Remo",
+                    "yt_id": "DPZDeV2xAtA"
+                },
+                "telugu": {
+                    "title": "Meesa Beauty",
+                    "id": "0JY9wNqj",
+                    "duration_sec": 250,
+                    "singers": "Anirudh Ravichander, K.G. Ranjith",
+                    "album": "Remo (Telugu) [Original Motion Picture Soundtrack]",
+                    "yt_id": "IsG_JvT_VhY"
+                }
+            }
+        },
+        {
+            "slug": "tamilselvi",
+            "canonical_title": "Tamilselvi",
+            "approx_duration_sec": 230,
+            "versions": {
+                "tamil": {
+                    "title": "Tamilselvi",
+                    "id": "LE-TWx0Z",
+                    "duration_sec": 230,
+                    "singers": "Anirudh Ravichander, Nakash Aziz, Vignesh Shivan",
+                    "album": "Remo",
+                    "yt_id": "PAhTLB1LBR0"
+                },
+                "telugu": {
+                    "title": "Love Selfie",
+                    "id": "qbhuA5Mz",
+                    "duration_sec": 233,
+                    "singers": "Anirudh Ravichander, Nakash Aziz",
+                    "album": "Remo (Telugu) [Original Motion Picture Soundtrack]",
+                    "yt_id": "lICh8LcFlZE"
+                }
+            }
+        },
+        {
+            "slug": "come_closer_sirikkadhey_reprise",
+            "canonical_title": "Come Closer (Sirikkadhey Reprise)",
+            "approx_duration_sec": 206,
+            "versions": {
+                "tamil": {
+                    "title": "Come Closer (Sirikkadhey Reprise)",
+                    "id": "kJW_Brs6",
+                    "duration_sec": 206,
+                    "singers": "Anirudh Ravichander, Inno Genga",
+                    "album": "Remo",
+                    "yt_id": "R164Wa5xFlA"
+                },
+                "telugu": {
+                    "title": "Come Closer (Kathakaadhey Reprise)",
+                    "id": "scUDLYh7",
+                    "duration_sec": 206,
+                    "singers": "Anirudh Ravichander, Inno Genga",
+                    "album": "Remo (Telugu) [Original Motion Picture Soundtrack]",
+                    "yt_id": "4be3EdKAP4c"
+                }
+            }
+        }
+    ]
+}

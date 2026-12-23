@@ -1,211 +1,216 @@
-﻿{
-    "movie":  "Ratchagan (Rakshakudu)",
-    "movie_slug":  "ratchagan",
-    "year":  1997,
-    "music_director":  "A. R. Rahman",
-    "languages":  [
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "soniya_soniya",
-                      "canonical_title":  "Soniya Soniya",
-                      "approx_duration_sec":  332,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Soniya Soniya",
-                                                     "id":  "xpn-tfx1",
-                                                     "duration_sec":  332,
-                                                     "singers":  "Udit Narayan, P. Unnikrishnan, Harini, A.R. Rahman",
-                                                     "album":  "Ratchakan",
-                                                     "yt_id":  "J6PR30Yh9Lw"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Soniya Soniya",
-                                                      "id":  "MvxVIPHT",
-                                                      "duration_sec":  332,
-                                                      "singers":  "P. Unnikrishnan, Udit Narayan, Harini",
-                                                      "album":  "Rakshakudu",
-                                                      "yt_id":  "98vLPoOSMpc"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "love_attack",
-                      "canonical_title":  "Love Attack",
-                      "approx_duration_sec":  300,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Love Attack",
-                                                     "id":  "K85_nXZD",
-                                                     "duration_sec":  300,
-                                                     "singers":  "Gopal Rao, Kavita Paudwal, A.R. Rahman",
-                                                     "album":  "Ratchakan",
-                                                     "yt_id":  "2COCaxafEc8"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Bombay Madras Delhi",
-                                                      "id":  "FKV7S9Cv",
-                                                      "duration_sec":  301,
-                                                      "singers":  "Kavita Paudwal, S.P. Balasubrahmanyam",
-                                                      "album":  "Rakshakudu",
-                                                      "yt_id":  "1eobamoMogs"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "chandiranai_thottathu_yaar",
-                      "canonical_title":  "Chandiranai Thottathu Yaar",
-                      "approx_duration_sec":  404,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Chandiranai Thottathu Yaar",
-                                                     "id":  "mwde7Kou",
-                                                     "duration_sec":  404,
-                                                     "singers":  "Hariharan, Sujatha Mohan, A.R. Rahman",
-                                                     "album":  "Ratchakan",
-                                                     "yt_id":  "FdX1fioOtdE"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Chandruni Takinadi",
-                                                      "id":  "kbb2pEDS",
-                                                      "duration_sec":  404,
-                                                      "singers":  "Hariharan, Sujatha Mohan",
-                                                      "album":  "Rakshakudu",
-                                                      "yt_id":  "Ze87r1ouZTw"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kanava_illai_kaatra",
-                      "canonical_title":  "Kanava Illai Kaatra",
-                      "approx_duration_sec":  271,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kanava Illai Kaatra",
-                                                     "id":  "9LMVnOnz",
-                                                     "duration_sec":  271,
-                                                     "singers":  "Srinivas, A.R. Rahman",
-                                                     "album":  "Ratchakan",
-                                                     "yt_id":  "kvS-60hcEfA"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kalva Kane Kavala",
-                                                      "id":  "5ne3y3dL",
-                                                      "duration_sec":  273,
-                                                      "singers":  "rangan",
-                                                      "album":  "Rakshakudu",
-                                                      "yt_id":  "2Ua2hRgV2I0"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "lucky_lucky",
-                      "canonical_title":  "Lucky Lucky",
-                      "approx_duration_sec":  363,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Lucky Lucky",
-                                                     "id":  "TBoVdbrH",
-                                                     "duration_sec":  363,
-                                                     "singers":  "S. P. Balasubrahmanyam, Sukhwinder Singh, Swarnalatha, A.R. Rahman",
-                                                     "album":  "Ratchakan",
-                                                     "yt_id":  "2-1YqI4B1Ag"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Lucky Lucky",
-                                                      "id":  "gHYiMCAL",
-                                                      "duration_sec":  363,
-                                                      "singers":  "S.P. Balasubrahmanyam, Sukhwinder Singh, Swarnalatha",
-                                                      "album":  "Rakshakudu",
-                                                      "yt_id":  "WvLyyBJ8zsA"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "nenje_nenje",
-                      "canonical_title":  "Nenje Nenje",
-                      "approx_duration_sec":  413,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Nenje Nenje",
-                                                     "id":  "P4ZcosUw",
-                                                     "duration_sec":  413,
-                                                     "singers":  "K.J. Yesudas, Sadhana Sargam, A.R. Rahman",
-                                                     "album":  "Ratchakan",
-                                                     "yt_id":  "RSpD75BF5bw"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Nene Nine",
-                                                      "id":  "7lh4WyKC",
-                                                      "duration_sec":  416,
-                                                      "singers":  "K.J. Yesudas, Sadhana Sargam",
-                                                      "album":  "Rakshakudu",
-                                                      "yt_id":  "eSMSr9vtzJM"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "pogum_vazhiyellam",
-                      "canonical_title":  "Pogum Vazhiyellam",
-                      "approx_duration_sec":  250,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Pogum Vazhiyellam",
-                                                     "id":  "lyosW8uE",
-                                                     "duration_sec":  250,
-                                                     "singers":  "K. S. Chitra, A.R. Rahman",
-                                                     "album":  "Ratchakan",
-                                                     "yt_id":  "moSIdXem05A"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "mercury_pookkal",
-                      "canonical_title":  "Mercury Pookkal",
-                      "approx_duration_sec":  323,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Mercury Pookkal",
-                                                     "id":  "IYfvQraP",
-                                                     "duration_sec":  323,
-                                                     "singers":  "Chandralekha Annupamaa, Swarnalatha, A.R. Rahman",
-                                                     "album":  "Ratchakan",
-                                                     "yt_id":  "vdfkTkt_GwU"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Mercury Poolu",
-                                                      "id":  "n7pueZnV",
-                                                      "duration_sec":  324,
-                                                      "singers":  "Annupamaa, Swarnalatha",
-                                                      "album":  "Rakshakudu",
-                                                      "yt_id":  "9_rv5DrVHRU"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "ratchakan_theme",
-                      "canonical_title":  "Ratchakan Theme",
-                      "approx_duration_sec":  223,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Ratchakan Theme",
-                                                     "id":  "l0u9XXgD",
-                                                     "duration_sec":  223,
-                                                     "singers":  "A.R. Rahman",
-                                                     "album":  "Ratchakan",
-                                                     "yt_id":  "zsDqAfIf7Qg"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Premaena Gaymayam Mana",
-                                                      "id":  "rKr1YeuT",
-                                                      "duration_sec":  222,
-                                                      "singers":  "Sangeetha",
-                                                      "album":  "Rakshakudu",
-                                                      "yt_id":  "qKaQUws-85U"
-                                                  }
-                                   }
-                  }
-              ]
+{
+    "movie": "Ratchagan (Rakshakudu)",
+    "movie_slug": "ratchagan",
+    "year": 1997,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "soniya_soniya",
+            "canonical_title": "Soniya Soniya",
+            "approx_duration_sec": 332,
+            "versions": {
+                "tamil": {
+                    "title": "Soniya Soniya",
+                    "id": "xpn-tfx1",
+                    "duration_sec": 332,
+                    "singers": "Udit Narayan, P. Unnikrishnan, Harini, A.R. Rahman",
+                    "album": "Ratchakan",
+                    "yt_id": "J6PR30Yh9Lw"
+                },
+                "telugu": {
+                    "title": "Soniya Soniya",
+                    "id": "MvxVIPHT",
+                    "duration_sec": 332,
+                    "singers": "P. Unnikrishnan, Udit Narayan, Harini",
+                    "album": "Rakshakudu",
+                    "yt_id": "98vLPoOSMpc"
+                }
+            }
+        },
+        {
+            "slug": "love_attack",
+            "canonical_title": "Love Attack",
+            "approx_duration_sec": 300,
+            "versions": {
+                "tamil": {
+                    "title": "Love Attack",
+                    "id": "K85_nXZD",
+                    "duration_sec": 300,
+                    "singers": "Gopal Rao, Kavita Paudwal, A.R. Rahman",
+                    "album": "Ratchakan",
+                    "yt_id": "2COCaxafEc8"
+                },
+                "telugu": {
+                    "title": "Bombay Madras Delhi",
+                    "id": "FKV7S9Cv",
+                    "duration_sec": 301,
+                    "singers": "Kavita Paudwal, S.P. Balasubrahmanyam",
+                    "album": "Rakshakudu",
+                    "yt_id": "1eobamoMogs"
+                }
+            }
+        },
+        {
+            "slug": "chandiranai_thottathu_yaar",
+            "canonical_title": "Chandiranai Thottathu Yaar",
+            "approx_duration_sec": 404,
+            "versions": {
+                "tamil": {
+                    "title": "Chandiranai Thottathu Yaar",
+                    "id": "mwde7Kou",
+                    "duration_sec": 404,
+                    "singers": "Hariharan, Sujatha Mohan, A.R. Rahman",
+                    "album": "Ratchakan",
+                    "yt_id": "FdX1fioOtdE"
+                },
+                "telugu": {
+                    "title": "Chandruni Takinadi",
+                    "id": "kbb2pEDS",
+                    "duration_sec": 404,
+                    "singers": "Hariharan, Sujatha Mohan",
+                    "album": "Rakshakudu",
+                    "yt_id": "Ze87r1ouZTw"
+                }
+            }
+        },
+        {
+            "slug": "kanava_illai_kaatra",
+            "canonical_title": "Kanava Illai Kaatra",
+            "approx_duration_sec": 271,
+            "versions": {
+                "tamil": {
+                    "title": "Kanava Illai Kaatra",
+                    "id": "9LMVnOnz",
+                    "duration_sec": 271,
+                    "singers": "Srinivas, A.R. Rahman",
+                    "album": "Ratchakan",
+                    "yt_id": "kvS-60hcEfA"
+                },
+                "telugu": {
+                    "title": "Kalva Kane Kavala",
+                    "id": "5ne3y3dL",
+                    "duration_sec": 273,
+                    "singers": "rangan",
+                    "album": "Rakshakudu",
+                    "yt_id": "2Ua2hRgV2I0"
+                }
+            }
+        },
+        {
+            "slug": "lucky_lucky",
+            "canonical_title": "Lucky Lucky",
+            "approx_duration_sec": 363,
+            "versions": {
+                "tamil": {
+                    "title": "Lucky Lucky",
+                    "id": "TBoVdbrH",
+                    "duration_sec": 363,
+                    "singers": "S. P. Balasubrahmanyam, Sukhwinder Singh, Swarnalatha, A.R. Rahman",
+                    "album": "Ratchakan",
+                    "yt_id": "2-1YqI4B1Ag"
+                },
+                "telugu": {
+                    "title": "Lucky Lucky",
+                    "id": "gHYiMCAL",
+                    "duration_sec": 363,
+                    "singers": "S.P. Balasubrahmanyam, Sukhwinder Singh, Swarnalatha",
+                    "album": "Rakshakudu",
+                    "yt_id": "WvLyyBJ8zsA"
+                }
+            }
+        },
+        {
+            "slug": "nenje_nenje",
+            "canonical_title": "Nenje Nenje",
+            "approx_duration_sec": 413,
+            "versions": {
+                "tamil": {
+                    "title": "Nenje Nenje",
+                    "id": "P4ZcosUw",
+                    "duration_sec": 413,
+                    "singers": "K.J. Yesudas, Sadhana Sargam, A.R. Rahman",
+                    "album": "Ratchakan",
+                    "yt_id": "RSpD75BF5bw"
+                },
+                "telugu": {
+                    "title": "Nene Nine",
+                    "id": "7lh4WyKC",
+                    "duration_sec": 416,
+                    "singers": "K.J. Yesudas, Sadhana Sargam",
+                    "album": "Rakshakudu",
+                    "yt_id": "eSMSr9vtzJM"
+                }
+            }
+        },
+        {
+            "slug": "pogum_vazhiyellam",
+            "canonical_title": "Pogum Vazhiyellam",
+            "approx_duration_sec": 250,
+            "versions": {
+                "tamil": {
+                    "title": "Pogum Vazhiyellam",
+                    "id": "lyosW8uE",
+                    "duration_sec": 250,
+                    "singers": "K. S. Chitra, A.R. Rahman",
+                    "album": "Ratchakan",
+                    "yt_id": "moSIdXem05A"
+                }
+            }
+        },
+        {
+            "slug": "mercury_pookkal",
+            "canonical_title": "Mercury Pookkal",
+            "approx_duration_sec": 323,
+            "versions": {
+                "tamil": {
+                    "title": "Mercury Pookkal",
+                    "id": "IYfvQraP",
+                    "duration_sec": 323,
+                    "singers": "Chandralekha Annupamaa, Swarnalatha, A.R. Rahman",
+                    "album": "Ratchakan",
+                    "yt_id": "vdfkTkt_GwU"
+                },
+                "telugu": {
+                    "title": "Mercury Poolu",
+                    "id": "n7pueZnV",
+                    "duration_sec": 324,
+                    "singers": "Annupamaa, Swarnalatha",
+                    "album": "Rakshakudu",
+                    "yt_id": "9_rv5DrVHRU"
+                }
+            }
+        },
+        {
+            "slug": "ratchakan_theme",
+            "canonical_title": "Ratchakan Theme",
+            "approx_duration_sec": 223,
+            "versions": {
+                "tamil": {
+                    "title": "Ratchakan Theme",
+                    "id": "l0u9XXgD",
+                    "duration_sec": 223,
+                    "singers": "A.R. Rahman",
+                    "album": "Ratchakan",
+                    "yt_id": "zsDqAfIf7Qg"
+                },
+                "telugu": {
+                    "title": "Premaena Gaymayam Mana",
+                    "id": "rKr1YeuT",
+                    "duration_sec": 222,
+                    "singers": "Sangeetha",
+                    "album": "Rakshakudu",
+                    "yt_id": "qKaQUws-85U"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/j1GyawnPxhObTUKoeHvZ085hTKn.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/5ZZnlVdz8FOKRjdEtyHusStDzFI.jpg"
+    }
 }

@@ -10,6 +10,17 @@
         "malayalam",
         "hindi"
     ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/xfm3oNEyguquFMW3Yq4UNgnoVRL.jpg",
+        "tv_position": "center",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/7giYIRwwnyykFaAofdbVPi1wB3J.jpg",
+            "kannada": "https://image.tmdb.org/t/p/original/5rlusxTvJfJPkvmBXOQtBWzUNB6.jpg",
+            "malayalam": "https://image.tmdb.org/t/p/original/dSFb2KrYSL8zOwkfQCkApkIQnIE.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/zmJObhEjHmuMtZLs6w8BJPK9v9U.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/9lcbBSaGUaqzrvAp5cHMsf8gio6.jpg"
+        }
+    },
     "songs": [
         {
             "slug": "nachavule_nachavule",

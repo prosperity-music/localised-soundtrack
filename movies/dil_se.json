@@ -1,157 +1,162 @@
-﻿{
-    "movie":  "Dil Se.. (Uyire)",
-    "movie_slug":  "dil_se",
-    "year":  1998,
-    "music_director":  "A. R. Rahman",
-    "languages":  [
-                      "hindi",
-                      "tamil"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "chaiyya_chaiyya",
-                      "canonical_title":  "Chaiyya Chaiyya",
-                      "approx_duration_sec":  410,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Chaiyya Chaiyya",
-                                                     "id":  "GjidOM3A",
-                                                     "duration_sec":  410,
-                                                     "singers":  "Sukhwinder Singh, Sapna Awasthi",
-                                                     "album":  "Dil Se",
-                                                     "yt_id":  "9MX-QejdVaQ"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Thayya Thayya - 1",
-                                                     "id":  "qzkSV2TY",
-                                                     "duration_sec":  410,
-                                                     "singers":  "A.R. Rahman, Hariharan, Shubha",
-                                                     "album":  "Uyire",
-                                                     "yt_id":  "w3u96fzy-5g"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "jiya_jale",
-                      "canonical_title":  "Jiya Jale",
-                      "approx_duration_sec":  303,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Jiya Jale",
-                                                     "id":  "EJS3aZ5B",
-                                                     "duration_sec":  303,
-                                                     "singers":  "Lata Mangeshkar, M.G. Sreekumar",
-                                                     "album":  "Dil Se",
-                                                     "yt_id":  "qaMQNwBhghA"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Nenjinile",
-                                                     "id":  "jkBxAPVG",
-                                                     "duration_sec":  303,
-                                                     "singers":  "A.R. Rahman, S. Janaki",
-                                                     "album":  "Uyire",
-                                                     "yt_id":  "UWaotTkNCPk"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "dil_se_re",
-                      "canonical_title":  "Dil Se Re",
-                      "approx_duration_sec":  402,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Dil Se Re",
-                                                     "id":  "IR2WwOPt",
-                                                     "duration_sec":  402,
-                                                     "singers":  "A.R. Rahman, Anuradha, Anupama",
-                                                     "album":  "Dil Se",
-                                                     "yt_id":  "B1-jJ5ST1aQ"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "ae_ajnabi",
-                      "canonical_title":  "Ae Ajnabi",
-                      "approx_duration_sec":  345,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Ae Ajnabi",
-                                                     "id":  "u9JwjeYa",
-                                                     "duration_sec":  345,
-                                                     "singers":  "Udit Narayan, Mahalakshmi Iyer",
-                                                     "album":  "Dil Se",
-                                                     "yt_id":  "TdUu05Svkl8"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Poongatrile",
-                                                     "id":  "6olxM6Ou",
-                                                     "duration_sec":  341,
-                                                     "singers":  "A.R. Rahman, Swarnalatha, Unni Menon",
-                                                     "album":  "Uyire",
-                                                     "yt_id":  "YMpdgQXfymk"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "thayya_thayya",
-                      "canonical_title":  "Thayya Thayya",
-                      "approx_duration_sec":  274,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Thayya Thayya",
-                                                     "id":  "GDHLKzGJ",
-                                                     "duration_sec":  274,
-                                                     "singers":  "Sukhwinder Singh",
-                                                     "album":  "Dil Se",
-                                                     "yt_id":  "SthPfdRyi4Y"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Thayya Thayya",
-                                                     "id":  "w_itqRJq",
-                                                     "duration_sec":  255,
-                                                     "singers":  "A.R. Rahman, Sukhwinder Singh, Shubha",
-                                                     "album":  "Uyire",
-                                                     "yt_id":  "C4vcqr0Tnf0"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "satarangi_re",
-                      "canonical_title":  "Satarangi Re",
-                      "approx_duration_sec":  443,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Satarangi Re",
-                                                     "id":  "ZRJ1sIuW",
-                                                     "duration_sec":  443,
-                                                     "singers":  "Sonu Nigam, Kavita Krishnamurthy",
-                                                     "album":  "Dil Se",
-                                                     "yt_id":  "_5b4BnwEzcw"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Ennuyire",
-                                                     "id":  "we0QaHf2",
-                                                     "duration_sec":  443,
-                                                     "singers":  "A.R. Rahman, Sujata, Srinivas",
-                                                     "album":  "Uyire",
-                                                     "yt_id":  "JpeG_addtv4"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "santhosha_kanneere",
-                      "canonical_title":  "Santhosha Kanneere",
-                      "approx_duration_sec":  408,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Santhosha Kanneere",
-                                                     "id":  "FMe45Eab",
-                                                     "duration_sec":  408,
-                                                     "singers":  "A.R. Rahman, Febi",
-                                                     "album":  "Uyire",
-                                                     "yt_id":  "-RtnP5P8WL8"
-                                                 }
-                                   }
-                  }
-              ]
+{
+    "movie": "Dil Se.. (Uyire)",
+    "movie_slug": "dil_se",
+    "year": 1998,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "hindi",
+        "tamil"
+    ],
+    "songs": [
+        {
+            "slug": "chaiyya_chaiyya",
+            "canonical_title": "Chaiyya Chaiyya",
+            "approx_duration_sec": 410,
+            "versions": {
+                "hindi": {
+                    "title": "Chaiyya Chaiyya",
+                    "id": "GjidOM3A",
+                    "duration_sec": 410,
+                    "singers": "Sukhwinder Singh, Sapna Awasthi",
+                    "album": "Dil Se",
+                    "yt_id": "9MX-QejdVaQ"
+                },
+                "tamil": {
+                    "title": "Thayya Thayya - 1",
+                    "id": "qzkSV2TY",
+                    "duration_sec": 410,
+                    "singers": "A.R. Rahman, Hariharan, Shubha",
+                    "album": "Uyire",
+                    "yt_id": "w3u96fzy-5g"
+                }
+            }
+        },
+        {
+            "slug": "jiya_jale",
+            "canonical_title": "Jiya Jale",
+            "approx_duration_sec": 303,
+            "versions": {
+                "hindi": {
+                    "title": "Jiya Jale",
+                    "id": "EJS3aZ5B",
+                    "duration_sec": 303,
+                    "singers": "Lata Mangeshkar, M.G. Sreekumar",
+                    "album": "Dil Se",
+                    "yt_id": "qaMQNwBhghA"
+                },
+                "tamil": {
+                    "title": "Nenjinile",
+                    "id": "jkBxAPVG",
+                    "duration_sec": 303,
+                    "singers": "A.R. Rahman, S. Janaki",
+                    "album": "Uyire",
+                    "yt_id": "UWaotTkNCPk"
+                }
+            }
+        },
+        {
+            "slug": "dil_se_re",
+            "canonical_title": "Dil Se Re",
+            "approx_duration_sec": 402,
+            "versions": {
+                "hindi": {
+                    "title": "Dil Se Re",
+                    "id": "IR2WwOPt",
+                    "duration_sec": 402,
+                    "singers": "A.R. Rahman, Anuradha, Anupama",
+                    "album": "Dil Se",
+                    "yt_id": "B1-jJ5ST1aQ"
+                }
+            }
+        },
+        {
+            "slug": "ae_ajnabi",
+            "canonical_title": "Ae Ajnabi",
+            "approx_duration_sec": 345,
+            "versions": {
+                "hindi": {
+                    "title": "Ae Ajnabi",
+                    "id": "u9JwjeYa",
+                    "duration_sec": 345,
+                    "singers": "Udit Narayan, Mahalakshmi Iyer",
+                    "album": "Dil Se",
+                    "yt_id": "TdUu05Svkl8"
+                },
+                "tamil": {
+                    "title": "Poongatrile",
+                    "id": "6olxM6Ou",
+                    "duration_sec": 341,
+                    "singers": "A.R. Rahman, Swarnalatha, Unni Menon",
+                    "album": "Uyire",
+                    "yt_id": "YMpdgQXfymk"
+                }
+            }
+        },
+        {
+            "slug": "thayya_thayya",
+            "canonical_title": "Thayya Thayya",
+            "approx_duration_sec": 274,
+            "versions": {
+                "hindi": {
+                    "title": "Thayya Thayya",
+                    "id": "GDHLKzGJ",
+                    "duration_sec": 274,
+                    "singers": "Sukhwinder Singh",
+                    "album": "Dil Se",
+                    "yt_id": "SthPfdRyi4Y"
+                },
+                "tamil": {
+                    "title": "Thayya Thayya",
+                    "id": "w_itqRJq",
+                    "duration_sec": 255,
+                    "singers": "A.R. Rahman, Sukhwinder Singh, Shubha",
+                    "album": "Uyire",
+                    "yt_id": "C4vcqr0Tnf0"
+                }
+            }
+        },
+        {
+            "slug": "satarangi_re",
+            "canonical_title": "Satarangi Re",
+            "approx_duration_sec": 443,
+            "versions": {
+                "hindi": {
+                    "title": "Satarangi Re",
+                    "id": "ZRJ1sIuW",
+                    "duration_sec": 443,
+                    "singers": "Sonu Nigam, Kavita Krishnamurthy",
+                    "album": "Dil Se",
+                    "yt_id": "_5b4BnwEzcw"
+                },
+                "tamil": {
+                    "title": "Ennuyire",
+                    "id": "we0QaHf2",
+                    "duration_sec": 443,
+                    "singers": "A.R. Rahman, Sujata, Srinivas",
+                    "album": "Uyire",
+                    "yt_id": "JpeG_addtv4"
+                }
+            }
+        },
+        {
+            "slug": "santhosha_kanneere",
+            "canonical_title": "Santhosha Kanneere",
+            "approx_duration_sec": 408,
+            "versions": {
+                "tamil": {
+                    "title": "Santhosha Kanneere",
+                    "id": "FMe45Eab",
+                    "duration_sec": 408,
+                    "singers": "A.R. Rahman, Febi",
+                    "album": "Uyire",
+                    "yt_id": "-RtnP5P8WL8"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/8v8Uc4PfiZk6g87qdq2L87sCDvE.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/rdnkOPYlHf8WaPRllTz3dsuzpp8.jpg"
+    }
 }

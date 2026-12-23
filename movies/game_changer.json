@@ -1,723 +1,730 @@
 {
-    "movie":  "Game Changer",
-    "movie_slug":  "game_changer",
-    "year":  2025,
-    "music_director":  "S. Thaman",
-    "languages":  [
-                      "hindi",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "jaragandi",
-                      "canonical_title":  "Jaragandi",
-                      "approx_duration_sec":  260,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Jaragandi",
-                                                     "id":  "OFZIGesS",
-                                                     "duration_sec":  260,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "8S7V8PyWa78"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Jaragandi",
-                                                     "id":  "eYT720BM",
-                                                     "duration_sec":  260,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "xfEjngu2eZ0"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Jaragandi",
-                                                      "id":  "fStNU5hi",
-                                                      "duration_sec":  260,
-                                                      "singers":  "Thaman S",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "45vS1-xtnp8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "dam_tu_dikhaja",
-                      "canonical_title":  "Dam Tu Dikhaja",
-                      "approx_duration_sec":  272,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Dam Tu Dikhaja",
-                                                     "id":  "BaqrZ-Qe",
-                                                     "duration_sec":  272,
-                                                     "singers":  "Kumaar, Thaman S",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "faOe685-vp8"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Lyraanaa",
-                                                     "id":  "-FYBjYqs",
-                                                     "duration_sec":  272,
-                                                     "singers":  "Vivek, Thaman S, Karthik, Shreya Ghoshal",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "EqDlrimnMCE"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Raa Macha Macha",
-                                                      "id":  "ES1n9qT1",
-                                                      "duration_sec":  272,
-                                                      "singers":  "Anantha Sriram, Thaman S, Nakash Aziz",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "a4HchiJJY6M"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "jaana_hairaan_sa",
-                      "canonical_title":  "Jaana Hairaan Sa",
-                      "approx_duration_sec":  272,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Jaana Hairaan Sa",
-                                                     "id":  "WFu7yDj5",
-                                                     "duration_sec":  272,
-                                                     "singers":  "Kausar Munir, Thaman S, Karthik, Shreya Ghoshal",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "IruHvzlyooY"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Raa Macha Macha",
-                                                     "id":  "_jyPqHqX",
-                                                     "duration_sec":  272,
-                                                     "singers":  "Vivek, Thaman S",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "I-J-oOo5A6A"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "NaaNaa Hyraanaa",
-                                                      "id":  "nn4l16GR",
-                                                      "duration_sec":  272,
-                                                      "singers":  "Ramajogayya Sastry, Thaman S, Karthik, Shreya Ghoshal",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "ahAiQDxP2iQ"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "dhop",
-                      "canonical_title":  "Dhop",
-                      "approx_duration_sec":  291,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Dhop",
-                                                     "id":  "APFOf4td",
-                                                     "duration_sec":  291,
-                                                     "singers":  "Raqueeb Alam, Thaman S, Raja Kumari, Prudhvi Chandra, Sruthi Ranjani",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "EUK6lG4E-1w"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Dhop",
-                                                     "id":  "unc0vPep",
-                                                     "duration_sec":  291,
-                                                     "singers":  "Vivek, Thaman S, Aditi Shankar, Prudhvi Chandra, Sruthi Ranjani",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "zdtyNb8k8rQ"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Dhop",
-                                                      "id":  "hGxbMYC8",
-                                                      "duration_sec":  291,
-                                                      "singers":  "Ramajogayya Sastry, Thaman S, Roshini JKV, Prudhvi Chandra, Sruthi Ranjani",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "AvI5pcL1Jac"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "aaj_poocha",
-                      "canonical_title":  "Aaj Poocha",
-                      "approx_duration_sec":  279,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Aaj Poocha",
-                                                     "id":  "F_X29XIT",
-                                                     "duration_sec":  279,
-                                                     "singers":  "Swanand Kirkire, Thaman S, Adviteeya Vojjala",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "a18b6y-0ScA"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Varusanaatu",
-                                                     "id":  "O31DEXAi",
-                                                     "duration_sec":  279,
-                                                     "singers":  "Yugabharathi, Thaman S, Roshini JKV",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "nrqtINbd12o"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "tu_hi_devatha",
-                      "canonical_title":  "Tu Hi Devatha",
-                      "approx_duration_sec":  142,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Tu Hi Devatha",
-                                                     "id":  "_NQfBdw7",
-                                                     "duration_sec":  142,
-                                                     "singers":  "Swanand Kirkire, Thaman S, Sravana Bhargavi",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "lIGGBCDSnfo"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Konda Devara",
-                                                     "id":  "BekE-0Ml",
-                                                     "duration_sec":  141,
-                                                     "singers":  "Yugabharathi, Thaman S, Sindhuja Srinivasan",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "u0-EHQlFdHo"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "The Soul Of Appanna - Part 2",
-                                                      "id":  "tGM8olUb",
-                                                      "duration_sec":  142,
-                                                      "singers":  "Thaman S",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "9KCFT2N2wWE",
-                                                      "alt_ids":  [
-                                                                      "R6gSk53n"
-                                                                  ],
-                                                      "alt_yt_ids":  [
-                                                                         "lddZ_gUBbfQ"
-                                                                     ]
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "koparap",
-                      "canonical_title":  "Koparap",
-                      "approx_duration_sec":  123,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Koparap",
-                                                     "id":  "WHFpthMI",
-                                                     "duration_sec":  123,
-                                                     "singers":  "Raqueeb Alam, Thaman S, MC Hari",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "bjrA5lVo0ZQ"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Kovarap",
-                                                     "id":  "38pM_-Cl",
-                                                     "duration_sec":  123,
-                                                     "singers":  "Arivu, Thaman S, Sok",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "_5Gghj-5F-U"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Koparap",
-                                                      "id":  "AQEjxw8U",
-                                                      "duration_sec":  164,
-                                                      "singers":  "Roll Rida, Thaman S",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "RRIcjG3nRB0"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "the_raid",
-                      "canonical_title":  "The Raid",
-                      "approx_duration_sec":  82,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "The Raid",
-                                                     "id":  "t6XuEDoN",
-                                                     "duration_sec":  82,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "UrtSm4o0-ls"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "The Raid",
-                                                     "id":  "9vCxouFD",
-                                                     "duration_sec":  82,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "UrtSm4o0-ls"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "The Raid",
-                                                      "id":  "BrXyOCht",
-                                                      "duration_sec":  82,
-                                                      "singers":  "Thaman S",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "UrtSm4o0-ls"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "ram_s_comeback",
-                      "canonical_title":  "Ram\u0027s Comeback",
-                      "approx_duration_sec":  98,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Ram\u0027s Comeback",
-                                                     "id":  "4063BFUY",
-                                                     "duration_sec":  98,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "OEiHu2HC34A"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Ram\u0027s Comeback",
-                                                     "id":  "8ZD0OI5w",
-                                                     "duration_sec":  98,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "OEiHu2HC34A"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Ram\u0027s Comeback",
-                                                      "id":  "-OFVaDNs",
-                                                      "duration_sec":  98,
-                                                      "singers":  "Thaman S",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "OEiHu2HC34A"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "ram_nandan_s_love",
-                      "canonical_title":  "Ram Nandan\u0027s Love",
-                      "approx_duration_sec":  83,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Ram Nandan\u0027s Love",
-                                                     "id":  "0it3r4pd",
-                                                     "duration_sec":  83,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "qhrR28Pi9zQ"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Ram Nandan\u0027s Love",
-                                                     "id":  "cVsCoI9h",
-                                                     "duration_sec":  83,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "qhrR28Pi9zQ"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Ram Nandan\u0027s Love",
-                                                      "id":  "LTXiVY6G",
-                                                      "duration_sec":  83,
-                                                      "singers":  "Thaman S",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "qhrR28Pi9zQ"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "love_dhop",
-                      "canonical_title":  "Love Dhop",
-                      "approx_duration_sec":  200,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Love Dhop",
-                                                     "id":  "57aq1VDz",
-                                                     "duration_sec":  200,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "-qAQIthkI-I"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Love Dhop",
-                                                     "id":  "-torcZn5",
-                                                     "duration_sec":  200,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "-qAQIthkI-I"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Love Dhop",
-                                                      "id":  "jxJqGbMw",
-                                                      "duration_sec":  200,
-                                                      "singers":  "Thaman S",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "-qAQIthkI-I"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "mopidevi",
-                      "canonical_title":  "Mopidevi",
-                      "approx_duration_sec":  184,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Mopidevi",
-                                                     "id":  "f3g0XSwb",
-                                                     "duration_sec":  184,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "G-cwhdE7Dvw"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Mopidevi",
-                                                     "id":  "-doTkElo",
-                                                     "duration_sec":  184,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "G-cwhdE7Dvw"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Mopidevi",
-                                                      "id":  "Ib83L3ot",
-                                                      "duration_sec":  184,
-                                                      "singers":  "Thaman S",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "G-cwhdE7Dvw"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "the_return_of_parvathy",
-                      "canonical_title":  "The Return Of Parvathy",
-                      "approx_duration_sec":  119,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "The Return Of Parvathy",
-                                                     "id":  "FDmF8Uoi",
-                                                     "duration_sec":  119,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "U7E5m8EXoQI"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "The Return Of Parvathy",
-                                                     "id":  "h8o-3oqH",
-                                                     "duration_sec":  119,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "U7E5m8EXoQI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "The Return Of Parvathy",
-                                                      "id":  "9-uAhay_",
-                                                      "duration_sec":  119,
-                                                      "singers":  "Thaman S",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "U7E5m8EXoQI"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "cm_ram_nandan",
-                      "canonical_title":  "CM Ram Nandan",
-                      "approx_duration_sec":  118,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "CM Ram Nandan",
-                                                     "id":  "4JrRT-6i",
-                                                     "duration_sec":  118,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "QdNZKUD4YtI"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "CM Ram Nandan",
-                                                     "id":  "iXGKSOVu",
-                                                     "duration_sec":  118,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "QdNZKUD4YtI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "CM Ram Nandan",
-                                                      "id":  "aGxcQHt-",
-                                                      "duration_sec":  118,
-                                                      "singers":  "Thaman S",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "QdNZKUD4YtI"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "the_soul_of_appanna_part_1",
-                      "canonical_title":  "The Soul Of Appanna - Part 1",
-                      "approx_duration_sec":  120,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "The Soul Of Appanna - Part 1",
-                                                     "id":  "jC_p3q6I",
-                                                     "duration_sec":  120,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "iWZ4KEkIUfY"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "The Soul Of Appanna - Part 1",
-                                                     "id":  "pN_59bwj",
-                                                     "duration_sec":  120,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "iWZ4KEkIUfY"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "The Soul Of Appanna - Part 1",
-                                                      "id":  "JN3M47C2",
-                                                      "duration_sec":  120,
-                                                      "singers":  "Thaman S",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "iWZ4KEkIUfY"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "the_soul_of_appanna_part_2",
-                      "canonical_title":  "The Soul Of Appanna - Part 2",
-                      "approx_duration_sec":  142,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "The Soul Of Appanna - Part 2",
-                                                     "id":  "o9nqINF0",
-                                                     "duration_sec":  142,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "9KCFT2N2wWE"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "The Soul Of Appanna - Part 2",
-                                                     "id":  "3fU4vmCZ",
-                                                     "duration_sec":  142,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "9KCFT2N2wWE"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "The Unpredictable Rap Verse",
-                                                      "id":  "BoSgOQoC",
-                                                      "duration_sec":  143,
-                                                      "singers":  "Thaman S",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "njRffBTjZKM"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "the_soul_of_appanna_part_3",
-                      "canonical_title":  "The Soul Of Appanna - Part 3",
-                      "approx_duration_sec":  89,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "The Soul Of Appanna - Part 3",
-                                                     "id":  "S2cF0jfn",
-                                                     "duration_sec":  89,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "pUP2ObiNGZI"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "The Soul Of Appanna - Part 3",
-                                                     "id":  "xvvODZe0",
-                                                     "duration_sec":  89,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "pUP2ObiNGZI"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "The Soul Of Appanna - Part 3",
-                                                      "id":  "ZKwlacYU",
-                                                      "duration_sec":  89,
-                                                      "singers":  "Thaman S",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "pUP2ObiNGZI"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "the_attack",
-                      "canonical_title":  "The Attack",
-                      "approx_duration_sec":  107,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "The Attack",
-                                                     "id":  "aa4Wq40_",
-                                                     "duration_sec":  107,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "Fk62AN27Up8"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "The Attack",
-                                                     "id":  "0OaPvRC2",
-                                                     "duration_sec":  107,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "Fk62AN27Up8"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "The Attack",
-                                                      "id":  "4NfAv2-V",
-                                                      "duration_sec":  107,
-                                                      "singers":  "Thaman S",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "Fk62AN27Up8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "truth_of_appanna",
-                      "canonical_title":  "Truth Of Appanna",
-                      "approx_duration_sec":  151,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Truth Of Appanna",
-                                                     "id":  "BkkKXYRA",
-                                                     "duration_sec":  151,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "MF7jwioxBIc"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Truth Of Appanna",
-                                                     "id":  "Br3AUcGr",
-                                                     "duration_sec":  151,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "MF7jwioxBIc"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Truth Of Appanna",
-                                                      "id":  "wGfbFOUH",
-                                                      "duration_sec":  151,
-                                                      "singers":  "Thaman S",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "MF7jwioxBIc"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "the_sacrifice",
-                      "canonical_title":  "The Sacrifice",
-                      "approx_duration_sec":  78,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "The Sacrifice",
-                                                     "id":  "VRPbdFod",
-                                                     "duration_sec":  78,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "nFAzeHup7Sk"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "The Sacrifice",
-                                                     "id":  "FNKjdiBa",
-                                                     "duration_sec":  78,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "nFAzeHup7Sk"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "The Sacrifice",
-                                                      "id":  "Jr1eHy5W",
-                                                      "duration_sec":  78,
-                                                      "singers":  "Thaman S",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "nFAzeHup7Sk"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "the_conflict",
-                      "canonical_title":  "The Conflict",
-                      "approx_duration_sec":  115,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "The Conflict",
-                                                     "id":  "ngQqLKq-",
-                                                     "duration_sec":  115,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "sVwFGrgU4rw"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "The Conflict",
-                                                     "id":  "u8ds_ytz",
-                                                     "duration_sec":  115,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "sVwFGrgU4rw"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "The Conflict",
-                                                      "id":  "PLqw3Vf-",
-                                                      "duration_sec":  115,
-                                                      "singers":  "Thaman S",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "sVwFGrgU4rw"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "the_hope",
-                      "canonical_title":  "The Hope",
-                      "approx_duration_sec":  164,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "The Hope",
-                                                     "id":  "ejj6NFh2",
-                                                     "duration_sec":  164,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Hindi)",
-                                                     "yt_id":  "Z9LOudqXsPQ"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "The Hope",
-                                                     "id":  "c5V6kEQ2",
-                                                     "duration_sec":  164,
-                                                     "singers":  "Thaman S",
-                                                     "album":  "Game Changer (Tamil)",
-                                                     "yt_id":  "Z9LOudqXsPQ"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "The Hope",
-                                                      "id":  "-uiZtDGX",
-                                                      "duration_sec":  164,
-                                                      "singers":  "Thaman S",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "Z9LOudqXsPQ"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "arugu_meedha",
-                      "canonical_title":  "Arugu Meedha",
-                      "approx_duration_sec":  346,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Arugu Meedha",
-                                                      "id":  "geIxm1Md",
-                                                      "duration_sec":  346,
-                                                      "singers":  "Kasarla Shyam, Thaman S, Roshini JKV",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "49S9fEaoSyc"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "jaragandi_ver_2",
-                      "canonical_title":  "Jaragandi - Ver 2",
-                      "approx_duration_sec":  260,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Jaragandi - Ver 2",
-                                                      "id":  "qi55ZHbN",
-                                                      "duration_sec":  260,
-                                                      "singers":  "Anantha Sriram, Thaman S, Sri Krishna, Sahithi Chaganti",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "Q60uz9F3rgo"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Game Changer",
+    "movie_slug": "game_changer",
+    "year": 2025,
+    "music_director": "S. Thaman",
+    "languages": [
+        "hindi",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "jaragandi",
+            "canonical_title": "Jaragandi",
+            "approx_duration_sec": 260,
+            "versions": {
+                "hindi": {
+                    "title": "Jaragandi",
+                    "id": "OFZIGesS",
+                    "duration_sec": 260,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "8S7V8PyWa78"
+                },
+                "tamil": {
+                    "title": "Jaragandi",
+                    "id": "eYT720BM",
+                    "duration_sec": 260,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "xfEjngu2eZ0"
+                },
+                "telugu": {
+                    "title": "Jaragandi",
+                    "id": "fStNU5hi",
+                    "duration_sec": 260,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "45vS1-xtnp8"
+                }
+            }
+        },
+        {
+            "slug": "dam_tu_dikhaja",
+            "canonical_title": "Dam Tu Dikhaja",
+            "approx_duration_sec": 272,
+            "versions": {
+                "hindi": {
+                    "title": "Dam Tu Dikhaja",
+                    "id": "BaqrZ-Qe",
+                    "duration_sec": 272,
+                    "singers": "Kumaar, Thaman S",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "faOe685-vp8"
+                },
+                "tamil": {
+                    "title": "Lyraanaa",
+                    "id": "-FYBjYqs",
+                    "duration_sec": 272,
+                    "singers": "Vivek, Thaman S, Karthik, Shreya Ghoshal",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "EqDlrimnMCE"
+                },
+                "telugu": {
+                    "title": "Raa Macha Macha",
+                    "id": "ES1n9qT1",
+                    "duration_sec": 272,
+                    "singers": "Anantha Sriram, Thaman S, Nakash Aziz",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "a4HchiJJY6M"
+                }
+            }
+        },
+        {
+            "slug": "jaana_hairaan_sa",
+            "canonical_title": "Jaana Hairaan Sa",
+            "approx_duration_sec": 272,
+            "versions": {
+                "hindi": {
+                    "title": "Jaana Hairaan Sa",
+                    "id": "WFu7yDj5",
+                    "duration_sec": 272,
+                    "singers": "Kausar Munir, Thaman S, Karthik, Shreya Ghoshal",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "IruHvzlyooY"
+                },
+                "tamil": {
+                    "title": "Raa Macha Macha",
+                    "id": "_jyPqHqX",
+                    "duration_sec": 272,
+                    "singers": "Vivek, Thaman S",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "I-J-oOo5A6A"
+                },
+                "telugu": {
+                    "title": "NaaNaa Hyraanaa",
+                    "id": "nn4l16GR",
+                    "duration_sec": 272,
+                    "singers": "Ramajogayya Sastry, Thaman S, Karthik, Shreya Ghoshal",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "ahAiQDxP2iQ"
+                }
+            }
+        },
+        {
+            "slug": "dhop",
+            "canonical_title": "Dhop",
+            "approx_duration_sec": 291,
+            "versions": {
+                "hindi": {
+                    "title": "Dhop",
+                    "id": "APFOf4td",
+                    "duration_sec": 291,
+                    "singers": "Raqueeb Alam, Thaman S, Raja Kumari, Prudhvi Chandra, Sruthi Ranjani",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "EUK6lG4E-1w"
+                },
+                "tamil": {
+                    "title": "Dhop",
+                    "id": "unc0vPep",
+                    "duration_sec": 291,
+                    "singers": "Vivek, Thaman S, Aditi Shankar, Prudhvi Chandra, Sruthi Ranjani",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "zdtyNb8k8rQ"
+                },
+                "telugu": {
+                    "title": "Dhop",
+                    "id": "hGxbMYC8",
+                    "duration_sec": 291,
+                    "singers": "Ramajogayya Sastry, Thaman S, Roshini JKV, Prudhvi Chandra, Sruthi Ranjani",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "AvI5pcL1Jac"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/bhMWBZKY0nXI88vw993GfmLptNA.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "aaj_poocha",
+            "canonical_title": "Aaj Poocha",
+            "approx_duration_sec": 279,
+            "versions": {
+                "hindi": {
+                    "title": "Aaj Poocha",
+                    "id": "F_X29XIT",
+                    "duration_sec": 279,
+                    "singers": "Swanand Kirkire, Thaman S, Adviteeya Vojjala",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "a18b6y-0ScA"
+                },
+                "tamil": {
+                    "title": "Varusanaatu",
+                    "id": "O31DEXAi",
+                    "duration_sec": 279,
+                    "singers": "Yugabharathi, Thaman S, Roshini JKV",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "nrqtINbd12o"
+                }
+            }
+        },
+        {
+            "slug": "tu_hi_devatha",
+            "canonical_title": "Tu Hi Devatha",
+            "approx_duration_sec": 142,
+            "versions": {
+                "hindi": {
+                    "title": "Tu Hi Devatha",
+                    "id": "_NQfBdw7",
+                    "duration_sec": 142,
+                    "singers": "Swanand Kirkire, Thaman S, Sravana Bhargavi",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "lIGGBCDSnfo"
+                },
+                "tamil": {
+                    "title": "Konda Devara",
+                    "id": "BekE-0Ml",
+                    "duration_sec": 141,
+                    "singers": "Yugabharathi, Thaman S, Sindhuja Srinivasan",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "u0-EHQlFdHo"
+                },
+                "telugu": {
+                    "title": "The Soul Of Appanna - Part 2",
+                    "id": "tGM8olUb",
+                    "duration_sec": 142,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "9KCFT2N2wWE",
+                    "alt_ids": [
+                        "R6gSk53n"
+                    ],
+                    "alt_yt_ids": [
+                        "lddZ_gUBbfQ"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "koparap",
+            "canonical_title": "Koparap",
+            "approx_duration_sec": 123,
+            "versions": {
+                "hindi": {
+                    "title": "Koparap",
+                    "id": "WHFpthMI",
+                    "duration_sec": 123,
+                    "singers": "Raqueeb Alam, Thaman S, MC Hari",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "bjrA5lVo0ZQ"
+                },
+                "tamil": {
+                    "title": "Kovarap",
+                    "id": "38pM_-Cl",
+                    "duration_sec": 123,
+                    "singers": "Arivu, Thaman S, Sok",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "_5Gghj-5F-U"
+                },
+                "telugu": {
+                    "title": "Koparap",
+                    "id": "AQEjxw8U",
+                    "duration_sec": 164,
+                    "singers": "Roll Rida, Thaman S",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "RRIcjG3nRB0"
+                }
+            }
+        },
+        {
+            "slug": "the_raid",
+            "canonical_title": "The Raid",
+            "approx_duration_sec": 82,
+            "versions": {
+                "hindi": {
+                    "title": "The Raid",
+                    "id": "t6XuEDoN",
+                    "duration_sec": 82,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "UrtSm4o0-ls"
+                },
+                "tamil": {
+                    "title": "The Raid",
+                    "id": "9vCxouFD",
+                    "duration_sec": 82,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "UrtSm4o0-ls"
+                },
+                "telugu": {
+                    "title": "The Raid",
+                    "id": "BrXyOCht",
+                    "duration_sec": 82,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "UrtSm4o0-ls"
+                }
+            }
+        },
+        {
+            "slug": "ram_s_comeback",
+            "canonical_title": "Ram's Comeback",
+            "approx_duration_sec": 98,
+            "versions": {
+                "hindi": {
+                    "title": "Ram's Comeback",
+                    "id": "4063BFUY",
+                    "duration_sec": 98,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "OEiHu2HC34A"
+                },
+                "tamil": {
+                    "title": "Ram's Comeback",
+                    "id": "8ZD0OI5w",
+                    "duration_sec": 98,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "OEiHu2HC34A"
+                },
+                "telugu": {
+                    "title": "Ram's Comeback",
+                    "id": "-OFVaDNs",
+                    "duration_sec": 98,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "OEiHu2HC34A"
+                }
+            }
+        },
+        {
+            "slug": "ram_nandan_s_love",
+            "canonical_title": "Ram Nandan's Love",
+            "approx_duration_sec": 83,
+            "versions": {
+                "hindi": {
+                    "title": "Ram Nandan's Love",
+                    "id": "0it3r4pd",
+                    "duration_sec": 83,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "qhrR28Pi9zQ"
+                },
+                "tamil": {
+                    "title": "Ram Nandan's Love",
+                    "id": "cVsCoI9h",
+                    "duration_sec": 83,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "qhrR28Pi9zQ"
+                },
+                "telugu": {
+                    "title": "Ram Nandan's Love",
+                    "id": "LTXiVY6G",
+                    "duration_sec": 83,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "qhrR28Pi9zQ"
+                }
+            }
+        },
+        {
+            "slug": "love_dhop",
+            "canonical_title": "Love Dhop",
+            "approx_duration_sec": 200,
+            "versions": {
+                "hindi": {
+                    "title": "Love Dhop",
+                    "id": "57aq1VDz",
+                    "duration_sec": 200,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "-qAQIthkI-I"
+                },
+                "tamil": {
+                    "title": "Love Dhop",
+                    "id": "-torcZn5",
+                    "duration_sec": 200,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "-qAQIthkI-I"
+                },
+                "telugu": {
+                    "title": "Love Dhop",
+                    "id": "jxJqGbMw",
+                    "duration_sec": 200,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "-qAQIthkI-I"
+                }
+            }
+        },
+        {
+            "slug": "mopidevi",
+            "canonical_title": "Mopidevi",
+            "approx_duration_sec": 184,
+            "versions": {
+                "hindi": {
+                    "title": "Mopidevi",
+                    "id": "f3g0XSwb",
+                    "duration_sec": 184,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "G-cwhdE7Dvw"
+                },
+                "tamil": {
+                    "title": "Mopidevi",
+                    "id": "-doTkElo",
+                    "duration_sec": 184,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "G-cwhdE7Dvw"
+                },
+                "telugu": {
+                    "title": "Mopidevi",
+                    "id": "Ib83L3ot",
+                    "duration_sec": 184,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "G-cwhdE7Dvw"
+                }
+            }
+        },
+        {
+            "slug": "the_return_of_parvathy",
+            "canonical_title": "The Return Of Parvathy",
+            "approx_duration_sec": 119,
+            "versions": {
+                "hindi": {
+                    "title": "The Return Of Parvathy",
+                    "id": "FDmF8Uoi",
+                    "duration_sec": 119,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "U7E5m8EXoQI"
+                },
+                "tamil": {
+                    "title": "The Return Of Parvathy",
+                    "id": "h8o-3oqH",
+                    "duration_sec": 119,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "U7E5m8EXoQI"
+                },
+                "telugu": {
+                    "title": "The Return Of Parvathy",
+                    "id": "9-uAhay_",
+                    "duration_sec": 119,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "U7E5m8EXoQI"
+                }
+            }
+        },
+        {
+            "slug": "cm_ram_nandan",
+            "canonical_title": "CM Ram Nandan",
+            "approx_duration_sec": 118,
+            "versions": {
+                "hindi": {
+                    "title": "CM Ram Nandan",
+                    "id": "4JrRT-6i",
+                    "duration_sec": 118,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "QdNZKUD4YtI"
+                },
+                "tamil": {
+                    "title": "CM Ram Nandan",
+                    "id": "iXGKSOVu",
+                    "duration_sec": 118,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "QdNZKUD4YtI"
+                },
+                "telugu": {
+                    "title": "CM Ram Nandan",
+                    "id": "aGxcQHt-",
+                    "duration_sec": 118,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "QdNZKUD4YtI"
+                }
+            }
+        },
+        {
+            "slug": "the_soul_of_appanna_part_1",
+            "canonical_title": "The Soul Of Appanna - Part 1",
+            "approx_duration_sec": 120,
+            "versions": {
+                "hindi": {
+                    "title": "The Soul Of Appanna - Part 1",
+                    "id": "jC_p3q6I",
+                    "duration_sec": 120,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "iWZ4KEkIUfY"
+                },
+                "tamil": {
+                    "title": "The Soul Of Appanna - Part 1",
+                    "id": "pN_59bwj",
+                    "duration_sec": 120,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "iWZ4KEkIUfY"
+                },
+                "telugu": {
+                    "title": "The Soul Of Appanna - Part 1",
+                    "id": "JN3M47C2",
+                    "duration_sec": 120,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "iWZ4KEkIUfY"
+                }
+            }
+        },
+        {
+            "slug": "the_soul_of_appanna_part_2",
+            "canonical_title": "The Soul Of Appanna - Part 2",
+            "approx_duration_sec": 142,
+            "versions": {
+                "hindi": {
+                    "title": "The Soul Of Appanna - Part 2",
+                    "id": "o9nqINF0",
+                    "duration_sec": 142,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "9KCFT2N2wWE"
+                },
+                "tamil": {
+                    "title": "The Soul Of Appanna - Part 2",
+                    "id": "3fU4vmCZ",
+                    "duration_sec": 142,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "9KCFT2N2wWE"
+                },
+                "telugu": {
+                    "title": "The Unpredictable Rap Verse",
+                    "id": "BoSgOQoC",
+                    "duration_sec": 143,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "njRffBTjZKM"
+                }
+            }
+        },
+        {
+            "slug": "the_soul_of_appanna_part_3",
+            "canonical_title": "The Soul Of Appanna - Part 3",
+            "approx_duration_sec": 89,
+            "versions": {
+                "hindi": {
+                    "title": "The Soul Of Appanna - Part 3",
+                    "id": "S2cF0jfn",
+                    "duration_sec": 89,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "pUP2ObiNGZI"
+                },
+                "tamil": {
+                    "title": "The Soul Of Appanna - Part 3",
+                    "id": "xvvODZe0",
+                    "duration_sec": 89,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "pUP2ObiNGZI"
+                },
+                "telugu": {
+                    "title": "The Soul Of Appanna - Part 3",
+                    "id": "ZKwlacYU",
+                    "duration_sec": 89,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "pUP2ObiNGZI"
+                }
+            }
+        },
+        {
+            "slug": "the_attack",
+            "canonical_title": "The Attack",
+            "approx_duration_sec": 107,
+            "versions": {
+                "hindi": {
+                    "title": "The Attack",
+                    "id": "aa4Wq40_",
+                    "duration_sec": 107,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "Fk62AN27Up8"
+                },
+                "tamil": {
+                    "title": "The Attack",
+                    "id": "0OaPvRC2",
+                    "duration_sec": 107,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "Fk62AN27Up8"
+                },
+                "telugu": {
+                    "title": "The Attack",
+                    "id": "4NfAv2-V",
+                    "duration_sec": 107,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "Fk62AN27Up8"
+                }
+            }
+        },
+        {
+            "slug": "truth_of_appanna",
+            "canonical_title": "Truth Of Appanna",
+            "approx_duration_sec": 151,
+            "versions": {
+                "hindi": {
+                    "title": "Truth Of Appanna",
+                    "id": "BkkKXYRA",
+                    "duration_sec": 151,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "MF7jwioxBIc"
+                },
+                "tamil": {
+                    "title": "Truth Of Appanna",
+                    "id": "Br3AUcGr",
+                    "duration_sec": 151,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "MF7jwioxBIc"
+                },
+                "telugu": {
+                    "title": "Truth Of Appanna",
+                    "id": "wGfbFOUH",
+                    "duration_sec": 151,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "MF7jwioxBIc"
+                }
+            }
+        },
+        {
+            "slug": "the_sacrifice",
+            "canonical_title": "The Sacrifice",
+            "approx_duration_sec": 78,
+            "versions": {
+                "hindi": {
+                    "title": "The Sacrifice",
+                    "id": "VRPbdFod",
+                    "duration_sec": 78,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "nFAzeHup7Sk"
+                },
+                "tamil": {
+                    "title": "The Sacrifice",
+                    "id": "FNKjdiBa",
+                    "duration_sec": 78,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "nFAzeHup7Sk"
+                },
+                "telugu": {
+                    "title": "The Sacrifice",
+                    "id": "Jr1eHy5W",
+                    "duration_sec": 78,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "nFAzeHup7Sk"
+                }
+            }
+        },
+        {
+            "slug": "the_conflict",
+            "canonical_title": "The Conflict",
+            "approx_duration_sec": 115,
+            "versions": {
+                "hindi": {
+                    "title": "The Conflict",
+                    "id": "ngQqLKq-",
+                    "duration_sec": 115,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "sVwFGrgU4rw"
+                },
+                "tamil": {
+                    "title": "The Conflict",
+                    "id": "u8ds_ytz",
+                    "duration_sec": 115,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "sVwFGrgU4rw"
+                },
+                "telugu": {
+                    "title": "The Conflict",
+                    "id": "PLqw3Vf-",
+                    "duration_sec": 115,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "sVwFGrgU4rw"
+                }
+            }
+        },
+        {
+            "slug": "the_hope",
+            "canonical_title": "The Hope",
+            "approx_duration_sec": 164,
+            "versions": {
+                "hindi": {
+                    "title": "The Hope",
+                    "id": "ejj6NFh2",
+                    "duration_sec": 164,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Hindi)",
+                    "yt_id": "Z9LOudqXsPQ"
+                },
+                "tamil": {
+                    "title": "The Hope",
+                    "id": "c5V6kEQ2",
+                    "duration_sec": 164,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Tamil)",
+                    "yt_id": "Z9LOudqXsPQ"
+                },
+                "telugu": {
+                    "title": "The Hope",
+                    "id": "-uiZtDGX",
+                    "duration_sec": 164,
+                    "singers": "Thaman S",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "Z9LOudqXsPQ"
+                }
+            }
+        },
+        {
+            "slug": "arugu_meedha",
+            "canonical_title": "Arugu Meedha",
+            "approx_duration_sec": 346,
+            "versions": {
+                "telugu": {
+                    "title": "Arugu Meedha",
+                    "id": "geIxm1Md",
+                    "duration_sec": 346,
+                    "singers": "Kasarla Shyam, Thaman S, Roshini JKV",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "49S9fEaoSyc"
+                }
+            }
+        },
+        {
+            "slug": "jaragandi_ver_2",
+            "canonical_title": "Jaragandi - Ver 2",
+            "approx_duration_sec": 260,
+            "versions": {
+                "telugu": {
+                    "title": "Jaragandi - Ver 2",
+                    "id": "qi55ZHbN",
+                    "duration_sec": 260,
+                    "singers": "Anantha Sriram, Thaman S, Sri Krishna, Sahithi Chaganti",
+                    "album": "Game Changer (Telugu)",
+                    "yt_id": "Q60uz9F3rgo"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/bJXsQsBj22tustsd7BvsxpPDn2A.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/jhNB9p0U3DA8PHGrxGhaWHlIKKu.jpg"
+    }
 }

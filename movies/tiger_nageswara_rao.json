@@ -10,6 +10,11 @@
                       "tamil",
                       "telugu"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/4nSKegdycj7f742QCgGwtPj33I.jpg",
+                    "tv_position":  "center",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/3tiYpneYIvXfbaCE0brOoBjXP7v.jpg"
+                },
     "songs":  [
                   {
                       "slug":  "ek_dum_ek_dum",

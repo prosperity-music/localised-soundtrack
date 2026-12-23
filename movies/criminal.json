@@ -1,0 +1,149 @@
+{
+    "movie": "Criminal",
+    "movie_slug": "criminal",
+    "year": 1994,
+    "music_director": "S.P.Balasubramanyam, Chitra, Vennelakanti, M.M.Keeravani",
+    "languages": [
+        "telugu",
+        "hindi"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/yFAw2Q3NdPAXeoTcvy4X71EVisJ.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/p9U0sdi5tv1rIuu98eXHP5OQcHW.jpg"
+    },
+    "songs": [
+        {
+            "slug": "mudante_vadante",
+            "canonical_title": "Mudante Vadante",
+            "approx_duration_sec": 297,
+            "versions": {
+                "telugu": {
+                    "title": "Mudante Vadante",
+                    "id": "gLCLtsHW",
+                    "duration_sec": 297,
+                    "singers": "Vennelakanti, S.P.Balasubramanyam, Chitra",
+                    "album": "Criminal (Original Motion Picture Soundtrack)",
+                    "yt_id": "411ABiQq5m0"
+                },
+                "hindi": {
+                    "title": "Kisi Ka Tu Ho Ja",
+                    "id": "rSe-JmWB",
+                    "duration_sec": 301,
+                    "singers": "M. M. Keeravani, Abhijeet, K. S. Chithra",
+                    "album": "Criminal"
+                }
+            }
+        },
+        {
+            "slug": "thelusa_manasa",
+            "canonical_title": "Thelusa Manasa",
+            "approx_duration_sec": 372,
+            "versions": {
+                "telugu": {
+                    "title": "Thelusa Manasa",
+                    "id": "P5-PMBsn",
+                    "duration_sec": 372,
+                    "singers": "Seetharama Shastry, S.P.Balasubramanyam, Chitra",
+                    "album": "Criminal (Original Motion Picture Soundtrack)",
+                    "yt_id": "KH4JOBftMXA"
+                },
+                "hindi": {
+                    "title": "Tu Mile Dil Khile (Male)",
+                    "id": "2O-lHnSy",
+                    "duration_sec": 379,
+                    "singers": "M. M. Keeravani, Kumar Sanu",
+                    "album": "Criminal"
+                }
+            }
+        },
+        {
+            "slug": "papiki_papiki",
+            "canonical_title": "Papiki Papiki",
+            "approx_duration_sec": 298,
+            "versions": {
+                "telugu": {
+                    "title": "Papiki Papiki",
+                    "id": "1wBZ3cPL",
+                    "duration_sec": 298,
+                    "singers": "Seetharama Shastry, S.P.Balasubramanyam, Chitra",
+                    "album": "Criminal (Original Motion Picture Soundtrack)",
+                    "yt_id": "KH4JOBftMXA"
+                },
+                "hindi": {
+                    "title": "Kimti Kimti Hai Zindagi",
+                    "id": "wSTVIic_",
+                    "duration_sec": 302,
+                    "singers": "M. M. Keeravani, S.P. Balasubrahmanyam, K. S. Chithra",
+                    "album": "Criminal"
+                }
+            }
+        },
+        {
+            "slug": "hello_guru",
+            "canonical_title": "Hello Guru",
+            "approx_duration_sec": 289,
+            "versions": {
+                "telugu": {
+                    "title": "Hello Guru",
+                    "id": "7iptfGjS",
+                    "duration_sec": 289,
+                    "singers": "Vennelakanti, S.P.Balasubramanyam, Chitra",
+                    "album": "Criminal (Original Motion Picture Soundtrack)",
+                    "yt_id": "CD2FNQ_vaOM"
+                },
+                "hindi": {
+                    "title": "Mujhko Chhupa Le",
+                    "id": "KRJh7fHQ",
+                    "duration_sec": 290,
+                    "singers": "M. M. Keeravani, Kumar Sanu, Alisha Chinai",
+                    "album": "Criminal"
+                }
+            }
+        },
+        {
+            "slug": "thelusa_manasa_5",
+            "canonical_title": "Thelusa Manasa",
+            "approx_duration_sec": 373,
+            "versions": {
+                "telugu": {
+                    "title": "Thelusa Manasa",
+                    "id": "npeC_GfL",
+                    "duration_sec": 373,
+                    "singers": "M.M.Keeravani, Seetharama Shastry, Chitra",
+                    "album": "Criminal (Original Motion Picture Soundtrack)",
+                    "yt_id": "KH4JOBftMXA"
+                },
+                "hindi": {
+                    "title": "Tu Mile Dil Khile (Duet)",
+                    "id": "gd0DSoSC",
+                    "duration_sec": 364,
+                    "singers": "M. M. Keeravani, Kumar Sanu, Alka Yagnik",
+                    "album": "Criminal"
+                }
+            }
+        },
+        {
+            "slug": "jama_jama_jama",
+            "canonical_title": "Jama Jama Jama",
+            "approx_duration_sec": 304,
+            "versions": {
+                "telugu": {
+                    "title": "Jama Jama Jama",
+                    "id": "3P6BrqkL",
+                    "duration_sec": 304,
+                    "singers": "Seetharama Shastry, S.P.Balasubramanyam, Chitra, Sujatha Mohan",
+                    "album": "Criminal (Original Motion Picture Soundtrack)",
+                    "yt_id": "KH4JOBftMXA"
+                },
+                "hindi": {
+                    "title": "Janu Janu Janu",
+                    "id": "7PbXf8sM",
+                    "duration_sec": 311,
+                    "singers": "M. M. Keeravani, Kumar Sanu, Alka Yagnik",
+                    "album": "Criminal"
+                }
+            }
+        }
+    ]
+}

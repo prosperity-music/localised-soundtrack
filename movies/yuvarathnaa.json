@@ -7,6 +7,11 @@
                       "kannada",
                       "telugu"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/sKC6tkZK1DavlHEGRAqvjpx0nAB.jpg",
+                    "tv_position":  "right",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/1rCK4SVbujuSovsrpDQcBdMQUFO.jpg"
+                },
     "songs":  [
                   {
                       "slug":  "power_of_youth",

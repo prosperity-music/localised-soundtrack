@@ -1,250 +1,265 @@
 {
-    "movie":  "Namit Malhotra\u0027s Ramayana (Ramayana: Part 1)",
-    "movie_slug":  "namit_malhotra_s_ramayana",
-    "year":  2026,
-    "music_director":  "Hans Zimmer / A. R. Rahman",
-    "languages":  [
-                      "hindi",
-                      "kannada",
-                      "malayalam",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "jai_jai_ram",
-                      "canonical_title":  "Jai Jai Ram",
-                      "approx_duration_sec":  320,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Jai Jai Ram",
-                                                     "id":  "c2McgKeC",
-                                                     "duration_sec":  320,
-                                                     "singers":  "A.R. Rahman, Shreya Ghoshal, Arijit Singh, Kumar Vishwas",
-                                                     "album":  "Namit Malhotra\u0027s Ramayana [Hindi]",
-                                                     "yt_id":  "yWNPxS0sXnE"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Jai Jai Rama",
-                                                       "id":  "Gtw33Nof",
-                                                       "duration_sec":  320,
-                                                       "singers":  "A.R. Rahman, Raghav Kaushik, Rakshita Suresh, Varadaraj Chikkaballapura, Karthik Saragur",
-                                                       "album":  "Namit Malhotra\u0027s Ramayana [Kannada]",
-                                                       "yt_id":  "nJDHJPR_IuQ"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Jai Jai Rama",
-                                                         "id":  "LyztjQV_",
-                                                         "duration_sec":  320,
-                                                         "singers":  "A.R. Rahman, Haricharan, Amritha Rajan, Vinayak Sasikumar",
-                                                         "album":  "Namit Malhotra\u0027s Ramayana [Malayalam]",
-                                                         "yt_id":  "HiBTbU4_mPc"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Jai Jai Rama",
-                                                     "id":  "zrUfejNB",
-                                                     "duration_sec":  320,
-                                                     "singers":  "A.R. Rahman, Chinmayi Sripada, Haricharan, Karthik Netha",
-                                                     "album":  "Namit Malhotra\u0027s Ramayana [Tamil]",
-                                                     "yt_id":  "WgiqNddtBTA"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Jai Jai Rama",
-                                                      "id":  "lQtohz9n",
-                                                      "duration_sec":  320,
-                                                      "singers":  "A.R. Rahman, Deepali Sahay, Raghav Kaushik, Rakendu Mouli",
-                                                      "album":  "Namit Malhotra\u0027s Ramayana [Telugu]",
-                                                      "yt_id":  "PwK_RZwa3Y8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "ravana_tandav",
-                      "canonical_title":  "Ravana Tandav",
-                      "approx_duration_sec":  194,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Ravana Tandav",
-                                                     "id":  "v_xxhNAi",
-                                                     "duration_sec":  194,
-                                                     "singers":  "A.R. Rahman, Vishal Dadlani, Kumar Vishwas",
-                                                     "album":  "Namit Malhotra\u0027s Ramayana [Hindi]",
-                                                     "yt_id":  "UrJ5jy5YEsM"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Ravana Tandava",
-                                                       "id":  "jkxdIPwF",
-                                                       "duration_sec":  194,
-                                                       "singers":  "A.R. Rahman, Ravi Basrur, Karthik Saragur",
-                                                       "album":  "Namit Malhotra\u0027s Ramayana [Kannada]",
-                                                       "yt_id":  "nhosFt6WdBc"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Ravana Tandavam",
-                                                         "id":  "7iQ5WXYw",
-                                                         "duration_sec":  194,
-                                                         "singers":  "A.R. Rahman, Yadu Krishnan K, Vinayak Sasikumar",
-                                                         "album":  "Namit Malhotra\u0027s Ramayana [Malayalam]",
-                                                         "yt_id":  "aLtapIM5M48"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Ravana Tandavam",
-                                                     "id":  "YtrbagVf",
-                                                     "duration_sec":  194,
-                                                     "singers":  "A.R. Rahman, G.V. Prakash Kumar, Anirudh Ravichander, Ilango Krishnan",
-                                                     "album":  "Namit Malhotra\u0027s Ramayana [Tamil]",
-                                                     "yt_id":  "RtTXazIkpQ8"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Ravana Tandavam",
-                                                      "id":  "lowJFj4e",
-                                                      "duration_sec":  194,
-                                                      "singers":  "A.R. Rahman, Devi Sri Prasad, Rakendu Mouli",
-                                                      "album":  "Namit Malhotra\u0027s Ramayana [Telugu]",
-                                                      "yt_id":  "4TvuQWD0ZXY"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "sita_s_aspiration",
-                      "canonical_title":  "Sita\u0027s Aspiration",
-                      "approx_duration_sec":  162,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Sita\u0027s Aspiration",
-                                                     "id":  "VKBlGbUF",
-                                                     "duration_sec":  162,
-                                                     "singers":  "A.R. Rahman, A.R. Ameen, Vaishali Samant, Rakshita Suresh, Antara Nandy, Kumar Vishwas",
-                                                     "album":  "Namit Malhotra\u0027s Ramayana [Hindi]",
-                                                     "yt_id":  "8q3RONf_bk4"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Sita\u0027s Aspiration",
-                                                       "id":  "lv49S_QY",
-                                                       "duration_sec":  162,
-                                                       "singers":  "A.R. Rahman, A.R. Ameen, Vaishali Samant, Rakshita Suresh, Antara Nandy, Kumar Vishwas",
-                                                       "album":  "Namit Malhotra\u0027s Ramayana [Kannada]",
-                                                       "yt_id":  ""
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Sita\u0027s Aspiration",
-                                                         "id":  "x5piqYfN",
-                                                         "duration_sec":  162,
-                                                         "singers":  "A.R. Rahman, A.R. Ameen, Vaishali Samant, Rakshita Suresh, Antara Nandy, Kumar Vishwas",
-                                                         "album":  "Namit Malhotra\u0027s Ramayana [Malayalam]",
-                                                         "yt_id":  ""
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Sita\u0027s Aspiration",
-                                                     "id":  "IdAxcBx2",
-                                                     "duration_sec":  162,
-                                                     "singers":  "A.R. Rahman, A.R. Ameen, Vaishali Samant, Rakshita Suresh, Antara Nandy, Kumar Vishwas",
-                                                     "album":  "Namit Malhotra\u0027s Ramayana [Tamil]",
-                                                     "yt_id":  ""
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Sita\u0027s Aspiration",
-                                                      "id":  "bRCPmFSG",
-                                                      "duration_sec":  162,
-                                                      "singers":  "A.R. Rahman, A.R. Ameen, Vaishali Samant, Rakshita Suresh, Antara Nandy, Kumar Vishwas",
-                                                      "album":  "Namit Malhotra\u0027s Ramayana [Telugu]",
-                                                      "yt_id":  ""
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "jai_jai_ram_orchestral",
-                      "canonical_title":  "Jai Jai Ram (Orchestral)",
-                      "approx_duration_sec":  182,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Jai Jai Ram (Orchestral)",
-                                                     "id":  "aWGDSLlb",
-                                                     "duration_sec":  182,
-                                                     "singers":  "Hans Zimmer, A.R. Rahman",
-                                                     "album":  "Namit Malhotra\u0027s Ramayana [Hindi]",
-                                                     "yt_id":  "DhqutnT442Y"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Jai Jai Ram (Orchestral)",
-                                                       "id":  "ce_d_ptl",
-                                                       "duration_sec":  182,
-                                                       "singers":  "Hans Zimmer, A.R. Rahman",
-                                                       "album":  "Namit Malhotra\u0027s Ramayana [Kannada]",
-                                                       "yt_id":  "jx3vD6yWyAE"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Jai Jai Ram (Orchestral)",
-                                                         "id":  "zJTTCn_S",
-                                                         "duration_sec":  182,
-                                                         "singers":  "Hans Zimmer, A.R. Rahman",
-                                                         "album":  "Namit Malhotra\u0027s Ramayana [Malayalam]",
-                                                         "yt_id":  "HiBTbU4_mPc"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Jai Jai Ram (Orchestral)",
-                                                     "id":  "iOk6OJSj",
-                                                     "duration_sec":  182,
-                                                     "singers":  "Hans Zimmer, A.R. Rahman",
-                                                     "album":  "Namit Malhotra\u0027s Ramayana [Tamil]",
-                                                     "yt_id":  "WgiqNddtBTA"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Jai Jai Ram (Orchestral)",
-                                                      "id":  "q5xGylBo",
-                                                      "duration_sec":  182,
-                                                      "singers":  "Hans Zimmer, A.R. Rahman",
-                                                      "album":  "Namit Malhotra\u0027s Ramayana [Telugu]",
-                                                      "yt_id":  "PwK_RZwa3Y8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "rama_theme",
-                      "canonical_title":  "Rama Theme",
-                      "approx_duration_sec":  147,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Rama Theme",
-                                                     "id":  "YJWAD9aO",
-                                                     "duration_sec":  147,
-                                                     "singers":  "Hans Zimmer, A.R. Rahman",
-                                                     "album":  "Namit Malhotra\u0027s Ramayana [Hindi]",
-                                                     "yt_id":  "l27kqvm64QY"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Rama Theme",
-                                                       "id":  "QSFogCzd",
-                                                       "duration_sec":  147,
-                                                       "singers":  "Hans Zimmer, A.R. Rahman",
-                                                       "album":  "Namit Malhotra\u0027s Ramayana [Kannada]",
-                                                       "yt_id":  "l27kqvm64QY"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Rama Theme",
-                                                         "id":  "Usm54m0h",
-                                                         "duration_sec":  147,
-                                                         "singers":  "Hans Zimmer, A.R. Rahman",
-                                                         "album":  "Namit Malhotra\u0027s Ramayana [Malayalam]",
-                                                         "yt_id":  "l27kqvm64QY"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Rama Theme",
-                                                     "id":  "DCtwF-Aj",
-                                                     "duration_sec":  147,
-                                                     "singers":  "Hans Zimmer, A.R. Rahman",
-                                                     "album":  "Namit Malhotra\u0027s Ramayana [Tamil]",
-                                                     "yt_id":  "l27kqvm64QY"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Rama Theme",
-                                                      "id":  "TCHlVoq7",
-                                                      "duration_sec":  147,
-                                                      "singers":  "Hans Zimmer, A.R. Rahman",
-                                                      "album":  "Namit Malhotra\u0027s Ramayana [Telugu]",
-                                                      "yt_id":  "l27kqvm64QY"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Namit Malhotra's Ramayana (Ramayana: Part 1)",
+    "movie_slug": "namit_malhotra_s_ramayana",
+    "year": 2026,
+    "music_director": "Hans Zimmer / A. R. Rahman",
+    "languages": [
+        "hindi",
+        "kannada",
+        "malayalam",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "jai_jai_ram",
+            "canonical_title": "Jai Jai Ram",
+            "approx_duration_sec": 320,
+            "versions": {
+                "hindi": {
+                    "title": "Jai Jai Ram",
+                    "id": "c2McgKeC",
+                    "duration_sec": 320,
+                    "singers": "A.R. Rahman, Shreya Ghoshal, Arijit Singh, Kumar Vishwas",
+                    "album": "Namit Malhotra's Ramayana [Hindi]",
+                    "yt_id": "yWNPxS0sXnE"
+                },
+                "kannada": {
+                    "title": "Jai Jai Rama",
+                    "id": "Gtw33Nof",
+                    "duration_sec": 320,
+                    "singers": "A.R. Rahman, Raghav Kaushik, Rakshita Suresh, Varadaraj Chikkaballapura, Karthik Saragur",
+                    "album": "Namit Malhotra's Ramayana [Kannada]",
+                    "yt_id": "nJDHJPR_IuQ"
+                },
+                "malayalam": {
+                    "title": "Jai Jai Rama",
+                    "id": "LyztjQV_",
+                    "duration_sec": 320,
+                    "singers": "A.R. Rahman, Haricharan, Amritha Rajan, Vinayak Sasikumar",
+                    "album": "Namit Malhotra's Ramayana [Malayalam]",
+                    "yt_id": "HiBTbU4_mPc"
+                },
+                "tamil": {
+                    "title": "Jai Jai Rama",
+                    "id": "zrUfejNB",
+                    "duration_sec": 320,
+                    "singers": "A.R. Rahman, Chinmayi Sripada, Haricharan, Karthik Netha",
+                    "album": "Namit Malhotra's Ramayana [Tamil]",
+                    "yt_id": "WgiqNddtBTA"
+                },
+                "telugu": {
+                    "title": "Jai Jai Rama",
+                    "id": "lQtohz9n",
+                    "duration_sec": 320,
+                    "singers": "A.R. Rahman, Deepali Sahay, Raghav Kaushik, Rakendu Mouli",
+                    "album": "Namit Malhotra's Ramayana [Telugu]",
+                    "yt_id": "PwK_RZwa3Y8"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/yHVZncPRZr63mezRX20IyKLrSkv.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "ravana_tandav",
+            "canonical_title": "Ravana Tandav",
+            "approx_duration_sec": 194,
+            "versions": {
+                "hindi": {
+                    "title": "Ravana Tandav",
+                    "id": "v_xxhNAi",
+                    "duration_sec": 194,
+                    "singers": "A.R. Rahman, Vishal Dadlani, Kumar Vishwas",
+                    "album": "Namit Malhotra's Ramayana [Hindi]",
+                    "yt_id": "UrJ5jy5YEsM"
+                },
+                "kannada": {
+                    "title": "Ravana Tandava",
+                    "id": "jkxdIPwF",
+                    "duration_sec": 194,
+                    "singers": "A.R. Rahman, Ravi Basrur, Karthik Saragur",
+                    "album": "Namit Malhotra's Ramayana [Kannada]",
+                    "yt_id": "nhosFt6WdBc"
+                },
+                "malayalam": {
+                    "title": "Ravana Tandavam",
+                    "id": "7iQ5WXYw",
+                    "duration_sec": 194,
+                    "singers": "A.R. Rahman, Yadu Krishnan K, Vinayak Sasikumar",
+                    "album": "Namit Malhotra's Ramayana [Malayalam]",
+                    "yt_id": "aLtapIM5M48"
+                },
+                "tamil": {
+                    "title": "Ravana Tandavam",
+                    "id": "YtrbagVf",
+                    "duration_sec": 194,
+                    "singers": "A.R. Rahman, G.V. Prakash Kumar, Anirudh Ravichander, Ilango Krishnan",
+                    "album": "Namit Malhotra's Ramayana [Tamil]",
+                    "yt_id": "RtTXazIkpQ8"
+                },
+                "telugu": {
+                    "title": "Ravana Tandavam",
+                    "id": "lowJFj4e",
+                    "duration_sec": 194,
+                    "singers": "A.R. Rahman, Devi Sri Prasad, Rakendu Mouli",
+                    "album": "Namit Malhotra's Ramayana [Telugu]",
+                    "yt_id": "4TvuQWD0ZXY"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "sita_s_aspiration",
+            "canonical_title": "Sita's Aspiration",
+            "approx_duration_sec": 162,
+            "versions": {
+                "hindi": {
+                    "title": "Sita's Aspiration",
+                    "id": "VKBlGbUF",
+                    "duration_sec": 162,
+                    "singers": "A.R. Rahman, A.R. Ameen, Vaishali Samant, Rakshita Suresh, Antara Nandy, Kumar Vishwas",
+                    "album": "Namit Malhotra's Ramayana [Hindi]",
+                    "yt_id": "8q3RONf_bk4"
+                },
+                "kannada": {
+                    "title": "Sita's Aspiration",
+                    "id": "lv49S_QY",
+                    "duration_sec": 162,
+                    "singers": "A.R. Rahman, A.R. Ameen, Vaishali Samant, Rakshita Suresh, Antara Nandy, Kumar Vishwas",
+                    "album": "Namit Malhotra's Ramayana [Kannada]",
+                    "yt_id": ""
+                },
+                "malayalam": {
+                    "title": "Sita's Aspiration",
+                    "id": "x5piqYfN",
+                    "duration_sec": 162,
+                    "singers": "A.R. Rahman, A.R. Ameen, Vaishali Samant, Rakshita Suresh, Antara Nandy, Kumar Vishwas",
+                    "album": "Namit Malhotra's Ramayana [Malayalam]",
+                    "yt_id": ""
+                },
+                "tamil": {
+                    "title": "Sita's Aspiration",
+                    "id": "IdAxcBx2",
+                    "duration_sec": 162,
+                    "singers": "A.R. Rahman, A.R. Ameen, Vaishali Samant, Rakshita Suresh, Antara Nandy, Kumar Vishwas",
+                    "album": "Namit Malhotra's Ramayana [Tamil]",
+                    "yt_id": ""
+                },
+                "telugu": {
+                    "title": "Sita's Aspiration",
+                    "id": "bRCPmFSG",
+                    "duration_sec": 162,
+                    "singers": "A.R. Rahman, A.R. Ameen, Vaishali Samant, Rakshita Suresh, Antara Nandy, Kumar Vishwas",
+                    "album": "Namit Malhotra's Ramayana [Telugu]",
+                    "yt_id": ""
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/xmtdDK5FaBgwDPc9oUSRDmBFJfm.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "jai_jai_ram_orchestral",
+            "canonical_title": "Jai Jai Ram (Orchestral)",
+            "approx_duration_sec": 182,
+            "versions": {
+                "hindi": {
+                    "title": "Jai Jai Ram (Orchestral)",
+                    "id": "aWGDSLlb",
+                    "duration_sec": 182,
+                    "singers": "Hans Zimmer, A.R. Rahman",
+                    "album": "Namit Malhotra's Ramayana [Hindi]",
+                    "yt_id": "DhqutnT442Y"
+                },
+                "kannada": {
+                    "title": "Jai Jai Ram (Orchestral)",
+                    "id": "ce_d_ptl",
+                    "duration_sec": 182,
+                    "singers": "Hans Zimmer, A.R. Rahman",
+                    "album": "Namit Malhotra's Ramayana [Kannada]",
+                    "yt_id": "jx3vD6yWyAE"
+                },
+                "malayalam": {
+                    "title": "Jai Jai Ram (Orchestral)",
+                    "id": "zJTTCn_S",
+                    "duration_sec": 182,
+                    "singers": "Hans Zimmer, A.R. Rahman",
+                    "album": "Namit Malhotra's Ramayana [Malayalam]",
+                    "yt_id": "HiBTbU4_mPc"
+                },
+                "tamil": {
+                    "title": "Jai Jai Ram (Orchestral)",
+                    "id": "iOk6OJSj",
+                    "duration_sec": 182,
+                    "singers": "Hans Zimmer, A.R. Rahman",
+                    "album": "Namit Malhotra's Ramayana [Tamil]",
+                    "yt_id": "WgiqNddtBTA"
+                },
+                "telugu": {
+                    "title": "Jai Jai Ram (Orchestral)",
+                    "id": "q5xGylBo",
+                    "duration_sec": 182,
+                    "singers": "Hans Zimmer, A.R. Rahman",
+                    "album": "Namit Malhotra's Ramayana [Telugu]",
+                    "yt_id": "PwK_RZwa3Y8"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/yHVZncPRZr63mezRX20IyKLrSkv.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "rama_theme",
+            "canonical_title": "Rama Theme",
+            "approx_duration_sec": 147,
+            "versions": {
+                "hindi": {
+                    "title": "Rama Theme",
+                    "id": "YJWAD9aO",
+                    "duration_sec": 147,
+                    "singers": "Hans Zimmer, A.R. Rahman",
+                    "album": "Namit Malhotra's Ramayana [Hindi]",
+                    "yt_id": "l27kqvm64QY"
+                },
+                "kannada": {
+                    "title": "Rama Theme",
+                    "id": "QSFogCzd",
+                    "duration_sec": 147,
+                    "singers": "Hans Zimmer, A.R. Rahman",
+                    "album": "Namit Malhotra's Ramayana [Kannada]",
+                    "yt_id": "l27kqvm64QY"
+                },
+                "malayalam": {
+                    "title": "Rama Theme",
+                    "id": "Usm54m0h",
+                    "duration_sec": 147,
+                    "singers": "Hans Zimmer, A.R. Rahman",
+                    "album": "Namit Malhotra's Ramayana [Malayalam]",
+                    "yt_id": "l27kqvm64QY"
+                },
+                "tamil": {
+                    "title": "Rama Theme",
+                    "id": "DCtwF-Aj",
+                    "duration_sec": 147,
+                    "singers": "Hans Zimmer, A.R. Rahman",
+                    "album": "Namit Malhotra's Ramayana [Tamil]",
+                    "yt_id": "l27kqvm64QY"
+                },
+                "telugu": {
+                    "title": "Rama Theme",
+                    "id": "TCHlVoq7",
+                    "duration_sec": 147,
+                    "singers": "Hans Zimmer, A.R. Rahman",
+                    "album": "Namit Malhotra's Ramayana [Telugu]",
+                    "yt_id": "l27kqvm64QY"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/bkhPaFOiqc9GeLMdf1D44KbozRH.jpg",
+            "tv_position": "center"
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/bkhPaFOiqc9GeLMdf1D44KbozRH.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/cIVqxRhzCIJPTAE2RhH9rumvYKi.jpg"
+    }
 }

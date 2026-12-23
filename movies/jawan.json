@@ -1,228 +1,246 @@
-﻿{
-    "movie":  "Jawan",
-    "movie_slug":  "jawan",
-    "year":  2023,
-    "music_director":  "Anirudh Ravichander",
-    "languages":  [
-                      "hindi",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "zinda_banda",
-                      "canonical_title":  "Zinda Banda",
-                      "approx_duration_sec":  264,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Zinda Banda",
-                                                     "id":  "ck7h8Ccw",
-                                                     "duration_sec":  264,
-                                                     "singers":  "Anirudh Ravichander, Irshad Kamil",
-                                                     "album":  "Jawan",
-                                                     "yt_id":  "AQEc4BwX6dk"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "chaleya",
-                      "canonical_title":  "Chaleya",
-                      "approx_duration_sec":  200,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Chaleya",
-                                                     "id":  "faloMmjX",
-                                                     "duration_sec":  200,
-                                                     "singers":  "Anirudh Ravichander, Arijit Singh, Shilpa Rao",
-                                                     "album":  "Jawan",
-                                                     "yt_id":  "VAdGW7QDJiU"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Hayyoda",
-                                                     "id":  "asyeukc4",
-                                                     "duration_sec":  200,
-                                                     "singers":  "Anirudh Ravichander, Priya Mali",
-                                                     "album":  "Jawan (TAMIL)",
-                                                     "yt_id":  "xsZPbX_vUJE"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Chalona",
-                                                      "id":  "1OAN9VXV",
-                                                      "duration_sec":  200,
-                                                      "singers":  "Anirudh Ravichander, Adithya RK, Priya Mali",
-                                                      "album":  "Jawan  (TELUGU)",
-                                                      "yt_id":  "BwsChOvEkLQ"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "not_ramaiya_vastavaiya",
-                      "canonical_title":  "Not Ramaiya Vastavaiya",
-                      "approx_duration_sec":  202,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Not Ramaiya Vastavaiya",
-                                                     "id":  "bwuITPVZ",
-                                                     "duration_sec":  202,
-                                                     "singers":  "Anirudh Ravichander, Vishal Dadlani, Shilpa Rao",
-                                                     "album":  "Jawan",
-                                                     "yt_id":  "ohS06vkHjLE"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Not Ramaiya Vastavaiya",
-                                                     "id":  "ShPHrwGh",
-                                                     "duration_sec":  202,
-                                                     "singers":  "Anirudh Ravichander, Sreerama Chandra, Rakshita Suresh",
-                                                     "album":  "Jawan (TAMIL)",
-                                                     "yt_id":  "Pl9Ddheyr5M"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Not Ramaiya Vastavaiya",
-                                                      "id":  "Jb3PaoDm",
-                                                      "duration_sec":  202,
-                                                      "singers":  "Anirudh Ravichander, Sreerama Chandra, Rakshita Suresh",
-                                                      "album":  "Jawan  (TELUGU)",
-                                                      "yt_id":  "RYErWwKbJHU"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "aararaari_raaro",
-                      "canonical_title":  "Aararaari Raaro",
-                      "approx_duration_sec":  278,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Aararaari Raaro",
-                                                     "id":  "gonPUNS8",
-                                                     "duration_sec":  278,
-                                                     "singers":  "Anirudh Ravichander, Deepthi Suresh, Irshad Kamil",
-                                                     "album":  "Jawan",
-                                                     "yt_id":  "cTtUOtiVUXQ"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Aararaari Raaro",
-                                                     "id":  "DQZj_pqF",
-                                                     "duration_sec":  278,
-                                                     "singers":  "Anirudh Ravichander, Deepthi Suresh, Vivek",
-                                                     "album":  "Jawan (TAMIL)",
-                                                     "yt_id":  "-iLuJMLnQow"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Nallaani Cheekatilo",
-                                                      "id":  "Hm5Wais3",
-                                                      "duration_sec":  278,
-                                                      "singers":  "Anirudh Ravichander, Deepthi Suresh, Chandrabose",
-                                                      "album":  "Jawan  (TELUGU)",
-                                                      "yt_id":  "2d5Mv5BSaYw"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "jawan_title_track",
-                      "canonical_title":  "Jawan Title Track",
-                      "approx_duration_sec":  188,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Jawan Title Track",
-                                                     "id":  "2OWYOMAB",
-                                                     "duration_sec":  188,
-                                                     "singers":  "Anirudh Ravichander, Raja Kumari",
-                                                     "album":  "Jawan",
-                                                     "yt_id":  "ml7gXEeudg0"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Jawan Title Track",
-                                                     "id":  "iPx70o-5",
-                                                     "duration_sec":  188,
-                                                     "singers":  "Anirudh Ravichander, Raja Kumari",
-                                                     "album":  "Jawan (TAMIL)",
-                                                     "yt_id":  "kr7y45z4sjw"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Jawan Title Track",
-                                                      "id":  "z2k88Oxl",
-                                                      "duration_sec":  188,
-                                                      "singers":  "Anirudh Ravichander, Raja Kumari",
-                                                      "album":  "Jawan  (TELUGU)",
-                                                      "yt_id":  "TY6_-djUEdU"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "faraatta",
-                      "canonical_title":  "Faraatta",
-                      "approx_duration_sec":  195,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Faraatta",
-                                                     "id":  "mW5FLebm",
-                                                     "duration_sec":  195,
-                                                     "singers":  "Anirudh Ravichander, Arijit Singh, Jonita Gandhi, Badshah, Kumaar",
-                                                     "album":  "Jawan",
-                                                     "yt_id":  "RpC85RO0okA"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Pattasa",
-                                                     "id":  "TBJpyT6u",
-                                                     "duration_sec":  195,
-                                                     "singers":  "Anirudh Ravichander, Nakash Aziz, Jonita Gandhi, Arivu, Vivek",
-                                                     "album":  "Jawan (TAMIL)",
-                                                     "yt_id":  "tufVk3he9jg"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Galatta",
-                                                      "id":  "woguZlZQ",
-                                                      "duration_sec":  195,
-                                                      "singers":  "Anirudh Ravichander, Nakash Aziz, Jonita Gandhi, Arivu, Chandrabose",
-                                                      "album":  "Jawan  (TELUGU)",
-                                                      "yt_id":  "5Wq880BI8AU"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "chaleya_arabic_version",
-                      "canonical_title":  "Chaleya Arabic Version",
-                      "approx_duration_sec":  200,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Chaleya Arabic Version",
-                                                     "id":  "oux_u4tp",
-                                                     "duration_sec":  200,
-                                                     "singers":  "Anirudh Ravichander, Grini, Jamila El Badaoui",
-                                                     "album":  "Jawan",
-                                                     "yt_id":  "MwxcOFnnc78"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "vandha_edam",
-                      "canonical_title":  "Vandha Edam",
-                      "approx_duration_sec":  252,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Vandha Edam",
-                                                     "id":  "6d1WWj2Y",
-                                                     "duration_sec":  252,
-                                                     "singers":  "Anirudh Ravichander, Vivek",
-                                                     "album":  "Jawan (TAMIL)",
-                                                     "yt_id":  "TDKJtZm-ATQ"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "dhumme_dhulipelaa",
-                      "canonical_title":  "Dhumme Dhulipelaa",
-                      "approx_duration_sec":  252,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Dhumme Dhulipelaa",
-                                                      "id":  "zD2W98ky",
-                                                      "duration_sec":  252,
-                                                      "singers":  "Anirudh Ravichander, Chandrabose",
-                                                      "album":  "Jawan  (TELUGU)",
-                                                      "yt_id":  "RfER9qajm6E"
-                                                  }
-                                   }
-                  }
-              ]
+{
+    "movie": "Jawan",
+    "movie_slug": "jawan",
+    "year": 2023,
+    "music_director": "Anirudh Ravichander",
+    "languages": [
+        "hindi",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "zinda_banda",
+            "canonical_title": "Zinda Banda",
+            "approx_duration_sec": 264,
+            "versions": {
+                "hindi": {
+                    "title": "Zinda Banda",
+                    "id": "ck7h8Ccw",
+                    "duration_sec": 264,
+                    "singers": "Anirudh Ravichander, Irshad Kamil",
+                    "album": "Jawan",
+                    "yt_id": "AQEc4BwX6dk"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/hO9WUuMcJZdsCOr9QWQxi7FP3pK.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "chaleya",
+            "canonical_title": "Chaleya",
+            "approx_duration_sec": 200,
+            "versions": {
+                "hindi": {
+                    "title": "Chaleya",
+                    "id": "faloMmjX",
+                    "duration_sec": 200,
+                    "singers": "Anirudh Ravichander, Arijit Singh, Shilpa Rao",
+                    "album": "Jawan",
+                    "yt_id": "VAdGW7QDJiU"
+                },
+                "tamil": {
+                    "title": "Hayyoda",
+                    "id": "asyeukc4",
+                    "duration_sec": 200,
+                    "singers": "Anirudh Ravichander, Priya Mali",
+                    "album": "Jawan (TAMIL)",
+                    "yt_id": "xsZPbX_vUJE"
+                },
+                "telugu": {
+                    "title": "Chalona",
+                    "id": "1OAN9VXV",
+                    "duration_sec": 200,
+                    "singers": "Anirudh Ravichander, Adithya RK, Priya Mali",
+                    "album": "Jawan  (TELUGU)",
+                    "yt_id": "BwsChOvEkLQ"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/yYbNd0BShuTwhzLPB2pC4wSrluw.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "not_ramaiya_vastavaiya",
+            "canonical_title": "Not Ramaiya Vastavaiya",
+            "approx_duration_sec": 202,
+            "versions": {
+                "hindi": {
+                    "title": "Not Ramaiya Vastavaiya",
+                    "id": "bwuITPVZ",
+                    "duration_sec": 202,
+                    "singers": "Anirudh Ravichander, Vishal Dadlani, Shilpa Rao",
+                    "album": "Jawan",
+                    "yt_id": "ohS06vkHjLE"
+                },
+                "tamil": {
+                    "title": "Not Ramaiya Vastavaiya",
+                    "id": "ShPHrwGh",
+                    "duration_sec": 202,
+                    "singers": "Anirudh Ravichander, Sreerama Chandra, Rakshita Suresh",
+                    "album": "Jawan (TAMIL)",
+                    "yt_id": "Pl9Ddheyr5M"
+                },
+                "telugu": {
+                    "title": "Not Ramaiya Vastavaiya",
+                    "id": "Jb3PaoDm",
+                    "duration_sec": 202,
+                    "singers": "Anirudh Ravichander, Sreerama Chandra, Rakshita Suresh",
+                    "album": "Jawan  (TELUGU)",
+                    "yt_id": "RYErWwKbJHU"
+                }
+            }
+        },
+        {
+            "slug": "aararaari_raaro",
+            "canonical_title": "Aararaari Raaro",
+            "approx_duration_sec": 278,
+            "versions": {
+                "hindi": {
+                    "title": "Aararaari Raaro",
+                    "id": "gonPUNS8",
+                    "duration_sec": 278,
+                    "singers": "Anirudh Ravichander, Deepthi Suresh, Irshad Kamil",
+                    "album": "Jawan",
+                    "yt_id": "cTtUOtiVUXQ"
+                },
+                "tamil": {
+                    "title": "Aararaari Raaro",
+                    "id": "DQZj_pqF",
+                    "duration_sec": 278,
+                    "singers": "Anirudh Ravichander, Deepthi Suresh, Vivek",
+                    "album": "Jawan (TAMIL)",
+                    "yt_id": "-iLuJMLnQow"
+                },
+                "telugu": {
+                    "title": "Nallaani Cheekatilo",
+                    "id": "Hm5Wais3",
+                    "duration_sec": 278,
+                    "singers": "Anirudh Ravichander, Deepthi Suresh, Chandrabose",
+                    "album": "Jawan  (TELUGU)",
+                    "yt_id": "2d5Mv5BSaYw"
+                }
+            }
+        },
+        {
+            "slug": "jawan_title_track",
+            "canonical_title": "Jawan Title Track",
+            "approx_duration_sec": 188,
+            "versions": {
+                "hindi": {
+                    "title": "Jawan Title Track",
+                    "id": "2OWYOMAB",
+                    "duration_sec": 188,
+                    "singers": "Anirudh Ravichander, Raja Kumari",
+                    "album": "Jawan",
+                    "yt_id": "ml7gXEeudg0"
+                },
+                "tamil": {
+                    "title": "Jawan Title Track",
+                    "id": "iPx70o-5",
+                    "duration_sec": 188,
+                    "singers": "Anirudh Ravichander, Raja Kumari",
+                    "album": "Jawan (TAMIL)",
+                    "yt_id": "kr7y45z4sjw"
+                },
+                "telugu": {
+                    "title": "Jawan Title Track",
+                    "id": "z2k88Oxl",
+                    "duration_sec": 188,
+                    "singers": "Anirudh Ravichander, Raja Kumari",
+                    "album": "Jawan  (TELUGU)",
+                    "yt_id": "TY6_-djUEdU"
+                }
+            }
+        },
+        {
+            "slug": "faraatta",
+            "canonical_title": "Faraatta",
+            "approx_duration_sec": 195,
+            "versions": {
+                "hindi": {
+                    "title": "Faraatta",
+                    "id": "mW5FLebm",
+                    "duration_sec": 195,
+                    "singers": "Anirudh Ravichander, Arijit Singh, Jonita Gandhi, Badshah, Kumaar",
+                    "album": "Jawan",
+                    "yt_id": "RpC85RO0okA"
+                },
+                "tamil": {
+                    "title": "Pattasa",
+                    "id": "TBJpyT6u",
+                    "duration_sec": 195,
+                    "singers": "Anirudh Ravichander, Nakash Aziz, Jonita Gandhi, Arivu, Vivek",
+                    "album": "Jawan (TAMIL)",
+                    "yt_id": "tufVk3he9jg"
+                },
+                "telugu": {
+                    "title": "Galatta",
+                    "id": "woguZlZQ",
+                    "duration_sec": 195,
+                    "singers": "Anirudh Ravichander, Nakash Aziz, Jonita Gandhi, Arivu, Chandrabose",
+                    "album": "Jawan  (TELUGU)",
+                    "yt_id": "5Wq880BI8AU"
+                }
+            }
+        },
+        {
+            "slug": "chaleya_arabic_version",
+            "canonical_title": "Chaleya Arabic Version",
+            "approx_duration_sec": 200,
+            "versions": {
+                "hindi": {
+                    "title": "Chaleya Arabic Version",
+                    "id": "oux_u4tp",
+                    "duration_sec": 200,
+                    "singers": "Anirudh Ravichander, Grini, Jamila El Badaoui",
+                    "album": "Jawan",
+                    "yt_id": "MwxcOFnnc78"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/yYbNd0BShuTwhzLPB2pC4wSrluw.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "vandha_edam",
+            "canonical_title": "Vandha Edam",
+            "approx_duration_sec": 252,
+            "versions": {
+                "tamil": {
+                    "title": "Vandha Edam",
+                    "id": "6d1WWj2Y",
+                    "duration_sec": 252,
+                    "singers": "Anirudh Ravichander, Vivek",
+                    "album": "Jawan (TAMIL)",
+                    "yt_id": "TDKJtZm-ATQ"
+                }
+            }
+        },
+        {
+            "slug": "dhumme_dhulipelaa",
+            "canonical_title": "Dhumme Dhulipelaa",
+            "approx_duration_sec": 252,
+            "versions": {
+                "telugu": {
+                    "title": "Dhumme Dhulipelaa",
+                    "id": "zD2W98ky",
+                    "duration_sec": 252,
+                    "singers": "Anirudh Ravichander, Chandrabose",
+                    "album": "Jawan  (TELUGU)",
+                    "yt_id": "RfER9qajm6E"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/2hCAXYy11REuOC75DGWJc90IDVw.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/jFt1gS4BGHlK8xt76Y81Alp4dbt.jpg",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/jFt1gS4BGHlK8xt76Y81Alp4dbt.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/mOSzVkyRZmfNoS5IFz5rsb0c8Jh.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/9Sczz8UqSbjbzf8jWMyiIR9V5LV.jpg",
+            "kannada": "https://image.tmdb.org/t/p/original/jsddhl1YRk3bQHziYF8AD9tGkWx.jpg",
+            "malayalam": "https://image.tmdb.org/t/p/original/93dnqV8y4mVFv14A0htYAttsRhe.jpg"
+        }
+    }
 }

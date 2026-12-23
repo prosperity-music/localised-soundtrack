@@ -1,321 +1,333 @@
 {
-    "movie":  "Kabzaa",
-    "movie_slug":  "kabzaa",
-    "year":  2023,
-    "music_director":  "Ravi Basrur",
-    "languages":  [
-                      "kannada",
-                      "hindi",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "kabzaa_title_track",
-                      "canonical_title":  "Kabzaa Title Track",
-                      "approx_duration_sec":  238,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Kabzaa Title Track",
-                                                       "id":  "7Yy5adWQ",
-                                                       "duration_sec":  238,
-                                                       "singers":  "Ravi Basrur, Santhosh, Bhavyashri Bandimata",
-                                                       "album":  "Kabzaa (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "ux3832xGCHU"
-                                                   },
-                                       "hindi":  {
-                                                     "title":  "Kabzaa Title Track",
-                                                     "id":  "73aoEh5e",
-                                                     "duration_sec":  238,
-                                                     "singers":  "Shabbir Ahmad, Snigdhajit Bhowmik, Shruthika Samudhrala",
-                                                     "album":  "Underworld Ka Kabzaa (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "SsIKaLqjWoE"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Kabzaa Title Track",
-                                                     "id":  "d6Zy5IXN",
-                                                     "duration_sec":  238,
-                                                     "singers":  "Madhurakavi, Saicharan Bhaskaruni, Aditi Bhavaraju",
-                                                     "album":  "Kabzaa (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "spEwh7FQReA"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kabzaa Title Track",
-                                                      "id":  "xvz7edoB",
-                                                      "duration_sec":  238,
-                                                      "singers":  "Kasarla Shyam, Prasanth Kamma, Aditi Bhavaraju",
-                                                      "album":  "Kabzaa (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "m6-rsxORXtg"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "namaami_namaami",
-                      "canonical_title":  "Namaami Namaami",
-                      "approx_duration_sec":  260,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Namaami Namaami",
-                                                       "id":  "DvMvD8jE",
-                                                       "duration_sec":  260,
-                                                       "singers":  "Kinnal Raj, Aishwarya Rangarajan, Santhosh",
-                                                       "album":  "Kabzaa (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "oOALWXQF_UI"
-                                                   },
-                                       "hindi":  {
-                                                     "title":  "Namaami Namaami",
-                                                     "id":  "W3XDhn_p",
-                                                     "duration_sec":  261,
-                                                     "singers":  "Deepak Bharti, Aishwarya Rangarajan, Santhosh",
-                                                     "album":  "Underworld Ka Kabzaa (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "bhOJ-hfzpNw"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Namaami Namaami",
-                                                     "id":  "LzHD5PvP",
-                                                     "duration_sec":  260,
-                                                     "singers":  "Madhurakavi, Vaishnavi Kannan, Santhosh",
-                                                     "album":  "Kabzaa (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "1tLYpLhC23U"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Namaami Namaami",
-                                                      "id":  "lJp1ItKm",
-                                                      "duration_sec":  260,
-                                                      "singers":  "Suresh Gangula, Sahithi Chaganti, Santhosh",
-                                                      "album":  "Kabzaa (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "StNb3Jbwm6o"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "chum_chum_chali_chali",
-                      "canonical_title":  "Chum Chum Chali Chali",
-                      "approx_duration_sec":  207,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Chum Chum Chali Chali",
-                                                       "id":  "osqOywbV",
-                                                       "duration_sec":  207,
-                                                       "singers":  "Pramod Maravanthe, Aira Udupi, Manish Dinakar, Santhosh",
-                                                       "album":  "Kabzaa (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "dpnB07KKnK8"
-                                                   },
-                                       "hindi":  {
-                                                     "title":  "Main Toh Chali",
-                                                     "id":  "BtCt4pV7",
-                                                     "duration_sec":  206,
-                                                     "singers":  "Shabbir Ahmad, Snigdha Sharma, Ritesh G Rao",
-                                                     "album":  "Underworld Ka Kabzaa (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "BbQpBxJFdIQ"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Pal Pal Pallanguzhi",
-                                                     "id":  "VSgvvNRL",
-                                                     "duration_sec":  207,
-                                                     "singers":  "Madhurakavi, Vagu Mazan, Arjun Vijay",
-                                                     "album":  "Kabzaa (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "H232Y1hnpjY"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Pal Pal Palli",
-                                                      "id":  "X5F92R-h",
-                                                      "duration_sec":  207,
-                                                      "singers":  "Harini Ivaturi, Santhosh, Chandra Bose",
-                                                      "album":  "Kabzaa (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "qSDgUslL78w"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "radha_radha",
-                      "canonical_title":  "Radha Radha",
-                      "approx_duration_sec":  211,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Radha Radha",
-                                                       "id":  "5UiiAIkx",
-                                                       "duration_sec":  211,
-                                                       "singers":  "Ravi Basrur, Vijayalaxmi Mettinahole",
-                                                       "album":  "Kabzaa (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "YA7efuV9DwI"
-                                                   },
-                                       "hindi":  {
-                                                     "title":  "Radha Radha",
-                                                     "id":  "jBqgEPGF",
-                                                     "duration_sec":  211,
-                                                     "singers":  "Deepak Bharti, Vijayalaxmi Mettinahole",
-                                                     "album":  "Underworld Ka Kabzaa (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "pZ8gr7gfGwY"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Radhe Radhe",
-                                                     "id":  "PZTkcrZv",
-                                                     "duration_sec":  210,
-                                                     "singers":  "Madhurakavi, Vaishnavi Kovvuri",
-                                                     "album":  "Kabzaa (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "TxsUrivbmhg"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Radha Radha",
-                                                      "id":  "ho5f3jKt",
-                                                      "duration_sec":  211,
-                                                      "singers":  "Kasarla Shyam, Vaishnavi Kovvuri",
-                                                      "album":  "Kabzaa (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "mKkv2UwSgic"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kabza_theme_music",
-                      "canonical_title":  "Kabza Theme Music",
-                      "approx_duration_sec":  67,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Kabza Theme Music",
-                                                       "id":  "RBz7_JAU",
-                                                       "duration_sec":  67,
-                                                       "singers":  "Ravi Basrur",
-                                                       "album":  "Kabzaa (Original Motion Picture Soundtrack)"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "kabzaa_theme_music_2",
-                      "canonical_title":  "Kabzaa Theme Music 2",
-                      "approx_duration_sec":  80,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Kabzaa Theme Music 2",
-                                                       "id":  "-enda151",
-                                                       "duration_sec":  80,
-                                                       "singers":  "Ravi Basrur",
-                                                       "album":  "Kabzaa (Original Motion Picture Soundtrack)"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "kabzaa_theme_music_3",
-                      "canonical_title":  "Kabzaa Theme Music 3",
-                      "approx_duration_sec":  50,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Kabzaa Theme Music 3",
-                                                       "id":  "0OZCgO7a",
-                                                       "duration_sec":  50,
-                                                       "singers":  "Ravi Basrur",
-                                                       "album":  "Kabzaa (Original Motion Picture Soundtrack)"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "kabzaa_theme_music_4",
-                      "canonical_title":  "Kabzaa Theme Music 4",
-                      "approx_duration_sec":  55,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Kabzaa Theme Music 4",
-                                                       "id":  "XpfRuoMV",
-                                                       "duration_sec":  55,
-                                                       "singers":  "Ravi Basrur",
-                                                       "album":  "Kabzaa (Original Motion Picture Soundtrack)"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "kabzaa_theme_music_5",
-                      "canonical_title":  "Kabzaa Theme Music 5",
-                      "approx_duration_sec":  114,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Kabzaa Theme Music 5",
-                                                       "id":  "-_Lh9OHK",
-                                                       "duration_sec":  114,
-                                                       "singers":  "Ravi Basrur",
-                                                       "album":  "Kabzaa (Original Motion Picture Soundtrack)"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "kabzaa_theme_music_6",
-                      "canonical_title":  "Kabzaa Theme Music 6",
-                      "approx_duration_sec":  174,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Kabzaa Theme Music 6",
-                                                       "id":  "0HSFy-iQ",
-                                                       "duration_sec":  174,
-                                                       "singers":  "Ravi Basrur",
-                                                       "album":  "Kabzaa (Original Motion Picture Soundtrack)"
-                                                   },
-                                       "hindi":  {
-                                                     "title":  "Kabzaa Hinidi Theme Music",
-                                                     "id":  "6h1R_FjC",
-                                                     "duration_sec":  174,
-                                                     "singers":  "Arvindo Bhattacharya, Upendra",
-                                                     "album":  "Underworld Ka Kabzaa (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "y-AZriRJJ5s"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Kabzaa Tamil Theme Music",
-                                                     "id":  "71ueOB3W",
-                                                     "duration_sec":  174,
-                                                     "singers":  "Ganesh Subramanian, Upendra",
-                                                     "album":  "Kabzaa (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "IeC_XAB7Jxw"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kabzaa Telugu Theme Music",
-                                                      "id":  "boAtO2t6",
-                                                      "duration_sec":  174,
-                                                      "singers":  "Varadaraj Chikkaballapura, Upendra",
-                                                      "album":  "Kabzaa (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "0gctJgCDvGY"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kabzaa_theme_music_7",
-                      "canonical_title":  "Kabzaa Theme Music 7",
-                      "approx_duration_sec":  174,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Kabzaa Theme Music 7",
-                                                       "id":  "FwbD6U6m",
-                                                       "duration_sec":  174,
-                                                       "singers":  "Ram Lakshman, Chandramouli, Upendra",
-                                                       "album":  "Kabzaa (Original Motion Picture Soundtrack)"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "if_you_want_to_play_me",
-                      "canonical_title":  "If You Want To Play Me",
-                      "approx_duration_sec":  62,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "If You Want To Play Me",
-                                                       "id":  "clkX19Kw",
-                                                       "duration_sec":  62,
-                                                       "singers":  "Ram Lakshman, Chandramouli, Upendra",
-                                                       "album":  "Kabzaa (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "D7BpBQWFW6M"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "if_you_want_to_play_me_kabza_theme_music_7",
-                      "canonical_title":  "If You Want To Play Me Kabza Theme Music 7",
-                      "approx_duration_sec":  30,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "If You Want To Play Me Kabza Theme Music 7",
-                                                       "id":  "PwytE70t",
-                                                       "duration_sec":  30,
-                                                       "singers":  "Chandramouli, Ram Lakshman, Upendra",
-                                                       "album":  "Kabzaa (Original Motion Picture Soundtrack)"
-                                                   }
-                                   }
-                  }
-              ]
+    "movie": "Kabzaa",
+    "movie_slug": "kabzaa",
+    "year": 2023,
+    "music_director": "Ravi Basrur",
+    "languages": [
+        "kannada",
+        "hindi",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "kabzaa_title_track",
+            "canonical_title": "Kabzaa Title Track",
+            "approx_duration_sec": 238,
+            "versions": {
+                "kannada": {
+                    "title": "Kabzaa Title Track",
+                    "id": "7Yy5adWQ",
+                    "duration_sec": 238,
+                    "singers": "Ravi Basrur, Santhosh, Bhavyashri Bandimata",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)",
+                    "yt_id": "ux3832xGCHU"
+                },
+                "hindi": {
+                    "title": "Kabzaa Title Track",
+                    "id": "73aoEh5e",
+                    "duration_sec": 238,
+                    "singers": "Shabbir Ahmad, Snigdhajit Bhowmik, Shruthika Samudhrala",
+                    "album": "Underworld Ka Kabzaa (Original Motion Picture Soundtrack)",
+                    "yt_id": "SsIKaLqjWoE"
+                },
+                "tamil": {
+                    "title": "Kabzaa Title Track",
+                    "id": "d6Zy5IXN",
+                    "duration_sec": 238,
+                    "singers": "Madhurakavi, Saicharan Bhaskaruni, Aditi Bhavaraju",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)",
+                    "yt_id": "spEwh7FQReA"
+                },
+                "telugu": {
+                    "title": "Kabzaa Title Track",
+                    "id": "xvz7edoB",
+                    "duration_sec": 238,
+                    "singers": "Kasarla Shyam, Prasanth Kamma, Aditi Bhavaraju",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)",
+                    "yt_id": "m6-rsxORXtg"
+                }
+            }
+        },
+        {
+            "slug": "namaami_namaami",
+            "canonical_title": "Namaami Namaami",
+            "approx_duration_sec": 260,
+            "versions": {
+                "kannada": {
+                    "title": "Namaami Namaami",
+                    "id": "DvMvD8jE",
+                    "duration_sec": 260,
+                    "singers": "Kinnal Raj, Aishwarya Rangarajan, Santhosh",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)",
+                    "yt_id": "oOALWXQF_UI"
+                },
+                "hindi": {
+                    "title": "Namaami Namaami",
+                    "id": "W3XDhn_p",
+                    "duration_sec": 261,
+                    "singers": "Deepak Bharti, Aishwarya Rangarajan, Santhosh",
+                    "album": "Underworld Ka Kabzaa (Original Motion Picture Soundtrack)",
+                    "yt_id": "bhOJ-hfzpNw"
+                },
+                "tamil": {
+                    "title": "Namaami Namaami",
+                    "id": "LzHD5PvP",
+                    "duration_sec": 260,
+                    "singers": "Madhurakavi, Vaishnavi Kannan, Santhosh",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)",
+                    "yt_id": "1tLYpLhC23U"
+                },
+                "telugu": {
+                    "title": "Namaami Namaami",
+                    "id": "lJp1ItKm",
+                    "duration_sec": 260,
+                    "singers": "Suresh Gangula, Sahithi Chaganti, Santhosh",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)",
+                    "yt_id": "StNb3Jbwm6o"
+                }
+            }
+        },
+        {
+            "slug": "chum_chum_chali_chali",
+            "canonical_title": "Chum Chum Chali Chali",
+            "approx_duration_sec": 207,
+            "versions": {
+                "kannada": {
+                    "title": "Chum Chum Chali Chali",
+                    "id": "osqOywbV",
+                    "duration_sec": 207,
+                    "singers": "Pramod Maravanthe, Aira Udupi, Manish Dinakar, Santhosh",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)",
+                    "yt_id": "dpnB07KKnK8"
+                },
+                "hindi": {
+                    "title": "Main Toh Chali",
+                    "id": "BtCt4pV7",
+                    "duration_sec": 206,
+                    "singers": "Shabbir Ahmad, Snigdha Sharma, Ritesh G Rao",
+                    "album": "Underworld Ka Kabzaa (Original Motion Picture Soundtrack)",
+                    "yt_id": "BbQpBxJFdIQ"
+                },
+                "tamil": {
+                    "title": "Pal Pal Pallanguzhi",
+                    "id": "VSgvvNRL",
+                    "duration_sec": 207,
+                    "singers": "Madhurakavi, Vagu Mazan, Arjun Vijay",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)",
+                    "yt_id": "H232Y1hnpjY"
+                },
+                "telugu": {
+                    "title": "Pal Pal Palli",
+                    "id": "X5F92R-h",
+                    "duration_sec": 207,
+                    "singers": "Harini Ivaturi, Santhosh, Chandra Bose",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)",
+                    "yt_id": "qSDgUslL78w"
+                }
+            }
+        },
+        {
+            "slug": "radha_radha",
+            "canonical_title": "Radha Radha",
+            "approx_duration_sec": 211,
+            "versions": {
+                "kannada": {
+                    "title": "Radha Radha",
+                    "id": "5UiiAIkx",
+                    "duration_sec": 211,
+                    "singers": "Ravi Basrur, Vijayalaxmi Mettinahole",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)",
+                    "yt_id": "YA7efuV9DwI"
+                },
+                "hindi": {
+                    "title": "Radha Radha",
+                    "id": "jBqgEPGF",
+                    "duration_sec": 211,
+                    "singers": "Deepak Bharti, Vijayalaxmi Mettinahole",
+                    "album": "Underworld Ka Kabzaa (Original Motion Picture Soundtrack)",
+                    "yt_id": "pZ8gr7gfGwY"
+                },
+                "tamil": {
+                    "title": "Radhe Radhe",
+                    "id": "PZTkcrZv",
+                    "duration_sec": 210,
+                    "singers": "Madhurakavi, Vaishnavi Kovvuri",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)",
+                    "yt_id": "TxsUrivbmhg"
+                },
+                "telugu": {
+                    "title": "Radha Radha",
+                    "id": "ho5f3jKt",
+                    "duration_sec": 211,
+                    "singers": "Kasarla Shyam, Vaishnavi Kovvuri",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)",
+                    "yt_id": "mKkv2UwSgic"
+                }
+            }
+        },
+        {
+            "slug": "kabza_theme_music",
+            "canonical_title": "Kabza Theme Music",
+            "approx_duration_sec": 67,
+            "versions": {
+                "kannada": {
+                    "title": "Kabza Theme Music",
+                    "id": "RBz7_JAU",
+                    "duration_sec": 67,
+                    "singers": "Ravi Basrur",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)"
+                }
+            }
+        },
+        {
+            "slug": "kabzaa_theme_music_2",
+            "canonical_title": "Kabzaa Theme Music 2",
+            "approx_duration_sec": 80,
+            "versions": {
+                "kannada": {
+                    "title": "Kabzaa Theme Music 2",
+                    "id": "-enda151",
+                    "duration_sec": 80,
+                    "singers": "Ravi Basrur",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)"
+                }
+            }
+        },
+        {
+            "slug": "kabzaa_theme_music_3",
+            "canonical_title": "Kabzaa Theme Music 3",
+            "approx_duration_sec": 50,
+            "versions": {
+                "kannada": {
+                    "title": "Kabzaa Theme Music 3",
+                    "id": "0OZCgO7a",
+                    "duration_sec": 50,
+                    "singers": "Ravi Basrur",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)"
+                }
+            }
+        },
+        {
+            "slug": "kabzaa_theme_music_4",
+            "canonical_title": "Kabzaa Theme Music 4",
+            "approx_duration_sec": 55,
+            "versions": {
+                "kannada": {
+                    "title": "Kabzaa Theme Music 4",
+                    "id": "XpfRuoMV",
+                    "duration_sec": 55,
+                    "singers": "Ravi Basrur",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)"
+                }
+            }
+        },
+        {
+            "slug": "kabzaa_theme_music_5",
+            "canonical_title": "Kabzaa Theme Music 5",
+            "approx_duration_sec": 114,
+            "versions": {
+                "kannada": {
+                    "title": "Kabzaa Theme Music 5",
+                    "id": "-_Lh9OHK",
+                    "duration_sec": 114,
+                    "singers": "Ravi Basrur",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)"
+                }
+            }
+        },
+        {
+            "slug": "kabzaa_theme_music_6",
+            "canonical_title": "Kabzaa Theme Music 6",
+            "approx_duration_sec": 174,
+            "versions": {
+                "kannada": {
+                    "title": "Kabzaa Theme Music 6",
+                    "id": "0HSFy-iQ",
+                    "duration_sec": 174,
+                    "singers": "Ravi Basrur",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)"
+                },
+                "hindi": {
+                    "title": "Kabzaa Hinidi Theme Music",
+                    "id": "6h1R_FjC",
+                    "duration_sec": 174,
+                    "singers": "Arvindo Bhattacharya, Upendra",
+                    "album": "Underworld Ka Kabzaa (Original Motion Picture Soundtrack)",
+                    "yt_id": "y-AZriRJJ5s"
+                },
+                "tamil": {
+                    "title": "Kabzaa Tamil Theme Music",
+                    "id": "71ueOB3W",
+                    "duration_sec": 174,
+                    "singers": "Ganesh Subramanian, Upendra",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)",
+                    "yt_id": "IeC_XAB7Jxw"
+                },
+                "telugu": {
+                    "title": "Kabzaa Telugu Theme Music",
+                    "id": "boAtO2t6",
+                    "duration_sec": 174,
+                    "singers": "Varadaraj Chikkaballapura, Upendra",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)",
+                    "yt_id": "0gctJgCDvGY"
+                }
+            }
+        },
+        {
+            "slug": "kabzaa_theme_music_7",
+            "canonical_title": "Kabzaa Theme Music 7",
+            "approx_duration_sec": 174,
+            "versions": {
+                "kannada": {
+                    "title": "Kabzaa Theme Music 7",
+                    "id": "FwbD6U6m",
+                    "duration_sec": 174,
+                    "singers": "Ram Lakshman, Chandramouli, Upendra",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)"
+                }
+            }
+        },
+        {
+            "slug": "if_you_want_to_play_me",
+            "canonical_title": "If You Want To Play Me",
+            "approx_duration_sec": 62,
+            "versions": {
+                "kannada": {
+                    "title": "If You Want To Play Me",
+                    "id": "clkX19Kw",
+                    "duration_sec": 62,
+                    "singers": "Ram Lakshman, Chandramouli, Upendra",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)",
+                    "yt_id": "D7BpBQWFW6M"
+                }
+            }
+        },
+        {
+            "slug": "if_you_want_to_play_me_kabza_theme_music_7",
+            "canonical_title": "If You Want To Play Me Kabza Theme Music 7",
+            "approx_duration_sec": 30,
+            "versions": {
+                "kannada": {
+                    "title": "If You Want To Play Me Kabza Theme Music 7",
+                    "id": "PwytE70t",
+                    "duration_sec": 30,
+                    "singers": "Chandramouli, Ram Lakshman, Upendra",
+                    "album": "Kabzaa (Original Motion Picture Soundtrack)"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/6Og9rdHp0TYoo852b9GVrqEnEnI.jpg",
+        "tv_position": "left",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/ubRuwAHyB0cEfI15zPd6G0Lwutv.jpg",
+        "phone_covers_by_lang": {
+            "hindi": "https://image.tmdb.org/t/p/original/iHTRx82V8Bd7Qo74ZYUbpFQAG7u.jpg",
+            "kannada": "https://image.tmdb.org/t/p/original/ubRuwAHyB0cEfI15zPd6G0Lwutv.jpg",
+            "malayalam": "https://image.tmdb.org/t/p/original/vOKVk1qQiahJJoN4dzBMK50Iock.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/kPCZaQ3DpWIj2t78c9QunnJgEcH.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/usN4oM0eZBW7AT98iEudErUT9lC.jpg"
+        }
+    }
 }

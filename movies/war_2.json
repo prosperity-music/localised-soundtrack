@@ -8,6 +8,15 @@
                       "tamil",
                       "telugu"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/pKIRUTnwY3YYU9urSdsuobdcliP.jpg",
+                    "tv_position":  "center",
+                    "phone_covers_by_lang":  {
+                                                 "hindi":  "https://image.tmdb.org/t/p/original/lIL0aSSv9TYkBnwVkBfNlRXgGiU.jpg",
+                                                 "tamil":  "https://image.tmdb.org/t/p/original/hsAOPum36gEgULtNYJdS32FWugL.jpg",
+                                                 "telugu":  "https://image.tmdb.org/t/p/original/a8OLXyTuOMf1VORYvqxRgONsMTT.jpg"
+                                             }
+                },
     "songs":  [
                   {
                       "slug":  "janaab_e_aali",

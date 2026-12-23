@@ -1,258 +1,273 @@
 {
-    "movie":  "Pushpa: The Rise",
-    "movie_slug":  "pushpa_the_rise",
-    "year":  2021,
-    "music_director":  "Devi Sri Prasad",
-    "languages":  [
-                      "telugu",
-                      "hindi",
-                      "tamil",
-                      "kannada",
-                      "malayalam",
-                      "marathi"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "daakko_daakko_meka",
-                      "canonical_title":  "Daakko Daakko Meka",
-                      "approx_duration_sec":  295,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Daakko Daakko Meka",
-                                                      "id":  "i59AsjBh",
-                                                      "duration_sec":  295,
-                                                      "singers":  "Sivam",
-                                                      "album":  "Pushpa - The Rise",
-                                                      "yt_id":  "pc_784hcQxI"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Jaago Jaago Bakre",
-                                                     "id":  "6dk2QWi-",
-                                                     "duration_sec":  297,
-                                                     "singers":  "Vishal Dadlani",
-                                                     "album":  "Pushpa The Rise Part - 01",
-                                                     "yt_id":  "37Haa2Ly9gY"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Odu Odu Aadu",
-                                                     "id":  "mzJh1-tY",
-                                                     "duration_sec":  295,
-                                                     "singers":  "Benny Dayal",
-                                                     "album":  "Pushpa - The Rise",
-                                                     "yt_id":  "ff9hFH1dM4A"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Jokke Jokke Meke",
-                                                       "id":  "NaBLGdHU",
-                                                       "duration_sec":  295,
-                                                       "singers":  "Vijay Prakash",
-                                                       "album":  "Pushpa - The Rise",
-                                                       "yt_id":  "_jHHCYL71SM"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Odu Odu Aade",
-                                                         "id":  "IlAkiXQa",
-                                                         "duration_sec":  295,
-                                                         "singers":  "Rahul Nambiar",
-                                                         "album":  "Pushpa - The Rise",
-                                                         "yt_id":  "ipL_G6Cwa9k"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "srivalli",
-                      "canonical_title":  "Srivalli",
-                      "approx_duration_sec":  221,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Srivalli",
-                                                      "id":  "4r-wShBa",
-                                                      "duration_sec":  221,
-                                                      "singers":  "Sid Sriram",
-                                                      "album":  "Pushpa - The Rise",
-                                                      "yt_id":  "txHO7PLGE3o"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Srivalli",
-                                                     "id":  "z8v--dIT",
-                                                     "duration_sec":  224,
-                                                     "singers":  "Javed Ali",
-                                                     "album":  "Pushpa The Rise Part - 01",
-                                                     "yt_id":  "hcMzwMrr1tE"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Srivalli",
-                                                     "id":  "bgOSk7Ag",
-                                                     "duration_sec":  221,
-                                                     "singers":  "Sid Sriram",
-                                                     "album":  "Pushpa - The Rise",
-                                                     "yt_id":  "RcQiR7Dkfao"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Srivalli",
-                                                       "id":  "fGvJGfhf",
-                                                       "duration_sec":  221,
-                                                       "singers":  "Sid Sriram",
-                                                       "album":  "Pushpa - The Rise",
-                                                       "yt_id":  "Pf_KljXa0XE"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Srivalli",
-                                                         "id":  "rIllcnqb",
-                                                         "duration_sec":  221,
-                                                         "singers":  "Sid Sriram",
-                                                         "album":  "Pushpa - The Rise",
-                                                         "yt_id":  "nTVHF-x9xkM"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "oo_antava_oo_oo_antava",
-                      "canonical_title":  "Oo Antava Oo Oo Antava",
-                      "approx_duration_sec":  223,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Oo Antava Oo Oo Antava",
-                                                      "id":  "QOaKBiVi",
-                                                      "duration_sec":  223,
-                                                      "singers":  "Indravathi Chauhan",
-                                                      "album":  "Pushpa - The Rise",
-                                                      "yt_id":  "u_wB6byrl5k"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Oo Bolega Ya Oo Oo Bolega",
-                                                     "id":  "aRgGMLHb",
-                                                     "duration_sec":  226,
-                                                     "singers":  "Kanika Kapoor",
-                                                     "album":  "Pushpa The Rise Part - 01",
-                                                     "yt_id":  "sqmNziU3OxQ"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Oo Solriya Oo Oo Solriya",
-                                                     "id":  "NmkwfzYX",
-                                                     "duration_sec":  223,
-                                                     "singers":  "Andrea Jeremiah",
-                                                     "album":  "Pushpa - The Rise",
-                                                     "yt_id":  "3Tnf9AxEtnc"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Oo Anthiya Oo Oo Anthiya",
-                                                       "id":  "JazMzdTc",
-                                                       "duration_sec":  223,
-                                                       "singers":  "Mangli",
-                                                       "album":  "Pushpa - The Rise",
-                                                       "yt_id":  "GCPQgfRbh0s"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Oo Chollunno Oo Oo Chollunno",
-                                                         "id":  "5qued9yl",
-                                                         "duration_sec":  224,
-                                                         "singers":  "Ramya Nambessan",
-                                                         "album":  "Pushpa - The Rise",
-                                                         "yt_id":  "zBAygFebpaI"
-                                                     },
-                                       "marathi":  {
-                                                       "title":  "Oo Bolnar Ki Tu Oo Oo Bolnar Ki Tu",
-                                                       "id":  "rz4ySbRq",
-                                                       "duration_sec":  222,
-                                                       "singers":  "RaaGini Kavathekar",
-                                                       "album":  "Pushpa - The Rise"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "saami_saami",
-                      "canonical_title":  "Saami Saami",
-                      "approx_duration_sec":  223,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Saami Saami",
-                                                      "id":  "OByN1gHS",
-                                                      "duration_sec":  223,
-                                                      "singers":  "Mounika Yadav",
-                                                      "album":  "Pushpa - The Rise",
-                                                      "yt_id":  "-ZAnN6groJw"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Saami Saami",
-                                                     "id":  "6mdQ4Pug",
-                                                     "duration_sec":  227,
-                                                     "singers":  "Sunidhi Chauhan",
-                                                     "album":  "Pushpa The Rise Part - 01",
-                                                     "yt_id":  "kbGTg-VFoW0"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Saami Saami",
-                                                     "id":  "kF03SJoK",
-                                                     "duration_sec":  224,
-                                                     "singers":  "Rajalakshmi Senthiganesh",
-                                                     "album":  "Pushpa - The Rise",
-                                                     "yt_id":  "vDlnVZolmPM"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Saami Saami",
-                                                       "id":  "FJPcm41z",
-                                                       "duration_sec":  224,
-                                                       "singers":  "Ananya Bhat",
-                                                       "album":  "Pushpa - The Rise",
-                                                       "yt_id":  "5OKR5DP1HWw"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Saami Saami",
-                                                         "id":  "WlAXvS7e",
-                                                         "duration_sec":  224,
-                                                         "singers":  "Sithara Krishnakumar",
-                                                         "album":  "Pushpa - The Rise",
-                                                         "yt_id":  "qGCvX2sPH7g"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "eyy_bidda_idhi_naa_adda",
-                      "canonical_title":  "Eyy Bidda Idhi Naa Adda",
-                      "approx_duration_sec":  236,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Eyy Bidda Idhi Naa Adda",
-                                                      "id":  "yqLYRmy5",
-                                                      "duration_sec":  236,
-                                                      "singers":  "Nakash Aziz",
-                                                      "album":  "Pushpa - The Rise",
-                                                      "yt_id":  "jGetqo_SC9U"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Eyy Bidda Ye Mera Adda",
-                                                     "id":  "fCWh57hZ",
-                                                     "duration_sec":  236,
-                                                     "singers":  "Nakash Aziz",
-                                                     "album":  "Pushpa The Rise Part - 01",
-                                                     "yt_id":  "BJahIa255qc"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Eyy Beta Idhu En Patta",
-                                                     "id":  "gw-tU7r_",
-                                                     "duration_sec":  236,
-                                                     "singers":  "Nakash Aziz",
-                                                     "album":  "Pushpa - The Rise",
-                                                     "yt_id":  "xs52MuNuLa0"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Eyy Maga Idhu Nan Jagaa",
-                                                       "id":  "xf0aDzLy",
-                                                       "duration_sec":  236,
-                                                       "singers":  "Vijay Prakash",
-                                                       "album":  "Pushpa - The Rise",
-                                                       "yt_id":  "ErUd4LiS1cU"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Eyy Poda Ithu Njaanaada",
-                                                         "id":  "cdRrfNo_",
-                                                         "duration_sec":  236,
-                                                         "singers":  "Ranjith",
-                                                         "album":  "Pushpa - The Rise",
-                                                         "yt_id":  "Sg-zMfzVBKU"
-                                                     }
-                                   }
-                  }
-              ]
+    "movie": "Pushpa: The Rise",
+    "movie_slug": "pushpa_the_rise",
+    "year": 2021,
+    "music_director": "Devi Sri Prasad",
+    "languages": [
+        "telugu",
+        "hindi",
+        "tamil",
+        "kannada",
+        "malayalam",
+        "marathi"
+    ],
+    "songs": [
+        {
+            "slug": "daakko_daakko_meka",
+            "canonical_title": "Daakko Daakko Meka",
+            "approx_duration_sec": 295,
+            "versions": {
+                "telugu": {
+                    "title": "Daakko Daakko Meka",
+                    "id": "i59AsjBh",
+                    "duration_sec": 295,
+                    "singers": "Sivam",
+                    "album": "Pushpa - The Rise",
+                    "yt_id": "pc_784hcQxI"
+                },
+                "hindi": {
+                    "title": "Jaago Jaago Bakre",
+                    "id": "6dk2QWi-",
+                    "duration_sec": 297,
+                    "singers": "Vishal Dadlani",
+                    "album": "Pushpa The Rise Part - 01",
+                    "yt_id": "37Haa2Ly9gY"
+                },
+                "tamil": {
+                    "title": "Odu Odu Aadu",
+                    "id": "mzJh1-tY",
+                    "duration_sec": 295,
+                    "singers": "Benny Dayal",
+                    "album": "Pushpa - The Rise",
+                    "yt_id": "ff9hFH1dM4A"
+                },
+                "kannada": {
+                    "title": "Jokke Jokke Meke",
+                    "id": "NaBLGdHU",
+                    "duration_sec": 295,
+                    "singers": "Vijay Prakash",
+                    "album": "Pushpa - The Rise",
+                    "yt_id": "_jHHCYL71SM"
+                },
+                "malayalam": {
+                    "title": "Odu Odu Aade",
+                    "id": "IlAkiXQa",
+                    "duration_sec": 295,
+                    "singers": "Rahul Nambiar",
+                    "album": "Pushpa - The Rise",
+                    "yt_id": "ipL_G6Cwa9k"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/cgmxqQQnhbcc5RgJwhVcCFADZ9c.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "srivalli",
+            "canonical_title": "Srivalli",
+            "approx_duration_sec": 221,
+            "versions": {
+                "telugu": {
+                    "title": "Srivalli",
+                    "id": "4r-wShBa",
+                    "duration_sec": 221,
+                    "singers": "Sid Sriram",
+                    "album": "Pushpa - The Rise",
+                    "yt_id": "txHO7PLGE3o"
+                },
+                "hindi": {
+                    "title": "Srivalli",
+                    "id": "z8v--dIT",
+                    "duration_sec": 224,
+                    "singers": "Javed Ali",
+                    "album": "Pushpa The Rise Part - 01",
+                    "yt_id": "hcMzwMrr1tE"
+                },
+                "tamil": {
+                    "title": "Srivalli",
+                    "id": "bgOSk7Ag",
+                    "duration_sec": 221,
+                    "singers": "Sid Sriram",
+                    "album": "Pushpa - The Rise",
+                    "yt_id": "RcQiR7Dkfao"
+                },
+                "kannada": {
+                    "title": "Srivalli",
+                    "id": "fGvJGfhf",
+                    "duration_sec": 221,
+                    "singers": "Sid Sriram",
+                    "album": "Pushpa - The Rise",
+                    "yt_id": "Pf_KljXa0XE"
+                },
+                "malayalam": {
+                    "title": "Srivalli",
+                    "id": "rIllcnqb",
+                    "duration_sec": 221,
+                    "singers": "Sid Sriram",
+                    "album": "Pushpa - The Rise",
+                    "yt_id": "nTVHF-x9xkM"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/izok76g3Ri1G2JqRAn4NddPsazw.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "oo_antava_oo_oo_antava",
+            "canonical_title": "Oo Antava Oo Oo Antava",
+            "approx_duration_sec": 223,
+            "versions": {
+                "telugu": {
+                    "title": "Oo Antava Oo Oo Antava",
+                    "id": "QOaKBiVi",
+                    "duration_sec": 223,
+                    "singers": "Indravathi Chauhan",
+                    "album": "Pushpa - The Rise",
+                    "yt_id": "u_wB6byrl5k"
+                },
+                "hindi": {
+                    "title": "Oo Bolega Ya Oo Oo Bolega",
+                    "id": "aRgGMLHb",
+                    "duration_sec": 226,
+                    "singers": "Kanika Kapoor",
+                    "album": "Pushpa The Rise Part - 01",
+                    "yt_id": "sqmNziU3OxQ"
+                },
+                "tamil": {
+                    "title": "Oo Solriya Oo Oo Solriya",
+                    "id": "NmkwfzYX",
+                    "duration_sec": 223,
+                    "singers": "Andrea Jeremiah",
+                    "album": "Pushpa - The Rise",
+                    "yt_id": "3Tnf9AxEtnc"
+                },
+                "kannada": {
+                    "title": "Oo Anthiya Oo Oo Anthiya",
+                    "id": "JazMzdTc",
+                    "duration_sec": 223,
+                    "singers": "Mangli",
+                    "album": "Pushpa - The Rise",
+                    "yt_id": "GCPQgfRbh0s"
+                },
+                "malayalam": {
+                    "title": "Oo Chollunno Oo Oo Chollunno",
+                    "id": "5qued9yl",
+                    "duration_sec": 224,
+                    "singers": "Ramya Nambessan",
+                    "album": "Pushpa - The Rise",
+                    "yt_id": "zBAygFebpaI"
+                },
+                "marathi": {
+                    "title": "Oo Bolnar Ki Tu Oo Oo Bolnar Ki Tu",
+                    "id": "rz4ySbRq",
+                    "duration_sec": 222,
+                    "singers": "RaaGini Kavathekar",
+                    "album": "Pushpa - The Rise"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/6rYFEL8N5lXQJ5vZwcxWUdACXCG.jpg",
+            "tv_position": "center"
+        },
+        {
+            "slug": "saami_saami",
+            "canonical_title": "Saami Saami",
+            "approx_duration_sec": 223,
+            "versions": {
+                "telugu": {
+                    "title": "Saami Saami",
+                    "id": "OByN1gHS",
+                    "duration_sec": 223,
+                    "singers": "Mounika Yadav",
+                    "album": "Pushpa - The Rise",
+                    "yt_id": "-ZAnN6groJw"
+                },
+                "hindi": {
+                    "title": "Saami Saami",
+                    "id": "6mdQ4Pug",
+                    "duration_sec": 227,
+                    "singers": "Sunidhi Chauhan",
+                    "album": "Pushpa The Rise Part - 01",
+                    "yt_id": "kbGTg-VFoW0"
+                },
+                "tamil": {
+                    "title": "Saami Saami",
+                    "id": "kF03SJoK",
+                    "duration_sec": 224,
+                    "singers": "Rajalakshmi Senthiganesh",
+                    "album": "Pushpa - The Rise",
+                    "yt_id": "vDlnVZolmPM"
+                },
+                "kannada": {
+                    "title": "Saami Saami",
+                    "id": "FJPcm41z",
+                    "duration_sec": 224,
+                    "singers": "Ananya Bhat",
+                    "album": "Pushpa - The Rise",
+                    "yt_id": "5OKR5DP1HWw"
+                },
+                "malayalam": {
+                    "title": "Saami Saami",
+                    "id": "WlAXvS7e",
+                    "duration_sec": 224,
+                    "singers": "Sithara Krishnakumar",
+                    "album": "Pushpa - The Rise",
+                    "yt_id": "qGCvX2sPH7g"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/9X7HMgNV2EZjgeFLZ0MhXVNZBbl.jpg",
+            "tv_position": "left"
+        },
+        {
+            "slug": "eyy_bidda_idhi_naa_adda",
+            "canonical_title": "Eyy Bidda Idhi Naa Adda",
+            "approx_duration_sec": 236,
+            "versions": {
+                "telugu": {
+                    "title": "Eyy Bidda Idhi Naa Adda",
+                    "id": "yqLYRmy5",
+                    "duration_sec": 236,
+                    "singers": "Nakash Aziz",
+                    "album": "Pushpa - The Rise",
+                    "yt_id": "jGetqo_SC9U"
+                },
+                "hindi": {
+                    "title": "Eyy Bidda Ye Mera Adda",
+                    "id": "fCWh57hZ",
+                    "duration_sec": 236,
+                    "singers": "Nakash Aziz",
+                    "album": "Pushpa The Rise Part - 01",
+                    "yt_id": "BJahIa255qc"
+                },
+                "tamil": {
+                    "title": "Eyy Beta Idhu En Patta",
+                    "id": "gw-tU7r_",
+                    "duration_sec": 236,
+                    "singers": "Nakash Aziz",
+                    "album": "Pushpa - The Rise",
+                    "yt_id": "xs52MuNuLa0"
+                },
+                "kannada": {
+                    "title": "Eyy Maga Idhu Nan Jagaa",
+                    "id": "xf0aDzLy",
+                    "duration_sec": 236,
+                    "singers": "Vijay Prakash",
+                    "album": "Pushpa - The Rise",
+                    "yt_id": "ErUd4LiS1cU"
+                },
+                "malayalam": {
+                    "title": "Eyy Poda Ithu Njaanaada",
+                    "id": "cdRrfNo_",
+                    "duration_sec": 236,
+                    "singers": "Ranjith",
+                    "album": "Pushpa - The Rise",
+                    "yt_id": "Sg-zMfzVBKU"
+                }
+            },
+            "tv_wide_url": "https://image.tmdb.org/t/p/original/dFQNuHF0szo905JqVAGqTHebqVJ.jpg",
+            "tv_position": "center"
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/1mPI7Ho6UDrHo4WmJVvQ3tXg7lM.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/4DpNRjV7ITZ1GzCvrvCk86th0w.jpg"
+    }
 }

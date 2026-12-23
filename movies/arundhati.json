@@ -1,190 +1,199 @@
 {
-    "movie":  "Arundhati",
-    "movie_slug":  "arundhati",
-    "year":  2009,
-    "music_director":  "Koti",
-    "languages":  [
-                      "telugu",
-                      "tamil"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "chandamama_nuvve_nuvve",
-                      "canonical_title":  "Chandamama Nuvve Nuvve",
-                      "approx_duration_sec":  335,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Chandamama Nuvve Nuvve",
-                                                      "id":  "2MoQ_uAW",
-                                                      "duration_sec":  335,
-                                                      "singers":  "Srikrishna, Khushi Murali, Naga Sahithi, Renuka",
-                                                      "album":  "Arundhati",
-                                                      "yt_id":  "ANVLoJL1WrE"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "bhu_bhu_bhujangam",
-                      "canonical_title":  "Bhu Bhu Bhujangam",
-                      "approx_duration_sec":  325,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Bhu Bhu Bhujangam",
-                                                      "id":  "x2A9m0Ye",
-                                                      "duration_sec":  325,
-                                                      "singers":  "K. S. Chithra",
-                                                      "album":  "Arundhati",
-                                                      "yt_id":  "anI2wzn7cv8"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kammukonna_chikatlona",
-                      "canonical_title":  "Kammukonna Chikatlona",
-                      "approx_duration_sec":  468,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Kammukonna Chikatlona",
-                                                      "id":  "dUalbs6Z",
-                                                      "duration_sec":  468,
-                                                      "singers":  "Kailash Kher",
-                                                      "album":  "Arundhati",
-                                                      "yt_id":  "dBvPwgJOTQg"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "harivillulona_pranaanniposi",
-                      "canonical_title":  "Harivillulona Pranaanniposi",
-                      "approx_duration_sec":  313,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Harivillulona Pranaanniposi",
-                                                      "id":  "w_sz4OuF",
-                                                      "duration_sec":  313,
-                                                      "singers":  "Karunya",
-                                                      "album":  "Arundhati",
-                                                      "yt_id":  "40fRlwoJ0yw"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "soul_of_arundhathi_instrumental",
-                      "canonical_title":  "Soul Of Arundhathi (Instrumental)",
-                      "approx_duration_sec":  139,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Soul Of Arundhathi (Instrumental)",
-                                                      "id":  "7_bNlXfG",
-                                                      "duration_sec":  139,
-                                                      "singers":  "Koti",
-                                                      "album":  "Arundhati",
-                                                      "yt_id":  "eU_9poXGbck"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "agony_of_evil_instrumental",
-                      "canonical_title":  "Agony Of Evil (Instrumental)",
-                      "approx_duration_sec":  155,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Agony Of Evil (Instrumental)",
-                                                      "id":  "O7cUhWRc",
-                                                      "duration_sec":  155,
-                                                      "singers":  "Koti",
-                                                      "album":  "Arundhati",
-                                                      "yt_id":  "QPEOklMws5E"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "the_believer_instrumental",
-                      "canonical_title":  "The Believer (Instrumental)",
-                      "approx_duration_sec":  83,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "The Believer (Instrumental)",
-                                                      "id":  "NPFhM4z3",
-                                                      "duration_sec":  83,
-                                                      "singers":  "Koti",
-                                                      "album":  "Arundhati",
-                                                      "yt_id":  "Sfu9GbCllmQ"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "enna_viradham",
-                      "canonical_title":  "Enna Viradham",
-                      "approx_duration_sec":  119,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Enna Viradham",
-                                                     "id":  "vc821n8J",
-                                                     "duration_sec":  119,
-                                                     "singers":  "Kailash Kher",
-                                                     "album":  "Arundhathee",
-                                                     "yt_id":  "xXTs6y4ByVs"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "arundhathee_theme_music",
-                      "canonical_title":  "Arundhathee - Theme Music",
-                      "approx_duration_sec":  269,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Arundhathee - Theme Music",
-                                                     "id":  "opjt6FSu",
-                                                     "duration_sec":  269,
-                                                     "singers":  "Koti",
-                                                     "album":  "Arundhathee"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kanni_penne",
-                      "canonical_title":  "Kanni Penne",
-                      "approx_duration_sec":  195,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kanni Penne",
-                                                     "id":  "IzYSO6Dn",
-                                                     "duration_sec":  195,
-                                                     "singers":  "Tippu, Saindhavi",
-                                                     "album":  "Arundhathee",
-                                                     "yt_id":  "UBwh89VuRbk"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kannum_kaanaa",
-                      "canonical_title":  "Kannum Kaanaa",
-                      "approx_duration_sec":  292,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kannum Kaanaa",
-                                                     "id":  "1OwfgKT7",
-                                                     "duration_sec":  292,
-                                                     "singers":  "Kailash Kher",
-                                                     "album":  "Arundhathee",
-                                                     "yt_id":  "Dy68jT4XPcM"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "boomi_kodhikkum",
-                      "canonical_title":  "Boomi Kodhikkum",
-                      "approx_duration_sec":  107,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Boomi Kodhikkum",
-                                                     "id":  "lRXAFJtN",
-                                                     "duration_sec":  107,
-                                                     "singers":  "Kalpana",
-                                                     "album":  "Arundhathee"
-                                                 }
-                                   }
-                  }
-              ]
+    "movie": "Arundhati",
+    "movie_slug": "arundhati",
+    "year": 2009,
+    "music_director": "Koti",
+    "languages": [
+        "telugu",
+        "tamil"
+    ],
+    "songs": [
+        {
+            "slug": "chandamama_nuvve_nuvve",
+            "canonical_title": "Chandamama Nuvve Nuvve",
+            "approx_duration_sec": 335,
+            "versions": {
+                "telugu": {
+                    "title": "Chandamama Nuvve Nuvve",
+                    "id": "2MoQ_uAW",
+                    "duration_sec": 335,
+                    "singers": "Srikrishna, Khushi Murali, Naga Sahithi, Renuka",
+                    "album": "Arundhati",
+                    "yt_id": "ANVLoJL1WrE"
+                }
+            }
+        },
+        {
+            "slug": "bhu_bhu_bhujangam",
+            "canonical_title": "Bhu Bhu Bhujangam",
+            "approx_duration_sec": 325,
+            "versions": {
+                "telugu": {
+                    "title": "Bhu Bhu Bhujangam",
+                    "id": "x2A9m0Ye",
+                    "duration_sec": 325,
+                    "singers": "K. S. Chithra",
+                    "album": "Arundhati",
+                    "yt_id": "anI2wzn7cv8"
+                }
+            }
+        },
+        {
+            "slug": "kammukonna_chikatlona",
+            "canonical_title": "Kammukonna Chikatlona",
+            "approx_duration_sec": 468,
+            "versions": {
+                "telugu": {
+                    "title": "Kammukonna Chikatlona",
+                    "id": "dUalbs6Z",
+                    "duration_sec": 468,
+                    "singers": "Kailash Kher",
+                    "album": "Arundhati",
+                    "yt_id": "dBvPwgJOTQg"
+                }
+            }
+        },
+        {
+            "slug": "harivillulona_pranaanniposi",
+            "canonical_title": "Harivillulona Pranaanniposi",
+            "approx_duration_sec": 313,
+            "versions": {
+                "telugu": {
+                    "title": "Harivillulona Pranaanniposi",
+                    "id": "w_sz4OuF",
+                    "duration_sec": 313,
+                    "singers": "Karunya",
+                    "album": "Arundhati",
+                    "yt_id": "40fRlwoJ0yw"
+                }
+            }
+        },
+        {
+            "slug": "soul_of_arundhathi_instrumental",
+            "canonical_title": "Soul Of Arundhathi (Instrumental)",
+            "approx_duration_sec": 139,
+            "versions": {
+                "telugu": {
+                    "title": "Soul Of Arundhathi (Instrumental)",
+                    "id": "7_bNlXfG",
+                    "duration_sec": 139,
+                    "singers": "Koti",
+                    "album": "Arundhati",
+                    "yt_id": "eU_9poXGbck"
+                }
+            }
+        },
+        {
+            "slug": "agony_of_evil_instrumental",
+            "canonical_title": "Agony Of Evil (Instrumental)",
+            "approx_duration_sec": 155,
+            "versions": {
+                "telugu": {
+                    "title": "Agony Of Evil (Instrumental)",
+                    "id": "O7cUhWRc",
+                    "duration_sec": 155,
+                    "singers": "Koti",
+                    "album": "Arundhati",
+                    "yt_id": "QPEOklMws5E"
+                }
+            }
+        },
+        {
+            "slug": "the_believer_instrumental",
+            "canonical_title": "The Believer (Instrumental)",
+            "approx_duration_sec": 83,
+            "versions": {
+                "telugu": {
+                    "title": "The Believer (Instrumental)",
+                    "id": "NPFhM4z3",
+                    "duration_sec": 83,
+                    "singers": "Koti",
+                    "album": "Arundhati",
+                    "yt_id": "Sfu9GbCllmQ"
+                }
+            }
+        },
+        {
+            "slug": "enna_viradham",
+            "canonical_title": "Enna Viradham",
+            "approx_duration_sec": 119,
+            "versions": {
+                "tamil": {
+                    "title": "Enna Viradham",
+                    "id": "vc821n8J",
+                    "duration_sec": 119,
+                    "singers": "Kailash Kher",
+                    "album": "Arundhathee",
+                    "yt_id": "xXTs6y4ByVs"
+                }
+            }
+        },
+        {
+            "slug": "arundhathee_theme_music",
+            "canonical_title": "Arundhathee - Theme Music",
+            "approx_duration_sec": 269,
+            "versions": {
+                "tamil": {
+                    "title": "Arundhathee - Theme Music",
+                    "id": "opjt6FSu",
+                    "duration_sec": 269,
+                    "singers": "Koti",
+                    "album": "Arundhathee"
+                }
+            }
+        },
+        {
+            "slug": "kanni_penne",
+            "canonical_title": "Kanni Penne",
+            "approx_duration_sec": 195,
+            "versions": {
+                "tamil": {
+                    "title": "Kanni Penne",
+                    "id": "IzYSO6Dn",
+                    "duration_sec": 195,
+                    "singers": "Tippu, Saindhavi",
+                    "album": "Arundhathee",
+                    "yt_id": "UBwh89VuRbk"
+                }
+            }
+        },
+        {
+            "slug": "kannum_kaanaa",
+            "canonical_title": "Kannum Kaanaa",
+            "approx_duration_sec": 292,
+            "versions": {
+                "tamil": {
+                    "title": "Kannum Kaanaa",
+                    "id": "1OwfgKT7",
+                    "duration_sec": 292,
+                    "singers": "Kailash Kher",
+                    "album": "Arundhathee",
+                    "yt_id": "Dy68jT4XPcM"
+                }
+            }
+        },
+        {
+            "slug": "boomi_kodhikkum",
+            "canonical_title": "Boomi Kodhikkum",
+            "approx_duration_sec": 107,
+            "versions": {
+                "tamil": {
+                    "title": "Boomi Kodhikkum",
+                    "id": "lRXAFJtN",
+                    "duration_sec": 107,
+                    "singers": "Kalpana",
+                    "album": "Arundhathee"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/cct3pVAgWaZunDDnsJtBdh1v16S.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/xQ0mGlnlAt6wLWZc3rm6LGFPzwl.jpg",
+        "phone_covers_by_lang": {
+            "telugu": "https://image.tmdb.org/t/p/original/xQ0mGlnlAt6wLWZc3rm6LGFPzwl.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/6dBU4WtExG1BSepGIP543wdPoST.jpg"
+        }
+    }
 }

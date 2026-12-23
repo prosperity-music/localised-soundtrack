@@ -1,173 +1,184 @@
 {
-    "movie":  "Japan",
-    "movie_slug":  "japan",
-    "year":  2023,
-    "music_director":  "G. V. Prakash Kumar",
-    "languages":  [
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "touching_touching",
-                      "canonical_title":  "Touching Touching",
-                      "approx_duration_sec":  216,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Touching Touching",
-                                                     "id":  "DiM1bZlL",
-                                                     "duration_sec":  216,
-                                                     "singers":  "Karthi, Indravathi Chauhan",
-                                                     "album":  "Japan (Tamil)",
-                                                     "yt_id":  "pbqkd_peW1I"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Touching Touching",
-                                                      "id":  "1NRr5vUV",
-                                                      "duration_sec":  216,
-                                                      "singers":  "Karthi, Indravathi Chauhan",
-                                                      "album":  "Japan (Telugu)",
-                                                      "yt_id":  "nL3HToVlRQo"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "sottangalla",
-                      "canonical_title":  "Sottangalla",
-                      "approx_duration_sec":  247,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Sottangalla",
-                                                     "id":  "MG16DO5H",
-                                                     "duration_sec":  247,
-                                                     "singers":  "Sean Roldan",
-                                                     "album":  "Japan (Tamil)",
-                                                     "yt_id":  "tW2ho2v44CA"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Chakraallanti",
-                                                      "id":  "ZLHPQF9f",
-                                                      "duration_sec":  247,
-                                                      "singers":  "Haricharan",
-                                                      "album":  "Japan (Telugu)",
-                                                      "yt_id":  "IACMny5i32g"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "inba_inba",
-                      "canonical_title":  "Inba Inba",
-                      "approx_duration_sec":  263,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Inba Inba",
-                                                     "id":  "qHgNKxr2",
-                                                     "duration_sec":  263,
-                                                     "singers":  "Pradeep Kumar",
-                                                     "album":  "Japan (Tamil)",
-                                                     "yt_id":  "xrdo3lO_k8A"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Chuusaa Chuusaa",
-                                                      "id":  "dk4Jo4d_",
-                                                      "duration_sec":  263,
-                                                      "singers":  "Rahul Sipligunj",
-                                                      "album":  "Japan (Telugu)",
-                                                      "yt_id":  "C1MdbmkTb5g"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "manithan_enbavan_dheivamaagalam",
-                      "canonical_title":  "Manithan Enbavan Dheivamaagalam",
-                      "approx_duration_sec":  255,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Manithan Enbavan Dheivamaagalam",
-                                                     "id":  "fDRwcC6V",
-                                                     "duration_sec":  255,
-                                                     "singers":  "G.V. Prakash Kumar",
-                                                     "album":  "Japan (Tamil)",
-                                                     "yt_id":  "HssGcG7DnYE"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Maarppu Chendhadam",
-                                                      "id":  "t34yVQjC",
-                                                      "duration_sec":  255,
-                                                      "singers":  "Krishna Tejasvi",
-                                                      "album":  "Japan (Telugu)",
-                                                      "yt_id":  "pH8qU4tCwjw"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "armenian",
-                      "canonical_title":  "Armenian",
-                      "approx_duration_sec":  66,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Armenian",
-                                                     "id":  "iYMkTIBd",
-                                                     "duration_sec":  66,
-                                                     "singers":  "Santosh Hariharan",
-                                                     "album":  "Japan (Tamil)",
-                                                     "yt_id":  "M8wvSd7BYP0"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Armanian",
-                                                      "id":  "TTPIua1P",
-                                                      "duration_sec":  66,
-                                                      "singers":  "Santosh Hariharan",
-                                                      "album":  "Japan (Telugu)",
-                                                      "yt_id":  "NbdmmVew3Yw"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "vaanga_vaada",
-                      "canonical_title":  "Vaanga Vaada",
-                      "approx_duration_sec":  159,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Vaanga Vaada",
-                                                     "id":  "fwLBgsMF",
-                                                     "duration_sec":  159,
-                                                     "singers":  "Dinesh Rajendran",
-                                                     "album":  "Japan (Tamil)",
-                                                     "yt_id":  "gPft7a1GPEE"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Raa Raaa Raa Vinu Veedi Kathey",
-                                                      "id":  "EVWKRHUb",
-                                                      "duration_sec":  159,
-                                                      "singers":  "Pranav Chaganty",
-                                                      "album":  "Japan (Telugu)",
-                                                      "yt_id":  "QJRQ87cNK0s"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "anbile",
-                      "canonical_title":  "Anbile",
-                      "approx_duration_sec":  289,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Anbile",
-                                                     "id":  "T3crOpnA",
-                                                     "duration_sec":  289,
-                                                     "singers":  "G.V. Prakash Kumar",
-                                                     "album":  "Japan (Tamil)",
-                                                     "yt_id":  "jOBcJBsmmCw"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Prematho",
-                                                      "id":  "SSIPlRw2",
-                                                      "duration_sec":  289,
-                                                      "singers":  "PVNS Rohit",
-                                                      "album":  "Japan (Telugu)",
-                                                      "yt_id":  "9ny_-YAcYso"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Japan",
+    "movie_slug": "japan",
+    "year": 2023,
+    "music_director": "G. V. Prakash Kumar",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "touching_touching",
+            "canonical_title": "Touching Touching",
+            "approx_duration_sec": 216,
+            "versions": {
+                "tamil": {
+                    "title": "Touching Touching",
+                    "id": "DiM1bZlL",
+                    "duration_sec": 216,
+                    "singers": "Karthi, Indravathi Chauhan",
+                    "album": "Japan (Tamil)",
+                    "yt_id": "pbqkd_peW1I"
+                },
+                "telugu": {
+                    "title": "Touching Touching",
+                    "id": "1NRr5vUV",
+                    "duration_sec": 216,
+                    "singers": "Karthi, Indravathi Chauhan",
+                    "album": "Japan (Telugu)",
+                    "yt_id": "nL3HToVlRQo"
+                }
+            }
+        },
+        {
+            "slug": "sottangalla",
+            "canonical_title": "Sottangalla",
+            "approx_duration_sec": 247,
+            "versions": {
+                "tamil": {
+                    "title": "Sottangalla",
+                    "id": "MG16DO5H",
+                    "duration_sec": 247,
+                    "singers": "Sean Roldan",
+                    "album": "Japan (Tamil)",
+                    "yt_id": "tW2ho2v44CA"
+                },
+                "telugu": {
+                    "title": "Chakraallanti",
+                    "id": "ZLHPQF9f",
+                    "duration_sec": 247,
+                    "singers": "Haricharan",
+                    "album": "Japan (Telugu)",
+                    "yt_id": "IACMny5i32g"
+                }
+            }
+        },
+        {
+            "slug": "inba_inba",
+            "canonical_title": "Inba Inba",
+            "approx_duration_sec": 263,
+            "versions": {
+                "tamil": {
+                    "title": "Inba Inba",
+                    "id": "qHgNKxr2",
+                    "duration_sec": 263,
+                    "singers": "Pradeep Kumar",
+                    "album": "Japan (Tamil)",
+                    "yt_id": "xrdo3lO_k8A"
+                },
+                "telugu": {
+                    "title": "Chuusaa Chuusaa",
+                    "id": "dk4Jo4d_",
+                    "duration_sec": 263,
+                    "singers": "Rahul Sipligunj",
+                    "album": "Japan (Telugu)",
+                    "yt_id": "C1MdbmkTb5g"
+                }
+            }
+        },
+        {
+            "slug": "manithan_enbavan_dheivamaagalam",
+            "canonical_title": "Manithan Enbavan Dheivamaagalam",
+            "approx_duration_sec": 255,
+            "versions": {
+                "tamil": {
+                    "title": "Manithan Enbavan Dheivamaagalam",
+                    "id": "fDRwcC6V",
+                    "duration_sec": 255,
+                    "singers": "G.V. Prakash Kumar",
+                    "album": "Japan (Tamil)",
+                    "yt_id": "HssGcG7DnYE"
+                },
+                "telugu": {
+                    "title": "Maarppu Chendhadam",
+                    "id": "t34yVQjC",
+                    "duration_sec": 255,
+                    "singers": "Krishna Tejasvi",
+                    "album": "Japan (Telugu)",
+                    "yt_id": "pH8qU4tCwjw"
+                }
+            }
+        },
+        {
+            "slug": "armenian",
+            "canonical_title": "Armenian",
+            "approx_duration_sec": 66,
+            "versions": {
+                "tamil": {
+                    "title": "Armenian",
+                    "id": "iYMkTIBd",
+                    "duration_sec": 66,
+                    "singers": "Santosh Hariharan",
+                    "album": "Japan (Tamil)",
+                    "yt_id": "M8wvSd7BYP0"
+                },
+                "telugu": {
+                    "title": "Armanian",
+                    "id": "TTPIua1P",
+                    "duration_sec": 66,
+                    "singers": "Santosh Hariharan",
+                    "album": "Japan (Telugu)",
+                    "yt_id": "NbdmmVew3Yw"
+                }
+            }
+        },
+        {
+            "slug": "vaanga_vaada",
+            "canonical_title": "Vaanga Vaada",
+            "approx_duration_sec": 159,
+            "versions": {
+                "tamil": {
+                    "title": "Vaanga Vaada",
+                    "id": "fwLBgsMF",
+                    "duration_sec": 159,
+                    "singers": "Dinesh Rajendran",
+                    "album": "Japan (Tamil)",
+                    "yt_id": "gPft7a1GPEE"
+                },
+                "telugu": {
+                    "title": "Raa Raaa Raa Vinu Veedi Kathey",
+                    "id": "EVWKRHUb",
+                    "duration_sec": 159,
+                    "singers": "Pranav Chaganty",
+                    "album": "Japan (Telugu)",
+                    "yt_id": "QJRQ87cNK0s"
+                }
+            }
+        },
+        {
+            "slug": "anbile",
+            "canonical_title": "Anbile",
+            "approx_duration_sec": 289,
+            "versions": {
+                "tamil": {
+                    "title": "Anbile",
+                    "id": "T3crOpnA",
+                    "duration_sec": 289,
+                    "singers": "G.V. Prakash Kumar",
+                    "album": "Japan (Tamil)",
+                    "yt_id": "jOBcJBsmmCw"
+                },
+                "telugu": {
+                    "title": "Prematho",
+                    "id": "SSIPlRw2",
+                    "duration_sec": 289,
+                    "singers": "PVNS Rohit",
+                    "album": "Japan (Telugu)",
+                    "yt_id": "9ny_-YAcYso"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/nLcjVrHPtvMLQn2auQTmeVvnRyl.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/7GbZyYOVCJB8Zo9mG9lXajzx7xp.jpg",
+        "phone_covers_by_lang": {
+            "telugu": "https://image.tmdb.org/t/p/original/zutuCUyBWISCfY4WTlMYYm45fKG.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/7GbZyYOVCJB8Zo9mG9lXajzx7xp.jpg",
+            "malayalam": "https://image.tmdb.org/t/p/original/o1sypjeBAVAcdNCLc6VyTLv6vLj.jpg",
+            "kannada": "https://image.tmdb.org/t/p/original/rDQ86yx9ukihvMhC9kER6xeGDaF.jpg"
+        }
+    }
 }

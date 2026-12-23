@@ -1,157 +1,166 @@
 {
-    "movie":  "Anniyan (Aparichit)",
-    "movie_slug":  "anniyan",
-    "year":  2005,
-    "music_director":  "Harris Jayaraj",
-    "languages":  [
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "kumari",
-                      "canonical_title":  "Kumari",
-                      "approx_duration_sec":  359,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kumari",
-                                                     "id":  "GuA29Jop",
-                                                     "duration_sec":  359,
-                                                     "singers":  "Shankar Mahadevan, Harini, Harris Jayaraj",
-                                                     "album":  "Anniyan",
-                                                     "yt_id":  "y7zgUDkJ9wo"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "O Sukumari",
-                                                      "id":  "AqkPQlAM",
-                                                      "duration_sec":  356,
-                                                      "singers":  "Harris Jayaraj, Shankar Mahadevan, Harini",
-                                                      "album":  "Aparichithudu",
-                                                      "yt_id":  "nZTnCohGaVg"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kadhal_yaanai",
-                      "canonical_title":  "Kadhal Yaanai",
-                      "approx_duration_sec":  345,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kadhal Yaanai",
-                                                     "id":  "4K_D8VmW",
-                                                     "duration_sec":  345,
-                                                     "singers":  "Harini, Harris Jayaraj, Shankar Mahadevan, Na.Muthukumar",
-                                                     "album":  "Anniyan",
-                                                     "yt_id":  "XchnFp8KAK4"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Love Elephantla",
-                                                      "id":  "pTAOt0MG",
-                                                      "duration_sec":  347,
-                                                      "singers":  "Harris Jayaraj, Tippu, G.V. Prakash Kumar, Nakkhul",
-                                                      "album":  "Aparichithudu",
-                                                      "yt_id":  "hlYnscmkJo0"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kannum_kannum",
-                      "canonical_title":  "Kannum Kannum",
-                      "approx_duration_sec":  325,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kannum Kannum",
-                                                     "id":  "hclx6bEq",
-                                                     "duration_sec":  325,
-                                                     "singers":  "Leslee Lewis, Harris Jayaraj, Andrea Jeremiah, Vasundhara Das, Kabilan",
-                                                     "album":  "Anniyan",
-                                                     "yt_id":  "bgQDxOpEFR4"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Naaku Neeku",
-                                                      "id":  "K-PiwBla",
-                                                      "duration_sec":  326,
-                                                      "singers":  "Harris Jayaraj, Kunal Ganjawala, Vasundhara Das",
-                                                      "album":  "Aparichithudu",
-                                                      "yt_id":  "UwfMgk6fEZs"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "stranger_in_black_theme",
-                      "canonical_title":  "Stranger In Black - Theme",
-                      "approx_duration_sec":  166,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Stranger In Black - Theme",
-                                                     "id":  "Sx9XU7M5",
-                                                     "duration_sec":  166,
-                                                     "singers":  "Chennaichorale, Harris Jayaraj, Sunitha Sarathy, Vairamuthu",
-                                                     "album":  "Anniyan",
-                                                     "yt_id":  "XBwtzMcVCGY"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Stranger In Black (Theme)",
-                                                      "id":  "QuCpPdFA",
-                                                      "duration_sec":  165,
-                                                      "singers":  "Harris Jayaraj, Sunitha Sarathy, Chennai Chorel",
-                                                      "album":  "Aparichithudu",
-                                                      "yt_id":  "XBwtzMcVCGY"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "iyengaaru_veetu",
-                      "canonical_title":  "Iyengaaru Veetu",
-                      "approx_duration_sec":  367,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Iyengaaru Veetu",
-                                                     "id":  "oc2nazO9",
-                                                     "duration_sec":  367,
-                                                     "singers":  "Hariharan, Harini, Harris Jayaraj, Vairamuthu",
-                                                     "album":  "Anniyan",
-                                                     "yt_id":  "1ep2YY56fuw"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "andangakka",
-                      "canonical_title":  "Andangakka",
-                      "approx_duration_sec":  336,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Andangakka",
-                                                     "id":  "oJYYm9dx",
-                                                     "duration_sec":  336,
-                                                     "singers":  "Harris Jayaraj, Jessie Gift, Kay Kay, Saindhavi, Vairamuthu, Shreya Ghoshal",
-                                                     "album":  "Anniyan",
-                                                     "yt_id":  "MfRLVlUjlC8"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kondakaki",
-                                                      "id":  "I5SpQ30O",
-                                                      "duration_sec":  337,
-                                                      "singers":  "Harris Jayaraj, KK, Sujatha Mohan, Jessi Gift",
-                                                      "album":  "Aparichithudu",
-                                                      "yt_id":  "AQ5pyBoKdg0"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "jiyyangari",
-                      "canonical_title":  "Jiyyangari",
-                      "approx_duration_sec":  375,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Jiyyangari",
-                                                      "id":  "IAwQtb5v",
-                                                      "duration_sec":  375,
-                                                      "singers":  "Harris Jayaraj, Harini, K.J. Yesudas",
-                                                      "album":  "Aparichithudu",
-                                                      "yt_id":  "OQo77O_qQrg"
-                                                  }
-                                   }
-                  }
-              ]
+    "movie": "Anniyan (Aparichit)",
+    "movie_slug": "anniyan",
+    "year": 2005,
+    "music_director": "Harris Jayaraj",
+    "languages": [
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "kumari",
+            "canonical_title": "Kumari",
+            "approx_duration_sec": 359,
+            "versions": {
+                "tamil": {
+                    "title": "Kumari",
+                    "id": "GuA29Jop",
+                    "duration_sec": 359,
+                    "singers": "Shankar Mahadevan, Harini, Harris Jayaraj",
+                    "album": "Anniyan",
+                    "yt_id": "y7zgUDkJ9wo"
+                },
+                "telugu": {
+                    "title": "O Sukumari",
+                    "id": "AqkPQlAM",
+                    "duration_sec": 356,
+                    "singers": "Harris Jayaraj, Shankar Mahadevan, Harini",
+                    "album": "Aparichithudu",
+                    "yt_id": "nZTnCohGaVg"
+                }
+            }
+        },
+        {
+            "slug": "kadhal_yaanai",
+            "canonical_title": "Kadhal Yaanai",
+            "approx_duration_sec": 345,
+            "versions": {
+                "tamil": {
+                    "title": "Kadhal Yaanai",
+                    "id": "4K_D8VmW",
+                    "duration_sec": 345,
+                    "singers": "Harini, Harris Jayaraj, Shankar Mahadevan, Na.Muthukumar",
+                    "album": "Anniyan",
+                    "yt_id": "XchnFp8KAK4"
+                },
+                "telugu": {
+                    "title": "Love Elephantla",
+                    "id": "pTAOt0MG",
+                    "duration_sec": 347,
+                    "singers": "Harris Jayaraj, Tippu, G.V. Prakash Kumar, Nakkhul",
+                    "album": "Aparichithudu",
+                    "yt_id": "hlYnscmkJo0"
+                }
+            }
+        },
+        {
+            "slug": "kannum_kannum",
+            "canonical_title": "Kannum Kannum",
+            "approx_duration_sec": 325,
+            "versions": {
+                "tamil": {
+                    "title": "Kannum Kannum",
+                    "id": "hclx6bEq",
+                    "duration_sec": 325,
+                    "singers": "Leslee Lewis, Harris Jayaraj, Andrea Jeremiah, Vasundhara Das, Kabilan",
+                    "album": "Anniyan",
+                    "yt_id": "bgQDxOpEFR4"
+                },
+                "telugu": {
+                    "title": "Naaku Neeku",
+                    "id": "K-PiwBla",
+                    "duration_sec": 326,
+                    "singers": "Harris Jayaraj, Kunal Ganjawala, Vasundhara Das",
+                    "album": "Aparichithudu",
+                    "yt_id": "UwfMgk6fEZs"
+                }
+            }
+        },
+        {
+            "slug": "stranger_in_black_theme",
+            "canonical_title": "Stranger In Black - Theme",
+            "approx_duration_sec": 166,
+            "versions": {
+                "tamil": {
+                    "title": "Stranger In Black - Theme",
+                    "id": "Sx9XU7M5",
+                    "duration_sec": 166,
+                    "singers": "Chennaichorale, Harris Jayaraj, Sunitha Sarathy, Vairamuthu",
+                    "album": "Anniyan",
+                    "yt_id": "XBwtzMcVCGY"
+                },
+                "telugu": {
+                    "title": "Stranger In Black (Theme)",
+                    "id": "QuCpPdFA",
+                    "duration_sec": 165,
+                    "singers": "Harris Jayaraj, Sunitha Sarathy, Chennai Chorel",
+                    "album": "Aparichithudu",
+                    "yt_id": "XBwtzMcVCGY"
+                }
+            }
+        },
+        {
+            "slug": "iyengaaru_veetu",
+            "canonical_title": "Iyengaaru Veetu",
+            "approx_duration_sec": 367,
+            "versions": {
+                "tamil": {
+                    "title": "Iyengaaru Veetu",
+                    "id": "oc2nazO9",
+                    "duration_sec": 367,
+                    "singers": "Hariharan, Harini, Harris Jayaraj, Vairamuthu",
+                    "album": "Anniyan",
+                    "yt_id": "1ep2YY56fuw"
+                }
+            }
+        },
+        {
+            "slug": "andangakka",
+            "canonical_title": "Andangakka",
+            "approx_duration_sec": 336,
+            "versions": {
+                "tamil": {
+                    "title": "Andangakka",
+                    "id": "oJYYm9dx",
+                    "duration_sec": 336,
+                    "singers": "Harris Jayaraj, Jessie Gift, Kay Kay, Saindhavi, Vairamuthu, Shreya Ghoshal",
+                    "album": "Anniyan",
+                    "yt_id": "MfRLVlUjlC8"
+                },
+                "telugu": {
+                    "title": "Kondakaki",
+                    "id": "I5SpQ30O",
+                    "duration_sec": 337,
+                    "singers": "Harris Jayaraj, KK, Sujatha Mohan, Jessi Gift",
+                    "album": "Aparichithudu",
+                    "yt_id": "AQ5pyBoKdg0"
+                }
+            }
+        },
+        {
+            "slug": "jiyyangari",
+            "canonical_title": "Jiyyangari",
+            "approx_duration_sec": 375,
+            "versions": {
+                "telugu": {
+                    "title": "Jiyyangari",
+                    "id": "IAwQtb5v",
+                    "duration_sec": 375,
+                    "singers": "Harris Jayaraj, Harini, K.J. Yesudas",
+                    "album": "Aparichithudu",
+                    "yt_id": "OQo77O_qQrg"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/ed4iq5kHCDnrsvCaXDItZGEUV6f.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/j1ZsqMCbcr49Oe9LEBinMJ6ocZz.jpg",
+        "phone_covers_by_lang": {
+            "tamil": "https://image.tmdb.org/t/p/original/j1ZsqMCbcr49Oe9LEBinMJ6ocZz.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/4igNUdBCVjxJ6G37sBCIldXIXiK.jpg"
+        }
+    }
 }

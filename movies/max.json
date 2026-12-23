@@ -1,479 +1,484 @@
-﻿{
-    "movie":  "Max",
-    "movie_slug":  "max",
-    "year":  2025,
-    "music_director":  "B. Ajaneesh Loknath",
-    "languages":  [
-                      "kannada",
-                      "tamil"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "maximum_mass",
-                      "canonical_title":  "Maximum Mass",
-                      "approx_duration_sec":  144,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Maximum Mass",
-                                                       "id":  "2BNA2A_k",
-                                                       "duration_sec":  144,
-                                                       "singers":  "MC Bijju, Anup Bhandari, B. Ajaneesh Loknath, Chethan Gandharva",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "fgbZGDjzXUc"
-                                                   },
-                                       "tamil":  {
-                                                     "title":  "Maximum Mass",
-                                                     "id":  "GxmAPVLx",
-                                                     "duration_sec":  144,
-                                                     "singers":  "Vijay Kartikeyaa, B. Ajaneesh Loknath, Deepak Blue",
-                                                     "album":  "Max (Tamil)",
-                                                     "yt_id":  "ibfjcOg9ynQ"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "lion_s_roar",
-                      "canonical_title":  "Lion\u0027s Roar",
-                      "approx_duration_sec":  146,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Lion\u0027s Roar",
-                                                       "id":  "-zfC5LiF",
-                                                       "duration_sec":  146,
-                                                       "singers":  "Anup Bhandari, B. Ajaneesh Loknath, Vijay Prakash",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "1Dd2nQcvi74"
-                                                   },
-                                       "tamil":  {
-                                                     "title":  "Lion\u0027s Roar",
-                                                     "id":  "t99lLCdU",
-                                                     "duration_sec":  144,
-                                                     "singers":  "Vijay Kartikeyaa, B. Ajaneesh Loknath, Vijay Prakash",
-                                                     "album":  "Max (Tamil)",
-                                                     "yt_id":  "1KNYjiLuMmc"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "hot_tu_mamma",
-                      "canonical_title":  "Hot\u0027tu Mamma",
-                      "approx_duration_sec":  183,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Hot\u0027tu Mamma",
-                                                       "id":  "sdX3iYeD",
-                                                       "duration_sec":  183,
-                                                       "singers":  "Anup Bhandari, B. Ajaneesh Loknath, Nakash Aziz, Aishwarya Rangarajan",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "nERc9p9hG88"
-                                                   },
-                                       "tamil":  {
-                                                     "title":  "Hot\u0027tu Mamma",
-                                                     "id":  "ejv0GwoQ",
-                                                     "duration_sec":  183,
-                                                     "singers":  "Vijay Kartikeyaa, B. Ajaneesh Loknath, Aniruddha Sastry, Aishwarya Rangarajan",
-                                                     "album":  "Max (Tamil)",
-                                                     "yt_id":  "GeZmHU1vAUk"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "the_hunter_song",
-                      "canonical_title":  "The Hunter Song",
-                      "approx_duration_sec":  132,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "The Hunter Song",
-                                                       "id":  "TK0JQUun",
-                                                       "duration_sec":  132,
-                                                       "singers":  "Nagarjun Sharma, B. Ajaneesh Loknath, Aniruddha Sastry",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "RJfCrYmA_HE"
-                                                   },
-                                       "tamil":  {
-                                                     "title":  "The Hunter Song",
-                                                     "id":  "V11cKNpB",
-                                                     "duration_sec":  133,
-                                                     "singers":  "Amogh Balaji, Vijay Kartikeyaa, B. Ajaneesh Loknath, Raja Ravi Varma",
-                                                     "album":  "Max (Tamil)",
-                                                     "yt_id":  "AUMAgbk6phU"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "aka_max",
-                      "canonical_title":  "Aka Max",
-                      "approx_duration_sec":  103,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Aka Max",
-                                                       "id":  "MBI7MybH",
-                                                       "duration_sec":  103,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "Jk3PQ0YFlq8"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "brawl_of_halfwit",
-                      "canonical_title":  "Brawl Of Halfwit",
-                      "approx_duration_sec":  42,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Brawl Of Halfwit",
-                                                       "id":  "IPEjyYWW",
-                                                       "duration_sec":  42,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "14SmKLggdec"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "gani_s_theme",
-                      "canonical_title":  "Gani\u0027s Theme",
-                      "approx_duration_sec":  46,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Gani\u0027s Theme",
-                                                       "id":  "oZ2Z_9pw",
-                                                       "duration_sec":  46,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "wcGbhg-13c8"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "hunter_theme",
-                      "canonical_title":  "Hunter Theme",
-                      "approx_duration_sec":  88,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Hunter Theme",
-                                                       "id":  "NrPdcI5Y",
-                                                       "duration_sec":  88,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "BdnmKb6-r50"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "instinct_of_max",
-                      "canonical_title":  "Instinct Of Max",
-                      "approx_duration_sec":  92,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Instinct Of Max",
-                                                       "id":  "PxMfnR0K",
-                                                       "duration_sec":  92,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "rKh1AVI1_08"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "max_intro",
-                      "canonical_title":  "Max Intro",
-                      "approx_duration_sec":  86,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Max Intro",
-                                                       "id":  "Wk0oefg7",
-                                                       "duration_sec":  86,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "YmRViO-iw48"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "max_massacre",
-                      "canonical_title":  "Max Massacre",
-                      "approx_duration_sec":  54,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Max Massacre",
-                                                       "id":  "PMMYbDh6",
-                                                       "duration_sec":  54,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "gUvinbQuxlI"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "max_on_duty",
-                      "canonical_title":  "Max On Duty",
-                      "approx_duration_sec":  40,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Max On Duty",
-                                                       "id":  "xZEEoGuS",
-                                                       "duration_sec":  40,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "qp2dwStFHSQ"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "max_on_hunt",
-                      "canonical_title":  "Max On Hunt",
-                      "approx_duration_sec":  57,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Max On Hunt",
-                                                       "id":  "EspmIwXG",
-                                                       "duration_sec":  57,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "Rq9rynvnVjo"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "max_plan",
-                      "canonical_title":  "Max Plan",
-                      "approx_duration_sec":  120,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Max Plan",
-                                                       "id":  "tV_O-fQZ",
-                                                       "duration_sec":  120,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "91I0kSDev6M"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "max_search",
-                      "canonical_title":  "Max Search",
-                      "approx_duration_sec":  93,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Max Search",
-                                                       "id":  "jY2Y3L3D",
-                                                       "duration_sec":  93,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "9oGD3v3sFM8"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "max_title_track",
-                      "canonical_title":  "Max Title Track",
-                      "approx_duration_sec":  119,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Max Title Track",
-                                                       "id":  "oyz-P-7a",
-                                                       "duration_sec":  119,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "OnXo22vqERI"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "maximum_destruction",
-                      "canonical_title":  "Maximum Destruction",
-                      "approx_duration_sec":  187,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Maximum Destruction",
-                                                       "id":  "kOES_uxe",
-                                                       "duration_sec":  187,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "rmV4JcZaZw8"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "maximum_madness",
-                      "canonical_title":  "Maximum Madness",
-                      "approx_duration_sec":  144,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Maximum Madness",
-                                                       "id":  "9vB8HXUe",
-                                                       "duration_sec":  144,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "rofbt6_sti4"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "narasimha_s_theme",
-                      "canonical_title":  "Narasimha\u0027s Theme",
-                      "approx_duration_sec":  47,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Narasimha\u0027s Theme",
-                                                       "id":  "uTVYL-SK",
-                                                       "duration_sec":  47,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "6-0vIsQTwQY"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "ravanan_s_confession",
-                      "canonical_title":  "Ravanan\u0027s Confession",
-                      "approx_duration_sec":  77,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Ravanan\u0027s Confession",
-                                                       "id":  "gZoDoqHp",
-                                                       "duration_sec":  77,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "-XGINGlmcFg"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "roopa_s_theme",
-                      "canonical_title":  "Roopa\u0027s Theme",
-                      "approx_duration_sec":  46,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Roopa\u0027s Theme",
-                                                       "id":  "aBsZR8-g",
-                                                       "duration_sec":  46,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "g1TQ0TJOPlY"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "the_child_s_wish",
-                      "canonical_title":  "The Child\u0027s Wish",
-                      "approx_duration_sec":  46,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "The Child\u0027s Wish",
-                                                       "id":  "bKeowsPc",
-                                                       "duration_sec":  46,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "zYJHU-yCnic"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "the_intruders",
-                      "canonical_title":  "The Intruders",
-                      "approx_duration_sec":  65,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "The Intruders",
-                                                       "id":  "uf-uQRPS",
-                                                       "duration_sec":  65,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "CKHxbanM8lQ"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "the_lurdhe_story",
-                      "canonical_title":  "The Lurdhe Story",
-                      "approx_duration_sec":  46,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "The Lurdhe Story",
-                                                       "id":  "Sl5qBuK4",
-                                                       "duration_sec":  46,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "qU9RW5FPcWo"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "the_max_tandava",
-                      "canonical_title":  "The Max Tandava",
-                      "approx_duration_sec":  112,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "The Max Tandava",
-                                                       "id":  "cdgZBkXf",
-                                                       "duration_sec":  112,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "C3KpvI1csr8"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "the_missing_case",
-                      "canonical_title":  "The Missing Case",
-                      "approx_duration_sec":  42,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "The Missing Case",
-                                                       "id":  "ONE_bVb0",
-                                                       "duration_sec":  42,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "BGA4Tnf9fkI"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "the_savior",
-                      "canonical_title":  "The Savior",
-                      "approx_duration_sec":  68,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "The Savior",
-                                                       "id":  "TkeqiWw2",
-                                                       "duration_sec":  68,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "94AvgVZFPU4"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "truth_triumph_s",
-                      "canonical_title":  "Truth Triumph\u0027s",
-                      "approx_duration_sec":  56,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Truth Triumph\u0027s",
-                                                       "id":  "-z7DjnIc",
-                                                       "duration_sec":  56,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "B1cR4wl0xBc"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "warrior_s_return",
-                      "canonical_title":  "Warrior\u0027s Return",
-                      "approx_duration_sec":  57,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Warrior\u0027s Return",
-                                                       "id":  "30q5nkfQ",
-                                                       "duration_sec":  57,
-                                                       "singers":  "B. Ajaneesh Loknath",
-                                                       "album":  "Max (Kannada)",
-                                                       "yt_id":  "tVmQ9Uh4yzw"
-                                                   }
-                                   }
-                  }
-              ]
+{
+    "movie": "Max",
+    "movie_slug": "max",
+    "year": 2025,
+    "music_director": "B. Ajaneesh Loknath",
+    "languages": [
+        "kannada",
+        "tamil"
+    ],
+    "songs": [
+        {
+            "slug": "maximum_mass",
+            "canonical_title": "Maximum Mass",
+            "approx_duration_sec": 144,
+            "versions": {
+                "kannada": {
+                    "title": "Maximum Mass",
+                    "id": "2BNA2A_k",
+                    "duration_sec": 144,
+                    "singers": "MC Bijju, Anup Bhandari, B. Ajaneesh Loknath, Chethan Gandharva",
+                    "album": "Max (Kannada)",
+                    "yt_id": "fgbZGDjzXUc"
+                },
+                "tamil": {
+                    "title": "Maximum Mass",
+                    "id": "GxmAPVLx",
+                    "duration_sec": 144,
+                    "singers": "Vijay Kartikeyaa, B. Ajaneesh Loknath, Deepak Blue",
+                    "album": "Max (Tamil)",
+                    "yt_id": "ibfjcOg9ynQ"
+                }
+            }
+        },
+        {
+            "slug": "lion_s_roar",
+            "canonical_title": "Lion's Roar",
+            "approx_duration_sec": 146,
+            "versions": {
+                "kannada": {
+                    "title": "Lion's Roar",
+                    "id": "-zfC5LiF",
+                    "duration_sec": 146,
+                    "singers": "Anup Bhandari, B. Ajaneesh Loknath, Vijay Prakash",
+                    "album": "Max (Kannada)",
+                    "yt_id": "1Dd2nQcvi74"
+                },
+                "tamil": {
+                    "title": "Lion's Roar",
+                    "id": "t99lLCdU",
+                    "duration_sec": 144,
+                    "singers": "Vijay Kartikeyaa, B. Ajaneesh Loknath, Vijay Prakash",
+                    "album": "Max (Tamil)",
+                    "yt_id": "1KNYjiLuMmc"
+                }
+            }
+        },
+        {
+            "slug": "hot_tu_mamma",
+            "canonical_title": "Hot'tu Mamma",
+            "approx_duration_sec": 183,
+            "versions": {
+                "kannada": {
+                    "title": "Hot'tu Mamma",
+                    "id": "sdX3iYeD",
+                    "duration_sec": 183,
+                    "singers": "Anup Bhandari, B. Ajaneesh Loknath, Nakash Aziz, Aishwarya Rangarajan",
+                    "album": "Max (Kannada)",
+                    "yt_id": "nERc9p9hG88"
+                },
+                "tamil": {
+                    "title": "Hot'tu Mamma",
+                    "id": "ejv0GwoQ",
+                    "duration_sec": 183,
+                    "singers": "Vijay Kartikeyaa, B. Ajaneesh Loknath, Aniruddha Sastry, Aishwarya Rangarajan",
+                    "album": "Max (Tamil)",
+                    "yt_id": "GeZmHU1vAUk"
+                }
+            }
+        },
+        {
+            "slug": "the_hunter_song",
+            "canonical_title": "The Hunter Song",
+            "approx_duration_sec": 132,
+            "versions": {
+                "kannada": {
+                    "title": "The Hunter Song",
+                    "id": "TK0JQUun",
+                    "duration_sec": 132,
+                    "singers": "Nagarjun Sharma, B. Ajaneesh Loknath, Aniruddha Sastry",
+                    "album": "Max (Kannada)",
+                    "yt_id": "RJfCrYmA_HE"
+                },
+                "tamil": {
+                    "title": "The Hunter Song",
+                    "id": "V11cKNpB",
+                    "duration_sec": 133,
+                    "singers": "Amogh Balaji, Vijay Kartikeyaa, B. Ajaneesh Loknath, Raja Ravi Varma",
+                    "album": "Max (Tamil)",
+                    "yt_id": "AUMAgbk6phU"
+                }
+            }
+        },
+        {
+            "slug": "aka_max",
+            "canonical_title": "Aka Max",
+            "approx_duration_sec": 103,
+            "versions": {
+                "kannada": {
+                    "title": "Aka Max",
+                    "id": "MBI7MybH",
+                    "duration_sec": 103,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "Jk3PQ0YFlq8"
+                }
+            }
+        },
+        {
+            "slug": "brawl_of_halfwit",
+            "canonical_title": "Brawl Of Halfwit",
+            "approx_duration_sec": 42,
+            "versions": {
+                "kannada": {
+                    "title": "Brawl Of Halfwit",
+                    "id": "IPEjyYWW",
+                    "duration_sec": 42,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "14SmKLggdec"
+                }
+            }
+        },
+        {
+            "slug": "gani_s_theme",
+            "canonical_title": "Gani's Theme",
+            "approx_duration_sec": 46,
+            "versions": {
+                "kannada": {
+                    "title": "Gani's Theme",
+                    "id": "oZ2Z_9pw",
+                    "duration_sec": 46,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "wcGbhg-13c8"
+                }
+            }
+        },
+        {
+            "slug": "hunter_theme",
+            "canonical_title": "Hunter Theme",
+            "approx_duration_sec": 88,
+            "versions": {
+                "kannada": {
+                    "title": "Hunter Theme",
+                    "id": "NrPdcI5Y",
+                    "duration_sec": 88,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "BdnmKb6-r50"
+                }
+            }
+        },
+        {
+            "slug": "instinct_of_max",
+            "canonical_title": "Instinct Of Max",
+            "approx_duration_sec": 92,
+            "versions": {
+                "kannada": {
+                    "title": "Instinct Of Max",
+                    "id": "PxMfnR0K",
+                    "duration_sec": 92,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "rKh1AVI1_08"
+                }
+            }
+        },
+        {
+            "slug": "max_intro",
+            "canonical_title": "Max Intro",
+            "approx_duration_sec": 86,
+            "versions": {
+                "kannada": {
+                    "title": "Max Intro",
+                    "id": "Wk0oefg7",
+                    "duration_sec": 86,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "YmRViO-iw48"
+                }
+            }
+        },
+        {
+            "slug": "max_massacre",
+            "canonical_title": "Max Massacre",
+            "approx_duration_sec": 54,
+            "versions": {
+                "kannada": {
+                    "title": "Max Massacre",
+                    "id": "PMMYbDh6",
+                    "duration_sec": 54,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "gUvinbQuxlI"
+                }
+            }
+        },
+        {
+            "slug": "max_on_duty",
+            "canonical_title": "Max On Duty",
+            "approx_duration_sec": 40,
+            "versions": {
+                "kannada": {
+                    "title": "Max On Duty",
+                    "id": "xZEEoGuS",
+                    "duration_sec": 40,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "qp2dwStFHSQ"
+                }
+            }
+        },
+        {
+            "slug": "max_on_hunt",
+            "canonical_title": "Max On Hunt",
+            "approx_duration_sec": 57,
+            "versions": {
+                "kannada": {
+                    "title": "Max On Hunt",
+                    "id": "EspmIwXG",
+                    "duration_sec": 57,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "Rq9rynvnVjo"
+                }
+            }
+        },
+        {
+            "slug": "max_plan",
+            "canonical_title": "Max Plan",
+            "approx_duration_sec": 120,
+            "versions": {
+                "kannada": {
+                    "title": "Max Plan",
+                    "id": "tV_O-fQZ",
+                    "duration_sec": 120,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "91I0kSDev6M"
+                }
+            }
+        },
+        {
+            "slug": "max_search",
+            "canonical_title": "Max Search",
+            "approx_duration_sec": 93,
+            "versions": {
+                "kannada": {
+                    "title": "Max Search",
+                    "id": "jY2Y3L3D",
+                    "duration_sec": 93,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "9oGD3v3sFM8"
+                }
+            }
+        },
+        {
+            "slug": "max_title_track",
+            "canonical_title": "Max Title Track",
+            "approx_duration_sec": 119,
+            "versions": {
+                "kannada": {
+                    "title": "Max Title Track",
+                    "id": "oyz-P-7a",
+                    "duration_sec": 119,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "OnXo22vqERI"
+                }
+            }
+        },
+        {
+            "slug": "maximum_destruction",
+            "canonical_title": "Maximum Destruction",
+            "approx_duration_sec": 187,
+            "versions": {
+                "kannada": {
+                    "title": "Maximum Destruction",
+                    "id": "kOES_uxe",
+                    "duration_sec": 187,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "rmV4JcZaZw8"
+                }
+            }
+        },
+        {
+            "slug": "maximum_madness",
+            "canonical_title": "Maximum Madness",
+            "approx_duration_sec": 144,
+            "versions": {
+                "kannada": {
+                    "title": "Maximum Madness",
+                    "id": "9vB8HXUe",
+                    "duration_sec": 144,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "rofbt6_sti4"
+                }
+            }
+        },
+        {
+            "slug": "narasimha_s_theme",
+            "canonical_title": "Narasimha's Theme",
+            "approx_duration_sec": 47,
+            "versions": {
+                "kannada": {
+                    "title": "Narasimha's Theme",
+                    "id": "uTVYL-SK",
+                    "duration_sec": 47,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "6-0vIsQTwQY"
+                }
+            }
+        },
+        {
+            "slug": "ravanan_s_confession",
+            "canonical_title": "Ravanan's Confession",
+            "approx_duration_sec": 77,
+            "versions": {
+                "kannada": {
+                    "title": "Ravanan's Confession",
+                    "id": "gZoDoqHp",
+                    "duration_sec": 77,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "-XGINGlmcFg"
+                }
+            }
+        },
+        {
+            "slug": "roopa_s_theme",
+            "canonical_title": "Roopa's Theme",
+            "approx_duration_sec": 46,
+            "versions": {
+                "kannada": {
+                    "title": "Roopa's Theme",
+                    "id": "aBsZR8-g",
+                    "duration_sec": 46,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "g1TQ0TJOPlY"
+                }
+            }
+        },
+        {
+            "slug": "the_child_s_wish",
+            "canonical_title": "The Child's Wish",
+            "approx_duration_sec": 46,
+            "versions": {
+                "kannada": {
+                    "title": "The Child's Wish",
+                    "id": "bKeowsPc",
+                    "duration_sec": 46,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "zYJHU-yCnic"
+                }
+            }
+        },
+        {
+            "slug": "the_intruders",
+            "canonical_title": "The Intruders",
+            "approx_duration_sec": 65,
+            "versions": {
+                "kannada": {
+                    "title": "The Intruders",
+                    "id": "uf-uQRPS",
+                    "duration_sec": 65,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "CKHxbanM8lQ"
+                }
+            }
+        },
+        {
+            "slug": "the_lurdhe_story",
+            "canonical_title": "The Lurdhe Story",
+            "approx_duration_sec": 46,
+            "versions": {
+                "kannada": {
+                    "title": "The Lurdhe Story",
+                    "id": "Sl5qBuK4",
+                    "duration_sec": 46,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "qU9RW5FPcWo"
+                }
+            }
+        },
+        {
+            "slug": "the_max_tandava",
+            "canonical_title": "The Max Tandava",
+            "approx_duration_sec": 112,
+            "versions": {
+                "kannada": {
+                    "title": "The Max Tandava",
+                    "id": "cdgZBkXf",
+                    "duration_sec": 112,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "C3KpvI1csr8"
+                }
+            }
+        },
+        {
+            "slug": "the_missing_case",
+            "canonical_title": "The Missing Case",
+            "approx_duration_sec": 42,
+            "versions": {
+                "kannada": {
+                    "title": "The Missing Case",
+                    "id": "ONE_bVb0",
+                    "duration_sec": 42,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "BGA4Tnf9fkI"
+                }
+            }
+        },
+        {
+            "slug": "the_savior",
+            "canonical_title": "The Savior",
+            "approx_duration_sec": 68,
+            "versions": {
+                "kannada": {
+                    "title": "The Savior",
+                    "id": "TkeqiWw2",
+                    "duration_sec": 68,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "94AvgVZFPU4"
+                }
+            }
+        },
+        {
+            "slug": "truth_triumph_s",
+            "canonical_title": "Truth Triumph's",
+            "approx_duration_sec": 56,
+            "versions": {
+                "kannada": {
+                    "title": "Truth Triumph's",
+                    "id": "-z7DjnIc",
+                    "duration_sec": 56,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "B1cR4wl0xBc"
+                }
+            }
+        },
+        {
+            "slug": "warrior_s_return",
+            "canonical_title": "Warrior's Return",
+            "approx_duration_sec": 57,
+            "versions": {
+                "kannada": {
+                    "title": "Warrior's Return",
+                    "id": "30q5nkfQ",
+                    "duration_sec": 57,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Max (Kannada)",
+                    "yt_id": "tVmQ9Uh4yzw"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/l6FyxbrVkH71bT6Y8FwAt1vxGjg.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/4YeUKzChWqTB3FtuRJkxczCkQoi.jpg"
+    }
 }

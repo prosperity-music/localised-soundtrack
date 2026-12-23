@@ -1,223 +1,228 @@
 {
-    "movie":  "Cobra",
-    "movie_slug":  "cobra",
-    "year":  2022,
-    "music_director":  "A. R. Rahman",
-    "languages":  [
-                      "tamil",
-                      "telugu",
-                      "kannada",
-                      "malayalam"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "thumbi_thullal",
-                      "canonical_title":  "Thumbi Thullal",
-                      "approx_duration_sec":  283,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Thumbi Thullal",
-                                                     "id":  "bzSomqDm",
-                                                     "duration_sec":  283,
-                                                     "singers":  "A.R. Rahman, Nakul Abhyankar, Shreya Ghoshal",
-                                                     "album":  "Cobra",
-                                                     "yt_id":  "o5pomckzzTs"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Dumbi Dumbi",
-                                                       "id":  "ef8nqIVK",
-                                                       "duration_sec":  286,
-                                                       "singers":  "A.R. Rahman, Shreya Ghoshal, Nakul Abhyankar",
-                                                       "album":  "Cobra (Kannada)",
-                                                       "yt_id":  "oBSVaq6kKmk"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Thumbi Thullal (Malayalam)",
-                                                         "id":  "CgREHLyN",
-                                                         "duration_sec":  285,
-                                                         "singers":  "A.R. Rahman, Shreya Ghoshal, Sreekanth Hariharan",
-                                                         "album":  "Cobra (Malayalam)",
-                                                         "yt_id":  "dtK-4Oh7qlk"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "adheeraa",
-                      "canonical_title":  "Adheeraa",
-                      "approx_duration_sec":  259,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Adheeraa",
-                                                     "id":  "2KWXOl-q",
-                                                     "duration_sec":  259,
-                                                     "singers":  "A.R. Rahman, Vagu Mazan, thoughtsfornow, Pa. Vijay",
-                                                     "album":  "Cobra",
-                                                     "yt_id":  "lBLCFRWK4XE"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Adheeraa (Telugu)",
-                                                      "id":  "sX_hWfAH",
-                                                      "duration_sec":  264,
-                                                      "singers":  "A.R. Rahman, Haripriya, Nakul Abhyankar",
-                                                      "album":  "Cobra (Telugu)",
-                                                      "yt_id":  "lnbgClD_IY8"
-                                                  },
-                                       "kannada":  {
-                                                       "title":  "Adheeraa (Kannada)",
-                                                       "id":  "KYn2G1ll",
-                                                       "duration_sec":  263,
-                                                       "singers":  "A.R. Rahman, Lavita Lobo, Suryansh, thoughtsfornow",
-                                                       "album":  "Cobra (Kannada)",
-                                                       "yt_id":  "Am6517Hjs1A"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "uyir_urugudhey",
-                      "canonical_title":  "Uyir Urugudhey",
-                      "approx_duration_sec":  313,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Uyir Urugudhey",
-                                                     "id":  "E6cJtrDJ",
-                                                     "duration_sec":  313,
-                                                     "singers":  "A.R. Rahman",
-                                                     "album":  "Cobra",
-                                                     "yt_id":  "E42oAwz6TG4"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kanusaigatho",
-                                                      "id":  "6AJ5nYoZ",
-                                                      "duration_sec":  313,
-                                                      "singers":  "A.R. Rahman, Sarthak Kalyani",
-                                                      "album":  "Cobra (Telugu)",
-                                                      "yt_id":  "wbWx5NXQgyU"
-                                                  },
-                                       "kannada":  {
-                                                       "title":  "Usiradagide",
-                                                       "id":  "96wNrX_Y",
-                                                       "duration_sec":  313,
-                                                       "singers":  "A.R. Rahman, Abhijith Rao",
-                                                       "album":  "Cobra (Kannada)",
-                                                       "yt_id":  "DymoMPQ4nUE"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Chiriyazhakumaay",
-                                                         "id":  "CO8Tk9jJ",
-                                                         "duration_sec":  314,
-                                                         "singers":  "A.R. Rahman, Sreekanth Hariharan",
-                                                         "album":  "Cobra (Malayalam)",
-                                                         "yt_id":  "W1bJi7K8_NQ"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "tharangini",
-                      "canonical_title":  "Tharangini",
-                      "approx_duration_sec":  216,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Tharangini",
-                                                     "id":  "NHNn0UB1",
-                                                     "duration_sec":  216,
-                                                     "singers":  "A.R. Rahman, Sarthak Kalyani, Mira Sengupta",
-                                                     "album":  "Cobra",
-                                                     "yt_id":  "yu6hq-nTqMA"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Tharangini (Telugu)",
-                                                      "id":  "JdwAU6Ph",
-                                                      "duration_sec":  216,
-                                                      "singers":  "A.R. Rahman, Sarthak Kalyani, Mira Sengupta",
-                                                      "album":  "Cobra (Telugu)",
-                                                      "yt_id":  "dE_SeA2daXI"
-                                                  },
-                                       "kannada":  {
-                                                       "title":  "Tharangini (Kannada)",
-                                                       "id":  "ibliPFfD",
-                                                       "duration_sec":  217,
-                                                       "singers":  "A.R. Rahman, Sarthak Kalyani, Mira Sengupta",
-                                                       "album":  "Cobra (Kannada)",
-                                                       "yt_id":  "MdHgTEoAvYk"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Tharangini (Malayalam)",
-                                                         "id":  "p1jNhEzP",
-                                                         "duration_sec":  216,
-                                                         "singers":  "A.R. Rahman, Sarthak Kalyani, Mira Sengupta",
-                                                         "album":  "Cobra (Malayalam)",
-                                                         "yt_id":  "5Sk2M3sF8E0"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "yele_ilanchingamey",
-                      "canonical_title":  "Yele Ilanchingamey",
-                      "approx_duration_sec":  208,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Yele Ilanchingamey",
-                                                     "id":  "PdyosSer",
-                                                     "duration_sec":  208,
-                                                     "singers":  "A.R. Rahman, Rakshita Suresh",
-                                                     "album":  "Cobra",
-                                                     "yt_id":  "RiYgTLpnD8o"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Yalo Yedu Sundara",
-                                                      "id":  "hxLVRVxI",
-                                                      "duration_sec":  208,
-                                                      "singers":  "A.R. Rahman, Sireesha Bhagavatula",
-                                                      "album":  "Cobra (Telugu)",
-                                                      "yt_id":  "y6EMZvDKhzA"
-                                                  },
-                                       "kannada":  {
-                                                       "title":  "O Marisimhave",
-                                                       "id":  "weCN6cQG",
-                                                       "duration_sec":  204,
-                                                       "singers":  "A.R. Rahman, Keerthana Vaidyanathan",
-                                                       "album":  "Cobra (Kannada)",
-                                                       "yt_id":  "r_mOB_CTg3w"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Kanne Kanivazhame",
-                                                         "id":  "rcxx0ZH7",
-                                                         "duration_sec":  205,
-                                                         "singers":  "A.R. Rahman, Parvathy Jayadevan",
-                                                         "album":  "Cobra (Malayalam)",
-                                                         "yt_id":  "hUcnYvtfuwc"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "choope_oohallo",
-                      "canonical_title":  "Choope Oohallo",
-                      "approx_duration_sec":  288,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Choope Oohallo",
-                                                      "id":  "IPgQBXz1",
-                                                      "duration_sec":  288,
-                                                      "singers":  "A.R. Rahman, Shreya Ghoshal, Nakul Abhyankar",
-                                                      "album":  "Cobra (Telugu)",
-                                                      "yt_id":  "Dj6DPX53Vfk"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "hey_dheera",
-                      "canonical_title":  "Hey Dheera",
-                      "approx_duration_sec":  264,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Hey Dheera",
-                                                         "id":  "Cg-RycPe",
-                                                         "duration_sec":  264,
-                                                         "singers":  "A.R. Rahman, Luksimi Sivaneswaralingam, Sreekanth Hariharan, thoughtsfornow",
-                                                         "album":  "Cobra (Malayalam)",
-                                                         "yt_id":  "rtjB3g_HsIw"
-                                                     }
-                                   }
-                  }
-              ]
+    "movie": "Cobra",
+    "movie_slug": "cobra",
+    "year": 2022,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "tamil",
+        "telugu",
+        "kannada",
+        "malayalam"
+    ],
+    "songs": [
+        {
+            "slug": "thumbi_thullal",
+            "canonical_title": "Thumbi Thullal",
+            "approx_duration_sec": 283,
+            "versions": {
+                "tamil": {
+                    "title": "Thumbi Thullal",
+                    "id": "bzSomqDm",
+                    "duration_sec": 283,
+                    "singers": "A.R. Rahman, Nakul Abhyankar, Shreya Ghoshal",
+                    "album": "Cobra",
+                    "yt_id": "o5pomckzzTs"
+                },
+                "kannada": {
+                    "title": "Dumbi Dumbi",
+                    "id": "ef8nqIVK",
+                    "duration_sec": 286,
+                    "singers": "A.R. Rahman, Shreya Ghoshal, Nakul Abhyankar",
+                    "album": "Cobra (Kannada)",
+                    "yt_id": "oBSVaq6kKmk"
+                },
+                "malayalam": {
+                    "title": "Thumbi Thullal (Malayalam)",
+                    "id": "CgREHLyN",
+                    "duration_sec": 285,
+                    "singers": "A.R. Rahman, Shreya Ghoshal, Sreekanth Hariharan",
+                    "album": "Cobra (Malayalam)",
+                    "yt_id": "dtK-4Oh7qlk"
+                }
+            }
+        },
+        {
+            "slug": "adheeraa",
+            "canonical_title": "Adheeraa",
+            "approx_duration_sec": 259,
+            "versions": {
+                "tamil": {
+                    "title": "Adheeraa",
+                    "id": "2KWXOl-q",
+                    "duration_sec": 259,
+                    "singers": "A.R. Rahman, Vagu Mazan, thoughtsfornow, Pa. Vijay",
+                    "album": "Cobra",
+                    "yt_id": "lBLCFRWK4XE"
+                },
+                "telugu": {
+                    "title": "Adheeraa (Telugu)",
+                    "id": "sX_hWfAH",
+                    "duration_sec": 264,
+                    "singers": "A.R. Rahman, Haripriya, Nakul Abhyankar",
+                    "album": "Cobra (Telugu)",
+                    "yt_id": "lnbgClD_IY8"
+                },
+                "kannada": {
+                    "title": "Adheeraa (Kannada)",
+                    "id": "KYn2G1ll",
+                    "duration_sec": 263,
+                    "singers": "A.R. Rahman, Lavita Lobo, Suryansh, thoughtsfornow",
+                    "album": "Cobra (Kannada)",
+                    "yt_id": "Am6517Hjs1A"
+                }
+            }
+        },
+        {
+            "slug": "uyir_urugudhey",
+            "canonical_title": "Uyir Urugudhey",
+            "approx_duration_sec": 313,
+            "versions": {
+                "tamil": {
+                    "title": "Uyir Urugudhey",
+                    "id": "E6cJtrDJ",
+                    "duration_sec": 313,
+                    "singers": "A.R. Rahman",
+                    "album": "Cobra",
+                    "yt_id": "E42oAwz6TG4"
+                },
+                "telugu": {
+                    "title": "Kanusaigatho",
+                    "id": "6AJ5nYoZ",
+                    "duration_sec": 313,
+                    "singers": "A.R. Rahman, Sarthak Kalyani",
+                    "album": "Cobra (Telugu)",
+                    "yt_id": "wbWx5NXQgyU"
+                },
+                "kannada": {
+                    "title": "Usiradagide",
+                    "id": "96wNrX_Y",
+                    "duration_sec": 313,
+                    "singers": "A.R. Rahman, Abhijith Rao",
+                    "album": "Cobra (Kannada)",
+                    "yt_id": "DymoMPQ4nUE"
+                },
+                "malayalam": {
+                    "title": "Chiriyazhakumaay",
+                    "id": "CO8Tk9jJ",
+                    "duration_sec": 314,
+                    "singers": "A.R. Rahman, Sreekanth Hariharan",
+                    "album": "Cobra (Malayalam)",
+                    "yt_id": "W1bJi7K8_NQ"
+                }
+            }
+        },
+        {
+            "slug": "tharangini",
+            "canonical_title": "Tharangini",
+            "approx_duration_sec": 216,
+            "versions": {
+                "tamil": {
+                    "title": "Tharangini",
+                    "id": "NHNn0UB1",
+                    "duration_sec": 216,
+                    "singers": "A.R. Rahman, Sarthak Kalyani, Mira Sengupta",
+                    "album": "Cobra",
+                    "yt_id": "yu6hq-nTqMA"
+                },
+                "telugu": {
+                    "title": "Tharangini (Telugu)",
+                    "id": "JdwAU6Ph",
+                    "duration_sec": 216,
+                    "singers": "A.R. Rahman, Sarthak Kalyani, Mira Sengupta",
+                    "album": "Cobra (Telugu)",
+                    "yt_id": "dE_SeA2daXI"
+                },
+                "kannada": {
+                    "title": "Tharangini (Kannada)",
+                    "id": "ibliPFfD",
+                    "duration_sec": 217,
+                    "singers": "A.R. Rahman, Sarthak Kalyani, Mira Sengupta",
+                    "album": "Cobra (Kannada)",
+                    "yt_id": "MdHgTEoAvYk"
+                },
+                "malayalam": {
+                    "title": "Tharangini (Malayalam)",
+                    "id": "p1jNhEzP",
+                    "duration_sec": 216,
+                    "singers": "A.R. Rahman, Sarthak Kalyani, Mira Sengupta",
+                    "album": "Cobra (Malayalam)",
+                    "yt_id": "5Sk2M3sF8E0"
+                }
+            }
+        },
+        {
+            "slug": "yele_ilanchingamey",
+            "canonical_title": "Yele Ilanchingamey",
+            "approx_duration_sec": 208,
+            "versions": {
+                "tamil": {
+                    "title": "Yele Ilanchingamey",
+                    "id": "PdyosSer",
+                    "duration_sec": 208,
+                    "singers": "A.R. Rahman, Rakshita Suresh",
+                    "album": "Cobra",
+                    "yt_id": "RiYgTLpnD8o"
+                },
+                "telugu": {
+                    "title": "Yalo Yedu Sundara",
+                    "id": "hxLVRVxI",
+                    "duration_sec": 208,
+                    "singers": "A.R. Rahman, Sireesha Bhagavatula",
+                    "album": "Cobra (Telugu)",
+                    "yt_id": "y6EMZvDKhzA"
+                },
+                "kannada": {
+                    "title": "O Marisimhave",
+                    "id": "weCN6cQG",
+                    "duration_sec": 204,
+                    "singers": "A.R. Rahman, Keerthana Vaidyanathan",
+                    "album": "Cobra (Kannada)",
+                    "yt_id": "r_mOB_CTg3w"
+                },
+                "malayalam": {
+                    "title": "Kanne Kanivazhame",
+                    "id": "rcxx0ZH7",
+                    "duration_sec": 205,
+                    "singers": "A.R. Rahman, Parvathy Jayadevan",
+                    "album": "Cobra (Malayalam)",
+                    "yt_id": "hUcnYvtfuwc"
+                }
+            }
+        },
+        {
+            "slug": "choope_oohallo",
+            "canonical_title": "Choope Oohallo",
+            "approx_duration_sec": 288,
+            "versions": {
+                "telugu": {
+                    "title": "Choope Oohallo",
+                    "id": "IPgQBXz1",
+                    "duration_sec": 288,
+                    "singers": "A.R. Rahman, Shreya Ghoshal, Nakul Abhyankar",
+                    "album": "Cobra (Telugu)",
+                    "yt_id": "Dj6DPX53Vfk"
+                }
+            }
+        },
+        {
+            "slug": "hey_dheera",
+            "canonical_title": "Hey Dheera",
+            "approx_duration_sec": 264,
+            "versions": {
+                "malayalam": {
+                    "title": "Hey Dheera",
+                    "id": "Cg-RycPe",
+                    "duration_sec": 264,
+                    "singers": "A.R. Rahman, Luksimi Sivaneswaralingam, Sreekanth Hariharan, thoughtsfornow",
+                    "album": "Cobra (Malayalam)",
+                    "yt_id": "rtjB3g_HsIw"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/5KsvdnvJyrEr4xX6hNWQzYKxke4.jpg",
+        "tv_position": "left",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/2zXrSTPzvavguKKqbqS5JYDOMFI.jpg"
+    }
 }

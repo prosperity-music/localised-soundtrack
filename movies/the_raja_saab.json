@@ -10,6 +10,11 @@
                       "kannada",
                       "malayalam"
                   ],
+    "artwork":  {
+                    "tv_wide_url":  "https://image.tmdb.org/t/p/original/x8vvrZWSnhH9OIFA0KlNXnl2swc.jpg",
+                    "tv_position":  "center",
+                    "phone_cover_url":  "https://image.tmdb.org/t/p/original/61DhY07fcJuvYYRT2xK4PkRAUyi.jpg"
+                },
     "songs":  [
                   {
                       "slug":  "rebel_saab",

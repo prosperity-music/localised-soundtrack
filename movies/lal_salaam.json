@@ -1,168 +1,173 @@
-﻿{
-    "movie":  "Lal Salaam",
-    "movie_slug":  "lal_salaam",
-    "year":  2024,
-    "music_director":  "A. R. Rahman",
-    "languages":  [
-                      "tamil",
-                      "telugu",
-                      "hindi"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "ther_thiruvizha",
-                      "canonical_title":  "Ther Thiruvizha",
-                      "approx_duration_sec":  466,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Ther Thiruvizha",
-                                                     "id":  "CFJTz-yJ",
-                                                     "duration_sec":  466,
-                                                     "singers":  "A.R. Rahman, Shankar Mahadevan, A.R. Reihana, Deepthi Suresh, Yogi Sekar",
-                                                     "album":  "Lal Salaam",
-                                                     "yt_id":  "gIii7iroTck"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Theru Jaathara",
-                                                      "id":  "AxoJP4Ly",
-                                                      "duration_sec":  466,
-                                                      "singers":  "A.R. Rahman, Shankar Mahadevan, A.R. Reihana, Deepthi Suresh, Bharath K Rajesh",
-                                                      "album":  "Lal Salaam (Telugu)",
-                                                      "yt_id":  "N79FuJhKtHM"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Ja Se Jalsa",
-                                                     "id":  "ETOJSVzx",
-                                                     "duration_sec":  466,
-                                                     "singers":  "A.R. Rahman, Raqueeb Alam, Shankar Mahadevan, A.R. Reihana, Deepthi Suresh, Santhosh Hariharan",
-                                                     "album":  "Lal Salaam (Hindi)",
-                                                     "yt_id":  "2qhzzjEn5iU"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "ae_pulla",
-                      "canonical_title":  "Ae Pulla",
-                      "approx_duration_sec":  280,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Ae Pulla",
-                                                     "id":  "u2Y2nZj0",
-                                                     "duration_sec":  280,
-                                                     "singers":  "A.R. Rahman, Sid Sriram",
-                                                     "album":  "Lal Salaam",
-                                                     "yt_id":  "tBlVyn90jXg"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Ae Bulley",
-                                                      "id":  "wlDeLcsr",
-                                                      "duration_sec":  280,
-                                                      "singers":  "A.R. Rahman, Nakul Abhyankar",
-                                                      "album":  "Lal Salaam (Telugu)",
-                                                      "yt_id":  "pBJ7c672iAo"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Hey Pari",
-                                                     "id":  "4bVECgTs",
-                                                     "duration_sec":  280,
-                                                     "singers":  "A.R. Rahman, Raqueeb Alam, Nakul Abhyankar",
-                                                     "album":  "Lal Salaam (Hindi)",
-                                                     "yt_id":  "XD-1r5Vr9JY"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "anbalane",
-                      "canonical_title":  "Anbalane",
-                      "approx_duration_sec":  410,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Anbalane",
-                                                     "id":  "lGuuQ5qc",
-                                                     "duration_sec":  410,
-                                                     "singers":  "A.R. Rahman, Deva, Deepthi Suresh",
-                                                     "album":  "Lal Salaam",
-                                                     "yt_id":  "CZ9mOuQoEmE"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Allah Nee Valle",
-                                                      "id":  "Xvj9oz1K",
-                                                      "duration_sec":  404,
-                                                      "singers":  "A.R. Rahman, Vijay Yesudas, Deepthi Suresh",
-                                                      "album":  "Lal Salaam (Telugu)",
-                                                      "yt_id":  "g2eVISQer-0"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Allah Mere Sunn",
-                                                     "id":  "k_jOL8BU",
-                                                     "duration_sec":  404,
-                                                     "singers":  "A.R. Rahman, Navneet Virk, Abhay Jodhpurkar, Deepthi Suresh",
-                                                     "album":  "Lal Salaam (Hindi)",
-                                                     "yt_id":  "Ir7rqjGeKu8"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "thimiri_yezhuda",
-                      "canonical_title":  "Thimiri Yezhuda",
-                      "approx_duration_sec":  170,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Thimiri Yezhuda",
-                                                     "id":  "IjnxREUX",
-                                                     "duration_sec":  170,
-                                                     "singers":  "A.R. Rahman, Bamba Bakya, Shahul Hameed, Deepthi Suresh, Akshaya Shivkumar",
-                                                     "album":  "Lal Salaam",
-                                                     "yt_id":  "YQoWOkhvSeg"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Balupe Anacha",
-                                                      "id":  "SF_U0r8_",
-                                                      "duration_sec":  167,
-                                                      "singers":  "A.R. Rahman, Bamba Bakya, Shahul Hameed, Deepthi Suresh, Akshaya Shivkumar",
-                                                      "album":  "Lal Salaam (Telugu)",
-                                                      "yt_id":  "UoxcN4MY-VI"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Aage Badhta Ja",
-                                                     "id":  "zA71zfJA",
-                                                     "duration_sec":  167,
-                                                     "singers":  "A.R. Rahman, MC Heam, Shahul Hameed, Bamba Bakya, Deepthi Suresh, Akshaya Shivkumar",
-                                                     "album":  "Lal Salaam (Hindi)",
-                                                     "yt_id":  "yPSnxcu98qg"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "jalali",
-                      "canonical_title":  "Jalali",
-                      "approx_duration_sec":  235,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Jalali",
-                                                     "id":  "rpKVlmaz",
-                                                     "duration_sec":  235,
-                                                     "singers":  "A.R. Rahman, Sarath Santosh",
-                                                     "album":  "Lal Salaam",
-                                                     "yt_id":  "v2b3Y5kR0fs"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Jalali",
-                                                      "id":  "AWS5PGK2",
-                                                      "duration_sec":  233,
-                                                      "singers":  "A.R. Rahman, Sarath Santosh",
-                                                      "album":  "Lal Salaam (Telugu)",
-                                                      "yt_id":  "RiFmRxgHBy8"
-                                                  },
-                                       "hindi":  {
-                                                     "title":  "Jalali",
-                                                     "id":  "7rdMy0Oq",
-                                                     "duration_sec":  233,
-                                                     "singers":  "A.R. Rahman, MC Heam, Mashook Rahman, Sarath Santosh",
-                                                     "album":  "Lal Salaam (Hindi)",
-                                                     "yt_id":  "HB9hSKY7NT4"
-                                                 }
-                                   }
-                  }
-              ]
+{
+    "movie": "Lal Salaam",
+    "movie_slug": "lal_salaam",
+    "year": 2024,
+    "music_director": "A. R. Rahman",
+    "languages": [
+        "tamil",
+        "telugu",
+        "hindi"
+    ],
+    "songs": [
+        {
+            "slug": "ther_thiruvizha",
+            "canonical_title": "Ther Thiruvizha",
+            "approx_duration_sec": 466,
+            "versions": {
+                "tamil": {
+                    "title": "Ther Thiruvizha",
+                    "id": "CFJTz-yJ",
+                    "duration_sec": 466,
+                    "singers": "A.R. Rahman, Shankar Mahadevan, A.R. Reihana, Deepthi Suresh, Yogi Sekar",
+                    "album": "Lal Salaam",
+                    "yt_id": "gIii7iroTck"
+                },
+                "telugu": {
+                    "title": "Theru Jaathara",
+                    "id": "AxoJP4Ly",
+                    "duration_sec": 466,
+                    "singers": "A.R. Rahman, Shankar Mahadevan, A.R. Reihana, Deepthi Suresh, Bharath K Rajesh",
+                    "album": "Lal Salaam (Telugu)",
+                    "yt_id": "N79FuJhKtHM"
+                },
+                "hindi": {
+                    "title": "Ja Se Jalsa",
+                    "id": "ETOJSVzx",
+                    "duration_sec": 466,
+                    "singers": "A.R. Rahman, Raqueeb Alam, Shankar Mahadevan, A.R. Reihana, Deepthi Suresh, Santhosh Hariharan",
+                    "album": "Lal Salaam (Hindi)",
+                    "yt_id": "2qhzzjEn5iU"
+                }
+            }
+        },
+        {
+            "slug": "ae_pulla",
+            "canonical_title": "Ae Pulla",
+            "approx_duration_sec": 280,
+            "versions": {
+                "tamil": {
+                    "title": "Ae Pulla",
+                    "id": "u2Y2nZj0",
+                    "duration_sec": 280,
+                    "singers": "A.R. Rahman, Sid Sriram",
+                    "album": "Lal Salaam",
+                    "yt_id": "tBlVyn90jXg"
+                },
+                "telugu": {
+                    "title": "Ae Bulley",
+                    "id": "wlDeLcsr",
+                    "duration_sec": 280,
+                    "singers": "A.R. Rahman, Nakul Abhyankar",
+                    "album": "Lal Salaam (Telugu)",
+                    "yt_id": "pBJ7c672iAo"
+                },
+                "hindi": {
+                    "title": "Hey Pari",
+                    "id": "4bVECgTs",
+                    "duration_sec": 280,
+                    "singers": "A.R. Rahman, Raqueeb Alam, Nakul Abhyankar",
+                    "album": "Lal Salaam (Hindi)",
+                    "yt_id": "XD-1r5Vr9JY"
+                }
+            }
+        },
+        {
+            "slug": "anbalane",
+            "canonical_title": "Anbalane",
+            "approx_duration_sec": 410,
+            "versions": {
+                "tamil": {
+                    "title": "Anbalane",
+                    "id": "lGuuQ5qc",
+                    "duration_sec": 410,
+                    "singers": "A.R. Rahman, Deva, Deepthi Suresh",
+                    "album": "Lal Salaam",
+                    "yt_id": "CZ9mOuQoEmE"
+                },
+                "telugu": {
+                    "title": "Allah Nee Valle",
+                    "id": "Xvj9oz1K",
+                    "duration_sec": 404,
+                    "singers": "A.R. Rahman, Vijay Yesudas, Deepthi Suresh",
+                    "album": "Lal Salaam (Telugu)",
+                    "yt_id": "g2eVISQer-0"
+                },
+                "hindi": {
+                    "title": "Allah Mere Sunn",
+                    "id": "k_jOL8BU",
+                    "duration_sec": 404,
+                    "singers": "A.R. Rahman, Navneet Virk, Abhay Jodhpurkar, Deepthi Suresh",
+                    "album": "Lal Salaam (Hindi)",
+                    "yt_id": "Ir7rqjGeKu8"
+                }
+            }
+        },
+        {
+            "slug": "thimiri_yezhuda",
+            "canonical_title": "Thimiri Yezhuda",
+            "approx_duration_sec": 170,
+            "versions": {
+                "tamil": {
+                    "title": "Thimiri Yezhuda",
+                    "id": "IjnxREUX",
+                    "duration_sec": 170,
+                    "singers": "A.R. Rahman, Bamba Bakya, Shahul Hameed, Deepthi Suresh, Akshaya Shivkumar",
+                    "album": "Lal Salaam",
+                    "yt_id": "YQoWOkhvSeg"
+                },
+                "telugu": {
+                    "title": "Balupe Anacha",
+                    "id": "SF_U0r8_",
+                    "duration_sec": 167,
+                    "singers": "A.R. Rahman, Bamba Bakya, Shahul Hameed, Deepthi Suresh, Akshaya Shivkumar",
+                    "album": "Lal Salaam (Telugu)",
+                    "yt_id": "UoxcN4MY-VI"
+                },
+                "hindi": {
+                    "title": "Aage Badhta Ja",
+                    "id": "zA71zfJA",
+                    "duration_sec": 167,
+                    "singers": "A.R. Rahman, MC Heam, Shahul Hameed, Bamba Bakya, Deepthi Suresh, Akshaya Shivkumar",
+                    "album": "Lal Salaam (Hindi)",
+                    "yt_id": "yPSnxcu98qg"
+                }
+            }
+        },
+        {
+            "slug": "jalali",
+            "canonical_title": "Jalali",
+            "approx_duration_sec": 235,
+            "versions": {
+                "tamil": {
+                    "title": "Jalali",
+                    "id": "rpKVlmaz",
+                    "duration_sec": 235,
+                    "singers": "A.R. Rahman, Sarath Santosh",
+                    "album": "Lal Salaam",
+                    "yt_id": "v2b3Y5kR0fs"
+                },
+                "telugu": {
+                    "title": "Jalali",
+                    "id": "AWS5PGK2",
+                    "duration_sec": 233,
+                    "singers": "A.R. Rahman, Sarath Santosh",
+                    "album": "Lal Salaam (Telugu)",
+                    "yt_id": "RiFmRxgHBy8"
+                },
+                "hindi": {
+                    "title": "Jalali",
+                    "id": "7rdMy0Oq",
+                    "duration_sec": 233,
+                    "singers": "A.R. Rahman, MC Heam, Mashook Rahman, Sarath Santosh",
+                    "album": "Lal Salaam (Hindi)",
+                    "yt_id": "HB9hSKY7NT4"
+                }
+            }
+        }
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/giMMpWw75rOxZZnWJI3Guu6dnFB.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/3JU3XXP3HR3gx144ZUL98glUYZN.jpg"
+    }
 }

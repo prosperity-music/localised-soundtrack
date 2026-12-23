@@ -1,0 +1,204 @@
+{
+    "movie": "Sagara Sangamam",
+    "movie_slug": "sagara_sangamam",
+    "year": 1983,
+    "music_director": "Ilaiyaraaja",
+    "languages": [
+        "telugu",
+        "tamil",
+        "malayalam"
+    ],
+    "artwork": {
+        "tv_wide_url": "https://image.tmdb.org/t/p/original/tGy0Sob0T7fzcgD6dOmsUypqxxu.jpg",
+        "tv_position": "center",
+        "phone_cover_url": "https://image.tmdb.org/t/p/original/hdg47CcaBfLf0DttUoav45boYtL.jpg"
+    },
+    "songs": [
+        {
+            "slug": "om_namah_sivaaya",
+            "canonical_title": "Om Namah Sivaaya",
+            "approx_duration_sec": 272,
+            "versions": {
+                "telugu": {
+                    "title": "Om Namah Sivaaya",
+                    "id": "8KfMoF6c",
+                    "duration_sec": 272,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Sagara Sangamam (Telugu)",
+                    "yt_id": "quHjkgWX_PM"
+                },
+                "tamil": {
+                    "title": "Vaanam Polea Vannam",
+                    "id": "Y9xvzQDd",
+                    "duration_sec": 271,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Salangai Oli",
+                    "yt_id": "tLndR9HAVtA"
+                },
+                "malayalam": {
+                    "title": "Om Namasivaya",
+                    "id": "11qn4zIb",
+                    "duration_sec": 267,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Sagara Sangamam (Malayalam)",
+                    "yt_id": "ymCfpY0T6xQ"
+                }
+            }
+        },
+        {
+            "slug": "ve_vela_gopemmala",
+            "canonical_title": "Ve Vela Gopemmala",
+            "approx_duration_sec": 254,
+            "versions": {
+                "telugu": {
+                    "title": "Ve Vela Gopemmala",
+                    "id": "Aqeq6R79",
+                    "duration_sec": 254,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Sagara Sangamam (Telugu)",
+                    "yt_id": "N9idBIG7RqU"
+                },
+                "tamil": {
+                    "title": "Thakita Thadhimi",
+                    "id": "TQ_PFlr5",
+                    "duration_sec": 250,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Salangai Oli",
+                    "yt_id": "M8I9pD2pHJw"
+                },
+                "malayalam": {
+                    "title": "Mounam Polum Madhuram",
+                    "id": "1ktePgNV",
+                    "duration_sec": 260,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Sagara Sangamam (Malayalam)",
+                    "yt_id": "otY8W27b5pM"
+                }
+            }
+        },
+        {
+            "slug": "nadha_vinodhamu",
+            "canonical_title": "Nadha Vinodhamu",
+            "approx_duration_sec": 237,
+            "versions": {
+                "telugu": {
+                    "title": "Nadha Vinodhamu",
+                    "id": "UCJyrxNa",
+                    "duration_sec": 237,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Sagara Sangamam (Telugu)",
+                    "yt_id": "XANyx231sPw"
+                },
+                "tamil": {
+                    "title": "Nadha Vinodhangal",
+                    "id": "Su89k3pL",
+                    "duration_sec": 240,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Salangai Oli",
+                    "yt_id": "pH2YNMp_jSs"
+                },
+                "malayalam": {
+                    "title": "Nadha Vinodham",
+                    "id": "iCsiDyns",
+                    "duration_sec": 233,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Sagara Sangamam (Malayalam)",
+                    "yt_id": "M6bQ32FVHW0"
+                }
+            }
+        },
+        {
+            "slug": "thakita_thadhimi",
+            "canonical_title": "Thakita Thadhimi",
+            "approx_duration_sec": 271,
+            "versions": {
+                "telugu": {
+                    "title": "Thakita Thadhimi",
+                    "id": "x5b3SPaN",
+                    "duration_sec": 271,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Sagara Sangamam (Telugu)",
+                    "yt_id": "PVM6L5idbSA"
+                },
+                "tamil": {
+                    "title": "Mounamana Neram",
+                    "id": "Ehw2NVYv",
+                    "duration_sec": 269,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Salangai Oli",
+                    "yt_id": "LWF0BTMX4bE"
+                },
+                "malayalam": {
+                    "title": "Kaar Megha Varnante",
+                    "id": "yX8N0Ks4",
+                    "duration_sec": 262,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Sagara Sangamam (Malayalam)",
+                    "yt_id": "iXLdzlt151M"
+                }
+            }
+        },
+        {
+            "slug": "balakankamaya",
+            "canonical_title": "Balakankamaya",
+            "approx_duration_sec": 229,
+            "versions": {
+                "telugu": {
+                    "title": "Balakankamaya",
+                    "id": "cknV8JUc",
+                    "duration_sec": 229,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Sagara Sangamam (Telugu)",
+                    "yt_id": "_zMaoTHMom4"
+                },
+                "tamil": {
+                    "title": "Bala Kanakama",
+                    "id": "2exYFkQ7",
+                    "duration_sec": 232,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Salangai Oli",
+                    "yt_id": "1mSK9AaVGxg"
+                },
+                "malayalam": {
+                    "title": "Bala Kanka Maya",
+                    "id": "AHtTb8_W",
+                    "duration_sec": 225,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Sagara Sangamam (Malayalam)",
+                    "yt_id": "1mSK9AaVGxg"
+                }
+            }
+        },
+        {
+            "slug": "vedam_anuvanuvuna",
+            "canonical_title": "Vedam Anuvanuvuna",
+            "approx_duration_sec": 315,
+            "versions": {
+                "telugu": {
+                    "title": "Vedam Anuvanuvuna",
+                    "id": "FkRmP8yt",
+                    "duration_sec": 315,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Sagara Sangamam (Telugu)",
+                    "yt_id": "TSjjT_VJA_w"
+                },
+                "tamil": {
+                    "title": "Vedam Anuvilum",
+                    "id": "xu7jFUqo",
+                    "duration_sec": 317,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Salangai Oli",
+                    "yt_id": "jRHi-FDQr24"
+                },
+                "malayalam": {
+                    "title": "Vedham",
+                    "id": "_Kl1zV7a",
+                    "duration_sec": 319,
+                    "singers": "Ilaiyaraaja",
+                    "album": "Sagara Sangamam (Malayalam)",
+                    "yt_id": "7TxxLjvKcGE"
+                }
+            }
+        }
+    ]
+}

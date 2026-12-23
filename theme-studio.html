@@ -227,7 +227,16 @@ const PRESETS = {
                   blocks: [
                     { type: "title", size: 20, weight: "bold", color: "#FFFFFF" },
                     { type: "artist", size: 13, color: "#E0E4EC" },
-                    { type: "seekbar", height: 4 }
+                    { type: "seekbar", height: 4 },
+                    {
+                      type: "row",
+                      gap: 10,
+                      blocks: [
+                        { type: "space", weight: 1 },
+                        { type: "button", action: "versions", size: 22, color: "#FFFFFF" },
+                        { type: "button", action: "menu", size: 24, color: "#FFFFFF" }
+                      ]
+                    }
                   ]
                 },
                 {
@@ -420,6 +429,7 @@ const ICONS = {
   lyrics: () => "💬",
   share: () => "✈️",
   download: () => "⬇️",
+  versions: () => "🌐",
   addtoplaylist: () => "🔖",
   menu: () => "⋮",
   shuffle: () => "🔀",

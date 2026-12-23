@@ -58,6 +58,14 @@ Each movie (and optionally individual songs or language versions) supports curat
 - **Song-level overrides**: `tv_wide_url`, `tv_position`
 - **Version-level overrides**: `versions.<lang>.cover_url`
 
+### 🖼️ Artwork Showcase (TV Wide + Phone Cover)
+| Movie | TV Wide (`16:9`) | Phone Cover (`2:3`) |
+|---|---|---|
+| **RRR (2022)** | <img src="https://image.tmdb.org/t/p/w780/d3l7kgFJyLTTQSrR4ysCk5yeVyW.jpg" width="320" alt="RRR TV Wide" /> | <img src="https://image.tmdb.org/t/p/w342/sDrQxxudgQeNEPd2m1TGoloaoRr.jpg" width="120" alt="RRR Phone Cover" /> |
+| **Kalki 2898 AD (2024)** | <img src="https://image.tmdb.org/t/p/w780/tiR8FOx3I1x1HdBu3omVlrjHmdi.jpg" width="320" alt="Kalki 2898 AD TV Wide" /> | <img src="https://image.tmdb.org/t/p/w342/4P3K5medethmTlsuN7UN5bmnATq.jpg" width="120" alt="Kalki 2898 AD Phone Cover" /> |
+| **Coolie (2025)** | <img src="https://image.tmdb.org/t/p/w780/76vhj0zuj65ApXrUtfHTYnLQX0s.jpg" width="320" alt="Coolie TV Wide" /> | <img src="https://image.tmdb.org/t/p/w342/s5cdfSBEwncTN64Ex81YjPiB4r.jpg" width="120" alt="Coolie Phone Cover" /> |
+| **Sita Ramam (2022)** | <img src="https://image.tmdb.org/t/p/w780/k38sLjhQsdLRJZCu3hIL7RcGo3A.jpg" width="320" alt="Sita Ramam TV Wide" /> | <img src="https://image.tmdb.org/t/p/w342/t1O94ZBzsQXJihtVkrsStRLyUDR.jpg" width="120" alt="Sita Ramam Phone Cover" /> |
+
 ---
 
 ## 🧠 How App Generates Movie Slugs (`movie_slug.json`)

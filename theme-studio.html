@@ -236,10 +236,9 @@ const PRESETS = {
                   align: "center",
                   blocks: [
                     { type: "button", action: "like", size: 28, color: "#FF2D55" },
-                    { type: "button", action: "lyrics", size: 26, color: "#FFFFFF" },
                     { type: "button", action: "share", size: 26, color: "#FFFFFF" },
-                    { type: "button", action: "addtoplaylist", size: 26, color: "#FFFFFF" },
-                    { type: "button", action: "menu", size: 24, color: "#FFFFFF" }
+                    { type: "button", action: "download", size: 26, color: "#FFFFFF" },
+                    { type: "button", action: "repeat", size: 26, color: "#FFFFFF" }
                   ]
                 }
               ]
@@ -420,6 +419,7 @@ const ICONS = {
   like: () => state.liked ? "❤️" : "🤍",
   lyrics: () => "💬",
   share: () => "✈️",
+  download: () => "⬇️",
   addtoplaylist: () => "🔖",
   menu: () => "⋮",
   shuffle: () => "🔀",

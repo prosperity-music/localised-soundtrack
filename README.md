@@ -1,4 +1,4 @@
-# 🎬 Localised Soundtrack
+# 🎬 Localised Soundtrack ( Prosperity Music - By Prajwal )
 
 An open-source, community-driven database mapping official multi-language dubbed song versions and curated artwork for Indian films (**202 movies**, 1948–2026) across **Hindi, Telugu, Tamil, Kannada, and Malayalam** on **JioSaavn** and **YouTube Music**.
 

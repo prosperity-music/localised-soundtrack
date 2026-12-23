@@ -1,11 +1,11 @@
 # 🎬 Localised Soundtrack
 
-An open-source, community-driven database mapping official multi-language dubbed song versions and curated artwork for Indian Pan-India movies (**202 movies**, 1948–2026) across **Hindi, Telugu, Tamil, Kannada, and Malayalam** on **JioSaavn** and **YouTube Music**.
+An open-source, community-driven database mapping official multi-language dubbed song versions and curated artwork for Indian films (**202 movies**, 1948–2026) across **Hindi, Telugu, Tamil, Kannada, and Malayalam** on **JioSaavn** and **YouTube Music**.
 
 ---
 
 ## 🌟 Why this exists?
-Pan-India movies (like *RRR, Pushpa, K.G.F, Salaar, Kalki 2898 AD, Baahubali, Coolie, Sita Ramam*) release their soundtracks across multiple regional languages.
+Multi-language Indian movies (like *RRR, Pushpa, K.G.F, Salaar, Kalki 2898 AD, Baahubali, Coolie, Sita Ramam*) release their soundtracks across multiple regional languages.
 However, song titles, playback singers, durations, and album track order differ completely across dubs:
 - *Hindi:* **Sholay**
 - *Telugu:* **Etthara Jenda**

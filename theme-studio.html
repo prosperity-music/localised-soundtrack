@@ -215,39 +215,46 @@ const PRESETS = {
           blocks: [
             { type: "cover", shape: "rounded", corner: 20, fill: true },
             {
-              type: "row",
-              align: "end",
+              type: "column",
               padding: 14,
+              gap: 10,
               blocks: [
+                { type: "space", weight: 1 },
                 {
-                  type: "column",
-                  weight: 1,
-                  gap: 6,
-                  align: "start",
+                  type: "row",
+                  align: "end",
                   blocks: [
-                    { type: "title", size: 20, weight: "bold", color: "#FFFFFF" },
-                    { type: "artist", size: 13, color: "#E0E4EC" },
-                    { type: "seekbar", height: 4 },
                     {
-                      type: "row",
-                      gap: 10,
+                      type: "column",
+                      weight: 1,
+                      gap: 6,
+                      align: "start",
                       blocks: [
-                        { type: "space", weight: 1 },
-                        { type: "button", action: "versions", size: 22, color: "#FFFFFF" },
-                        { type: "button", action: "menu", size: 24, color: "#FFFFFF" }
+                        { type: "title", size: 20, weight: "bold", color: "#FFFFFF" },
+                        { type: "artist", size: 13, color: "#E0E4EC" },
+                        { type: "seekbar", height: 4 }
+                      ]
+                    },
+                    {
+                      type: "column",
+                      gap: 14,
+                      align: "center",
+                      blocks: [
+                        { type: "button", action: "like", size: 28, color: "#FF2D55" },
+                        { type: "button", action: "share", size: 26, color: "#FFFFFF" },
+                        { type: "button", action: "download", size: 26, color: "#FFFFFF" },
+                        { type: "button", action: "repeat", size: 26, color: "#FFFFFF" }
                       ]
                     }
                   ]
                 },
                 {
-                  type: "column",
-                  gap: 14,
-                  align: "center",
+                  type: "row",
+                  gap: 12,
                   blocks: [
-                    { type: "button", action: "like", size: 28, color: "#FF2D55" },
-                    { type: "button", action: "share", size: 26, color: "#FFFFFF" },
-                    { type: "button", action: "download", size: 26, color: "#FFFFFF" },
-                    { type: "button", action: "repeat", size: 26, color: "#FFFFFF" }
+                    { type: "space", weight: 1 },
+                    { type: "button", action: "versions", size: 24, color: "#FFFFFF" },
+                    { type: "button", action: "menu", size: 24, color: "#FFFFFF" }
                   ]
                 }
               ]
@@ -490,7 +497,8 @@ function renderBlock(b) {
     el.style.display = "flex";
     el.style.flexDirection = type === "row" ? "row" : "column";
     el.style.gap = (b.gap || 6) + "px";
-    if (b.weight || b.weightFlex) el.style.flex = String(b.weight || b.weightFlex);
+    if (type === "row") el.style.width = "100%";
+    if (b.weight || b.weightFlex) { el.style.flex = String(b.weight || b.weightFlex); el.style.minWidth = "0"; }
     if (b.padding) el.style.padding = b.padding + "px";
     if (b.align === "center") { el.style.alignItems = "center"; el.style.justifyContent = "center"; }
     else if (b.align === "end") { el.style.alignItems = "flex-end"; el.style.justifyContent = "flex-end"; }

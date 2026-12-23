@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Localised Soundtrack — Live Theme Studio</title>
+<style>
+  :root {
+    --bg: #0d0f14;
+    --panel: #151922;
+    --border: #252b3b;
+    --text: #eef1f7;
+    --muted: #8b95ad;
+    --accent: #ff2d55;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    background: var(--bg); color: var(--text); height: 100vh; display: flex; flex-direction: column; overflow: hidden;
+  }
+  header {
+    display: flex; align-items: center; justify-content: space-between; padding: 10px 18px;
+    background: var(--panel); border-bottom: 1px solid var(--border); gap: 12px; flex-wrap: wrap;
+  }
+  header h1 { font-size: 16px; margin: 0; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+  .badge { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: rgba(255,45,85,0.16); color: #ff6b8b; border: 1px solid rgba(255,45,85,0.35); }
+  .toolbar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  select, button, input[type="color"] {
+    background: #1d2330; color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 6px 11px; font-size: 13px; cursor: pointer;
+  }
+  button.primary {
+    background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600;
+  }
+  button:hover { filter: brightness(1.1); }
+  main { flex: 1; display: grid; grid-template-columns: 1.1fr 0.9fr; min-height: 0; }
+  .left {
+    display: flex; flex-direction: column; border-right: 1px solid var(--border); min-height: 0;
+  }
+  .controls {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px;
+    padding: 12px 16px; background: #11151d; border-bottom: 1px solid var(--border);
+  }
+  .ctrl { display: flex; flex-direction: column; gap: 4px; font-size: 11px; color: var(--muted); }
+  .ctrl label { font-weight: 600; text-transform: uppercase; letter-spacing: 0.4px; }
+  .editor-wrap { flex: 1; display: flex; flex-direction: column; min-height: 0; position: relative; }
+  .editor-bar {
+    display: flex; justify-content: space-between; align-items: center; padding: 6px 14px;
+    font-size: 12px; color: var(--muted); background: #131720; border-bottom: 1px solid var(--border);
+  }
+  .status-ok { color: #4ade80; }
+  .status-err { color: #f87171; }
+  textarea {
+    flex: 1; width: 100%; resize: none; border: 0; outline: none; padding: 14px 16px;
+    background: #0b0d12; color: #dbe4ff; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 12.5px; line-height: 1.5; tab-size: 2;
+  }
+  .right {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; background: radial-gradient(circle at top, #1b2130 0%, #0d0f14 70%); overflow: auto;
+  }
+  .phone-frame {
+    width: 340px; height: 710px; border-radius: 42px; padding: 10px;
+    background: #050608; border: 3px solid #2b3245; box-shadow: 0 24px 60px rgba(0,0,0,0.65);
+    position: relative; display: flex; flex-direction: column;
+  }
+  .phone-screen {
+    flex: 1; border-radius: 32px; overflow: hidden; position: relative;
+    background: #101218; display: flex; flex-direction: column; user-select: none;
+  }
+  .phone-bg {
+    position: absolute; inset: 0; background-size: cover; background-position: center;
+    transition: all 0.25s ease;
+  }
+  .phone-dim { position: absolute; inset: 0; pointer-events: none; }
+  .phone-statusbar {
+    position: relative; z-index: 4; display: flex; justify-content: space-between; align-items: center;
+    padding: 10px 20px 4px; font-size: 11px; font-weight: 600; color: rgba(255,255,255,0.9);
+  }
+  .phone-handle {
+    position: relative; z-index: 4; width: 38px; height: 4px; border-radius: 99px;
+    background: rgba(255,255,255,0.35); margin: 4px auto 6px;
+  }
+  .phone-body {
+    position: relative; z-index: 3; flex: 1; display: flex; flex-direction: column; min-height: 0;
+  }
+  .heart-pop {
+    position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    font-size: 72px; pointer-events: none; opacity: 0; transform: scale(0.4);
+    transition: all 0.28s cubic-bezier(.17,.89,.32,1.28); z-index: 10;
+  }
+  .heart-pop.show { opacity: 1; transform: scale(1.1); }
+  .preview-hint { margin-top: 10px; font-size: 12px; color: var(--muted); text-align: center; }
+  @media (max-width: 900px) {
+    main { grid-template-columns: 1fr; overflow: auto; }
+    body { height: auto; overflow: auto; }
+    .phone-frame { margin: 20px auto; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>🎬 Localised Soundtrack <span class="badge">Live Theme Studio</span></h1>
+  <div class="toolbar">
+    <select id="presetSelect" title="Load Theme Preset">
+      <option value="reels">Preset: Instagram Reels</option>
+      <option value="igpost">Preset: Instagram Post</option>
+      <option value="apple">Preset: Apple Music Glass</option>
+      <option value="spotify">Preset: Spotify Clean</option>
+    </select>
+    <select id="sampleSong" title="Preview Sample Song">
+      <option value="rrr">RRR — Naatu Naatu (2:3 Poster)</option>
+      <option value="sita">Sita Ramam — Oh Sita (2:3 Poster)</option>
+      <option value="coolie">Coolie — Powerhouse (2:3 Poster)</option>
+    </select>
+    <button id="formatBtn">Format JSON</button>
+    <button id="exportBtn" class="primary">⬇ Export .zip</button>
+  </div>
+</header>
+
+<main>
+  <section class="left">
+    <div class="controls">
+      <div class="ctrl">
+        <label>Swipe Down To Close</label>
+        <select id="ctrlDragToClose">
+          <option value="false">Disabled (false)</option>
+          <option value="true">Enabled (true)</option>
+        </select>
+      </div>
+      <div class="ctrl">
+        <label>Cover Swipe</label>
+        <select id="ctrlSwipeDir">
+          <option value="vertical">Vertical (Reels)</option>
+          <option value="horizontal">Horizontal</option>
+        </select>
+      </div>
+      <div class="ctrl">
+        <label>Double Tap Cover</label>
+        <select id="ctrlDoubleTap">
+          <option value="like">Like (❤️)</option>
+          <option value="playpause">Play / Pause</option>
+          <option value="none">None</option>
+        </select>
+      </div>
+      <div class="ctrl">
+        <label>Top Handle</label>
+        <select id="ctrlHandle">
+          <option value="false">Hidden (false)</option>
+          <option value="true">Visible (true)</option>
+        </select>
+      </div>
+      <div class="ctrl">
+        <label>Background Dim</label>
+        <input id="ctrlDim" type="range" min="0" max="0.9" step="0.05" value="0.45" />
+      </div>
+    </div>
+
+    <div class="editor-wrap">
+      <div class="editor-bar">
+        <span><code>manifest.json</code> (Prosperity-Music Skin Format)</span>
+        <span id="jsonStatus" class="status-ok">✓ Valid JSON</span>
+      </div>
+      <textarea id="jsonEditor" spellcheck="false"></textarea>
+    </div>
+  </section>
+
+  <section class="right">
+    <div class="phone-frame">
+      <div class="phone-screen" id="phoneScreen">
+        <div class="phone-bg" id="phoneBg"></div>
+        <div class="phone-dim" id="phoneDim"></div>
+        <div class="phone-statusbar">
+          <span>18:40</span>
+          <span id="gestureBadge" style="font-size:10px;opacity:0.75"></span>
+        </div>
+        <div class="phone-handle" id="phoneHandle"></div>
+        <div class="phone-body" id="phoneBody"></div>
+        <div class="heart-pop" id="heartPop">❤️</div>
+      </div>
+    </div>
+    <div class="preview-hint">Tip: Double-tap cover or click Play / Like buttons in the phone preview to test!</div>
+  </section>
+</main>
+
+<script>
+const SAMPLES = [
+  { title: "Naatu Naatu", artist: "M. M. Keeravani, Rahul Sipligunj", cover: "https://image.tmdb.org/t/p/w500/sDrQxxudgQeNEPd2m1TGoloaoRr.jpg" },
+  { title: "Oh Sita Hey Rama", artist: "Vishal Chandrashekhar, SP Charan", cover: "https://image.tmdb.org/t/p/w500/t1O94ZBzsQXJihtVkrsStRLyUDR.jpg" },
+  { title: "Powerhouse", artist: "Anirudh Ravichander", cover: "https://image.tmdb.org/t/p/w500/s5cdfSBEwncTN64Ex81YjPiB4r.jpg" }
+];
+
+const PRESETS = {
+  reels: {
+    id: "instagram_reels",
+    name: "Instagram Reels",
+    version: "1.0.0",
+    author: "prosperity-music",
+    kind: "skin",
+    player: {
+      name: "Reels",
+      background: "cover",
+      dim: 0.35,
+      padding: 16,
+      align: "start",
+      handle: false,
+      dragToClose: false,
+      swipeDirection: "vertical",
+      coverDoubleTap: "like",
+      menuButton: "hidden",
+      blocks: [
+        {
+          type: "stack",
+          fill: true,
+          blocks: [
+            { type: "cover", shape: "rounded", corner: 20, fill: true },
+            {
+              type: "row",
+              align: "end",
+              padding: 14,
+              blocks: [
+                {
+                  type: "column",
+                  weight: 1,
+                  gap: 6,
+                  align: "start",
+                  blocks: [
+                    { type: "title", size: 20, weight: "bold", color: "#FFFFFF" },
+                    { type: "artist", size: 13, color: "#E0E4EC" },
+                    { type: "seekbar", height: 4 }
+                  ]
+                },
+                {
+                  type: "column",
+                  gap: 14,
+                  align: "center",
+                  blocks: [
+                    { type: "button", action: "like", size: 28, color: "#FF2D55" },
+                    { type: "button", action: "lyrics", size: 26, color: "#FFFFFF" },
+                    { type: "button", action: "share", size: 26, color: "#FFFFFF" },
+                    { type: "button", action: "addtoplaylist", size: 26, color: "#FFFFFF" },
+                    { type: "button", action: "playpause", size: 42, fill: "#FFFFFF", color: "#111111", round: true },
+                    { type: "button", action: "menu", size: 24, color: "#FFFFFF" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  igpost: {
+    id: "instagram_post",
+    name: "Instagram Post",
+    version: "1.0.0",
+    author: "prosperity-music",
+    kind: "skin",
+    player: {
+      name: "IG Post",
+      background: "#0B0D12",
+      dim: 0.2,
+      padding: 16,
+      align: "start",
+      handle: true,
+      dragToClose: true,
+      swipeDirection: "horizontal",
+      coverDoubleTap: "like",
+      blocks: [
+        {
+          type: "row",
+          gap: 10,
+          blocks: [
+            { type: "title", size: 15, weight: "bold", weightFlex: 1, color: "#FFFFFF" },
+            { type: "button", action: "menu", size: 22, color: "#FFFFFF" }
+          ]
+        },
+        { type: "space", size: 10 },
+        { type: "cover", shape: "rounded", corner: 16, aspect: 0.8 },
+        { type: "space", size: 12 },
+        {
+          type: "row",
+          gap: 16,
+          blocks: [
+            { type: "button", action: "like", size: 26, color: "#FF2D55" },
+            { type: "button", action: "lyrics", size: 24, color: "#FFFFFF" },
+            { type: "button", action: "share", size: 24, color: "#FFFFFF" },
+            { type: "space", weight: 1 },
+            { type: "button", action: "addtoplaylist", size: 24, color: "#FFFFFF" }
+          ]
+        },
+        { type: "space", size: 8 },
+        { type: "artist", size: 13, color: "#A0AABF" },
+        { type: "space", size: 10 },
+        { type: "seekbar", height: 4 },
+        { type: "space", size: 12 },
+        {
+          type: "row",
+          gap: 24,
+          align: "center",
+          blocks: [
+            { type: "button", action: "previous", size: 30, color: "#FFFFFF" },
+            { type: "button", action: "playpause", size: 52, fill: "#FFFFFF", color: "#000000", round: true },
+            { type: "button", action: "next", size: 30, color: "#FFFFFF" }
+          ]
+        }
+      ]
+    }
+  },
+  apple: {
+    id: "apple_glass",
+    name: "Apple Music Glass",
+    version: "1.0.0",
+    author: "prosperity-music",
+    kind: "skin",
+    player: {
+      name: "Apple Glass",
+      background: "blurredCover",
+      dim: 0.45,
+      padding: 24,
+      align: "center",
+      handle: true,
+      dragToClose: true,
+      swipeDirection: "horizontal",
+      coverDoubleTap: "none",
+      blocks: [
+        { type: "cover", shape: "rounded", corner: 20, aspect: 1.0, shadow: true },
+        { type: "space", size: 22 },
+        {
+          type: "row",
+          blocks: [
+            {
+              type: "column", weight: 1, gap: 4, align: "start",
+              blocks: [
+                { type: "title", size: 22, weight: "bold", color: "#FFFFFF" },
+                { type: "artist", size: 15, color: "#D1D5DB" }
+              ]
+            },
+            { type: "button", action: "like", size: 24, color: "#FA2D48" }
+          ]
+        },
+        { type: "space", size: 14 },
+        { type: "seekbar", height: 5 },
+        { type: "space", size: 20 },
+        {
+          type: "row", gap: 32, align: "center",
+          blocks: [
+            { type: "button", action: "previous", size: 34, color: "#FFFFFF" },
+            { type: "button", action: "playpause", size: 58, color: "#FFFFFF" },
+            { type: "button", action: "next", size: 34, color: "#FFFFFF" }
+          ]
+        },
+        { type: "space", weight: 1 },
+        {
+          type: "row", gap: 40, align: "center",
+          blocks: [
+            { type: "button", action: "lyrics", size: 22, color: "#CBD5E1" },
+            { type: "button", action: "output", size: 22, color: "#CBD5E1" },
+            { type: "button", action: "queue", size: 22, color: "#CBD5E1" }
+          ]
+        }
+      ]
+    }
+  },
+  spotify: {
+    id: "spotify_clean",
+    name: "Spotify Clean",
+    version: "1.0.0",
+    author: "prosperity-music",
+    kind: "skin",
+    player: {
+      name: "Spotify",
+      background: "#121212",
+      dim: 0.3,
+      padding: 20,
+      align: "center",
+      handle: true,
+      dragToClose: true,
+      swipeDirection: "horizontal",
+      coverDoubleTap: "none",
+      blocks: [
+        { type: "cover", shape: "rounded", corner: 10, aspect: 1.0 },
+        { type: "space", size: 24 },
+        {
+          type: "row",
+          blocks: [
+            {
+              type: "column", weight: 1, gap: 4, align: "start",
+              blocks: [
+                { type: "title", size: 22, weight: "bold", color: "#FFFFFF" },
+                { type: "artist", size: 14, color: "#B3B3B3" }
+              ]
+            },
+            { type: "button", action: "like", size: 26, color: "#1DB954" }
+          ]
+        },
+        { type: "space", size: 14 },
+        { type: "seekbar", height: 4 },
+        { type: "space", size: 18 },
+        {
+          type: "row", gap: 20, align: "center",
+          blocks: [
+            { type: "button", action: "shuffle", size: 22, color: "#1DB954" },
+            { type: "button", action: "previous", size: 32, color: "#FFFFFF" },
+            { type: "button", action: "playpause", size: 58, fill: "#FFFFFF", color: "#000000", round: true },
+            { type: "button", action: "next", size: 32, color: "#FFFFFF" },
+            { type: "button", action: "repeat", size: 22, color: "#B3B3B3" }
+          ]
+        }
+      ]
+    }
+  }
+};
+
+const ICONS = {
+  playpause: () => state.playing ? "⏸" : "▶",
+  play: () => "▶",
+  pause: () => "⏸",
+  next: () => "⏭",
+  previous: () => "⏮",
+  like: () => state.liked ? "❤️" : "🤍",
+  lyrics: () => "💬",
+  share: () => "✈️",
+  addtoplaylist: () => "🔖",
+  menu: () => "⋮",
+  shuffle: () => "🔀",
+  repeat: () => "🔁",
+  queue: () => "☰",
+  output: () => "🔊",
+  close: () => "✕"
+};
+
+let state = { sampleIdx: 0, playing: true, liked: false, progress: 0.38 };
+
+const editor = document.getElementById("jsonEditor");
+const statusEl = document.getElementById("jsonStatus");
+const phoneBody = document.getElementById("phoneBody");
+const phoneBg = document.getElementById("phoneBg");
+const phoneDim = document.getElementById("phoneDim");
+const phoneHandle = document.getElementById("phoneHandle");
+const gestureBadge = document.getElementById("gestureBadge");
+const heartPop = document.getElementById("heartPop");
+
+function loadPreset(key) {
+  editor.value = JSON.stringify(PRESETS[key], null, 2);
+  syncControlsFromJson();
+  renderPreview();
+}
+
+function syncControlsFromJson() {
+  try {
+    const obj = JSON.parse(editor.value);
+    const p = obj.player || {};
+    document.getElementById("ctrlDragToClose").value = String(p.dragToClose !== false);
+    document.getElementById("ctrlSwipeDir").value = p.swipeDirection === "vertical" ? "vertical" : "horizontal";
+    document.getElementById("ctrlDoubleTap").value = p.coverDoubleTap || "none";
+    document.getElementById("ctrlHandle").value = String(p.handle !== false);
+    document.getElementById("ctrlDim").value = p.dim ?? 0.35;
+  } catch {}
+}
+
+function patchPlayerJson(patch) {
+  try {
+    const obj = JSON.parse(editor.value);
+    obj.player = { ...(obj.player || {}), ...patch };
+    editor.value = JSON.stringify(obj, null, 2);
+    renderPreview();
+  } catch {}
+}
+
+function renderBlock(b) {
+  const type = (b.type || "").toLowerCase();
+  if (type === "space") {
+    const el = document.createElement("div");
+    if (b.weight) el.style.flex = String(b.weight);
+    else { el.style.height = (b.size || 8) + "px"; el.style.width = (b.size || 8) + "px"; }
+    return el;
+  }
+  if (type === "column" || type === "row") {
+    const el = document.createElement("div");
+    el.style.display = "flex";
+    el.style.flexDirection = type === "row" ? "row" : "column";
+    el.style.gap = (b.gap || 6) + "px";
+    if (b.weight || b.weightFlex) el.style.flex = String(b.weight || b.weightFlex);
+    if (b.padding) el.style.padding = b.padding + "px";
+    if (b.align === "center") { el.style.alignItems = "center"; el.style.justifyContent = "center"; }
+    else if (b.align === "end") { el.style.alignItems = "flex-end"; el.style.justifyContent = "flex-end"; }
+    else if (b.align === "start") { el.style.alignItems = "flex-start"; }
+    if (type === "row" && !b.align) el.style.alignItems = "center";
+    (b.blocks || []).forEach(ch => el.appendChild(renderBlock(ch)));
+    return el;
+  }
+  if (type === "stack") {
+    const el = document.createElement("div");
+    el.style.position = "relative";
+    el.style.display = "flex";
+    el.style.flexDirection = "column";
+    if (b.fill) el.style.flex = "1";
+    (b.blocks || []).forEach((ch, idx) => {
+      const node = renderBlock(ch);
+      if (idx > 0) {
+        node.style.position = "absolute";
+        node.style.inset = "0";
+        node.style.zIndex = String(idx + 1);
+      }
+      el.appendChild(node);
+    });
+    return el;
+  }
+  if (type === "cover") {
+    const el = document.createElement("div");
+    const sample = SAMPLES[state.sampleIdx];
+    el.style.backgroundImage = `url('${sample.cover}')`;
+    el.style.backgroundSize = "cover";
+    el.style.backgroundPosition = "center";
+    el.style.borderRadius = b.shape === "circle" ? "999px" : ((b.corner ?? 14) + "px");
+    if (b.fill) { el.style.width = "100%"; el.style.height = "100%"; el.style.flex = "1"; }
+    else {
+      el.style.width = "100%";
+      el.style.aspectRatio = String(b.aspect || (b.shape === "circle" ? 1 : 0.72));
+    }
+    if (b.shadow) el.style.boxShadow = "0 14px 30px rgba(0,0,0,0.5)";
+    el.ondblclick = () => {
+      const p = JSON.parse(editor.value).player || {};
+      if (p.coverDoubleTap === "like") {
+        state.liked = true;
+        heartPop.classList.add("show");
+        setTimeout(() => heartPop.classList.remove("show"), 550);
+        renderPreview();
+      } else if (p.coverDoubleTap === "playpause") {
+        state.playing = !state.playing;
+        renderPreview();
+      }
+    };
+    return el;
+  }
+  if (type === "title" || type === "artist" || type === "text") {
+    const el = document.createElement("div");
+    const sample = SAMPLES[state.sampleIdx];
+    el.textContent = type === "title" ? sample.title : (type === "artist" ? sample.artist : (b.text || ""));
+    el.style.fontSize = (b.size || (type === "title" ? 20 : 14)) + "px";
+    el.style.fontWeight = b.weight || (type === "title" ? "700" : "500");
+    el.style.color = b.color || "#FFFFFF";
+    el.style.textShadow = "0 1px 6px rgba(0,0,0,0.55)";
+    el.style.overflow = "hidden";
+    el.style.textOverflow = "ellipsis";
+    el.style.whiteSpace = "nowrap";
+    if (b.weightFlex) el.style.flex = String(b.weightFlex);
+    return el;
+  }
+  if (type === "seekbar") {
+    const wrap = document.createElement("div");
+    wrap.style.width = "100%";
+    wrap.style.height = (b.height || 4) + "px";
+    wrap.style.borderRadius = "99px";
+    wrap.style.background = "rgba(255,255,255,0.28)";
+    wrap.style.overflow = "hidden";
+    const bar = document.createElement("div");
+    bar.style.width = Math.round(state.progress * 100) + "%";
+    bar.style.height = "100%";
+    bar.style.background = "#FFFFFF";
+    wrap.appendChild(bar);
+    return wrap;
+  }
+  if (type === "button") {
+    const btn = document.createElement("div");
+    const act = (b.action || "playpause").toLowerCase();
+    const iconFn = ICONS[act] || (() => "•");
+    btn.textContent = iconFn();
+    const sz = b.size || 28;
+    btn.style.width = (b.fill ? sz : sz + 6) + "px";
+    btn.style.height = (b.fill ? sz : sz + 6) + "px";
+    btn.style.display = "flex";
+    btn.style.alignItems = "center";
+    btn.style.justifyContent = "center";
+    btn.style.fontSize = Math.round(sz * 0.65) + "px";
+    btn.style.cursor = "pointer";
+    btn.style.color = b.color || "#FFFFFF";
+    if (b.fill) btn.style.background = b.fill;
+    if (b.round) btn.style.borderRadius = "999px";
+    btn.onclick = () => {
+      if (act === "playpause") state.playing = !state.playing;
+      else if (act === "like") state.liked = !state.liked;
+      else if (act === "next") state.sampleIdx = (state.sampleIdx + 1) % SAMPLES.length;
+      else if (act === "previous") state.sampleIdx = (state.sampleIdx - 1 + SAMPLES.length) % SAMPLES.length;
+      renderPreview();
+    };
+    return btn;
+  }
+  return document.createElement("div");
+}
+
+function renderPreview() {
+  let obj;
+  try {
+    obj = JSON.parse(editor.value);
+    statusEl.textContent = "✓ Valid JSON";
+    statusEl.className = "status-ok";
+  } catch (e) {
+    statusEl.textContent = "✗ " + e.message;
+    statusEl.className = "status-err";
+    return;
+  }
+  const p = obj.player || {};
+  const sample = SAMPLES[state.sampleIdx];
+  const bg = p.background || "cover";
+  if (bg === "cover" || bg === "blurredCover") {
+    phoneBg.style.backgroundImage = `url('${sample.cover}')`;
+    phoneBg.style.filter = bg === "blurredCover" ? "blur(26px) scale(1.2)" : "blur(10px) scale(1.1)";
+    phoneBg.style.backgroundColor = "#101218";
+  } else {
+    phoneBg.style.backgroundImage = "none";
+    phoneBg.style.filter = "none";
+    phoneBg.style.backgroundColor = bg;
+  }
+  phoneDim.style.background = `rgba(0,0,0,${p.dim ?? 0.35})`;
+  phoneHandle.style.display = p.handle === false ? "none" : "block";
+  gestureBadge.textContent = `${p.swipeDirection === "vertical" ? "↕ Reels" : "↔ Swipe"} • ${p.dragToClose === false ? "🔒 Locked" : "⬇ Drag"}`;
+  phoneBody.style.padding = (p.padding ?? 16) + "px";
+  phoneBody.innerHTML = "";
+  (p.blocks || []).forEach(b => phoneBody.appendChild(renderBlock(b)));
+}
+
+// Pure-JS Store-only ZIP builder (with CRC32)
+function makeZip(files) {
+  const crcTable = new Uint32Array(256);
+  for (let n = 0; n < 256; n++) {
+    let c = n;
+    for (let k = 0; k < 8; k++) c = (c & 1) ? (0xEDB88320 ^ (c >>> 1)) : (c >>> 1);
+    crcTable[n] = c >>> 0;
+  }
+  const crc32 = (buf) => {
+    let c = 0xFFFFFFFF;
+    for (let i = 0; i < buf.length; i++) c = crcTable[(c ^ buf[i]) & 0xFF] ^ (c >>> 8);
+    return (c ^ 0xFFFFFFFF) >>> 0;
+  };
+  const enc = new TextEncoder();
+  const localParts = [], centralParts = [];
+  let offset = 0;
+  for (const { name, content } of files) {
+    const nameBytes = enc.encode(name);
+    const data = enc.encode(content);
+    const crc = crc32(data);
+    const lh = new DataView(new ArrayBuffer(30 + nameBytes.length));
+    lh.setUint32(0, 0x04034b50, true); lh.setUint16(4, 20, true);
+    lh.setUint32(14, crc, true); lh.setUint32(18, data.length, true); lh.setUint32(22, data.length, true);
+    lh.setUint16(26, nameBytes.length, true);
+    new Uint8Array(lh.buffer).set(nameBytes, 30);
+    localParts.push(new Uint8Array(lh.buffer), data);
+
+    const ch = new DataView(new ArrayBuffer(46 + nameBytes.length));
+    ch.setUint32(0, 0x02014b50, true); ch.setUint16(4, 20, true); ch.setUint16(6, 20, true);
+    ch.setUint32(16, crc, true); ch.setUint32(20, data.length, true); ch.setUint32(24, data.length, true);
+    ch.setUint16(28, nameBytes.length, true); ch.setUint32(42, offset, true);
+    new Uint8Array(ch.buffer).set(nameBytes, 46);
+    centralParts.push(new Uint8Array(ch.buffer));
+    offset += lh.byteLength + data.length;
+  }
+  const centralSize = centralParts.reduce((s, b) => s + b.length, 0);
+  const eocd = new DataView(new ArrayBuffer(22));
+  eocd.setUint32(0, 0x06054b50, true);
+  eocd.setUint16(8, files.length, true); eocd.setUint16(10, files.length, true);
+  eocd.setUint32(12, centralSize, true); eocd.setUint32(16, offset, true);
+  return new Blob([...localParts, ...centralParts, new Uint8Array(eocd.buffer)], { type: "application/zip" });
+}
+
+editor.addEventListener("input", () => { syncControlsFromJson(); renderPreview(); });
+document.getElementById("presetSelect").addEventListener("change", (e) => loadPreset(e.target.value));
+document.getElementById("sampleSong").addEventListener("change", (e) => { state.sampleIdx = e.target.selectedIndex; renderPreview(); });
+document.getElementById("ctrlDragToClose").addEventListener("change", (e) => patchPlayerJson({ dragToClose: e.target.value === "true" }));
+document.getElementById("ctrlSwipeDir").addEventListener("change", (e) => patchPlayerJson({ swipeDirection: e.target.value }));
+document.getElementById("ctrlDoubleTap").addEventListener("change", (e) => patchPlayerJson({ coverDoubleTap: e.target.value }));
+document.getElementById("ctrlHandle").addEventListener("change", (e) => patchPlayerJson({ handle: e.target.value === "true" }));
+document.getElementById("ctrlDim").addEventListener("input", (e) => patchPlayerJson({ dim: Number(e.target.value) }));
+document.getElementById("formatBtn").addEventListener("click", () => {
+  try { editor.value = JSON.stringify(JSON.parse(editor.value), null, 2); renderPreview(); } catch {}
+});
+document.getElementById("exportBtn").addEventListener("click", () => {
+  try {
+    const obj = JSON.parse(editor.value);
+    const id = (obj.id || "custom_theme").replace(/[^a-z0-9_-]/gi, "_");
+    const blob = makeZip([{ name: "manifest.json", content: JSON.stringify(obj, null, 2) }]);
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `${id}.zip`;
+    a.click();
+  } catch (e) { alert("Fix JSON error before exporting: " + e.message); }
+});
+
+loadPreset("reels");
+</script>
+</body>
+</html>

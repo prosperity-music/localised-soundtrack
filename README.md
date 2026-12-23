@@ -66,6 +66,23 @@ Each movie (and optionally individual songs or language versions) supports curat
 | **Coolie (2025)** | <img src="assets/previews/coolie_wide.jpg" width="320" alt="Coolie TV Wide" /> | <img src="assets/previews/coolie_cover.jpg" width="120" alt="Coolie Phone Cover" /> |
 | **Sita Ramam (2022)** | <img src="assets/previews/sita_wide.jpg" width="320" alt="Sita Ramam TV Wide" /> | <img src="assets/previews/sita_cover.jpg" width="120" alt="Sita Ramam Phone Cover" /> |
 
+### 🌐 Loading TMDB Artwork Without VPN (DNS-over-HTTPS)
+Some regional ISPs block `image.tmdb.org` at the **ISP DNS** level. Instead of mirroring gigabytes of images or requiring a VPN, client apps can resolve TMDB directly inside **OkHttp / Coil** using **DNS-over-HTTPS (DoH)** (Cloudflare `1.1.1.1` or Google `8.8.8.8`):
+
+```kotlin
+// build.gradle.kts: implementation("com.squareup.okhttp3:okhttp-dnsoverhttps:4.12.0")
+val bootstrapClient = OkHttpClient()
+val dohDns = DnsOverHttps.Builder()
+    .client(bootstrapClient)
+    .url("https://1.1.1.1/dns-query".toHttpUrl())
+    .bootstrapDnsHosts(InetAddress.getByName("1.1.1.1"), InetAddress.getByName("1.0.0.1"))
+    .build()
+
+val imageClient = bootstrapClient.newBuilder().dns(dohDns).build()
+```
+
+This keeps the repository lightweight while ensuring TMDB artwork loads reliably without a VPN on DNS-blocked networks.
+
 ---
 
 ## 🧠 How App Generates Movie Slugs (`movie_slug.json`)

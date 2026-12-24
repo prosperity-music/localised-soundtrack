@@ -158,6 +158,8 @@
   }
   .chips::-webkit-scrollbar { display: none; }
   .chip {
+    display: inline-flex;
+    align-items: center;
     background: var(--card);
     color: var(--muted);
     border: 1px solid var(--border);
@@ -168,10 +170,27 @@
     cursor: pointer;
     white-space: nowrap;
     text-transform: capitalize;
-    transition: 0.15s ease;
+    transition: background 0.22s ease, color 0.22s ease, border-color 0.22s ease, padding 0.25s cubic-bezier(0.22, 1, 0.36, 1);
   }
   .chip:hover { color: var(--text); border-color: rgba(255,255,255,0.2); }
   .chip.active { background: var(--text); color: #0b0d12; border-color: var(--text); }
+  .chip-count {
+    display: inline-block;
+    max-width: 0;
+    opacity: 0;
+    overflow: hidden;
+    margin-left: 0;
+    font-size: 11px;
+    font-weight: 700;
+    transform: scale(0.75);
+    transition: max-width 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease, margin-left 0.28s cubic-bezier(0.22, 1, 0.36, 1), transform 0.25s ease;
+  }
+  .chip.active .chip-count {
+    max-width: 48px;
+    opacity: 0.72;
+    margin-left: 6px;
+    transform: scale(1);
+  }
 
   main { padding: 20px; }
   .grid {
@@ -992,10 +1011,14 @@ async function loadDb() {
   if (st) st.textContent =
     `${movies.length} movies · ${totalSongs} songs · ${totalVersions} versions`;
 
+  const langCounts = new Map([["all", movies.length]]);
+  for (const m of movies) {
+    for (const l of (m.languages || [])) langCounts.set(l, (langCounts.get(l) || 0) + 1);
+  }
   const chips = document.getElementById("langChips");
   const allLangs = ["all", ...Array.from(langSet).sort()];
   chips.innerHTML = allLangs.map(l =>
-    `<button class="chip ${l === activeLang ? "active" : ""}" data-lang="${esc(l)}">${esc(l)}</button>`
+    `<button class="chip ${l === activeLang ? "active" : ""}" data-lang="${esc(l)}">${esc(l)}<span class="chip-count">${langCounts.get(l) || 0}</span></button>`
   ).join("");
   chips.addEventListener("click", e => {
     const btn = e.target.closest(".chip[data-lang]");

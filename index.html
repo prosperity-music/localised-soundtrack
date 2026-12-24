@@ -1572,13 +1572,6 @@ function openEditModal(mode, chosenLang) {
       <button class="edit-btn" type="button" id="closeEdit">Close</button>
     </div>
     <div class="edit-form">
-      ${mode === "movie" && availLangs.length ? `
-      <div class="field">
-        <label>Language</label>
-        <select id="edLang">
-          ${availLangs.map(l => `<option value="${esc(l)}" ${l === lang ? "selected" : ""}>${esc(l.charAt(0).toUpperCase() + l.slice(1))}</option>`).join("")}
-        </select>
-      </div>` : ""}
       <div class="edit-previews">
         <img id="prevPhone" src="${esc(tmdb(phoneVal, "w185"))}" style="width:64px;aspect-ratio:2/3;${phoneVal ? "" : "display:none;"}" />
         <img id="prevWide" src="${esc(tmdb(wideVal, "w500"))}" style="width:140px;aspect-ratio:16/9;${wideVal ? "" : "display:none;"}" />
@@ -1615,7 +1608,6 @@ function openEditModal(mode, chosenLang) {
       </div>
     </div>
   `;
-  document.getElementById("edLang")?.addEventListener("change", e => openEditModal(mode, e.target.value));
   document.getElementById("edPhone").addEventListener("input", e => {
     const img = document.getElementById("prevPhone");
     const u = tmdb(e.target.value.trim(), "w185");

@@ -2077,6 +2077,7 @@ function renderSongSheet(flipFrom) {
 
   document.getElementById("songContent").innerHTML = `
     <button class="close-btn" id="closeSong">← Back</button>
+    <button class="close-btn" id="shareSongBtn" style="left:auto;right:20px;">Share</button>
     <div class="hero pos-${esc(widePos)}" style="${wideUrl ? `background-image:url('${esc(wideUrl)}');background-position:${esc(widePos)} center;` : ""}">
       <div class="sheet-inner hero-inner" style="display:flex;gap:36px;align-items:center;width:100%;max-width:none;">
         ${coverUrl ? `
@@ -2086,21 +2087,6 @@ function renderSongSheet(flipFrom) {
         <div class="hero-info">
           <h2>${esc(v.title || s.canonical_title)}</h2>
           <div class="hero-sub">${esc(m.movie)} · ${esc(v.singers || m.music_director || "")}</div>
-          <div class="poll-row" style="margin-top:12px;gap:10px;">
-            ${langs.length ? `
-              <div class="lang-dd">
-                <button class="lang-dd-btn" type="button">
-                  <span>${esc(songLang || langs[0])}</span>
-                  <span class="lang-dd-sep"></span>
-                  <span>${langs.length} ▾</span>
-                </button>
-                <div class="lang-dd-menu">
-                  <div class="lang-dd-head">Languages</div>
-                  ${langItems}
-                </div>
-              </div>` : ""}
-            <button class="edit-btn" type="button" id="shareSongBtn">Share</button>
-          </div>
         </div>
       </div>
     </div>

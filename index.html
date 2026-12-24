@@ -72,6 +72,13 @@
     color: var(--text);
     border-color: rgba(255,255,255,0.26);
   }
+  .sb-avatar {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+  }
   @media (min-width: 721px) {
     main, .chips-wrap { padding-left: 88px !important; }
   }
@@ -925,11 +932,11 @@
 </head>
 <body>
 <aside class="sidebar" aria-label="Navigation">
-  <button class="sb-btn active" type="button" id="sbHome" title="Home">
-    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+  <button class="sb-btn active" type="button" id="sbHome" title="Movies">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M7 3v18M17 3v18M2 9h5M2 15h5M17 9h5M17 15h5"/></svg>
   </button>
-  <button class="sb-btn" type="button" id="sbTv" title="Song TV 16:9">
-    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M8 21h8"/></svg>
+  <button class="sb-btn" type="button" id="sbTv" title="Singles">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
   </button>
   <button class="sb-btn" type="button" id="sbAdd" title="Add Movie">
     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
@@ -1661,10 +1668,14 @@ function initGhAuth() {
     history.replaceState(null, "", cleanHash || (location.pathname + location.search));
   }
   const btn = document.getElementById("sbAuth");
+  const defaultAuthSvg = `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21a8 8 0 1 0-16 0"/><circle cx="12" cy="7" r="4"/></svg>`;
   const updateBtn = () => {
     if (!btn) return;
     btn.title = ghToken ? `@${ghUser || "GitHub"} (Logout)` : "Login with GitHub";
     btn.classList.toggle("active", Boolean(ghToken));
+    btn.innerHTML = (ghToken && ghUser)
+      ? `<img class="sb-avatar" src="https://github.com/${encodeURIComponent(ghUser)}.png?size=64" alt="${esc(ghUser)}" />`
+      : defaultAuthSvg;
   };
   updateBtn();
   if (ghToken && !ghUser) {

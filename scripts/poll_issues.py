@@ -37,6 +37,19 @@ def close_issue(num: int, comment: str) -> None:
     gh_api(f"/repos/{REPO}/issues/{num}", method="PATCH", payload={"state": "closed"})
 
 
+def count_unique_votes(num: int) -> tuple[int, int]:
+    reactions = gh_api(f"/repos/{REPO}/issues/{num}/reactions?per_page=100")
+    by_user: dict[str, str] = {}
+    for r in reactions:
+        login = (r.get("user") or {}).get("login", "").lower()
+        c = r.get("content")
+        if login and c in ("+1", "-1"):
+            by_user[login] = c
+    up = sum(1 for c in by_user.values() if c == "+1")
+    down = sum(1 for c in by_user.values() if c == "-1")
+    return up, down
+
+
 def main() -> None:
     issues = gh_api(f"/repos/{REPO}/issues?state=open&per_page=50")
     for issue in issues:
@@ -46,9 +59,7 @@ def main() -> None:
             extract_patch(body)
         except Exception:
             continue
-        react = issue.get("reactions") or {}
-        up = int(react.get("+1", 0))
-        down = int(react.get("-1", 0))
+        up, down = count_unique_votes(num)
         print(f"Issue #{num}: 👍 {up}, 👎 {down}")
 
         if up >= ACCEPT_MIN and up > down * 2:

@@ -1095,13 +1095,28 @@ async function voteOnIssue(issueNum, content, btnEl) {
   }
   if (btnEl) btnEl.disabled = true;
   try {
+    const headers = {
+      Authorization: `Bearer ${ghToken}`,
+      Accept: "application/vnd.github+json",
+      "Content-Type": "application/json",
+    };
+    if (ghUser) {
+      const existingRes = await fetch(`${REPO_API}/issues/${issueNum}/reactions?per_page=100`, { headers, cache: "no-store" });
+      if (existingRes.ok) {
+        const list = await existingRes.json();
+        const mine = list.filter(r => r.user?.login?.toLowerCase() === ghUser.toLowerCase() && (r.content === "+1" || r.content === "-1"));
+        if (mine.some(r => r.content === content)) {
+          btnEl.textContent = content === "+1" ? "👍 Voted" : "👎 Voted";
+          return;
+        }
+        for (const r of mine) {
+          await fetch(`${REPO_API}/issues/${issueNum}/reactions/${r.id}`, { method: "DELETE", headers });
+        }
+      }
+    }
     const res = await fetch(`${REPO_API}/issues/${issueNum}/reactions`, {
       method: "POST",
-      headers: {
-        Authorization: `Bearer ${ghToken}`,
-        Accept: "application/vnd.github+json",
-        "Content-Type": "application/json",
-      },
+      headers,
       body: JSON.stringify({ content }),
     });
     if (res.ok) await openPendingSheet();

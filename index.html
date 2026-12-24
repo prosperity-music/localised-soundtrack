@@ -2299,10 +2299,6 @@ function renderSongSheet(flipFrom) {
     `<button class="lang-dd-item ${songLang === l ? "active" : ""}" type="button" data-slang="${esc(l)}"><span>${esc(l)}</span>${songLang === l ? "<span>✓</span>" : ""}</button>`
   ).join("");
 
-  const langItems = langs.map(l =>
-    `<button class="lang-dd-item ${songLang === l ? "active" : ""}" type="button" data-slang="${esc(l)}"><span>${esc(l)}</span>${songLang === l ? "<span>✓</span>" : ""}</button>`
-  ).join("");
-
   document.getElementById("songContent").innerHTML = `
     <button class="close-btn" id="closeSong">← Back</button>
     <button class="close-btn" id="shareSongBtn" style="left:auto;right:20px;">Share</button>

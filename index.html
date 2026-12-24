@@ -1860,6 +1860,7 @@ async function createAndVotePoll(movieSlug, songSlug, lang, content, btnEl) {
 function renderModal(flipFrom) {
   const m = activeModalMovie;
   if (!m) return;
+  const prevLangScroll = document.getElementById("heroLangRow")?.scrollLeft || 0;
   const langPhone = modalLang && m.artwork?.phone_covers_by_lang?.[modalLang];
   const rawPoster = langPhone || m.artwork?.phone_cover_url;
   const posterLabel = langPhone ? `${modalLang} Cover` : "Default Cover";
@@ -1952,6 +1953,14 @@ function renderModal(flipFrom) {
     </div>
   `;
   loadMovieComments(m.movie_slug, modalLang);
+  const langRow = document.getElementById("heroLangRow");
+  if (langRow && prevLangScroll) {
+    langRow.style.scrollBehavior = "auto";
+    langRow.scrollLeft = prevLangScroll;
+    langRow.style.scrollBehavior = "";
+  }
+  syncHeroLangNext();
+  langRow?.addEventListener("scroll", syncHeroLangNext, { passive: true });
   if (flipFrom?.clickedCardRect && flipFrom?.clickedCardSrc) {
     const heroPoster = document.querySelector("#modalContent .hero-poster");
     const toRect = heroPoster?.getBoundingClientRect();
@@ -1978,12 +1987,13 @@ function renderModal(flipFrom) {
         fly.remove();
       }, 430);
     }
-    applyHeroFlip("modalContent", { info: flipFrom.info });
+    const infoEl = document.querySelector("#modalContent .hero-info");
+    if (infoEl && flipFrom.info && Math.abs(flipFrom.info.left - infoEl.getBoundingClientRect().left) > 40) {
+      applyHeroFlip("modalContent", { info: flipFrom.info });
+    }
   } else {
     applyHeroFlip("modalContent", flipFrom);
   }
-  requestAnimationFrame(syncHeroLangNext);
-  document.getElementById("heroLangRow")?.addEventListener("scroll", syncHeroLangNext, { passive: true });
 }
 
 function syncHeroLangNext() {

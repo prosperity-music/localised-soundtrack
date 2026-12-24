@@ -1952,7 +1952,36 @@ function renderModal(flipFrom) {
     </div>
   `;
   loadMovieComments(m.movie_slug, modalLang);
-  applyHeroFlip("modalContent", flipFrom);
+  if (flipFrom?.clickedCardRect && flipFrom?.clickedCardSrc) {
+    const heroPoster = document.querySelector("#modalContent .hero-poster");
+    const toRect = heroPoster?.getBoundingClientRect();
+    if (heroPoster && toRect && toRect.width > 0 && toRect.height > 0) {
+      heroPoster.style.opacity = "0";
+      const fly = document.createElement("img");
+      fly.className = "fly-poster";
+      fly.src = flipFrom.clickedCardSrc;
+      fly.style.left = `${flipFrom.clickedCardRect.left}px`;
+      fly.style.top = `${flipFrom.clickedCardRect.top}px`;
+      fly.style.width = `${flipFrom.clickedCardRect.width}px`;
+      fly.style.height = `${flipFrom.clickedCardRect.height}px`;
+      fly.style.borderRadius = "10px";
+      document.body.appendChild(fly);
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        fly.style.left = `${toRect.left}px`;
+        fly.style.top = `${toRect.top}px`;
+        fly.style.width = `${toRect.width}px`;
+        fly.style.height = `${toRect.height}px`;
+        fly.style.borderRadius = "12px";
+      }));
+      setTimeout(() => {
+        heroPoster.style.opacity = "1";
+        fly.remove();
+      }, 430);
+    }
+    applyHeroFlip("modalContent", { info: flipFrom.info });
+  } else {
+    applyHeroFlip("modalContent", flipFrom);
+  }
   requestAnimationFrame(syncHeroLangNext);
   document.getElementById("heroLangRow")?.addEventListener("scroll", syncHeroLangNext, { passive: true });
 }
@@ -2969,9 +2998,12 @@ document.getElementById("modalBackdrop").addEventListener("click", e => {
   }
   const tab = e.target.closest("[data-mlang]");
   if (tab) {
+    const cardImg = tab.classList.contains("hero-lang-card") ? tab.querySelector("img") : null;
     const flipFrom = {
       poster: document.querySelector("#modalContent .hero-poster-wrap")?.getBoundingClientRect(),
       info: document.querySelector("#modalContent .hero-info")?.getBoundingClientRect(),
+      clickedCardRect: cardImg ? tab.getBoundingClientRect() : null,
+      clickedCardSrc: cardImg ? (cardImg.currentSrc || cardImg.src) : "",
     };
     modalLang = tab.dataset.mlang || null;
     renderModal(flipFrom);

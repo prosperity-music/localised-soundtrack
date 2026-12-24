@@ -570,9 +570,12 @@
   .hero-lang-label {
     font-size: 12px;
     font-weight: 600;
-    text-transform: capitalize;
     color: var(--muted);
     text-align: center;
+    max-width: 198px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
   .hero-lang-item.active .hero-lang-label {
     color: #ffffff;
@@ -652,15 +655,74 @@
     .song-lang-wheel { flex-direction: row; flex-wrap: wrap; margin-left: 0; align-items: center; }
   }
   .hero > * { position: relative; z-index: 1; }
+  .hero-poster-col {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex-shrink: 0;
+    margin-top: -13vh;
+    width: clamp(240px, 22vw, 340px);
+  }
+  @media (max-width: 600px) {
+    .hero-poster-col { margin-top: 0; width: 120px; }
+  }
   .hero-poster-wrap {
     position: relative;
     flex-shrink: 0;
     cursor: zoom-in;
-    margin-top: -13vh;
+    width: 100%;
   }
-  @media (max-width: 600px) { .hero-poster-wrap { margin-top: 0; } }
+  .poster-lang-dd {
+    position: relative;
+    width: 100%;
+    z-index: 30;
+  }
+  .poster-lang-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    border-radius: 10px;
+    background: rgba(15, 23, 42, 0.86);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.18);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: capitalize;
+    cursor: pointer;
+    transition: background 0.18s ease, border-color 0.18s ease;
+  }
+  .poster-lang-dd:hover .poster-lang-btn { background: rgba(30, 41, 59, 0.96); border-color: rgba(255,255,255,0.34); }
+  .poster-lang-menu {
+    position: absolute;
+    bottom: calc(100% + 8px);
+    top: auto;
+    left: 0;
+    right: 0;
+    background: rgba(13, 17, 28, 0.96);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 12px;
+    padding: 6px;
+    box-shadow: 0 -16px 38px rgba(0,0,0,0.62);
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+    transform-origin: bottom center;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .poster-lang-dd:hover .poster-lang-menu,
+  .poster-lang-dd:focus-within .poster-lang-menu {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+  }
   .hero-poster {
-    width: clamp(240px, 22vw, 340px);
+    width: 100%;
     aspect-ratio: 2/3;
     border-radius: 12px;
     object-fit: cover;
@@ -1946,16 +2008,19 @@ function renderModal(flipFrom) {
   const langItems = (m.languages || []).map(l =>
     `<button class="lang-dd-item ${modalLang === l ? "active" : ""}" type="button" data-mlang="${esc(l)}"><span>${esc(l)}</span>${modalLang === l ? "<span>✓</span>" : ""}</button>`
   ).join("");
-  const langCardsHtml = (m.languages || []).map(l => {
-    const u = tmdb(m.artwork?.phone_covers_by_lang?.[l] || m.artwork?.phone_cover_url, "w342");
+  const curLang = modalLang || (m.languages || [])[0];
+  const langCardsHtml = (m.songs || []).map((s, sIdx) => {
+    const v = (curLang && s.versions?.[curLang]) || Object.values(s.versions || {})[0];
+    if (!v) return "";
+    const u = tmdb(v.cover_url || (curLang && m.artwork?.phone_covers_by_lang?.[curLang]) || m.artwork?.phone_cover_url, "w342");
     if (!u) return "";
-    const isAct = modalLang === l;
+    const title = v.title || s.canonical_title;
     return `
-      <div class="hero-lang-item ${isAct ? "active" : ""}">
-        <button type="button" class="hero-lang-card ${isAct ? "active" : ""}" data-mlang="${esc(l)}" title="${esc(l)}">
-          <img src="${esc(u)}" alt="${esc(l)}" loading="lazy" />
+      <div class="hero-lang-item">
+        <button type="button" class="hero-lang-card" data-song-idx="${sIdx}" title="${esc(title)}">
+          <img src="${esc(u)}" alt="${esc(title)}" loading="lazy" />
         </button>
-        <span class="hero-lang-label">${esc(l)}</span>
+        <span class="hero-lang-label" title="${esc(title)}">${esc(title)}</span>
       </div>`;
   }).join("");
 
@@ -1991,8 +2056,21 @@ function renderModal(flipFrom) {
     <div class="hero pos-${esc(widePos)}">
       <div class="sheet-inner hero-inner" style="display:flex;gap:36px;align-items:center;width:100%;max-width:none;">
         ${posterUrl ? `
-          <div class="hero-poster-wrap" data-full="${esc(rawPoster)}" data-orig="${esc(rawPoster)}" data-cap="${esc(m.movie + " — " + posterLabel)}">
-            <img class="hero-poster" src="${esc(posterUrl)}" alt="${esc(m.movie)}" />
+          <div class="hero-poster-col">
+            <div class="hero-poster-wrap" data-full="${esc(rawPoster)}" data-orig="${esc(rawPoster)}" data-cap="${esc(m.movie + " — " + posterLabel)}">
+              <img class="hero-poster" src="${esc(posterUrl)}" alt="${esc(m.movie)}" />
+            </div>
+            ${(m.languages || []).length ? `
+              <div class="poster-lang-dd">
+                <button class="poster-lang-btn" type="button">
+                  <span>${esc(modalLang || m.languages[0])}</span>
+                  <span style="font-size:11px;opacity:0.75;">${m.languages.length} ▲</span>
+                </button>
+                <div class="poster-lang-menu">
+                  <div class="lang-dd-head">Select Language</div>
+                  ${langItems}
+                </div>
+              </div>` : ""}
           </div>` : ""}
         <div class="hero-info">
           <h2>${esc(m.movie)} ${m.year ? `<span style="color:var(--muted);font-weight:400;font-size:20px;">(${esc(m.year)})</span>` : ""}</h2>

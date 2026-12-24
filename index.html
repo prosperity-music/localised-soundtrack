@@ -1844,21 +1844,24 @@ function renderModal(flipFrom) {
     </div>
   `;
   loadMovieComments(m.movie_slug, modalLang);
-  if (flipFrom) {
-    const pEl = document.querySelector("#modalContent .hero-poster-wrap");
-    const iEl = document.querySelector("#modalContent .hero-info");
-    [[pEl, flipFrom.poster], [iEl, flipFrom.info]].forEach(([el, prev]) => {
-      if (!el || !prev) return;
-      const cur = el.getBoundingClientRect();
-      const dx = prev.left - cur.left, dy = prev.top - cur.top;
-      if (Math.abs(dx) < 1 && Math.abs(dy) < 1) return;
-      el.style.transition = "none";
-      el.style.transform = `translate(${dx}px, ${dy}px)`;
-      void el.offsetWidth;
-      el.style.transition = "";
-      el.style.transform = "";
-    });
-  }
+  applyHeroFlip("modalContent", flipFrom);
+}
+
+function applyHeroFlip(rootId, flipFrom) {
+  if (!flipFrom) return;
+  const pEl = document.querySelector(`#${rootId} .hero-poster-wrap`);
+  const iEl = document.querySelector(`#${rootId} .hero-info`);
+  [[pEl, flipFrom.poster], [iEl, flipFrom.info]].forEach(([el, prev]) => {
+    if (!el || !prev) return;
+    const cur = el.getBoundingClientRect();
+    const dx = prev.left - cur.left, dy = prev.top - cur.top;
+    if (Math.abs(dx) < 1 && Math.abs(dy) < 1) return;
+    el.style.transition = "none";
+    el.style.transform = `translate(${dx}px, ${dy}px)`;
+    void el.offsetWidth;
+    el.style.transition = "";
+    el.style.transform = "";
+  });
 }
 
 document.getElementById("grid").addEventListener("click", e => {
@@ -1885,7 +1888,7 @@ function openSongSheet(idx) {
   pushViewState();
 }
 
-function renderSongSheet() {
+function renderSongSheet(flipFrom) {
   const m = activeModalMovie;
   const s = activeSong;
   if (!m || !s) return;
@@ -1901,14 +1904,14 @@ function renderSongSheet() {
   const widePos = v.tv_position || s.tv_position || langWideObj?.position || m.artwork?.tv_position || "center";
   const wideTag = (v.tv_wide_url || s.tv_wide_url) ? "Song TV Wide BG" : (langWideObj?.url ? `${songLang} TV Wide BG` : "Movie TV Wide BG");
 
-  const tabs = langs.map(l =>
-    `<button class="chip ${songLang === l ? "active" : ""}" data-slang="${esc(l)}">${esc(l)}</button>`
+  const langItems = langs.map(l =>
+    `<button class="lang-dd-item ${songLang === l ? "active" : ""}" type="button" data-slang="${esc(l)}"><span>${esc(l)}</span>${songLang === l ? "<span>✓</span>" : ""}</button>`
   ).join("");
 
   document.getElementById("songContent").innerHTML = `
     <button class="close-btn" id="closeSong">← Back</button>
-    <div class="hero" style="${wideUrl ? `background-image:url('${esc(wideUrl)}');background-position:${esc(widePos)} center;` : ""}">
-      <div class="sheet-inner" style="display:flex;gap:24px;align-items:flex-end;width:100%;">
+    <div class="hero pos-${esc(widePos)}" style="${wideUrl ? `background-image:url('${esc(wideUrl)}');background-position:${esc(widePos)} center;` : ""}">
+      <div class="sheet-inner hero-inner" style="display:flex;gap:36px;align-items:center;width:100%;">
         ${coverUrl ? `
           <div class="hero-poster-wrap" data-full="${esc(rawCover)}" data-orig="${esc(rawCover)}" data-cap="${esc(s.canonical_title + " — " + coverTag)}">
             <img class="hero-poster" src="${esc(coverUrl)}" alt="${esc(v.title || s.canonical_title)}" />
@@ -1916,8 +1919,19 @@ function renderSongSheet() {
         <div class="hero-info">
           <h2>${esc(v.title || s.canonical_title)}</h2>
           <div class="hero-sub">${esc(m.movie)} · ${esc(v.singers || m.music_director || "")}</div>
-          <div class="chips" style="padding:0;margin-bottom:10px;">${tabs}</div>
-          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <div class="poll-row" style="margin-top:12px;gap:10px;">
+            ${langs.length ? `
+              <div class="lang-dd">
+                <button class="lang-dd-btn" type="button">
+                  <span>${esc(songLang || langs[0])}</span>
+                  <span class="lang-dd-sep"></span>
+                  <span>${langs.length} ▾</span>
+                </button>
+                <div class="lang-dd-menu">
+                  <div class="lang-dd-head">Languages</div>
+                  ${langItems}
+                </div>
+              </div>` : ""}
             <button class="edit-btn" type="button" id="shareSongBtn">Share</button>
           </div>
         </div>
@@ -2862,8 +2876,13 @@ document.getElementById("songBackdrop").addEventListener("click", e => {
   }
   const tab = e.target.closest("[data-slang]");
   if (tab) {
+    const flipFrom = {
+      poster: document.querySelector("#songContent .hero-poster-wrap")?.getBoundingClientRect(),
+      info: document.querySelector("#songContent .hero-info")?.getBoundingClientRect(),
+    };
     songLang = tab.dataset.slang;
-    renderSongSheet();
+    renderSongSheet(flipFrom);
+    applyHeroFlip("songContent", flipFrom);
     if (location.hash) history.replaceState(null, "", `#movie=${encodeURIComponent(activeModalMovie.movie_slug)}&lang=${encodeURIComponent(modalLang || "")}&song=${encodeURIComponent(activeSong.slug)}&slang=${encodeURIComponent(songLang || "")}`);
   }
 });

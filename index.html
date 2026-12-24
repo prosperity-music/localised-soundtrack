@@ -1630,7 +1630,14 @@ function openEditModal(mode, chosenLang) {
       if (lbl && (isPhone ? availLangs.length > 1 : mode === "movie")) {
         lbl.textContent = isPhone ? `Cover URL ${idx + 1}` : `Wide URL ${idx + 1}`;
       }
-      const hasRemaining = sl.querySelector('input[type="checkbox"][value="__remaining__"]')?.checked;
+      const isLast = idx === slots.length - 1;
+      const remInput = sl.querySelector('input[type="checkbox"][value="__remaining__"]');
+      if (remInput) {
+        const remLabel = remInput.closest(".lang-chk");
+        if (remLabel) remLabel.style.display = isLast ? "inline-flex" : "none";
+        if (!isLast) remInput.checked = false;
+      }
+      const hasRemaining = remInput?.checked;
       sl.querySelectorAll('input[type="checkbox"]').forEach(cb => {
         const isRem = cb.value === "__remaining__";
         if (hasRemaining && !isRem) cb.checked = false;
@@ -1714,14 +1721,14 @@ function openEditModal(mode, chosenLang) {
   if (mode === "movie") {
     const wideMap = new Map();
     const movieWide = (lang && m.artwork?.tv_wide_by_lang?.[lang]?.url) || (lang === primary ? m.artwork?.tv_wide_url : "") || m.artwork?.tv_wide_url || "";
-    wideMap.set(movieWide, ["__remaining__"]);
     for (const song of (m.songs || [])) {
       const u = song.tv_wide_url || "";
-      if (!u) continue;
+      if (!u || u === movieWide) continue;
       if (!wideMap.has(u)) wideMap.set(u, []);
       wideMap.get(u).push(song.slug);
     }
     for (const [u, targets] of wideMap) addCoverSlot("wide", u, targets);
+    addCoverSlot("wide", movieWide, ["__remaining__"]);
   } else {
     addCoverSlot("wide", wideVal, []);
   }

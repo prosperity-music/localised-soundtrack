@@ -2302,7 +2302,6 @@ function renderSongSheet(flipFrom) {
 
   document.getElementById("songContent").innerHTML = `
     <button class="close-btn" id="closeSong">← Back</button>
-    <button class="close-btn" id="shareSongBtn" style="left:auto;right:20px;">Share</button>
     <div class="hero pos-${esc(widePos)}" style="${wideUrl ? `background-image:url('${esc(wideUrl)}');background-position:${esc(widePos)} center;` : ""}">
       <div class="sheet-inner hero-inner" style="display:flex;gap:36px;align-items:center;width:100%;max-width:none;">
         ${coverUrl ? `

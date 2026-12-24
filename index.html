@@ -248,9 +248,10 @@
   }
   .card {
     position: relative;
-    display: flex;
-    flex-direction: column;
-    gap: 7px;
+    aspect-ratio: 2 / 3;
+    background: var(--card2);
+    border-radius: 12px;
+    overflow: hidden;
     cursor: pointer;
     transition: transform 0.18s ease;
   }
@@ -258,19 +259,22 @@
   .poster-box {
     position: relative;
     width: 100%;
-    aspect-ratio: 2 / 3;
-    background: var(--card2);
-    border-radius: 12px;
+    height: 100%;
     overflow: hidden;
   }
   .card-name {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 28px 10px 9px;
+    background: linear-gradient(180deg, transparent 0%, rgba(11,13,18,0.88) 100%);
     font-size: 13px;
     font-weight: 600;
     color: var(--text);
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
-    padding: 0 2px;
+    pointer-events: none;
+    z-index: 2;
   }
   .poster-box img {
     width: 100%;
@@ -1673,8 +1677,8 @@ function render() {
       <div class="card${covers.length > 1 ? " sliding" : ""}" data-slug="${esc(m.movie_slug)}">
         <div class="poster-box">
           ${posterHtml}
+          <div class="card-name" title="${esc(m.movie)}">${esc(m.movie)}</div>
         </div>
-        <div class="card-name" title="${esc(m.movie)}">${esc(m.movie)}</div>
       </div>`;
   }).join("");
 }

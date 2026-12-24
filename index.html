@@ -1590,8 +1590,8 @@ function buildEditedMovieJson() {
       if (phone) { m.artwork.phone_covers_by_lang = m.artwork.phone_covers_by_lang || {}; m.artwork.phone_covers_by_lang[lang] = phone; }
       if (wide) { m.artwork.tv_wide_by_lang = m.artwork.tv_wide_by_lang || {}; m.artwork.tv_wide_by_lang[lang] = { url: wide, position: pos }; }
     } else {
-      if (phone) m.artwork.phone_cover_url = phone;
-      if (wide) { m.artwork.tv_wide_url = wide; m.artwork.tv_position = pos; }
+      if (phone) { m.artwork.phone_cover_url = phone; delete m.artwork.phone_covers_by_lang?.[lang]; }
+      if (wide) { m.artwork.tv_wide_url = wide; m.artwork.tv_position = pos; delete m.artwork.tv_wide_by_lang?.[lang]; }
     }
   } else if (editMode === "song" && activeSong) {
     const s = m.songs.find(x => x.slug === activeSong.slug);

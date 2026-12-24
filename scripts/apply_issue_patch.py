@@ -54,9 +54,11 @@ def main() -> None:
         else:
             if phone:
                 art["phone_cover_url"] = phone
+                (art.get("phone_covers_by_lang") or {}).pop(lang, None)
             if wide:
                 art["tv_wide_url"] = wide
                 art["tv_position"] = pos
+                (art.get("tv_wide_by_lang") or {}).pop(lang, None)
     elif mode == "song":
         song_slug = str(patch.get("song_slug") or "").strip()
         song = next((s for s in data.get("songs", []) if s.get("slug") == song_slug), None)

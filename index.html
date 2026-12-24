@@ -413,6 +413,18 @@
     margin-bottom: 3px;
     font-weight: 600;
   }
+  .comment-skeleton {
+    height: 54px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: linear-gradient(90deg, var(--card) 25%, var(--card2) 50%, var(--card) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.2s infinite linear;
+  }
+  @keyframes shimmer {
+    from { background-position: 200% 0; }
+    to { background-position: -200% 0; }
+  }
   .poll-badge.voted {
     background: var(--text);
     color: #0b0d12;
@@ -1528,6 +1540,7 @@ async function loadMovieComments(movieSlug, lang) {
     listEl.innerHTML = "";
     return;
   }
+  listEl.innerHTML = `<div class="comment-skeleton"></div><div class="comment-skeleton" style="width:72%;opacity:0.7;"></div>`;
   try {
     const hdrs = ghToken ? { Authorization: `Bearer ${ghToken}` } : {};
     const res = await fetch(`${REPO_API}/issues/${it.number}/comments?per_page=50`, { headers: hdrs, cache: "no-store" });

@@ -467,7 +467,7 @@
     align-items: center;
     background-size: cover;
     background-position: center 20%;
-    overflow: hidden;
+    overflow: visible;
   }
   .hero::before {
     content: "";
@@ -646,6 +646,96 @@
     color: #0b0d12;
     border-color: var(--text);
   }
+  .like-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.78);
+    border: 1px solid rgba(255,255,255,0.16);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), background 0.18s ease, border-color 0.18s ease;
+  }
+  .like-btn:hover { background: rgba(255, 59, 92, 0.18); border-color: rgba(255, 59, 92, 0.5); }
+  .like-btn:active { transform: scale(0.92); }
+  .like-btn svg { width: 16px; height: 16px; fill: #fff; transition: fill 0.18s ease, transform 0.2s ease; }
+  .like-btn.liked { background: rgba(255, 59, 92, 0.22); border-color: rgba(255, 59, 92, 0.65); }
+  .like-btn.liked svg { fill: #ff3b5c; transform: scale(1.12); }
+  .lang-dd {
+    position: relative;
+    display: inline-block;
+    z-index: 25;
+  }
+  .lang-dd-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.78);
+    border: 1px solid rgba(255,255,255,0.16);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: capitalize;
+    cursor: pointer;
+    transition: background 0.18s ease, border-color 0.18s ease;
+  }
+  .lang-dd:hover .lang-dd-btn { background: rgba(30, 41, 59, 0.92); border-color: rgba(255,255,255,0.32); }
+  .lang-dd-sep { width: 1px; height: 14px; background: rgba(255,255,255,0.22); }
+  .lang-dd-menu {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    min-width: 175px;
+    background: rgba(13, 17, 28, 0.96);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,0.16);
+    border-radius: 12px;
+    padding: 6px;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.55);
+    opacity: 0;
+    transform: translateY(-6px) scale(0.97);
+    pointer-events: none;
+    transition: opacity 0.18s ease, transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .lang-dd:hover .lang-dd-menu,
+  .lang-dd:focus-within .lang-dd-menu {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+  }
+  .lang-dd-head {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+    color: var(--muted);
+    padding: 6px 10px 4px;
+    text-transform: uppercase;
+  }
+  .lang-dd-item {
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    border: none;
+    color: var(--text);
+    padding: 8px 10px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: capitalize;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .lang-dd-item:hover { background: rgba(255,255,255,0.09); }
+  .lang-dd-item.active { background: rgba(167,139,250,0.22); color: #fff; }
   .edit-btn {
     background: rgba(255,255,255,0.08);
     color: var(--text);
@@ -1566,8 +1656,10 @@ function renderInlinePoll(movieSlug, songSlug, lang) {
   const needsReupdate = it ? (it.labels || []).some(l => l.name === "needs-reupdate") : false;
   const issueAttr = it ? `data-vote-num="${it.number}"` : `data-create-poll="1" data-pmovie="${esc(movieSlug)}" data-psong="${esc(songSlug || "")}" data-plang="${esc(lang || "")}"`;
   return `
-    <button class="poll-badge ${it?.myVote === "+1" ? "voted" : ""}" type="button" ${issueAttr} data-vote="+1">👍 Real ${up}</button>
-    <button class="poll-badge ${it?.myVote === "-1" ? "voted" : ""}" type="button" ${issueAttr} data-vote="-1">👎 Fake ${down}</button>
+    <button class="like-btn ${it?.myVote === "+1" ? "liked" : ""}" type="button" ${issueAttr} data-vote="+1" title="Like">
+      <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+      <span>${up}</span>
+    </button>
     ${needsReupdate ? `<span class="reupdate-tag">Needs Re-update</span>` : ""}
   `;
 }
@@ -1649,8 +1741,8 @@ function renderModal() {
   const rawWide = (modalLang && m.artwork?.tv_wide_by_lang?.[modalLang]?.url) || m.artwork?.tv_wide_url;
   const wideUrl = tmdb(rawWide, "w780");
 
-  const langTabs = (m.languages || []).map(l =>
-    `<button class="chip ${modalLang === l ? "active" : ""}" data-mlang="${esc(l)}">${esc(l)}</button>`
+  const langItems = (m.languages || []).map(l =>
+    `<button class="lang-dd-item ${modalLang === l ? "active" : ""}" type="button" data-mlang="${esc(l)}"><span>${esc(l)}</span>${modalLang === l ? "<span>✓</span>" : ""}</button>`
   ).join("");
 
   const songsHtml = (m.songs || []).map((s, sIdx) => {
@@ -1682,19 +1774,30 @@ function renderModal() {
   document.getElementById("modalContent").innerHTML = `
     <button class="close-btn" id="closeModal">← Back</button>
     <div class="hero" style="${wideUrl ? `background-image:url('${esc(wideUrl)}')` : ""}">
-      <div class="sheet-inner" style="display:flex;gap:24px;align-items:flex-end;width:100%;">
+      <div class="sheet-inner" style="display:flex;gap:32px;align-items:center;width:100%;">
         ${posterUrl ? `
           <div class="hero-poster-wrap" data-full="${esc(rawPoster)}" data-orig="${esc(rawPoster)}" data-cap="${esc(m.movie + " — " + posterLabel)}">
             <img class="hero-poster" src="${esc(posterUrl)}" alt="${esc(m.movie)}" />
           </div>` : ""}
         <div class="hero-info">
-          <h2>${esc(m.movie)} ${m.year ? `<span style="color:var(--muted);font-weight:400;font-size:18px;">(${esc(m.year)})</span>` : ""}</h2>
+          <h2>${esc(m.movie)} ${m.year ? `<span style="color:var(--muted);font-weight:400;font-size:20px;">(${esc(m.year)})</span>` : ""}</h2>
           <div class="hero-sub">${m.music_director ? `<span id="filterDirector" style="cursor:pointer;text-decoration:underline;text-underline-offset:3px;" title="Show all movies by ${esc(m.music_director)}">${esc(m.music_director)}</span>` : ""}</div>
-          <div class="chips" style="padding:0;margin-bottom:10px;">${langTabs}</div>
-          <div class="poll-row" style="margin-top:0;">
+          <div class="poll-row" style="margin-top:12px;gap:10px;">
+            ${renderInlinePoll(m.movie_slug, "", modalLang)}
+            ${(m.languages || []).length ? `
+              <div class="lang-dd">
+                <button class="lang-dd-btn" type="button">
+                  <span>${esc(modalLang || m.languages[0])}</span>
+                  <span class="lang-dd-sep"></span>
+                  <span>${m.languages.length} ▾</span>
+                </button>
+                <div class="lang-dd-menu">
+                  <div class="lang-dd-head">Languages</div>
+                  ${langItems}
+                </div>
+              </div>` : ""}
             <button class="edit-btn" type="button" id="editMovieBtn">Edit</button>
             <button class="edit-btn" type="button" id="shareMovieBtn">Share</button>
-            ${renderInlinePoll(m.movie_slug, "", modalLang)}
           </div>
         </div>
       </div>

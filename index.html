@@ -627,6 +627,37 @@
   @media (max-width: 720px) {
     .song-lang-wheel { flex-direction: row; flex-wrap: wrap; margin-left: 0; align-items: center; }
   }
+  .cover-streak-in {
+    animation: coverStreakIn 0.56s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+  @keyframes coverStreakIn {
+    0% { clip-path: inset(0 0 100% 0); transform: translateY(-26px) scale(1.04); filter: brightness(1.6) blur(2px); opacity: 0.35; }
+    65% { filter: brightness(1.15) blur(0); opacity: 1; }
+    100% { clip-path: inset(0 0 0% 0); transform: translateY(0) scale(1); filter: brightness(1) blur(0); opacity: 1; }
+  }
+  .cover-streaks {
+    position: absolute;
+    inset: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 3;
+  }
+  .cover-streaks span {
+    position: absolute;
+    top: -45%;
+    width: 2px;
+    height: 45%;
+    border-radius: 99px;
+    background: linear-gradient(180deg, transparent 0%, rgba(255,255,255,0.25) 45%, rgba(255,255,255,0.95) 92%, #fff 100%);
+    box-shadow: 0 0 8px rgba(255,255,255,0.75);
+    animation: streakFall 0.52s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+  @keyframes streakFall {
+    0% { transform: translateY(0); opacity: 0; }
+    20% { opacity: 1; }
+    100% { transform: translateY(340%); opacity: 0; }
+  }
   .hero > * { position: relative; z-index: 1; }
   .hero-poster-wrap {
     position: relative;
@@ -2114,7 +2145,7 @@ function renderSongSheet(flipFrom) {
       <div class="sheet-inner hero-inner" style="display:flex;gap:36px;align-items:center;width:100%;max-width:none;">
         ${coverUrl ? `
           <div class="hero-poster-wrap" data-full="${esc(rawCover)}" data-orig="${esc(rawCover)}" data-cap="${esc(s.canonical_title + " — " + coverTag)}">
-            <img class="hero-poster" src="${esc(coverUrl)}" alt="${esc(v.title || s.canonical_title)}" />
+            <img class="hero-poster${flipFrom?.prevRawCover && flipFrom.prevRawCover !== rawCover ? " cover-streak-in" : ""}" src="${esc(coverUrl)}" alt="${esc(v.title || s.canonical_title)}" />
           </div>` : ""}
         <div class="hero-info">
           <h2>${esc(v.title || s.canonical_title)}</h2>
@@ -2124,6 +2155,20 @@ function renderSongSheet(flipFrom) {
       </div>
     </div>
   `;
+  if (flipFrom?.prevRawCover && rawCover && flipFrom.prevRawCover !== rawCover) {
+    const wrap = document.querySelector("#songContent .hero-poster-wrap");
+    if (wrap) {
+      const fx = document.createElement("div");
+      fx.className = "cover-streaks";
+      fx.innerHTML = Array.from({ length: 14 }, (_, i) => {
+        const left = 5 + ((i * 7 + (i % 3) * 4) % 90);
+        const delay = (i % 5) * 0.045;
+        return `<span style="left:${left}%;animation-delay:${delay}s;"></span>`;
+      }).join("");
+      wrap.appendChild(fx);
+      setTimeout(() => fx.remove(), 700);
+    }
+  }
 }
 
 const OAUTH_WORKER = "https://localised-soundtrack-oauth.black-firefly-294e.workers.dev";
@@ -3049,6 +3094,7 @@ document.getElementById("songBackdrop").addEventListener("click", e => {
     const flipFrom = {
       poster: document.querySelector("#songContent .hero-poster-wrap")?.getBoundingClientRect(),
       info: document.querySelector("#songContent .hero-info")?.getBoundingClientRect(),
+      prevRawCover: document.querySelector("#songContent .hero-poster-wrap")?.dataset.orig || "",
     };
     songLang = tab.dataset.slang;
     renderSongSheet(flipFrom);

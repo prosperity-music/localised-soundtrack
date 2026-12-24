@@ -520,6 +520,24 @@
     max-width: 900px;
   }
   .hero-lang-row::-webkit-scrollbar { display: none; }
+  .hero-lang-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+  .hero-lang-label {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+    color: var(--muted);
+    text-align: center;
+  }
+  .hero-lang-item.active .hero-lang-label {
+    color: #ffffff;
+    font-weight: 700;
+  }
   .hero-lang-card {
     position: relative;
     width: 198px;
@@ -1830,11 +1848,14 @@ function renderModal(flipFrom) {
   const langCardsHtml = (m.languages || []).map(l => {
     const u = tmdb(m.artwork?.phone_covers_by_lang?.[l] || m.artwork?.phone_cover_url, "w342");
     if (!u) return "";
+    const isAct = modalLang === l;
     return `
-      <button type="button" class="hero-lang-card ${modalLang === l ? "active" : ""}" data-mlang="${esc(l)}" title="${esc(l)}">
-        <img src="${esc(u)}" alt="${esc(l)}" loading="lazy" />
-        <span class="cover-tag">${esc(l)}</span>
-      </button>`;
+      <div class="hero-lang-item ${isAct ? "active" : ""}">
+        <button type="button" class="hero-lang-card ${isAct ? "active" : ""}" data-mlang="${esc(l)}" title="${esc(l)}">
+          <img src="${esc(u)}" alt="${esc(l)}" loading="lazy" />
+        </button>
+        <span class="hero-lang-label">${esc(l)}</span>
+      </div>`;
   }).join("");
 
   const songsHtml = (m.songs || []).map((s, sIdx) => {

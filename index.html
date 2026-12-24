@@ -1136,6 +1136,22 @@ async function loadPendingIssues() {
       if (m) { try { patch = JSON.parse(m[1]); } catch (_) {} }
       return patch ? { ...it, patch } : null;
     }).filter(Boolean);
+    await Promise.all(pendingIssues.map(async it => {
+      try {
+        const rr = await fetch(`${REPO_API}/issues/${it.number}/reactions?per_page=100`, { cache: "no-store" });
+        if (!rr.ok) return;
+        const rlist = await rr.json();
+        const plus = new Set(), minus = new Set();
+        for (const r of rlist) {
+          const u = r.user?.login?.toLowerCase();
+          if (!u) continue;
+          if (r.content === "+1") plus.add(u);
+          else if (r.content === "-1") minus.add(u);
+        }
+        it.uniqueUp = [...plus].filter(u => !minus.has(u)).length;
+        it.uniqueDown = [...minus].filter(u => !plus.has(u)).length;
+      } catch (_) {}
+    }));
     const btn = document.getElementById("openPendingBtn");
     if (btn) btn.textContent = pendingIssues.length ? `Pending (${pendingIssues.length})` : "Pending";
   } catch (_) {}
@@ -1155,8 +1171,8 @@ async function openPendingSheet() {
     const p = it.patch;
     const m = movies.find(x => x.movie_slug === p.movie_slug);
     const s = (m && p.song_slug) ? (m.songs || []).find(x => x.slug === p.song_slug) : null;
-    const up = it.reactions?.["+1"] || 0;
-    const down = it.reactions?.["-1"] || 0;
+    const up = it.uniqueUp ?? (it.reactions?.["+1"] || 0);
+    const down = it.uniqueDown ?? (it.reactions?.["-1"] || 0);
     const curPhone = m ? ((p.lang && m.artwork?.phone_covers_by_lang?.[p.lang]) || m.artwork?.phone_cover_url) : "";
     const newPhone = p.phone || "";
     const newWide = p.wide || "";

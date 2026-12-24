@@ -39,15 +39,19 @@ def close_issue(num: int, comment: str) -> None:
 
 def count_unique_votes(num: int) -> tuple[int, int]:
     reactions = gh_api(f"/repos/{REPO}/issues/{num}/reactions?per_page=100")
-    by_user: dict[str, str] = {}
+    plus_users: set[str] = set()
+    minus_users: set[str] = set()
     for r in reactions:
         login = (r.get("user") or {}).get("login", "").lower()
         c = r.get("content")
-        if login and c in ("+1", "-1"):
-            by_user[login] = c
-    up = sum(1 for c in by_user.values() if c == "+1")
-    down = sum(1 for c in by_user.values() if c == "-1")
-    return up, down
+        if not login:
+            continue
+        if c == "+1":
+            plus_users.add(login)
+        elif c == "-1":
+            minus_users.add(login)
+    # exclude anyone who reacted with both 👍 and 👎 on GitHub
+    return len(plus_users - minus_users), len(minus_users - plus_users)
 
 
 def main() -> None:

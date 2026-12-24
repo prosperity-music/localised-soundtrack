@@ -460,10 +460,10 @@
   }
   .hero {
     position: relative;
-    min-height: 440px;
+    min-height: 510px;
     display: flex;
-    gap: 32px;
-    padding: 72px 28px 36px;
+    gap: 36px;
+    padding: 64px 28px 40px;
     align-items: center;
     background-size: cover;
     background-position: center 20%;
@@ -474,8 +474,8 @@
     position: absolute;
     inset: 0;
     background:
-      linear-gradient(180deg, rgba(20,20,36,0.12) 0%, rgba(20,20,36,0.28) 72%, rgba(142,138,176,0.92) 97%, #9b97bc 100%),
-      linear-gradient(90deg, rgba(16,18,28,0.84) 0%, rgba(16,18,28,0.52) 42%, rgba(16,18,28,0.16) 100%);
+      linear-gradient(180deg, rgba(16,20,30,0.08) 0%, rgba(16,20,30,0.22) 82%, rgba(22,22,40,0.94) 100%),
+      linear-gradient(90deg, rgba(14,19,30,0.90) 0%, rgba(14,19,30,0.62) 40%, rgba(14,19,30,0.22) 100%);
   }
   .hero > * { position: relative; z-index: 1; }
   .hero-poster-wrap {
@@ -484,14 +484,14 @@
     cursor: zoom-in;
   }
   .hero-poster {
-    width: 240px;
+    width: 276px;
     aspect-ratio: 2/3;
     border-radius: 12px;
     object-fit: cover;
     border: 1px solid rgba(255,255,255,0.18);
     background: var(--card2);
     display: block;
-    box-shadow: 0 18px 44px rgba(0,0,0,0.62);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.65);
   }
   .cover-tag {
     position: absolute;
@@ -1739,7 +1739,7 @@ function renderModal() {
   const posterLabel = langPhone ? `${modalLang} Cover` : "Default Cover";
   const posterUrl = tmdb(rawPoster, "w500");
   const rawWide = (modalLang && m.artwork?.tv_wide_by_lang?.[modalLang]?.url) || m.artwork?.tv_wide_url;
-  const wideUrl = tmdb(rawWide, "w780");
+  const wideUrl = tmdb(rawWide, "w1280");
 
   const langItems = (m.languages || []).map(l =>
     `<button class="lang-dd-item ${modalLang === l ? "active" : ""}" type="button" data-mlang="${esc(l)}"><span>${esc(l)}</span>${modalLang === l ? "<span>✓</span>" : ""}</button>`
@@ -1854,7 +1854,7 @@ function renderSongSheet() {
 
   const langWideObj = songLang && m.artwork?.tv_wide_by_lang?.[songLang];
   const rawWide = v.tv_wide_url || s.tv_wide_url || langWideObj?.url || m.artwork?.tv_wide_url;
-  const wideUrl = tmdb(rawWide, "w780");
+  const wideUrl = tmdb(rawWide, "w1280");
   const widePos = v.tv_position || s.tv_position || langWideObj?.position || m.artwork?.tv_position || "center";
   const wideTag = (v.tv_wide_url || s.tv_wide_url) ? "Song TV Wide BG" : (langWideObj?.url ? `${songLang} TV Wide BG` : "Movie TV Wide BG");
 

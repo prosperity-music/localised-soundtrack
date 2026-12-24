@@ -503,7 +503,7 @@
                 }
             },
             "tv_wide_url": "https://image.tmdb.org/t/p/original/gDWrAgh4sRWLdskok8FwBYrEfIw.jpg",
-            "tv_position": "right"
+            "tv_position": "center"
         },
         {
             "slug": "dileep_theme_instrumental",
@@ -656,10 +656,10 @@
         "tv_position": "center",
         "phone_cover_url": "https://image.tmdb.org/t/p/original/pe0waVwp4axDz02myzoYS2TrJbE.jpg",
         "phone_covers_by_lang": {
-            "kannada": "https://image.tmdb.org/t/p/original/fzKDhCOlhTIcJpPS0ChqaQQC923.jpg",
-            "malayalam": "https://image.tmdb.org/t/p/original/fzKDhCOlhTIcJpPS0ChqaQQC923.jpg",
-            "tamil": "https://image.tmdb.org/t/p/original/fzKDhCOlhTIcJpPS0ChqaQQC923.jpg",
-            "telugu": "https://image.tmdb.org/t/p/original/fzKDhCOlhTIcJpPS0ChqaQQC923.jpg"
+            "kannada": "https://image.tmdb.org/t/p/original/pe0waVwp4axDz02myzoYS2TrJbE.jpg",
+            "malayalam": "https://image.tmdb.org/t/p/original/pe0waVwp4axDz02myzoYS2TrJbE.jpg",
+            "tamil": "https://image.tmdb.org/t/p/original/pe0waVwp4axDz02myzoYS2TrJbE.jpg",
+            "telugu": "https://image.tmdb.org/t/p/original/pe0waVwp4axDz02myzoYS2TrJbE.jpg"
         }
     }
 }

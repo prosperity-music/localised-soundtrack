@@ -620,6 +620,7 @@
         <span class="stats" id="stats">Loading database...</span>
       </div>
       <div style="display:flex;gap:8px;align-items:center;">
+        <button class="edit-btn" type="button" id="addMovieBtn">+ Add Movie</button>
         <button class="edit-btn" type="button" id="ghAuthBtn">Login with GitHub</button>
         <a href="theme-studio.html" style="color:var(--muted);font-size:12px;text-decoration:none;border:1px solid var(--border);padding:6px 10px;border-radius:8px;">Theme Studio</a>
       </div>
@@ -1093,10 +1094,11 @@ function renderModal() {
           </div>` : ""}
         <div class="hero-info">
           <h2>${esc(m.movie)} ${m.year ? `<span style="color:var(--muted);font-weight:400;font-size:18px;">(${esc(m.year)})</span>` : ""}</h2>
-          <div class="hero-sub">${esc(m.music_director || "")}</div>
+          <div class="hero-sub">${m.music_director ? `<span id="filterDirector" style="cursor:pointer;text-decoration:underline;text-underline-offset:3px;" title="Show all movies by ${esc(m.music_director)}">${esc(m.music_director)}</span>` : ""}</div>
           <div class="chips" style="padding:0;margin-bottom:10px;">${langTabs}</div>
           <div class="poll-row" style="margin-top:0;">
             <button class="edit-btn" type="button" id="editMovieBtn">Edit</button>
+            <button class="edit-btn" type="button" id="shareMovieBtn">Share</button>
             ${renderInlinePoll(m.movie_slug, "", modalLang)}
           </div>
         </div>
@@ -1176,6 +1178,7 @@ function renderSongSheet() {
           <div class="chips" style="padding:0;margin-bottom:10px;">${tabs}</div>
           <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
             <button class="edit-btn" type="button" id="editSongBtn">Edit</button>
+            <button class="edit-btn" type="button" id="shareSongBtn">Share</button>
           </div>
         </div>
       </div>
@@ -1699,7 +1702,83 @@ async function reactToComment(commentId, content, btnEl) {
   }
 }
 
+function openAddMovieModal() {
+  document.getElementById("editContent").innerHTML = `
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:18px 24px 0;">
+      <h3 style="margin:0;font-size:17px;">Request New Movie</h3>
+      <button class="edit-btn" type="button" id="closeEdit">Close</button>
+    </div>
+    <div class="edit-form">
+      <div class="field"><label>Movie Name *</label><input id="newName" type="text" placeholder="e.g. Coolie" /></div>
+      <div style="display:flex;gap:10px;">
+        <div class="field" style="flex:1;"><label>Year</label><input id="newYear" type="number" placeholder="2025" /></div>
+        <div class="field" style="flex:2;"><label>Music Director *</label><input id="newDir" type="text" placeholder="e.g. Anirudh Ravichander" /></div>
+      </div>
+      <div class="field"><label>Languages (comma-separated)</label><input id="newLangs" type="text" placeholder="tamil, telugu, hindi, kannada" /></div>
+      <div class="field"><label>Phone Cover URL (2:3 TMDB)</label><input id="newPhone" type="url" placeholder="https://image.tmdb.org/t/p/original/..." /></div>
+      <div class="field"><label>TV Wide URL (16:9 TMDB)</label><input id="newWide" type="url" placeholder="https://image.tmdb.org/t/p/original/..." /></div>
+      <div class="edit-note" id="addMsg">Submits a New Movie request to GitHub.</div>
+      <div class="edit-actions">
+        <button class="btn-primary" type="button" id="submitNewMovieBtn">Submit Movie Request</button>
+      </div>
+    </div>
+  `;
+  document.getElementById("submitNewMovieBtn").addEventListener("click", async () => {
+    const name = document.getElementById("newName").value.trim();
+    const year = Number(document.getElementById("newYear").value) || undefined;
+    const dir = document.getElementById("newDir").value.trim();
+    const langs = document.getElementById("newLangs").value.split(",").map(s => s.trim().toLowerCase()).filter(Boolean);
+    const phone = document.getElementById("newPhone").value.trim();
+    const wide = document.getElementById("newWide").value.trim();
+    if (!name || !dir) {
+      document.getElementById("addMsg").textContent = "Please enter Movie Name and Music Director.";
+      return;
+    }
+    const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
+    const payload = { movie: name, movie_slug: slug, ...(year ? { year } : {}), music_director: dir, languages: langs.length ? langs : ["hindi"], artwork: { ...(phone ? { phone_cover_url: phone } : {}), ...(wide ? { tv_wide_url: wide } : {}) } };
+    const title = `New Movie: ${name}${year ? ` (${year})` : ""}`;
+    const body = `### New Movie Request\n\n\`\`\`json\n${JSON.stringify(payload, null, 2)}\n\`\`\``;
+    if (ghToken) {
+      document.getElementById("addMsg").textContent = "Submitting to GitHub...";
+      const res = await fetch(`${REPO_API}/issues`, {
+        method: "POST",
+        headers: { Authorization: `Bearer ${ghToken}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
+        body: JSON.stringify({ title, body }),
+      });
+      if (res.ok) {
+        const created = await res.json();
+        document.getElementById("addMsg").textContent = `Submitted! Issue #${created.number} created.`;
+        return;
+      }
+    }
+    window.open(`${REPO_ISSUE_NEW}?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`, "_blank", "noopener");
+  });
+  document.getElementById("editBackdrop").classList.add("open");
+}
+
+document.getElementById("addMovieBtn")?.addEventListener("click", openAddMovieModal);
+
+async function copyShareUrl(btn) {
+  try { await navigator.clipboard.writeText(location.href); } catch (_) {}
+  const prev = btn.textContent;
+  btn.textContent = "Copied!";
+  setTimeout(() => { btn.textContent = prev; }, 1400);
+}
+
 document.getElementById("modalBackdrop").addEventListener("click", e => {
+  if (e.target.id === "filterDirector" && activeModalMovie?.music_director) {
+    const dir = activeModalMovie.music_director;
+    document.getElementById("songBackdrop").classList.remove("open");
+    document.getElementById("modalBackdrop").classList.remove("open");
+    syncBodyScroll();
+    history.replaceState(null, "", location.pathname + location.search);
+    const inp = document.getElementById("search");
+    inp.value = dir;
+    searchQuery = dir;
+    render();
+    return;
+  }
+  if (e.target.id === "shareMovieBtn") { copyShareUrl(e.target); return; }
   const cBtn = e.target.closest("[data-creact]");
   if (cBtn) {
     reactToComment(Number(cBtn.dataset.commentId), cBtn.dataset.creact, cBtn);
@@ -1738,6 +1817,7 @@ document.getElementById("modalBackdrop").addEventListener("click", e => {
   }
 });
 document.getElementById("songBackdrop").addEventListener("click", e => {
+  if (e.target.id === "shareSongBtn") { copyShareUrl(e.target); return; }
   const vBtn = e.target.closest("[data-vote]");
   if (vBtn) {
     if (vBtn.dataset.createPoll) createAndVotePoll(vBtn.dataset.pmovie, vBtn.dataset.psong, vBtn.dataset.plang, vBtn.dataset.vote, vBtn);

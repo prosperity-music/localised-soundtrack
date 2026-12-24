@@ -17,6 +17,7 @@ export default {
       const gh = new URL("https://github.com/login/oauth/authorize");
       gh.searchParams.set("client_id", env.GITHUB_CLIENT_ID);
       gh.searchParams.set("redirect_uri", cb);
+      gh.searchParams.set("scope", "public_repo");
       gh.searchParams.set("state", redirect);
       return Response.redirect(gh.toString(), 302);
     }

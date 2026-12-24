@@ -1047,22 +1047,17 @@ function setCardSlide(card, nextIdx) {
   card.querySelectorAll(".poster-dot").forEach((d, i) => d.classList.toggle("active", i === idx));
 }
 
-let slideCursor = 0;
-let activeSlideCard = null;
-
 function activateNextSlideCard() {
   const cards = Array.from(document.querySelectorAll(".card")).filter(c => c.querySelector(".poster-track"));
   if (!cards.length) return;
-  if (activeSlideCard && activeSlideCard.isConnected) {
-    if (activeSlideCard.matches(":hover")) return;
-    const tr = activeSlideCard.querySelector(".poster-track");
-    if (tr) setCardSlide(activeSlideCard, (Number(tr.dataset.idx) || 0) + 1);
-    activeSlideCard.classList.remove("sliding");
-  }
-  const card = cards[slideCursor % cards.length];
-  slideCursor = (slideCursor + 1) % cards.length;
-  activeSlideCard = card;
-  card.classList.add("sliding");
+  cards.forEach(card => {
+    if (card.matches(":hover")) return;
+    const tr = card.querySelector(".poster-track");
+    if (tr) setCardSlide(card, (Number(tr.dataset.idx) || 0) + 1);
+    card.classList.remove("sliding");
+    void card.offsetWidth;
+    card.classList.add("sliding");
+  });
 }
 
 setInterval(() => {

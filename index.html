@@ -1004,7 +1004,7 @@ async function createAndVotePoll(movieSlug, songSlug, lang, content, btnEl) {
     const res = await fetch(`${REPO_API}/issues`, {
       method: "POST",
       headers,
-      body: JSON.stringify({ title, body, labels: ["live-poll"] }),
+      body: JSON.stringify({ title, body }),
     });
     if (res.ok) {
       const created = await res.json();
@@ -1558,7 +1558,7 @@ async function submitMovieComment(text) {
     const patch = { movie_slug: m.movie_slug, mode: "movie", lang: modalLang || "", phone, wide, position: m.artwork?.tv_position || "center" };
     const title = `Artwork: ${m.movie} (${modalLang || "default"})`;
     const body = `### Artwork Poll\n\n\`\`\`json\n${JSON.stringify(patch, null, 2)}\n\`\`\``;
-    const createRes = await fetch(`${REPO_API}/issues`, { method: "POST", headers, body: JSON.stringify({ title, body, labels: ["live-poll"] }) });
+    const createRes = await fetch(`${REPO_API}/issues`, { method: "POST", headers, body: JSON.stringify({ title, body }) });
     if (!createRes.ok) {
       const err = await createRes.json().catch(() => ({}));
       alert(`GitHub error (${createRes.status}): ${err.message || "Please Login again."}`);
@@ -1698,7 +1698,7 @@ document.getElementById("editBackdrop").addEventListener("click", async e => {
               Accept: "application/vnd.github+json",
               "Content-Type": "application/json",
             },
-            body: JSON.stringify({ title, body, labels: ["artwork-update"] }),
+            body: JSON.stringify({ title, body }),
           });
           if (res.ok) {
             const created = await res.json();

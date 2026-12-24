@@ -58,13 +58,16 @@ def main() -> None:
                     (art.get("phone_covers_by_lang") or {}).pop(l, None)
                 else:
                     art.setdefault("phone_covers_by_lang", {})[l] = u
+        explicit_songs = set()
+        has_remaining_wide = False
         for upd in wide_updates:
             u = str(upd.get("url") or "").strip()
             if not u:
                 continue
             targets = upd.get("targets") or upd.get("langs") or []
             for target in targets:
-                if target == "__movie__":
+                if target in ("__remaining__", "__movie__"):
+                    has_remaining_wide = True
                     l = lang or primary
                     if l == primary or not l:
                         art["tv_wide_url"] = u
@@ -73,6 +76,7 @@ def main() -> None:
                     else:
                         art.setdefault("tv_wide_by_lang", {})[l] = {"url": u, "position": pos}
                 elif "targets" in upd:
+                    explicit_songs.add(target)
                     song = next((s for s in data.get("songs", []) if s.get("slug") == target), None)
                     if song:
                         song["tv_wide_url"] = u
@@ -84,6 +88,10 @@ def main() -> None:
                         (art.get("tv_wide_by_lang") or {}).pop(target, None)
                     else:
                         art.setdefault("tv_wide_by_lang", {})[target] = {"url": u, "position": pos}
+        if has_remaining_wide and any("targets" in upd for upd in wide_updates):
+            for song in data.get("songs", []):
+                if song.get("slug") not in explicit_songs:
+                    song.pop("tv_wide_url", None)
     elif mode == "song":
         song_slug = str(patch.get("song_slug") or "").strip()
         song = next((s for s in data.get("songs", []) if s.get("slug") == song_slug), None)

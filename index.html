@@ -533,6 +533,38 @@
     text-transform: capitalize;
   }
   .lang-chk input { width: 13px; height: 13px; accent-color: var(--accent2); margin: 0; }
+  .toast {
+    position: fixed;
+    top: 18px;
+    right: 20px;
+    z-index: 95;
+    background: rgba(24, 24, 42, 0.92);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 16px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.45);
+    overflow: hidden;
+    display: none;
+    min-width: 220px;
+  }
+  .toast.open { display: block; animation: toastIn 0.2s ease; }
+  .toast-bar {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 3px;
+    background: #4ade80;
+    transform-origin: left;
+    animation: toastTimer 3.5s linear forwards;
+  }
+  @keyframes toastIn { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes toastTimer { from { transform: scaleX(1); } to { transform: scaleX(0); } }
   .edit-previews { display: flex; gap: 12px; align-items: center; }
   .edit-previews img { border-radius: 8px; border: 1px solid var(--border); object-fit: cover; background: var(--card2); }
   .edit-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
@@ -751,6 +783,8 @@
     <a id="lightboxOrig" href="#" target="_blank" rel="noopener">Open Original</a>
   </div>
 </div>
+
+<div class="toast" id="toast"></div>
 
 <script>
 const RAW_DB = "https://raw.githubusercontent.com/prosperity-music/localised-soundtrack/main/db.min.json";
@@ -1858,7 +1892,8 @@ function openAddMovieModal() {
       });
       if (res.ok) {
         const created = await res.json();
-        document.getElementById("addMsg").textContent = `Submitted! Issue #${created.number} created.`;
+        document.getElementById("editBackdrop").classList.remove("open");
+        showToast(`Submitted! Issue #${created.number}`);
         return;
       }
     }
@@ -1886,6 +1921,18 @@ document.getElementById("sbTv")?.addEventListener("click", () => {
   document.getElementById("sbTv")?.classList.toggle("active", onlySongTv);
   document.getElementById("sbHome")?.classList.toggle("active", !onlySongTv);
 });
+
+let toastTimerId = null;
+function showToast(msg) {
+  const el = document.getElementById("toast");
+  if (!el) return;
+  el.innerHTML = `${esc(msg)}<div class="toast-bar"></div>`;
+  el.classList.remove("open");
+  void el.offsetWidth;
+  el.classList.add("open");
+  clearTimeout(toastTimerId);
+  toastTimerId = setTimeout(() => el.classList.remove("open"), 3500);
+}
 
 async function copyShareUrl(btn) {
   try { await navigator.clipboard.writeText(location.href); } catch (_) {}
@@ -2029,7 +2076,8 @@ document.getElementById("editBackdrop").addEventListener("click", async e => {
           });
           if (res.ok) {
             const created = await res.json();
-            msgEl.textContent = `Submitted! Issue #${created.number} created.`;
+            document.getElementById("editBackdrop").classList.remove("open");
+            showToast(`Submitted! Issue #${created.number}`);
             loadPendingIssues();
             return;
           }

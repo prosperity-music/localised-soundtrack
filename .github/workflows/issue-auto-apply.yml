@@ -14,40 +14,22 @@ permissions:
 jobs:
   apply-patch:
     runs-on: ubuntu-latest
-    if: github.event_name == 'issues' && contains(github.event.issue.body, '```json')
+    if: github.event_name == 'issues' && contains(github.event.issue.body, '```json') && !contains(github.event.issue.labels.*.name, 'live-poll')
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
 
-      - name: Check authorization
-        id: auth
-        env:
-          ISSUE_USER: ${{ github.event.issue.user.login }}
-          ISSUE_ASSOC: ${{ github.event.issue.author_association }}
-          HAS_APPROVED: ${{ contains(github.event.issue.labels.*.name, 'approved') }}
-        run: |
-          allowed=false
-          if [[ "$HAS_APPROVED" == "true" || "$ISSUE_ASSOC" == "OWNER" || "$ISSUE_ASSOC" == "COLLABORATOR" ]]; then
-            allowed=true
-          elif [ -f trusted-contributors.txt ]; then
-            if grep -iFxq "$ISSUE_USER" <(grep -v '^[[:space:]]*#' trusted-contributors.txt | tr -d '\r'); then
-              allowed=true
-            fi
-          fi
-          echo "allowed=$allowed" >> "$GITHUB_OUTPUT"
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Apply & validate artwork patch
+      - name: Validate & apply artwork patch
         env:
           ISSUE_BODY: ${{ github.event.issue.body }}
         run: python scripts/apply_issue_patch.py
 
-      - name: Commit & close issue if authorized
-        if: steps.auth.outputs.allowed == 'true'
+      - name: Commit & mark live-poll
         env:
           GH_TOKEN: ${{ github.token }}
           ISSUE_NUM: ${{ github.event.issue.number }}
@@ -56,18 +38,11 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add movies/*.json
           if ! git diff --cached --quiet; then
-            git commit -m "chore: apply artwork update from issue #$ISSUE_NUM"
+            git commit -m "chore: auto-apply artwork update from issue #$ISSUE_NUM"
             git push
           fi
-          gh issue close "$ISSUE_NUM" --repo "${{ github.repository }}" --comment "Applied and validated automatically. \`db.min.json\` will rebuild shortly."
-
-      - name: Open community poll for untrusted user
-        if: steps.auth.outputs.allowed != 'true' && github.event.action == 'opened'
-        env:
-          GH_TOKEN: ${{ github.token }}
-          ISSUE_NUM: ${{ github.event.issue.number }}
-        run: |
-          gh issue comment "$ISSUE_NUM" --repo "${{ github.repository }}" --body "Patch validated! Community poll is now open — react 👍 if real or 👎 if wrong (auto-applies at 👍 >= 3, or maintainer can add \`approved\` label)."
+          gh issue edit "$ISSUE_NUM" --repo "${{ github.repository }}" --add-label "live-poll" || true
+          gh issue comment "$ISSUE_NUM" --repo "${{ github.repository }}" --body "Applied live to \`db.min.json\`! Vote 👍 if accurate or 👎 if this needs re-update."
 
   poll-issues:
     runs-on: ubuntu-latest
@@ -81,18 +56,8 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Process community votes
+      - name: Check community poll votes
         env:
           GH_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: python scripts/poll_issues.py
-
-      - name: Commit accepted updates
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add movies/*.json
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: auto-apply community-approved artwork updates"
-            git push
-          fi

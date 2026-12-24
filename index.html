@@ -369,6 +369,15 @@
     transition: background 0.15s ease, color 0.15s ease, transform 0.12s ease;
   }
   .poll-badge:active { transform: scale(0.95); }
+  .reupdate-tag {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(255,77,109,0.18);
+    color: var(--accent);
+    border: 1px solid rgba(255,77,109,0.4);
+  }
   .poll-badge.voted {
     background: var(--text);
     color: #0b0d12;
@@ -565,7 +574,7 @@
       </div>
       <div style="display:flex;gap:8px;align-items:center;">
         <button class="edit-btn" type="button" id="ghAuthBtn">Login with GitHub</button>
-        <button class="edit-btn" type="button" id="openPendingBtn">Pending</button>
+        <button class="edit-btn" type="button" id="openPendingBtn">Polls</button>
         <a href="theme-studio.html" style="color:var(--muted);font-size:12px;text-decoration:none;border:1px solid var(--border);padding:6px 10px;border-radius:8px;">Theme Studio</a>
       </div>
     </div>
@@ -900,6 +909,85 @@ function openLightbox(src, orig, cap) {
   document.getElementById("lightbox").classList.add("open");
 }
 
+function findPollIssue(movieSlug, songSlug, lang) {
+  return pendingIssues.find(it => {
+    const p = it.patch;
+    if (!p || p.movie_slug !== movieSlug) return false;
+    if (songSlug) return p.mode === "song" && p.song_slug === songSlug && (!lang || p.lang === lang);
+    return p.mode === "movie" && (!lang || p.lang === lang);
+  }) || null;
+}
+
+function renderInlinePoll(movieSlug, songSlug, lang) {
+  const it = findPollIssue(movieSlug, songSlug, lang);
+  const up = it ? (it.uniqueUp ?? (it.reactions?.["+1"] || 0)) : 0;
+  const down = it ? (it.uniqueDown ?? (it.reactions?.["-1"] || 0)) : 0;
+  const needsReupdate = it ? (it.labels || []).some(l => l.name === "needs-reupdate") : false;
+  const issueAttr = it ? `data-vote-num="${it.number}"` : `data-create-poll="1" data-pmovie="${esc(movieSlug)}" data-psong="${esc(songSlug || "")}" data-plang="${esc(lang || "")}"`;
+  return `
+    <button class="poll-badge ${it?.myVote === "+1" ? "voted" : ""}" type="button" ${issueAttr} data-vote="+1">👍 Real ${up}</button>
+    <button class="poll-badge ${it?.myVote === "-1" ? "voted" : ""}" type="button" ${issueAttr} data-vote="-1">👎 Fake ${down}</button>
+    ${needsReupdate ? `<span class="reupdate-tag">Needs Re-update</span>` : ""}
+  `;
+}
+
+async function createAndVotePoll(movieSlug, songSlug, lang, content, btnEl) {
+  if (!ghToken) {
+    const redir = location.href.split("#")[0];
+    location.href = `${OAUTH_WORKER}/login?redirect=${encodeURIComponent(redir)}`;
+    return;
+  }
+  const m = movies.find(x => x.movie_slug === movieSlug);
+  if (!m) return;
+  const s = songSlug ? (m.songs || []).find(x => x.slug === songSlug) : null;
+  const v = (s && lang && s.versions?.[lang]) || {};
+  const phone = s
+    ? (v.cover_url || (lang && m.artwork?.phone_covers_by_lang?.[lang]) || m.artwork?.phone_cover_url || "")
+    : ((lang && m.artwork?.phone_covers_by_lang?.[lang]) || m.artwork?.phone_cover_url || "");
+  const wide = s
+    ? (s.tv_wide_url || (lang && m.artwork?.tv_wide_by_lang?.[lang]?.url) || m.artwork?.tv_wide_url || "")
+    : ((lang && m.artwork?.tv_wide_by_lang?.[lang]?.url) || m.artwork?.tv_wide_url || "");
+  const patch = {
+    movie_slug: movieSlug,
+    mode: s ? "song" : "movie",
+    lang: lang || "",
+    ...(s ? { song_slug: s.slug } : {}),
+    phone,
+    wide,
+    position: s?.tv_position || m.artwork?.tv_position || "center",
+  };
+  const title = s
+    ? `Artwork: ${m.movie} — ${s.canonical_title} (${lang || "default"})`
+    : `Artwork: ${m.movie} (${lang || "default"})`;
+  const body = `### Artwork Poll\n\n\`\`\`json\n${JSON.stringify(patch, null, 2)}\n\`\`\``;
+  if (btnEl) btnEl.disabled = true;
+  try {
+    const headers = {
+      Authorization: `Bearer ${ghToken}`,
+      Accept: "application/vnd.github+json",
+      "Content-Type": "application/json",
+    };
+    const res = await fetch(`${REPO_API}/issues`, {
+      method: "POST",
+      headers,
+      body: JSON.stringify({ title, body, labels: ["live-poll"] }),
+    });
+    if (res.ok) {
+      const created = await res.json();
+      await fetch(`${REPO_API}/issues/${created.number}/reactions`, {
+        method: "POST",
+        headers,
+        body: JSON.stringify({ content }),
+      });
+      await loadPendingIssues();
+      renderModal();
+      if (document.getElementById("songBackdrop").classList.contains("open")) renderSongSheet();
+    }
+  } finally {
+    if (btnEl) btnEl.disabled = false;
+  }
+}
+
 function renderModal() {
   const m = activeModalMovie;
   if (!m) return;
@@ -953,6 +1041,7 @@ function renderModal() {
           <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
             <div class="chips" style="padding:0;">${langTabs}</div>
             <button class="edit-btn" type="button" id="editMovieBtn">Edit</button>
+            ${renderInlinePoll(m.movie_slug, "", modalLang)}
           </div>
         </div>
       </div>
@@ -1023,6 +1112,7 @@ function renderSongSheet() {
           <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
             <div class="chips" style="padding:0;">${tabs}</div>
             <button class="edit-btn" type="button" id="editSongBtn">Edit</button>
+            ${renderInlinePoll(m.movie_slug, s.slug, songLang)}
           </div>
         </div>
       </div>
@@ -1184,7 +1274,9 @@ async function loadPendingIssues() {
       } catch (_) {}
     }));
     const btn = document.getElementById("openPendingBtn");
-    if (btn) btn.textContent = pendingIssues.length ? `Pending (${pendingIssues.length})` : "Pending";
+    if (btn) btn.textContent = pendingIssues.length ? `Polls (${pendingIssues.length})` : "Polls";
+    if (document.getElementById("modalBackdrop").classList.contains("open") && activeModalMovie) renderModal();
+    if (document.getElementById("songBackdrop").classList.contains("open") && activeSong) renderSongSheet();
   } catch (_) {}
 }
 
@@ -1371,6 +1463,12 @@ function buildEditedMovieJson() {
 }
 
 document.getElementById("modalBackdrop").addEventListener("click", e => {
+  const vBtn = e.target.closest("[data-vote]");
+  if (vBtn) {
+    if (vBtn.dataset.createPoll) createAndVotePoll(vBtn.dataset.pmovie, vBtn.dataset.psong, vBtn.dataset.plang, vBtn.dataset.vote, vBtn);
+    else voteOnIssue(Number(vBtn.dataset.voteNum), vBtn.dataset.vote, vBtn);
+    return;
+  }
   if (e.target.id === "editMovieBtn") { openEditModal("movie"); return; }
   if (e.target.id === "modalBackdrop" || e.target.id === "closeModal") {
     if (location.hash) history.back();
@@ -1398,6 +1496,12 @@ document.getElementById("modalBackdrop").addEventListener("click", e => {
   }
 });
 document.getElementById("songBackdrop").addEventListener("click", e => {
+  const vBtn = e.target.closest("[data-vote]");
+  if (vBtn) {
+    if (vBtn.dataset.createPoll) createAndVotePoll(vBtn.dataset.pmovie, vBtn.dataset.psong, vBtn.dataset.plang, vBtn.dataset.vote, vBtn);
+    else voteOnIssue(Number(vBtn.dataset.voteNum), vBtn.dataset.vote, vBtn);
+    return;
+  }
   if (e.target.id === "editSongBtn") { openEditModal("song"); return; }
   if (e.target.id === "songBackdrop" || e.target.id === "closeSong") {
     if (location.hash.includes("song=")) history.back();

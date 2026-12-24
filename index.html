@@ -1531,9 +1531,13 @@ async function loadMovieComments(movieSlug, lang) {
     const comments = await res.json();
     const visible = comments.filter(c => !c.user?.login?.endsWith("[bot]"));
     listEl.innerHTML = visible.map(c => `
-      <div class="comment-item">
+      <div class="comment-item" data-cid="${c.id}">
         <div class="comment-meta">@${esc(c.user?.login || "user")} · ${new Date(c.created_at).toLocaleDateString()}</div>
         <div>${esc(c.body)}</div>
+        <div class="poll-row" style="margin-top:6px;">
+          <button class="poll-badge" type="button" style="padding:2px 9px;font-size:11px;" data-comment-id="${c.id}" data-creact="+1">👍 ${c.reactions?.["+1"] || 0}</button>
+          <button class="poll-badge" type="button" style="padding:2px 9px;font-size:11px;" data-comment-id="${c.id}" data-creact="-1">👎 ${c.reactions?.["-1"] || 0}</button>
+        </div>
       </div>`).join("");
   } catch (_) {}
 }
@@ -1590,7 +1594,76 @@ document.getElementById("modalBackdrop").addEventListener("submit", e => {
   }
 });
 
+async function reactToComment(commentId, content, btnEl) {
+  if (!ghToken) {
+    const redir = location.href.split("#")[0];
+    location.href = `${OAUTH_WORKER}/login?redirect=${encodeURIComponent(redir)}`;
+    return;
+  }
+  const row = btnEl?.closest(".poll-row");
+  if (!row) return;
+  const headers = {
+    Authorization: `Bearer ${ghToken}`,
+    Accept: "application/vnd.github+json",
+    "Content-Type": "application/json",
+  };
+  btnEl.disabled = true;
+  try {
+    const listRes = await fetch(`${REPO_API}/issues/comments/${commentId}/reactions?per_page=100`, { headers, cache: "no-store" });
+    if (!listRes.ok) {
+      const err = await listRes.json().catch(() => ({}));
+      alert(`GitHub error (${listRes.status}): ${err.message || "Reaction failed"}`);
+      return;
+    }
+    const list = await listRes.json();
+    const me = ghUser?.toLowerCase();
+    const mine = me ? list.filter(r => r.user?.login?.toLowerCase() === me && (r.content === "+1" || r.content === "-1")) : [];
+    const hadSame = mine.some(r => r.content === content);
+    for (const r of mine) {
+      await fetch(`${REPO_API}/issues/comments/${commentId}/reactions/${r.id}`, { method: "DELETE", headers });
+    }
+    if (!hadSame) {
+      const postRes = await fetch(`${REPO_API}/issues/comments/${commentId}/reactions`, {
+        method: "POST",
+        headers,
+        body: JSON.stringify({ content }),
+      });
+      if (!postRes.ok) {
+        const err = await postRes.json().catch(() => ({}));
+        alert(`GitHub error (${postRes.status}): ${err.message || "Reaction failed"}`);
+        return;
+      }
+    }
+    const freshRes = await fetch(`${REPO_API}/issues/comments/${commentId}/reactions?per_page=100`, { headers, cache: "no-store" });
+    if (freshRes.ok) {
+      const fresh = await freshRes.json();
+      const plus = new Set(), minus = new Set();
+      let myC = null;
+      for (const r of fresh) {
+        const u = r.user?.login?.toLowerCase();
+        if (!u) continue;
+        if (r.content === "+1") plus.add(u);
+        else if (r.content === "-1") minus.add(u);
+        if (me && u === me && (r.content === "+1" || r.content === "-1")) myC = r.content;
+      }
+      const upCnt = [...plus].filter(u => !minus.has(u)).length;
+      const dnCnt = [...minus].filter(u => !plus.has(u)).length;
+      const upB = row.querySelector('[data-creact="+1"]');
+      const dnB = row.querySelector('[data-creact="-1"]');
+      if (upB) { upB.textContent = `👍 ${upCnt}`; upB.classList.toggle("voted", myC === "+1"); }
+      if (dnB) { dnB.textContent = `👎 ${dnCnt}`; dnB.classList.toggle("voted", myC === "-1"); }
+    }
+  } finally {
+    btnEl.disabled = false;
+  }
+}
+
 document.getElementById("modalBackdrop").addEventListener("click", e => {
+  const cBtn = e.target.closest("[data-creact]");
+  if (cBtn) {
+    reactToComment(Number(cBtn.dataset.commentId), cBtn.dataset.creact, cBtn);
+    return;
+  }
   const vBtn = e.target.closest("[data-vote]");
   if (vBtn) {
     if (vBtn.dataset.createPoll) createAndVotePoll(vBtn.dataset.pmovie, vBtn.dataset.psong, vBtn.dataset.plang, vBtn.dataset.vote, vBtn);

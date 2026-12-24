@@ -533,6 +533,24 @@
     text-transform: capitalize;
   }
   .lang-chk input { width: 13px; height: 13px; accent-color: var(--accent2); margin: 0; }
+  .lang-chk.disabled { opacity: 0.35; cursor: not-allowed; pointer-events: none; }
+  .add-slot-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 999px;
+    border: 1px dashed var(--border);
+    background: var(--card);
+    color: var(--text);
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .add-slot-btn:hover { background: var(--card2); border-color: var(--accent2); }
+  .slot-stack { display: flex; flex-direction: column; gap: 12px; }
   .toast {
     position: fixed;
     top: 18px;
@@ -1572,28 +1590,8 @@ function openEditModal(mode, chosenLang) {
       <button class="edit-btn" type="button" id="closeEdit">Close</button>
     </div>
     <div class="edit-form">
-      <div class="field">
-        <label>${mode === "song" ? `Song Cover URL (${esc(lang)})` : "Cover URL 1"}</label>
-        <input id="edPhone" type="url" value="${esc(phoneVal)}" placeholder="https://image.tmdb.org/t/p/original/..." />
-        ${availLangs.length > 1 ? `
-          <div class="lang-checks" data-chk-group="phone">
-            ${availLangs.map(l => `<label class="lang-chk"><input type="checkbox" data-chk-lang="phone" value="${esc(l)}" ${l === lang ? "checked" : ""} /> ${esc(l)}</label>`).join("")}
-          </div>` : ""}
-      </div>
-      <div class="edit-previews">
-        <img id="prevPhone" src="${esc(tmdb(phoneVal, "w185"))}" style="width:64px;aspect-ratio:2/3;${phoneVal ? "" : "display:none;"}" />
-      </div>
-      <div class="field">
-        <label>${mode === "song" ? "Song TV Wide URL (16:9)" : "Wide URL 1"}</label>
-        <input id="edWide" type="url" value="${esc(wideVal)}" placeholder="https://image.tmdb.org/t/p/original/..." />
-        ${mode === "movie" && availLangs.length > 1 ? `
-          <div class="lang-checks" data-chk-group="wide">
-            ${availLangs.map(l => `<label class="lang-chk"><input type="checkbox" data-chk-lang="wide" value="${esc(l)}" ${l === lang ? "checked" : ""} /> ${esc(l)}</label>`).join("")}
-          </div>` : ""}
-      </div>
-      <div class="edit-previews">
-        <img id="prevWide" src="${esc(tmdb(wideVal, "w500"))}" style="width:140px;aspect-ratio:16/9;${wideVal ? "" : "display:none;"}" />
-      </div>
+      <div id="phoneSlots" class="slot-stack"></div>
+      <div id="wideSlots" class="slot-stack"></div>
       <div class="field">
         <label>TV Focus Position</label>
         <select id="edPos">
@@ -1610,49 +1608,108 @@ function openEditModal(mode, chosenLang) {
       </div>
     </div>
   `;
-  document.getElementById("edPhone").addEventListener("input", e => {
-    const img = document.getElementById("prevPhone");
-    const u = tmdb(e.target.value.trim(), "w185");
-    img.src = u; img.style.display = u ? "block" : "none";
-  });
-  document.getElementById("edWide").addEventListener("input", e => {
-    const img = document.getElementById("prevWide");
-    const u = tmdb(e.target.value.trim(), "w500");
-    img.src = u; img.style.display = u ? "block" : "none";
-  });
+  const syncSlotCheckboxes = group => {
+    const root = document.getElementById(group === "phone" ? "phoneSlots" : "wideSlots");
+    if (!root) return;
+    const slots = Array.from(root.querySelectorAll(".slot-item"));
+    const takenElsewhere = (slotIdx, l) => slots.some((sl, idx) => idx !== slotIdx && sl.querySelector(`input[type="checkbox"][value="${CSS.escape(l)}"]`)?.checked);
+    slots.forEach((sl, idx) => {
+      sl.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+        const disabled = !cb.checked && takenElsewhere(idx, cb.value);
+        cb.disabled = disabled;
+        cb.closest(".lang-chk")?.classList.toggle("disabled", disabled);
+      });
+      const addBtn = sl.querySelector(".add-slot-btn");
+      if (addBtn) {
+        const canAdd = idx === slots.length - 1 && slots.length < availLangs.length;
+        addBtn.style.display = canAdd ? "inline-flex" : "none";
+      }
+    });
+  };
+  const addCoverSlot = (group, initialUrl = "", initialLangs = []) => {
+    const root = document.getElementById(group === "phone" ? "phoneSlots" : "wideSlots");
+    if (!root) return;
+    const idx = root.querySelectorAll(".slot-item").length + 1;
+    const isPhone = group === "phone";
+    const showChecks = isPhone ? availLangs.length > 1 : (mode === "movie" && availLangs.length > 1);
+    const showAddBtn = showChecks;
+    const labelText = isPhone
+      ? (mode === "song" && availLangs.length <= 1 ? `Song Cover URL (${esc(lang)})` : `Cover URL ${idx}`)
+      : (mode === "song" ? "Song TV Wide URL (16:9)" : `Wide URL ${idx}`);
+    const thumbSize = isPhone ? "w185" : "w500";
+    const imgStyle = isPhone ? "width:64px;aspect-ratio:2/3;" : "width:140px;aspect-ratio:16/9;";
+    const el = document.createElement("div");
+    el.className = "slot-item";
+    el.innerHTML = `
+      <div class="field">
+        <label>${labelText}</label>
+        <input type="url" class="slot-url" value="${esc(initialUrl)}" placeholder="https://image.tmdb.org/t/p/original/..." />
+        ${showChecks ? `
+          <div class="lang-checks">
+            ${availLangs.map(l => `<label class="lang-chk"><input type="checkbox" value="${esc(l)}" ${initialLangs.includes(l) ? "checked" : ""} /> ${esc(l)}</label>`).join("")}
+          </div>` : ""}
+      </div>
+      <div class="edit-previews" style="margin-top:8px;">
+        <img class="slot-prev" src="${esc(tmdb(initialUrl, thumbSize))}" style="${imgStyle}${initialUrl ? "" : "display:none;"}" />
+        ${showAddBtn ? `<button type="button" class="add-slot-btn" title="Add another ${isPhone ? "Cover" : "Wide"} URL">+</button>` : ""}
+      </div>
+    `;
+    root.appendChild(el);
+    el.querySelector(".slot-url").addEventListener("input", e => {
+      const img = el.querySelector(".slot-prev");
+      const u = tmdb(e.target.value.trim(), thumbSize);
+      img.src = u;
+      img.style.display = u ? "block" : "none";
+    });
+    el.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+      cb.addEventListener("change", () => syncSlotCheckboxes(group));
+    });
+    el.querySelector(".add-slot-btn")?.addEventListener("click", () => {
+      addCoverSlot(group, "", []);
+    });
+    syncSlotCheckboxes(group);
+  };
+  addCoverSlot("phone", phoneVal, lang ? [lang] : []);
+  addCoverSlot("wide", wideVal, lang ? [lang] : []);
   document.getElementById("editBackdrop").classList.add("open");
 }
 
-function getSelectedLangs(group, fallback) {
-  const checked = Array.from(document.querySelectorAll(`[data-chk-lang="${group}"]:checked`)).map(x => x.value);
-  return checked.length ? checked : (fallback ? [fallback] : []);
+function readGroupSlots(group, fallback) {
+  const root = document.getElementById(group === "phone" ? "phoneSlots" : "wideSlots");
+  const items = root ? Array.from(root.querySelectorAll(".slot-item")) : [];
+  return items.map((sl, idx) => {
+    const url = sl.querySelector(".slot-url")?.value.trim() || "";
+    const checked = Array.from(sl.querySelectorAll('input[type="checkbox"]:checked')).map(x => x.value);
+    const langs = checked.length ? checked : (idx === 0 && items.length === 1 && fallback ? [fallback] : []);
+    return { url, langs };
+  });
 }
 
 function buildEditedMovieJson() {
   const m = JSON.parse(JSON.stringify(activeModalMovie));
-  const phone = document.getElementById("edPhone").value.trim();
-  const wide = document.getElementById("edWide").value.trim();
+  const phoneSlots = readGroupSlots("phone", editLang);
+  const wideSlots = readGroupSlots("wide", editLang);
   const pos = document.getElementById("edPos").value;
   const isValidUrl = u => !u || /^https:\/\/.+/i.test(u);
-  if (!isValidUrl(phone) || !isValidUrl(wide)) {
+  if (phoneSlots.some(s => !isValidUrl(s.url)) || wideSlots.some(s => !isValidUrl(s.url))) {
     document.getElementById("editMsg").textContent = "Please enter valid https:// URLs.";
     return null;
   }
-  const phoneLangs = getSelectedLangs("phone", editLang);
-  const wideLangs = getSelectedLangs("wide", editLang);
   if (editMode === "movie") {
     m.artwork = m.artwork || {};
     const primary = (m.languages || [])[0];
-    if (phone) {
-      for (const l of phoneLangs) {
-        if (l === primary) { m.artwork.phone_cover_url = phone; delete m.artwork.phone_covers_by_lang?.[l]; }
-        else { m.artwork.phone_covers_by_lang = m.artwork.phone_covers_by_lang || {}; m.artwork.phone_covers_by_lang[l] = phone; }
+    for (const slot of phoneSlots) {
+      if (!slot.url) continue;
+      for (const l of slot.langs) {
+        if (l === primary) { m.artwork.phone_cover_url = slot.url; delete m.artwork.phone_covers_by_lang?.[l]; }
+        else { m.artwork.phone_covers_by_lang = m.artwork.phone_covers_by_lang || {}; m.artwork.phone_covers_by_lang[l] = slot.url; }
       }
     }
-    if (wide) {
-      for (const l of wideLangs) {
-        if (l === primary) { m.artwork.tv_wide_url = wide; m.artwork.tv_position = pos; delete m.artwork.tv_wide_by_lang?.[l]; }
-        else { m.artwork.tv_wide_by_lang = m.artwork.tv_wide_by_lang || {}; m.artwork.tv_wide_by_lang[l] = { url: wide, position: pos }; }
+    for (const slot of wideSlots) {
+      if (!slot.url) continue;
+      for (const l of slot.langs) {
+        if (l === primary) { m.artwork.tv_wide_url = slot.url; m.artwork.tv_position = pos; delete m.artwork.tv_wide_by_lang?.[l]; }
+        else { m.artwork.tv_wide_by_lang = m.artwork.tv_wide_by_lang || {}; m.artwork.tv_wide_by_lang[l] = { url: slot.url, position: pos }; }
       }
     }
   } else if (editMode === "song" && activeSong) {
@@ -1660,12 +1717,15 @@ function buildEditedMovieJson() {
     if (s) {
       const fbWide = (editLang && m.artwork?.tv_wide_by_lang?.[editLang]?.url) || m.artwork?.tv_wide_url || "";
       const fbPhone = (editLang && m.artwork?.phone_covers_by_lang?.[editLang]) || m.artwork?.phone_cover_url || "";
+      const wide = wideSlots[0]?.url || "";
       if (wide && wide !== fbWide) { s.tv_wide_url = wide; s.tv_position = pos; } else if (!wide) { delete s.tv_wide_url; }
-      for (const l of phoneLangs) {
-        const v = s.versions?.[l];
-        if (!v) continue;
-        if (phone && (phoneLangs.length > 1 || phone !== fbPhone)) v.cover_url = phone;
-        else if (!phone) delete v.cover_url;
+      for (const slot of phoneSlots) {
+        for (const l of slot.langs) {
+          const v = s.versions?.[l];
+          if (!v) continue;
+          if (slot.url && (phoneSlots.length > 1 || slot.langs.length > 1 || slot.url !== fbPhone)) v.cover_url = slot.url;
+          else if (!slot.url && phoneSlots.length === 1) delete v.cover_url;
+        }
       }
     }
   }
@@ -2016,20 +2076,21 @@ document.getElementById("songBackdrop").addEventListener("click", e => {
   }
 });
 function buildPatchPayload() {
-  const phone = document.getElementById("edPhone").value.trim();
-  const wide = document.getElementById("edWide").value.trim();
+  const phoneSlots = readGroupSlots("phone", editLang).filter(s => s.url && s.langs.length);
+  const wideSlots = readGroupSlots("wide", editLang).filter(s => s.url && s.langs.length);
   const pos = document.getElementById("edPos").value;
-  const phoneLangs = getSelectedLangs("phone", editLang);
-  const wideLangs = getSelectedLangs("wide", editLang);
+  const firstPhone = phoneSlots[0] || { url: "", langs: editLang ? [editLang] : [] };
+  const firstWide = wideSlots[0] || { url: "", langs: editLang ? [editLang] : [] };
   return {
     movie_slug: activeModalMovie.movie_slug,
     mode: editMode,
     lang: editLang || "",
-    phone_langs: phoneLangs,
-    ...(editMode === "movie" ? { wide_langs: wideLangs } : {}),
+    phone_langs: firstPhone.langs,
+    ...(phoneSlots.length > 1 ? { phone_updates: phoneSlots } : {}),
+    ...(editMode === "movie" ? { wide_langs: firstWide.langs, ...(wideSlots.length > 1 ? { wide_updates: wideSlots } : {}) } : {}),
     ...(editMode === "song" && activeSong ? { song_slug: activeSong.slug } : {}),
-    phone,
-    wide,
+    phone: firstPhone.url,
+    wide: firstWide.url,
     position: pos,
   };
 }

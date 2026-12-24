@@ -46,23 +46,29 @@ def main() -> None:
     if mode == "movie":
         art = data.setdefault("artwork", {})
         primary = (data.get("languages") or [None])[0]
-        phone_langs = patch.get("phone_langs") or ([lang] if lang else [primary])
-        wide_langs = patch.get("wide_langs") or ([lang] if lang else [primary])
-        if phone:
-            for l in phone_langs:
+        phone_updates = patch.get("phone_updates") or ([{"url": phone, "langs": patch.get("phone_langs") or ([lang] if lang else [primary])}] if phone else [])
+        wide_updates = patch.get("wide_updates") or ([{"url": wide, "langs": patch.get("wide_langs") or ([lang] if lang else [primary])}] if wide else [])
+        for upd in phone_updates:
+            u = str(upd.get("url") or "").strip()
+            if not u:
+                continue
+            for l in (upd.get("langs") or []):
                 if l == primary or not l:
-                    art["phone_cover_url"] = phone
+                    art["phone_cover_url"] = u
                     (art.get("phone_covers_by_lang") or {}).pop(l, None)
                 else:
-                    art.setdefault("phone_covers_by_lang", {})[l] = phone
-        if wide:
-            for l in wide_langs:
+                    art.setdefault("phone_covers_by_lang", {})[l] = u
+        for upd in wide_updates:
+            u = str(upd.get("url") or "").strip()
+            if not u:
+                continue
+            for l in (upd.get("langs") or []):
                 if l == primary or not l:
-                    art["tv_wide_url"] = wide
+                    art["tv_wide_url"] = u
                     art["tv_position"] = pos
                     (art.get("tv_wide_by_lang") or {}).pop(l, None)
                 else:
-                    art.setdefault("tv_wide_by_lang", {})[l] = {"url": wide, "position": pos}
+                    art.setdefault("tv_wide_by_lang", {})[l] = {"url": u, "position": pos}
     elif mode == "song":
         song_slug = str(patch.get("song_slug") or "").strip()
         song = next((s for s in data.get("songs", []) if s.get("slug") == song_slug), None)
@@ -75,20 +81,26 @@ def main() -> None:
             song["tv_position"] = pos
         elif not wide:
             song.pop("tv_wide_url", None)
-        phone_langs = patch.get("phone_langs")
-        if phone_langs:
-            target_langs = list(phone_langs)
-        elif patch.get("all_langs"):
-            target_langs = list((song.get("versions") or {}).keys())
-        else:
-            target_langs = [lang]
-        for l in target_langs:
-            ver = (song.get("versions") or {}).get(l)
-            if ver is not None:
-                if phone and (len(target_langs) > 1 or patch.get("all_langs") or phone != fb_phone):
-                    ver["cover_url"] = phone
-                elif not phone:
-                    ver.pop("cover_url", None)
+        phone_updates = patch.get("phone_updates")
+        if not phone_updates:
+            phone_langs = patch.get("phone_langs")
+            if phone_langs:
+                target_langs = list(phone_langs)
+            elif patch.get("all_langs"):
+                target_langs = list((song.get("versions") or {}).keys())
+            else:
+                target_langs = [lang]
+            phone_updates = [{"url": phone, "langs": target_langs}]
+        for upd in phone_updates:
+            u = str(upd.get("url") or "").strip()
+            t_langs = list(upd.get("langs") or [])
+            for l in t_langs:
+                ver = (song.get("versions") or {}).get(l)
+                if ver is not None:
+                    if u and (len(phone_updates) > 1 or len(t_langs) > 1 or patch.get("all_langs") or u != fb_phone):
+                        ver["cover_url"] = u
+                    elif not u and len(phone_updates) == 1:
+                        ver.pop("cover_url", None)
     else:
         raise ValueError(f"Invalid patch mode: {mode}")
 

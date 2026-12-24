@@ -1573,7 +1573,6 @@ function openEditModal(mode, chosenLang) {
     </div>
     <div class="edit-form">
       <div class="edit-previews">
-        <img id="prevPhone" src="${esc(tmdb(phoneVal, "w185"))}" style="width:64px;aspect-ratio:2/3;${phoneVal ? "" : "display:none;"}" />
         <img id="prevWide" src="${esc(tmdb(wideVal, "w500"))}" style="width:140px;aspect-ratio:16/9;${wideVal ? "" : "display:none;"}" />
       </div>
       <div class="field">
@@ -1583,6 +1582,9 @@ function openEditModal(mode, chosenLang) {
           <div class="lang-checks" data-chk-group="phone">
             ${availLangs.map(l => `<label class="lang-chk"><input type="checkbox" data-chk-lang="phone" value="${esc(l)}" ${l === lang ? "checked" : ""} /> ${esc(l)}</label>`).join("")}
           </div>` : ""}
+      </div>
+      <div class="edit-previews">
+        <img id="prevPhone" src="${esc(tmdb(phoneVal, "w185"))}" style="width:64px;aspect-ratio:2/3;${phoneVal ? "" : "display:none;"}" />
       </div>
       <div class="field">
         <label>${mode === "song" ? "Song TV Wide URL (16:9)" : `TV Wide URL (${esc(lang || "default")})`}</label>

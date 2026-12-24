@@ -1691,8 +1691,37 @@ function openEditModal(mode, chosenLang) {
     });
     syncSlotCheckboxes(group);
   };
-  addCoverSlot("phone", phoneVal, lang ? [lang] : []);
-  addCoverSlot("wide", wideVal, mode === "movie" ? ["__movie__"] : []);
+  const primary = (m.languages || [])[0];
+  const phoneMap = new Map();
+  for (const l of availLangs) {
+    const u = mode === "song"
+      ? (s?.versions?.[l]?.cover_url || "")
+      : (m.artwork?.phone_covers_by_lang?.[l] || (l === primary ? m.artwork?.phone_cover_url : "") || "");
+    if (!u) continue;
+    if (!phoneMap.has(u)) phoneMap.set(u, []);
+    phoneMap.get(u).push(l);
+  }
+  if (phoneMap.size === 0) {
+    addCoverSlot("phone", phoneVal, lang ? [lang] : []);
+  } else {
+    for (const [u, ls] of phoneMap) addCoverSlot("phone", u, ls);
+    if (lang && ![...phoneMap.values()].some(ls => ls.includes(lang))) addCoverSlot("phone", "", [lang]);
+  }
+
+  if (mode === "movie") {
+    const wideMap = new Map();
+    const movieWide = (lang && m.artwork?.tv_wide_by_lang?.[lang]?.url) || (lang === primary ? m.artwork?.tv_wide_url : "") || m.artwork?.tv_wide_url || "";
+    wideMap.set(movieWide, ["__movie__"]);
+    for (const song of (m.songs || [])) {
+      const u = song.tv_wide_url || "";
+      if (!u) continue;
+      if (!wideMap.has(u)) wideMap.set(u, []);
+      wideMap.get(u).push(song.slug);
+    }
+    for (const [u, targets] of wideMap) addCoverSlot("wide", u, targets);
+  } else {
+    addCoverSlot("wide", wideVal, []);
+  }
   document.getElementById("editBackdrop").classList.add("open");
 }
 

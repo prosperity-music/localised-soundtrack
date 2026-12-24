@@ -973,14 +973,23 @@ async function createAndVotePoll(movieSlug, songSlug, lang, content, btnEl) {
     });
     if (res.ok) {
       const created = await res.json();
-      await fetch(`${REPO_API}/issues/${created.number}/reactions`, {
+      const rRes = await fetch(`${REPO_API}/issues/${created.number}/reactions`, {
         method: "POST",
         headers,
         body: JSON.stringify({ content }),
       });
-      await loadPendingIssues();
+      const rJson = rRes.ok ? await rRes.json() : null;
+      pendingIssues.unshift({
+        ...created,
+        patch,
+        uniqueUp: content === "+1" ? 1 : 0,
+        uniqueDown: content === "-1" ? 1 : 0,
+        myVote: content,
+        myVoteIds: rJson?.id ? [rJson.id] : [],
+      });
       renderModal();
-      if (document.getElementById("songBackdrop").classList.contains("open")) renderSongSheet();
+    } else if (res.status === 401 || res.status === 403) {
+      alert("GitHub token expired or missing Issues permission. Please Login again.");
     }
   } finally {
     if (btnEl) btnEl.disabled = false;
@@ -1038,7 +1047,7 @@ function renderModal() {
           <h2>${esc(m.movie)} ${m.year ? `<span style="color:var(--muted);font-weight:400;font-size:18px;">(${esc(m.year)})</span>` : ""}</h2>
           <div class="hero-sub">${esc(m.music_director || "")}</div>
           <div class="chips" style="padding:0;margin-bottom:10px;">${langTabs}</div>
-          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <div class="poll-row" style="margin-top:0;">
             <button class="edit-btn" type="button" id="editMovieBtn">Edit</button>
             ${renderInlinePoll(m.movie_slug, "", modalLang)}
           </div>
@@ -1219,7 +1228,8 @@ async function voteOnIssue(issueNum, content, btnEl) {
   try {
     const oldIds = it.myVoteIds || [];
     for (const id of oldIds) {
-      await fetch(`${REPO_API}/issues/${issueNum}/reactions/${id}`, { method: "DELETE", headers });
+      const delRes = await fetch(`${REPO_API}/issues/${issueNum}/reactions/${id}`, { method: "DELETE", headers });
+      if (!delRes.ok && delRes.status !== 404) throw new Error("Delete failed");
     }
     it.myVoteIds = [];
     if (nextVote) {
@@ -1228,10 +1238,9 @@ async function voteOnIssue(issueNum, content, btnEl) {
         headers,
         body: JSON.stringify({ content: nextVote }),
       });
-      if (res.ok) {
-        const created = await res.json();
-        if (created?.id) it.myVoteIds = [created.id];
-      }
+      if (!res.ok) throw new Error("Vote failed");
+      const created = await res.json();
+      if (created?.id) it.myVoteIds = [created.id];
     }
   } catch (_) {
     it.myVote = prevVote; it.uniqueUp = prevUp; it.uniqueDown = prevDown;

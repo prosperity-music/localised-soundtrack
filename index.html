@@ -970,8 +970,8 @@
         <input type="search" id="search" placeholder="Search movie, song, singer..." />
       </div>
       <select id="sort">
+        <option value="year" selected>Sort: Newest</option>
         <option value="name">Sort: A–Z</option>
-        <option value="year">Sort: Newest</option>
         <option value="songs">Sort: Most Songs</option>
         <option value="langs">Sort: Most Languages</option>
       </select>
@@ -1020,7 +1020,7 @@ let movies = [];
 let activeLang = "all";
 let onlySongTv = false;
 let searchQuery = "";
-let sortBy = "name";
+let sortBy = "year";
 let activeModalMovie = null;
 let modalLang = null;
 let activeSong = null;

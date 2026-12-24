@@ -378,6 +378,41 @@
     color: var(--accent);
     border: 1px solid rgba(255,77,109,0.4);
   }
+  .comments-wrap {
+    padding: 8px 28px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .comment-form {
+    display: flex;
+    gap: 8px;
+  }
+  .comment-form input {
+    flex: 1;
+    background: var(--card);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 9px 12px;
+    font-size: 13px;
+    outline: none;
+  }
+  .comment-form input:focus { border-color: var(--accent2); }
+  .comment-item {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 13px;
+    line-height: 1.4;
+  }
+  .comment-meta {
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 3px;
+    font-weight: 600;
+  }
   .poll-badge.voted {
     background: var(--text);
     color: #0b0d12;
@@ -1058,8 +1093,16 @@ function renderModal() {
       <div class="songs-wrap">
         ${songsHtml || `<div class="empty">No tracks for selected language.</div>`}
       </div>
+      <div class="comments-wrap" id="movieComments">
+        <form class="comment-form" id="commentForm">
+          <input type="text" id="commentInput" placeholder="Write feedback (e.g. Hindi cover needs update)..." maxlength="500" />
+          <button class="edit-btn" type="submit">Comment</button>
+        </form>
+        <div id="commentsList" style="display:flex;flex-direction:column;gap:8px;"></div>
+      </div>
     </div>
   `;
+  loadMovieComments(m.movie_slug, modalLang);
 }
 
 document.getElementById("grid").addEventListener("click", e => {
@@ -1468,6 +1511,77 @@ function buildEditedMovieJson() {
   }
   return m;
 }
+
+async function loadMovieComments(movieSlug, lang) {
+  const listEl = document.getElementById("commentsList");
+  if (!listEl) return;
+  const it = findPollIssue(movieSlug, "", lang);
+  if (!it) {
+    listEl.innerHTML = "";
+    return;
+  }
+  try {
+    const res = await fetch(`${REPO_API}/issues/${it.number}/comments?per_page=50`, { cache: "no-store" });
+    if (!res.ok) return;
+    const comments = await res.json();
+    const visible = comments.filter(c => !c.user?.login?.endsWith("[bot]"));
+    listEl.innerHTML = visible.map(c => `
+      <div class="comment-item">
+        <div class="comment-meta">@${esc(c.user?.login || "user")} · ${new Date(c.created_at).toLocaleDateString()}</div>
+        <div>${esc(c.body)}</div>
+      </div>`).join("");
+  } catch (_) {}
+}
+
+async function submitMovieComment(text) {
+  const m = activeModalMovie;
+  if (!m || !text) return;
+  if (!ghToken) {
+    const redir = location.href.split("#")[0];
+    location.href = `${OAUTH_WORKER}/login?redirect=${encodeURIComponent(redir)}`;
+    return;
+  }
+  const headers = {
+    Authorization: `Bearer ${ghToken}`,
+    Accept: "application/vnd.github+json",
+    "Content-Type": "application/json",
+  };
+  let it = findPollIssue(m.movie_slug, "", modalLang);
+  if (!it) {
+    const phone = (modalLang && m.artwork?.phone_covers_by_lang?.[modalLang]) || m.artwork?.phone_cover_url || "";
+    const wide = (modalLang && m.artwork?.tv_wide_by_lang?.[modalLang]?.url) || m.artwork?.tv_wide_url || "";
+    const patch = { movie_slug: m.movie_slug, mode: "movie", lang: modalLang || "", phone, wide, position: m.artwork?.tv_position || "center" };
+    const title = `Artwork: ${m.movie} (${modalLang || "default"})`;
+    const body = `### Artwork Poll\n\n\`\`\`json\n${JSON.stringify(patch, null, 2)}\n\`\`\``;
+    const createRes = await fetch(`${REPO_API}/issues`, { method: "POST", headers, body: JSON.stringify({ title, body, labels: ["live-poll"] }) });
+    if (!createRes.ok) {
+      if (createRes.status === 401 || createRes.status === 403) alert("Please Login with GitHub again.");
+      return;
+    }
+    const created = await createRes.json();
+    it = { ...created, patch, uniqueUp: 0, uniqueDown: 0, myVote: null, myVoteIds: [] };
+    pendingIssues.unshift(it);
+  }
+  const res = await fetch(`${REPO_API}/issues/${it.number}/comments`, {
+    method: "POST",
+    headers,
+    body: JSON.stringify({ body: text }),
+  });
+  if (res.ok) {
+    document.getElementById("commentInput").value = "";
+    loadMovieComments(m.movie_slug, modalLang);
+  } else if (res.status === 401 || res.status === 403) {
+    alert("Please Login with GitHub again.");
+  }
+}
+
+document.getElementById("modalBackdrop").addEventListener("submit", e => {
+  if (e.target.id === "commentForm") {
+    e.preventDefault();
+    const val = document.getElementById("commentInput")?.value.trim();
+    if (val) submitMovieComment(val);
+  }
+});
 
 document.getElementById("modalBackdrop").addEventListener("click", e => {
   const vBtn = e.target.closest("[data-vote]");

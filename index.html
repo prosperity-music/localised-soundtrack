@@ -339,7 +339,23 @@
   }
   .modal-backdrop.open { display: block; }
   .modal-backdrop.entering { animation: modalFadeIn 0.32s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+  .modal-backdrop.closing {
+    pointer-events: none;
+    animation: modalFadeOut 0.36s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+  .modal-backdrop.closing .hero-bg {
+    transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.32s ease;
+    transform: scale(1.05);
+    opacity: 0;
+  }
+  .modal-backdrop.closing .hero-meta,
+  .modal-backdrop.closing .songs-wrap {
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.24s ease;
+    transform: translateY(14px);
+    opacity: 0;
+  }
   @keyframes modalFadeIn { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes modalFadeOut { from { opacity: 1; } to { opacity: 0; } }
   .modal-backdrop.entering .hero-bg { animation: heroBgIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
   @keyframes heroBgIn { from { opacity: 0; transform: scale(1.06); } to { opacity: 1; transform: scale(1); } }
   .modal-backdrop.entering .hero-meta { animation: slideUpFade 0.42s cubic-bezier(0.22, 1, 0.36, 1) 0.08s backwards; }
@@ -1210,8 +1226,7 @@ function applyHashState() {
   const sSlug = params.get("song");
   if (!mSlug) {
     document.getElementById("songBackdrop").classList.remove("open");
-    document.getElementById("modalBackdrop").classList.remove("open");
-    syncBodyScroll();
+    closeMovieModalAnimated();
     return;
   }
   const m = movies.find(x => x.movie_slug === mSlug);
@@ -1241,6 +1256,44 @@ function applyHashState() {
 }
 
 window.addEventListener("popstate", applyHashState);
+
+function closeMovieModalAnimated() {
+  const backdrop = document.getElementById("modalBackdrop");
+  if (!backdrop.classList.contains("open") || backdrop.classList.contains("closing")) return;
+  const heroPoster = document.querySelector("#modalContent .hero-poster");
+  const fromRect = heroPoster ? heroPoster.getBoundingClientRect() : null;
+  const fromSrc = heroPoster?.currentSrc || heroPoster?.src || "";
+  const slug = activeModalMovie?.movie_slug;
+  const targetCard = slug ? document.querySelector(`.card[data-slug="${CSS.escape(slug)}"]`) : null;
+  const toRect = targetCard?.querySelector(".poster-box")?.getBoundingClientRect();
+
+  backdrop.classList.remove("entering");
+  backdrop.classList.add("closing");
+  if (fromRect && toRect && fromSrc && toRect.width > 0 && toRect.height > 0) {
+    heroPoster.style.opacity = "0";
+    const fly = document.createElement("img");
+    fly.className = "fly-poster";
+    fly.src = fromSrc;
+    fly.style.left = `${fromRect.left}px`;
+    fly.style.top = `${fromRect.top}px`;
+    fly.style.width = `${fromRect.width}px`;
+    fly.style.height = `${fromRect.height}px`;
+    fly.style.borderRadius = "10px";
+    document.body.appendChild(fly);
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      fly.style.left = `${toRect.left}px`;
+      fly.style.top = `${toRect.top}px`;
+      fly.style.width = `${toRect.width}px`;
+      fly.style.height = `${toRect.height}px`;
+      fly.style.borderRadius = "12px";
+    }));
+    setTimeout(() => fly.remove(), 400);
+  }
+  setTimeout(() => {
+    backdrop.classList.remove("open", "closing");
+    syncBodyScroll();
+  }, 370);
+}
 
 function openModal(slug, sourceCard) {
   const m = movies.find(x => x.movie_slug === slug);
@@ -2342,10 +2395,7 @@ document.getElementById("modalBackdrop").addEventListener("click", e => {
   if (e.target.id === "editMovieBtn") { openEditModal("movie"); return; }
   if (e.target.id === "modalBackdrop" || e.target.id === "closeModal") {
     if (location.hash) history.back();
-    else {
-      document.getElementById("modalBackdrop").classList.remove("open");
-      syncBodyScroll();
-    }
+    else closeMovieModalAnimated();
     return;
   }
   const zoom = e.target.closest("[data-full]");
@@ -2481,7 +2531,8 @@ document.addEventListener("keydown", e => {
     const sb = document.getElementById("songBackdrop");
     if (lb.classList.contains("open")) lb.classList.remove("open");
     else if (sb.classList.contains("open")) sb.classList.remove("open");
-    else document.getElementById("modalBackdrop").classList.remove("open");
+    else if (location.hash) history.back();
+    else closeMovieModalAnimated();
   }
 });
 document.getElementById("search").addEventListener("input", e => { searchQuery = e.target.value; render(); });

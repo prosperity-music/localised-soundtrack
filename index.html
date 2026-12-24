@@ -1572,9 +1572,6 @@ function openEditModal(mode, chosenLang) {
       <button class="edit-btn" type="button" id="closeEdit">Close</button>
     </div>
     <div class="edit-form">
-      <div class="edit-previews">
-        <img id="prevWide" src="${esc(tmdb(wideVal, "w500"))}" style="width:140px;aspect-ratio:16/9;${wideVal ? "" : "display:none;"}" />
-      </div>
       <div class="field">
         <label>${mode === "song" ? `Song Cover URL (${esc(lang)})` : "Cover URL 1"}</label>
         <input id="edPhone" type="url" value="${esc(phoneVal)}" placeholder="https://image.tmdb.org/t/p/original/..." />
@@ -1587,12 +1584,15 @@ function openEditModal(mode, chosenLang) {
         <img id="prevPhone" src="${esc(tmdb(phoneVal, "w185"))}" style="width:64px;aspect-ratio:2/3;${phoneVal ? "" : "display:none;"}" />
       </div>
       <div class="field">
-        <label>${mode === "song" ? "Song TV Wide URL (16:9)" : `TV Wide URL (${esc(lang || "default")})`}</label>
+        <label>${mode === "song" ? "Song TV Wide URL (16:9)" : "Wide URL 1"}</label>
         <input id="edWide" type="url" value="${esc(wideVal)}" placeholder="https://image.tmdb.org/t/p/original/..." />
         ${mode === "movie" && availLangs.length > 1 ? `
           <div class="lang-checks" data-chk-group="wide">
             ${availLangs.map(l => `<label class="lang-chk"><input type="checkbox" data-chk-lang="wide" value="${esc(l)}" ${l === lang ? "checked" : ""} /> ${esc(l)}</label>`).join("")}
           </div>` : ""}
+      </div>
+      <div class="edit-previews">
+        <img id="prevWide" src="${esc(tmdb(wideVal, "w500"))}" style="width:140px;aspect-ratio:16/9;${wideVal ? "" : "display:none;"}" />
       </div>
       <div class="field">
         <label>TV Focus Position</label>

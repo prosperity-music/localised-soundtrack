@@ -505,11 +505,14 @@
   }
   .hero-lang-wrap {
     display: flex;
-    align-items: center;
+    flex-direction: column;
+    align-items: flex-start;
     gap: 10px;
     margin-top: 22px;
+    width: 100%;
     max-width: 100%;
   }
+  .hero.pos-left .hero-lang-wrap { align-items: flex-end; }
   .hero-lang-row {
     display: flex;
     gap: 14px;
@@ -517,8 +520,20 @@
     scrollbar-width: none;
     scroll-behavior: smooth;
     padding: 4px 0;
-    flex: 1;
+    width: 100%;
     min-width: 0;
+  }
+  .hero-lang-row.fade-right {
+    -webkit-mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 56px), transparent 100%);
+    mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 56px), transparent 100%);
+  }
+  .hero-lang-row.fade-left {
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 44px, #000 100%);
+    mask-image: linear-gradient(to right, transparent 0%, #000 44px, #000 100%);
+  }
+  .hero-lang-row.fade-both {
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 44px, #000 calc(100% - 56px), transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0%, #000 44px, #000 calc(100% - 56px), transparent 100%);
   }
   .hero-lang-row::-webkit-scrollbar { display: none; }
   .hero-lang-item {
@@ -559,6 +574,12 @@
     transform: translateY(-3px);
   }
   .hero-lang-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .hero-lang-nav {
+    display: none;
+    gap: 8px;
+    align-items: center;
+  }
+  .hero-lang-nav.show { display: flex; }
   .hero-lang-next {
     width: 34px;
     height: 34px;
@@ -571,11 +592,12 @@
     justify-content: center;
     cursor: pointer;
     flex-shrink: 0;
-    font-size: 16px;
-    transition: background 0.15s ease, transform 0.15s ease;
+    font-size: 15px;
+    transition: background 0.15s ease, transform 0.15s ease, opacity 0.15s ease;
   }
   .hero-lang-next:hover { background: rgba(255,255,255,0.2); }
   .hero-lang-next:active { transform: scale(0.92); }
+  .hero-lang-next:disabled { opacity: 0.3; cursor: default; pointer-events: none; }
   .hero-info { min-width: 0; flex: 1; padding-top: 18vh; }
   @media (max-width: 600px) { .hero-info { padding-top: 0; } }
   .hero > * { position: relative; z-index: 1; }
@@ -1905,7 +1927,10 @@ function renderModal(flipFrom) {
           ${langCardsHtml ? `
             <div class="hero-lang-wrap">
               <div class="hero-lang-row" id="heroLangRow">${langCardsHtml}</div>
-              <button type="button" class="hero-lang-next" id="heroLangNext" style="display:none;" title="Next">›</button>
+              <div class="hero-lang-nav" id="heroLangNav">
+                <button type="button" class="hero-lang-next" id="heroLangPrev" title="Previous">←</button>
+                <button type="button" class="hero-lang-next" id="heroLangNext" title="Next">→</button>
+              </div>
             </div>` : ""}
         </div>
       </div>
@@ -1925,16 +1950,25 @@ function renderModal(flipFrom) {
   `;
   loadMovieComments(m.movie_slug, modalLang);
   applyHeroFlip("modalContent", flipFrom);
-  syncHeroLangNext();
+  requestAnimationFrame(syncHeroLangNext);
   document.getElementById("heroLangRow")?.addEventListener("scroll", syncHeroLangNext, { passive: true });
 }
 
 function syncHeroLangNext() {
   const row = document.getElementById("heroLangRow");
-  const btn = document.getElementById("heroLangNext");
-  if (!row || !btn) return;
-  const canScroll = row.scrollWidth > row.clientWidth + 4 && (row.scrollLeft + row.clientWidth) < row.scrollWidth - 4;
-  btn.style.display = canScroll ? "inline-flex" : "none";
+  const nav = document.getElementById("heroLangNav");
+  const prevBtn = document.getElementById("heroLangPrev");
+  const nextBtn = document.getElementById("heroLangNext");
+  if (!row || !nav || !prevBtn || !nextBtn) return;
+  const hasOverflow = row.scrollWidth > row.clientWidth + 4;
+  nav.classList.toggle("show", hasOverflow);
+  const canLeft = row.scrollLeft > 4;
+  const canRight = hasOverflow && (row.scrollLeft + row.clientWidth) < row.scrollWidth - 4;
+  prevBtn.disabled = !canLeft;
+  nextBtn.disabled = !canRight;
+  row.classList.toggle("fade-both", canLeft && canRight);
+  row.classList.toggle("fade-left", canLeft && !canRight);
+  row.classList.toggle("fade-right", !canLeft && canRight);
 }
 window.addEventListener("resize", syncHeroLangNext);
 
@@ -2922,8 +2956,12 @@ document.getElementById("modalBackdrop").addEventListener("click", e => {
     openSongSheet(Number(songBtn.dataset.songIdx));
     return;
   }
+  if (e.target.id === "heroLangPrev") {
+    document.getElementById("heroLangRow")?.scrollBy({ left: -240, behavior: "smooth" });
+    return;
+  }
   if (e.target.id === "heroLangNext") {
-    document.getElementById("heroLangRow")?.scrollBy({ left: 220, behavior: "smooth" });
+    document.getElementById("heroLangRow")?.scrollBy({ left: 240, behavior: "smooth" });
     return;
   }
   const tab = e.target.closest("[data-mlang]");

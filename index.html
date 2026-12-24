@@ -1023,8 +1023,9 @@ async function createAndVotePoll(movieSlug, songSlug, lang, content, btnEl) {
         myVoteIds: rJson?.id ? [rJson.id] : [],
       });
       renderModal();
-    } else if (res.status === 401 || res.status === 403) {
-      alert("GitHub token expired or missing Issues permission. Please Login again.");
+    } else {
+      const err = await res.json().catch(() => ({}));
+      alert(`GitHub error (${res.status}): ${err.message || "Permission denied"}`);
     }
   } finally {
     if (btnEl) btnEl.disabled = false;
@@ -1281,11 +1282,15 @@ async function voteOnIssue(issueNum, content, btnEl) {
         headers,
         body: JSON.stringify({ content: nextVote }),
       });
-      if (!res.ok) throw new Error("Vote failed");
+      if (!res.ok) {
+        const err = await res.json().catch(() => ({}));
+        throw new Error(`${res.status}: ${err.message || "Vote failed"}`);
+      }
       const created = await res.json();
       if (created?.id) it.myVoteIds = [created.id];
     }
-  } catch (_) {
+  } catch (err) {
+    if (err?.message) alert(`GitHub error: ${err.message}`);
     it.myVote = prevVote; it.uniqueUp = prevUp; it.uniqueDown = prevDown;
     if (upBtn) { upBtn.textContent = `👍 Real ${prevUp}`; upBtn.classList.toggle("voted", prevVote === "+1"); }
     if (downBtn) { downBtn.textContent = `👎 Fake ${prevDown}`; downBtn.classList.toggle("voted", prevVote === "-1"); }
@@ -1555,7 +1560,8 @@ async function submitMovieComment(text) {
     const body = `### Artwork Poll\n\n\`\`\`json\n${JSON.stringify(patch, null, 2)}\n\`\`\``;
     const createRes = await fetch(`${REPO_API}/issues`, { method: "POST", headers, body: JSON.stringify({ title, body, labels: ["live-poll"] }) });
     if (!createRes.ok) {
-      if (createRes.status === 401 || createRes.status === 403) alert("Please Login with GitHub again.");
+      const err = await createRes.json().catch(() => ({}));
+      alert(`GitHub error (${createRes.status}): ${err.message || "Please Login again."}`);
       return;
     }
     const created = await createRes.json();
@@ -1570,8 +1576,9 @@ async function submitMovieComment(text) {
   if (res.ok) {
     document.getElementById("commentInput").value = "";
     loadMovieComments(m.movie_slug, modalLang);
-  } else if (res.status === 401 || res.status === 403) {
-    alert("Please Login with GitHub again.");
+  } else {
+    const err = await res.json().catch(() => ({}));
+    alert(`GitHub error (${res.status}): ${err.message || "Comment failed."}`);
   }
 }
 

@@ -514,10 +514,13 @@
   }
   .hero-songs .songs-wrap {
     padding: 0;
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+    justify-content: end;
     gap: 12px;
-    align-items: flex-start;
+  }
+  @media (max-width: 1240px) {
+    .hero-songs .songs-wrap { grid-template-columns: repeat(2, max-content); }
   }
   .hero-songs .song-card {
     width: fit-content;

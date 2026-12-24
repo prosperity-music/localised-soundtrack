@@ -488,8 +488,8 @@
     min-height: 100dvh;
     display: flex;
     gap: 36px;
-    padding: 72px 48px 48px;
-    align-items: center;
+    padding: 108px 48px 48px;
+    align-items: flex-start;
     background-size: cover;
     background-position: center center;
     overflow: visible;
@@ -626,9 +626,9 @@
   .hero-lang-next:hover { background: rgba(255,255,255,0.2); }
   .hero-lang-next:active { transform: scale(0.92); }
   .hero-lang-next:disabled { opacity: 0.3; cursor: default; pointer-events: none; }
-  .hero-info { min-width: 0; flex: 1; padding-top: 18vh; }
-  #songContent .hero-info { padding-top: 0; margin-top: -13vh; }
-  @media (max-width: 600px) { .hero-info, #songContent .hero-info { padding-top: 0; margin-top: 0; } }
+  .hero-info { min-width: 0; flex: 1; padding-top: 56px; }
+  #songContent .hero-info { padding-top: 150px; }
+  @media (max-width: 600px) { .hero-info, #songContent .hero-info { padding-top: 0; } }
   .song-lang-wheel {
     margin-left: auto;
     display: flex;
@@ -661,11 +661,10 @@
     flex-direction: column;
     gap: 10px;
     flex-shrink: 0;
-    margin-top: -13vh;
     width: clamp(240px, 22vw, 340px);
   }
   @media (max-width: 600px) {
-    .hero-poster-col { margin-top: 0; width: 120px; }
+    .hero-poster-col { width: 120px; }
   }
   .hero-poster-wrap {
     position: relative;
@@ -2055,7 +2054,7 @@ function renderModal(flipFrom) {
     <button class="close-btn" id="closeModal">← Back</button>
     ${wideUrl ? `<div class="hero-fixed-bg pos-${esc(widePos)}" style="background-image:url('${esc(wideUrl)}');background-position:${esc(widePos)} center;"></div>` : ""}
     <div class="hero pos-${esc(widePos)}">
-      <div class="sheet-inner hero-inner" style="display:flex;gap:36px;align-items:center;width:100%;max-width:none;">
+      <div class="sheet-inner hero-inner" style="display:flex;gap:36px;align-items:flex-start;width:100%;max-width:none;">
         ${posterUrl ? `
           <div class="hero-poster-col">
             <div class="hero-poster-wrap" data-full="${esc(rawPoster)}" data-orig="${esc(rawPoster)}" data-cap="${esc(m.movie + " — " + posterLabel)}">
@@ -2303,7 +2302,7 @@ function renderSongSheet(flipFrom) {
   document.getElementById("songContent").innerHTML = `
     <button class="close-btn" id="closeSong">← Back</button>
     <div class="hero pos-${esc(widePos)}" style="${wideUrl ? `background-image:url('${esc(wideUrl)}');background-position:${esc(widePos)} center;` : ""}">
-      <div class="sheet-inner hero-inner" style="display:flex;gap:36px;align-items:center;width:100%;max-width:none;">
+      <div class="sheet-inner hero-inner" style="display:flex;gap:36px;align-items:flex-start;width:100%;max-width:none;">
         ${coverUrl ? `
           <div class="hero-poster-col">
             <div class="hero-poster-wrap" data-full="${esc(rawCover)}" data-orig="${esc(rawCover)}" data-cap="${esc(s.canonical_title + " — " + coverTag)}">

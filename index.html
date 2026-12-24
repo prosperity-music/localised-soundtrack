@@ -687,8 +687,6 @@
         <span class="stats" id="stats">Loading database...</span>
       </div>
       <div style="display:flex;gap:8px;align-items:center;">
-        <button class="edit-btn" type="button" id="addMovieBtn">+ Add Movie</button>
-        <button class="edit-btn" type="button" id="ghAuthBtn">Login with GitHub</button>
         <a href="theme-studio.html" style="color:var(--muted);font-size:12px;text-decoration:none;border:1px solid var(--border);padding:6px 10px;border-radius:8px;">Theme Studio</a>
       </div>
     </div>
@@ -1295,9 +1293,11 @@ function initGhAuth() {
     const cleanHash = location.hash.replace(/([#&])gh_token=[^&]+/, "").replace(/^&/, "#");
     history.replaceState(null, "", cleanHash || (location.pathname + location.search));
   }
-  const btn = document.getElementById("ghAuthBtn");
+  const btn = document.getElementById("sbAuth");
   const updateBtn = () => {
-    btn.textContent = ghToken ? `@${ghUser || "GitHub"} (Logout)` : "Login with GitHub";
+    if (!btn) return;
+    btn.title = ghToken ? `@${ghUser || "GitHub"} (Logout)` : "Login with GitHub";
+    btn.classList.toggle("active", Boolean(ghToken));
   };
   updateBtn();
   if (ghToken && !ghUser) {
@@ -1306,7 +1306,7 @@ function initGhAuth() {
       .then(u => { ghUser = u.login || ""; localStorage.setItem("gh_user", ghUser); updateBtn(); })
       .catch(() => { ghToken = ""; ghUser = ""; localStorage.removeItem("gh_token"); localStorage.removeItem("gh_user"); updateBtn(); });
   }
-  btn.addEventListener("click", () => {
+  btn?.addEventListener("click", () => {
     if (ghToken) {
       ghToken = ""; ghUser = "";
       localStorage.removeItem("gh_token"); localStorage.removeItem("gh_user");
@@ -1823,9 +1823,7 @@ function openAddMovieModal() {
   document.getElementById("editBackdrop").classList.add("open");
 }
 
-document.getElementById("addMovieBtn")?.addEventListener("click", openAddMovieModal);
 document.getElementById("sbAdd")?.addEventListener("click", openAddMovieModal);
-document.getElementById("sbAuth")?.addEventListener("click", () => document.getElementById("ghAuthBtn")?.click());
 document.getElementById("sbHome")?.addEventListener("click", () => {
   onlySongTv = false;
   activeLang = "all";

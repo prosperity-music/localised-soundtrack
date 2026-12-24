@@ -513,6 +513,26 @@
     width: 100%;
   }
   .field input:focus, .field select:focus { border-color: var(--accent2); }
+  .lang-checks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 4px;
+  }
+  .lang-chk {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    color: var(--muted);
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 3px 9px;
+    border-radius: 999px;
+    cursor: pointer;
+    text-transform: capitalize;
+  }
+  .lang-chk input { width: 13px; height: 13px; accent-color: var(--accent2); margin: 0; }
   .edit-previews { display: flex; gap: 12px; align-items: center; }
   .edit-previews img { border-radius: 8px; border: 1px solid var(--border); object-fit: cover; background: var(--card2); }
   .edit-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
@@ -1532,10 +1552,20 @@ function openEditModal(mode, chosenLang) {
       <div class="field">
         <label>${mode === "song" ? `Song Cover URL (${esc(lang)})` : `Phone Cover URL (${esc(lang || "default")})`}</label>
         <input id="edPhone" type="url" value="${esc(phoneVal)}" placeholder="https://image.tmdb.org/t/p/original/..." />
+        ${availLangs.length > 1 ? `
+          <div class="lang-checks" data-chk-group="phone">
+            <label class="lang-chk"><input type="checkbox" data-chk-all="phone" /> All</label>
+            ${availLangs.map(l => `<label class="lang-chk"><input type="checkbox" data-chk-lang="phone" value="${esc(l)}" ${l === lang ? "checked" : ""} /> ${esc(l)}</label>`).join("")}
+          </div>` : ""}
       </div>
       <div class="field">
         <label>${mode === "song" ? "Song TV Wide URL (16:9)" : `TV Wide URL (${esc(lang || "default")})`}</label>
         <input id="edWide" type="url" value="${esc(wideVal)}" placeholder="https://image.tmdb.org/t/p/original/..." />
+        ${mode === "movie" && availLangs.length > 1 ? `
+          <div class="lang-checks" data-chk-group="wide">
+            <label class="lang-chk"><input type="checkbox" data-chk-all="wide" /> All</label>
+            ${availLangs.map(l => `<label class="lang-chk"><input type="checkbox" data-chk-lang="wide" value="${esc(l)}" ${l === lang ? "checked" : ""} /> ${esc(l)}</label>`).join("")}
+          </div>` : ""}
       </div>
       <div class="field">
         <label>TV Focus Position</label>
@@ -1545,12 +1575,6 @@ function openEditModal(mode, chosenLang) {
           <option value="right" ${posVal === "right" ? "selected" : ""}>Right</option>
         </select>
       </div>
-      ${mode === "song" ? `
-        <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--text);cursor:pointer;">
-          <input id="edAllLangs" type="checkbox" style="width:16px;height:16px;accent-color:var(--accent2);" />
-          Apply cover to all languages of this song
-        </label>
-      ` : ""}
       <div class="edit-note" id="editMsg">Click <b>Submit via GitHub</b> to open a pre-filled GitHub Issue — just click <b>Submit new issue</b> (no fork or paste needed).</div>
       <div class="edit-actions">
         <button class="btn-primary" type="button" id="submitGhBtn">Submit via GitHub</button>
@@ -1560,6 +1584,20 @@ function openEditModal(mode, chosenLang) {
     </div>
   `;
   document.getElementById("edLang")?.addEventListener("change", e => openEditModal(mode, e.target.value));
+  document.querySelectorAll("[data-chk-all]").forEach(allEl => {
+    allEl.addEventListener("change", () => {
+      const grp = allEl.dataset.chkAll;
+      document.querySelectorAll(`[data-chk-lang="${grp}"]`).forEach(cb => { cb.checked = allEl.checked; });
+    });
+  });
+  document.querySelectorAll("[data-chk-lang]").forEach(cb => {
+    cb.addEventListener("change", () => {
+      const grp = cb.dataset.chkLang;
+      const all = Array.from(document.querySelectorAll(`[data-chk-lang="${grp}"]`));
+      const allEl = document.querySelector(`[data-chk-all="${grp}"]`);
+      if (allEl) allEl.checked = all.length > 0 && all.every(x => x.checked);
+    });
+  });
   document.getElementById("edPhone").addEventListener("input", e => {
     const img = document.getElementById("prevPhone");
     const u = tmdb(e.target.value.trim(), "w185");
@@ -1573,6 +1611,11 @@ function openEditModal(mode, chosenLang) {
   document.getElementById("editBackdrop").classList.add("open");
 }
 
+function getSelectedLangs(group, fallback) {
+  const checked = Array.from(document.querySelectorAll(`[data-chk-lang="${group}"]:checked`)).map(x => x.value);
+  return checked.length ? checked : (fallback ? [fallback] : []);
+}
+
 function buildEditedMovieJson() {
   const m = JSON.parse(JSON.stringify(activeModalMovie));
   const phone = document.getElementById("edPhone").value.trim();
@@ -1583,28 +1626,33 @@ function buildEditedMovieJson() {
     document.getElementById("editMsg").textContent = "Please enter valid https:// URLs.";
     return null;
   }
+  const phoneLangs = getSelectedLangs("phone", editLang);
+  const wideLangs = getSelectedLangs("wide", editLang);
   if (editMode === "movie") {
     m.artwork = m.artwork || {};
-    const lang = editLang;
-    if (lang && lang !== (m.languages || [])[0]) {
-      if (phone) { m.artwork.phone_covers_by_lang = m.artwork.phone_covers_by_lang || {}; m.artwork.phone_covers_by_lang[lang] = phone; }
-      if (wide) { m.artwork.tv_wide_by_lang = m.artwork.tv_wide_by_lang || {}; m.artwork.tv_wide_by_lang[lang] = { url: wide, position: pos }; }
-    } else {
-      if (phone) { m.artwork.phone_cover_url = phone; delete m.artwork.phone_covers_by_lang?.[lang]; }
-      if (wide) { m.artwork.tv_wide_url = wide; m.artwork.tv_position = pos; delete m.artwork.tv_wide_by_lang?.[lang]; }
+    const primary = (m.languages || [])[0];
+    if (phone) {
+      for (const l of phoneLangs) {
+        if (l === primary) { m.artwork.phone_cover_url = phone; delete m.artwork.phone_covers_by_lang?.[l]; }
+        else { m.artwork.phone_covers_by_lang = m.artwork.phone_covers_by_lang || {}; m.artwork.phone_covers_by_lang[l] = phone; }
+      }
+    }
+    if (wide) {
+      for (const l of wideLangs) {
+        if (l === primary) { m.artwork.tv_wide_url = wide; m.artwork.tv_position = pos; delete m.artwork.tv_wide_by_lang?.[l]; }
+        else { m.artwork.tv_wide_by_lang = m.artwork.tv_wide_by_lang || {}; m.artwork.tv_wide_by_lang[l] = { url: wide, position: pos }; }
+      }
     }
   } else if (editMode === "song" && activeSong) {
     const s = m.songs.find(x => x.slug === activeSong.slug);
-    const applyAll = document.getElementById("edAllLangs")?.checked;
     if (s) {
       const fbWide = (editLang && m.artwork?.tv_wide_by_lang?.[editLang]?.url) || m.artwork?.tv_wide_url || "";
       const fbPhone = (editLang && m.artwork?.phone_covers_by_lang?.[editLang]) || m.artwork?.phone_cover_url || "";
       if (wide && wide !== fbWide) { s.tv_wide_url = wide; s.tv_position = pos; } else if (!wide) { delete s.tv_wide_url; }
-      const targetLangs = applyAll ? Object.keys(s.versions || {}) : [editLang];
-      for (const l of targetLangs) {
+      for (const l of phoneLangs) {
         const v = s.versions?.[l];
         if (!v) continue;
-        if (phone && (applyAll || phone !== fbPhone)) v.cover_url = phone;
+        if (phone && (phoneLangs.length > 1 || phone !== fbPhone)) v.cover_url = phone;
         else if (!phone) delete v.cover_url;
       }
     }
@@ -1946,12 +1994,15 @@ function buildPatchPayload() {
   const phone = document.getElementById("edPhone").value.trim();
   const wide = document.getElementById("edWide").value.trim();
   const pos = document.getElementById("edPos").value;
-  const applyAll = Boolean(document.getElementById("edAllLangs")?.checked);
+  const phoneLangs = getSelectedLangs("phone", editLang);
+  const wideLangs = getSelectedLangs("wide", editLang);
   return {
     movie_slug: activeModalMovie.movie_slug,
     mode: editMode,
     lang: editLang || "",
-    ...(editMode === "song" && activeSong ? { song_slug: activeSong.slug, all_langs: applyAll } : {}),
+    phone_langs: phoneLangs,
+    ...(editMode === "movie" ? { wide_langs: wideLangs } : {}),
+    ...(editMode === "song" && activeSong ? { song_slug: activeSong.slug } : {}),
     phone,
     wide,
     position: pos,

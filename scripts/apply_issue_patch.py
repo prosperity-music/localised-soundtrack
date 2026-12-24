@@ -46,19 +46,23 @@ def main() -> None:
     if mode == "movie":
         art = data.setdefault("artwork", {})
         primary = (data.get("languages") or [None])[0]
-        if lang and lang != primary:
-            if phone:
-                art.setdefault("phone_covers_by_lang", {})[lang] = phone
-            if wide:
-                art.setdefault("tv_wide_by_lang", {})[lang] = {"url": wide, "position": pos}
-        else:
-            if phone:
-                art["phone_cover_url"] = phone
-                (art.get("phone_covers_by_lang") or {}).pop(lang, None)
-            if wide:
-                art["tv_wide_url"] = wide
-                art["tv_position"] = pos
-                (art.get("tv_wide_by_lang") or {}).pop(lang, None)
+        phone_langs = patch.get("phone_langs") or ([lang] if lang else [primary])
+        wide_langs = patch.get("wide_langs") or ([lang] if lang else [primary])
+        if phone:
+            for l in phone_langs:
+                if l == primary or not l:
+                    art["phone_cover_url"] = phone
+                    (art.get("phone_covers_by_lang") or {}).pop(l, None)
+                else:
+                    art.setdefault("phone_covers_by_lang", {})[l] = phone
+        if wide:
+            for l in wide_langs:
+                if l == primary or not l:
+                    art["tv_wide_url"] = wide
+                    art["tv_position"] = pos
+                    (art.get("tv_wide_by_lang") or {}).pop(l, None)
+                else:
+                    art.setdefault("tv_wide_by_lang", {})[l] = {"url": wide, "position": pos}
     elif mode == "song":
         song_slug = str(patch.get("song_slug") or "").strip()
         song = next((s for s in data.get("songs", []) if s.get("slug") == song_slug), None)
@@ -71,11 +75,17 @@ def main() -> None:
             song["tv_position"] = pos
         elif not wide:
             song.pop("tv_wide_url", None)
-        target_langs = list((song.get("versions") or {}).keys()) if patch.get("all_langs") else [lang]
+        phone_langs = patch.get("phone_langs")
+        if phone_langs:
+            target_langs = list(phone_langs)
+        elif patch.get("all_langs"):
+            target_langs = list((song.get("versions") or {}).keys())
+        else:
+            target_langs = [lang]
         for l in target_langs:
             ver = (song.get("versions") or {}).get(l)
             if ver is not None:
-                if phone and (patch.get("all_langs") or phone != fb_phone):
+                if phone and (len(target_langs) > 1 or patch.get("all_langs") or phone != fb_phone):
                     ver["cover_url"] = phone
                 elif not phone:
                     ver.pop("cover_url", None)

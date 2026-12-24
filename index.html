@@ -1070,15 +1070,21 @@ async function loadDb() {
   if (st) st.textContent =
     `${movies.length} movies · ${totalSongs} songs · ${totalVersions} versions`;
 
-  const langCounts = new Map([["all", movies.length]]);
+  const NEW_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
+  window.isNewMovie = m => Boolean(m.added_at) && (Date.now() - m.added_at) <= NEW_WINDOW_MS;
+  const langCounts = new Map([
+    ["all", movies.length],
+    ["__new__", movies.filter(window.isNewMovie).length],
+  ]);
   for (const m of movies) {
     for (const l of (m.languages || [])) langCounts.set(l, (langCounts.get(l) || 0) + 1);
   }
   const chips = document.getElementById("langChips");
-  const allLangs = ["all", ...Array.from(langSet).sort()];
-  chips.innerHTML = allLangs.map(l =>
-    `<button class="chip ${l === activeLang ? "active" : ""}" data-lang="${esc(l)}">${esc(l)}<span class="chip-count">${langCounts.get(l) || 0}</span></button>`
-  ).join("");
+  const allLangs = ["all", "__new__", ...Array.from(langSet).sort()];
+  chips.innerHTML = allLangs.map(l => {
+    const label = l === "__new__" ? "New" : l;
+    return `<button class="chip ${l === activeLang ? "active" : ""}" data-lang="${esc(l)}">${esc(label)}<span class="chip-count">${langCounts.get(l) || 0}</span></button>`;
+  }).join("");
   chips.addEventListener("click", e => {
     const btn = e.target.closest(".chip[data-lang]");
     if (!btn) return;
@@ -1108,7 +1114,7 @@ function matches(movie, q) {
 }
 
 function getMovieCovers(m) {
-  if (activeLang !== "all") {
+  if (activeLang !== "all" && activeLang !== "__new__") {
     const u = tmdb(m.artwork?.phone_covers_by_lang?.[activeLang] || m.artwork?.phone_cover_url, "w500");
     return u ? [u] : [];
   }
@@ -1127,7 +1133,7 @@ function getMovieCovers(m) {
 function render() {
   const q = searchQuery.trim().toLowerCase();
   let list = movies.filter(m =>
-    (activeLang === "all" || (m.languages || []).includes(activeLang)) &&
+    (activeLang === "all" || (activeLang === "__new__" ? window.isNewMovie?.(m) : (m.languages || []).includes(activeLang))) &&
     (!onlySongTv || (m.songs || []).some(s => Boolean(s.tv_wide_url))) &&
     matches(m, q)
   );
@@ -1306,7 +1312,7 @@ function openModal(slug, sourceCard) {
 
   activeModalMovie = m;
   const langs = m.languages || [];
-  modalLang = (activeLang !== "all" && langs.includes(activeLang)) ? activeLang : (langs[0] || null);
+  modalLang = (activeLang !== "all" && activeLang !== "__new__" && langs.includes(activeLang)) ? activeLang : (langs[0] || null);
   renderModal();
 
   const backdrop = document.getElementById("modalBackdrop");

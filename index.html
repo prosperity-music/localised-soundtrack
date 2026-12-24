@@ -655,12 +655,95 @@
     cursor: pointer;
   }
   .edit-btn:hover { background: rgba(255,255,255,0.16); }
+  .edit-tabs {
+    display: flex;
+    gap: 8px;
+    padding: 12px 24px 0;
+    border-bottom: 1px solid var(--border);
+    background: rgba(255,255,255,0.015);
+  }
+  .edit-tab {
+    background: transparent;
+    color: var(--muted);
+    border: none;
+    border-bottom: 2px solid transparent;
+    padding: 8px 4px 10px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.15s, border-color 0.15s;
+  }
+  .edit-tab:hover { color: var(--text); }
+  .edit-tab.active { color: var(--text); border-bottom-color: var(--accent2); }
+  .edit-pane.hidden { display: none; }
   .edit-form {
-    padding: 18px 24px 24px;
+    padding: 16px 24px 18px;
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 14px;
   }
+  .edit-footer {
+    position: sticky;
+    bottom: 0;
+    background: rgba(20, 20, 36, 0.94);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-top: 1px solid var(--border);
+    padding: 12px 24px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .slot-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .slot-badge {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: rgba(167,139,250,0.16);
+    color: #ddd6fe;
+    border: 1px solid rgba(167,139,250,0.35);
+  }
+  .slot-sub-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    margin-top: 4px;
+  }
+  .slot-item.is-remaining .song-only-chk { display: none; }
+  .pick-songs-btn {
+    display: none;
+    background: rgba(255,255,255,0.06);
+    color: var(--muted);
+    border: 1px dashed var(--border);
+    border-radius: 999px;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .pick-songs-btn:hover { color: var(--text); border-color: var(--accent2); }
+  .slot-item.is-remaining .pick-songs-btn { display: inline-flex; align-items: center; }
+  .add-wide-btn {
+    width: 100%;
+    padding: 10px;
+    border-radius: 11px;
+    border: 1px dashed var(--border);
+    background: rgba(255,255,255,0.03);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .add-wide-btn:hover { background: rgba(255,255,255,0.07); border-color: var(--accent2); }
   .edit-section {
     background: rgba(255,255,255,0.025);
     border: 1px solid var(--border);
@@ -1972,36 +2055,45 @@ function openEditModal(mode, chosenLang) {
   const langOpts = availLangs.map(l => ({ value: l, label: l }));
 
   document.getElementById("editContent").innerHTML = `
-    <div style="display:flex;justify-content:space-between;align-items:center;padding:18px 24px 14px;border-bottom:1px solid var(--border);background:rgba(255,255,255,0.02);">
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:16px 24px 12px;background:rgba(255,255,255,0.02);">
       <div>
         <h3 style="margin:0;font-size:18px;">Edit ${esc(m.movie)}</h3>
         <div style="font-size:12px;color:var(--muted);margin-top:2px;">${esc((m.music_director || "") + (lang ? " · " + lang : ""))}</div>
       </div>
       <button class="edit-btn" type="button" id="closeEdit">Close</button>
     </div>
+    <div class="edit-tabs">
+      <button type="button" class="edit-tab active" data-etab="phone">Phone Cover (2:3)</button>
+      <button type="button" class="edit-tab" data-etab="wide">TV Wide Banner (16:9)</button>
+    </div>
     <div class="edit-form">
-      <div class="edit-section">
-        <div class="edit-sec-head">
-          <span class="edit-sec-title">Phone Cover (2:3)</span>
-          <span class="edit-sec-hint">Select languages &amp; songs (or Remaining)</span>
-        </div>
+      <div id="phonePane" class="edit-pane">
         <div id="phoneSlots" class="slot-stack"></div>
+        <button type="button" class="add-wide-btn" id="addPhoneSlotBtn" style="margin-top:12px;">+ Add Cover URL</button>
       </div>
-      <div class="edit-section">
-        <div class="edit-sec-head">
-          <span class="edit-sec-title">TV Wide Banner (16:9)</span>
-          <span class="edit-sec-hint">Select languages &amp; songs (or Remaining)</span>
-        </div>
+      <div id="widePane" class="edit-pane hidden">
         <div id="wideSlots" class="slot-stack"></div>
+        <button type="button" class="add-wide-btn" id="addWideSlotBtn" style="margin-top:12px;">+ Add Wide URL</button>
       </div>
-      <div class="edit-note" id="editMsg">Click <b>Submit via GitHub</b> to auto-apply your changes directly.</div>
-      <div class="edit-actions">
+    </div>
+    <div class="edit-footer">
+      <div class="edit-note" id="editMsg">Pick languages &amp; songs (or <b>Remaining</b> for movie default), then submit.</div>
+      <div class="edit-actions" style="margin-top:0;">
         <button class="btn-primary" type="button" id="submitGhBtn">Submit via GitHub</button>
         <button class="btn-secondary" type="button" id="copyJsonBtn">Copy Movie JSON</button>
         <button class="btn-secondary" type="button" id="previewEditBtn">Preview Here</button>
       </div>
     </div>
   `;
+
+  document.querySelectorAll(".edit-tab").forEach(tab => {
+    tab.addEventListener("click", () => {
+      document.querySelectorAll(".edit-tab").forEach(t => t.classList.toggle("active", t === tab));
+      const isPhone = tab.dataset.etab === "phone";
+      document.getElementById("phonePane").classList.toggle("hidden", !isPhone);
+      document.getElementById("widePane").classList.toggle("hidden", isPhone);
+    });
+  });
 
   const syncSlotCheckboxes = group => {
     const root = document.getElementById(group === "phone" ? "phoneSlots" : "wideSlots");
@@ -2016,9 +2108,15 @@ function openEditModal(mode, chosenLang) {
       return (oLangs.length ? oLangs : availLangs).includes(l) && oSongs.includes(s);
     });
     slots.forEach((sl, idx) => {
-      const lbl = sl.querySelector(".field > label");
-      if (lbl) lbl.textContent = isPhone ? `Cover URL ${idx + 1}` : `Wide URL ${idx + 1}`;
-      const hasRemaining = sl.querySelector('input[data-pick="song"][value="__remaining__"]')?.checked;
+      const hasRemaining = Boolean(sl.querySelector('input[data-pick="song"][value="__remaining__"]')?.checked);
+      sl.classList.toggle("is-remaining", hasRemaining);
+      const lbl = sl.querySelector(".slot-title");
+      if (lbl) lbl.textContent = isPhone ? `Cover #${idx + 1}` : `Wide #${idx + 1}`;
+      const badge = sl.querySelector(".slot-badge");
+      if (badge) {
+        const mySongs = getVals(sl, "song");
+        badge.textContent = hasRemaining ? "Movie Default" : (mySongs.length ? `${mySongs.length} Song${mySongs.length > 1 ? "s" : ""}` : "Select Songs");
+      }
       const myLangs = getVals(sl, "lang");
       const checkLangs = myLangs.length ? myLangs : availLangs;
       const mySongs = getVals(sl, "song");
@@ -2036,6 +2134,8 @@ function openEditModal(mode, chosenLang) {
         cb.closest(".lang-chk")?.classList.toggle("disabled", takenAll);
       });
     });
+    const tabBtn = document.querySelector(`.edit-tab[data-etab="${group}"]`);
+    if (tabBtn) tabBtn.textContent = `${isPhone ? "Phone Cover (2:3)" : "TV Wide Banner (16:9)"} · ${slots.length}`;
   };
 
   const addCoverSlot = (group, initialUrl = "", initialLangs = [], initialSongs = [], initialPos = posVal) => {
@@ -2043,10 +2143,9 @@ function openEditModal(mode, chosenLang) {
     if (!root) return;
     const idx = root.querySelectorAll(".slot-item").length + 1;
     const isPhone = group === "phone";
-    const showAddBtn = idx === 1;
     const showDelBtn = idx > 1;
     const thumbSize = isPhone ? "w185" : "w500";
-    const imgStyle = isPhone ? "width:64px;aspect-ratio:2/3;" : "width:148px;aspect-ratio:16/9;";
+    const imgStyle = isPhone ? "width:68px;aspect-ratio:2/3;" : "width:152px;aspect-ratio:16/9;";
     const el = document.createElement("div");
     el.className = "slot-item";
     el.innerHTML = `
@@ -2060,19 +2159,24 @@ function openEditModal(mode, chosenLang) {
           </select>` : ""}
       </div>
       <div class="field">
-        <label>${isPhone ? `Cover URL ${idx}` : `Wide URL ${idx}`}</label>
-        <div class="url-row">
-          <input type="url" class="slot-url" value="${esc(initialUrl)}" placeholder="https://image.tmdb.org/t/p/original/..." />
-          ${showAddBtn ? `<button type="button" class="add-slot-btn" title="Add another ${isPhone ? "Cover" : "Wide"} URL">+</button>` : ""}
-          ${showDelBtn ? `<button type="button" class="del-slot-btn" title="Delete">&times;</button>` : ""}
+        <div class="slot-head">
+          <div style="display:flex;align-items:center;gap:8px;">
+            <span class="slot-title" style="font-size:13px;font-weight:700;color:var(--text);">${isPhone ? `Cover #${idx}` : `Wide #${idx}`}</span>
+            <span class="slot-badge">Movie Default</span>
+          </div>
+          ${showDelBtn ? `<button type="button" class="del-slot-btn" style="width:28px;height:28px;font-size:16px;" title="Delete">&times;</button>` : ""}
         </div>
+        <input type="url" class="slot-url" value="${esc(initialUrl)}" placeholder="https://image.tmdb.org/t/p/original/..." />
         ${langOpts.length > 1 ? `
+          <div class="slot-sub-label">Languages</div>
           <div class="lang-checks">
             ${langOpts.map(o => `<label class="lang-chk"><input type="checkbox" data-pick="lang" value="${esc(o.value)}" ${initialLangs.includes(o.value) ? "checked" : ""} /> ${esc(o.label)}</label>`).join("")}
           </div>` : ""}
         ${songOpts.length > 1 ? `
-          <div class="lang-checks" style="margin-top:6px;">
-            ${songOpts.map(o => `<label class="lang-chk"><input type="checkbox" data-pick="song" value="${esc(o.value)}" ${initialSongs.includes(o.value) ? "checked" : ""} /> ${esc(o.label)}</label>`).join("")}
+          <div class="slot-sub-label">Songs</div>
+          <div class="lang-checks">
+            ${songOpts.map(o => `<label class="lang-chk ${o.value === "__remaining__" ? "" : "song-only-chk"}"><input type="checkbox" data-pick="song" value="${esc(o.value)}" ${initialSongs.includes(o.value) ? "checked" : ""} /> ${o.value === "__remaining__" ? "All Remaining" : esc(o.label)}</label>`).join("")}
+            <button type="button" class="pick-songs-btn">Pick Specific Songs</button>
           </div>` : ""}
       </div>
     `;
@@ -2086,8 +2190,10 @@ function openEditModal(mode, chosenLang) {
     el.querySelectorAll('input[type="checkbox"]').forEach(cb => {
       cb.addEventListener("change", () => syncSlotCheckboxes(group));
     });
-    el.querySelector(".add-slot-btn")?.addEventListener("click", () => {
-      addCoverSlot(group, "", lang ? [lang] : [], ["__remaining__"]);
+    el.querySelector(".pick-songs-btn")?.addEventListener("click", () => {
+      const remCb = el.querySelector('input[data-pick="song"][value="__remaining__"]');
+      if (remCb) remCb.checked = false;
+      syncSlotCheckboxes(group);
     });
     el.querySelector(".del-slot-btn")?.addEventListener("click", () => {
       el.remove();
@@ -2095,6 +2201,12 @@ function openEditModal(mode, chosenLang) {
     });
     syncSlotCheckboxes(group);
   };
+  document.getElementById("addPhoneSlotBtn")?.addEventListener("click", () => {
+    addCoverSlot("phone", "", lang ? [lang] : [], []);
+  });
+  document.getElementById("addWideSlotBtn")?.addEventListener("click", () => {
+    addCoverSlot("wide", "", lang ? [lang] : [], []);
+  });
 
   const primary = availLangs[0];
   // 1. Prefill Phone: song-specific overrides first, then movie-level by lang

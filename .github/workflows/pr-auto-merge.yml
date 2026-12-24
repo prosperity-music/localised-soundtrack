@@ -1,0 +1,66 @@
+name: Validate & Auto-Merge Soundtrack PR
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  validate-and-merge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout base branch (safe scripts only)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.base_ref }}
+
+      - name: Check trusted contributor
+        id: trust
+        env:
+          PR_USER: ${{ github.event.pull_request.user.login }}
+          PR_ASSOC: ${{ github.event.pull_request.author_association }}
+        run: |
+          trusted=false
+          if [[ "$PR_ASSOC" == "OWNER" || "$PR_ASSOC" == "COLLABORATOR" ]]; then
+            trusted=true
+          elif [ -f trusted-contributors.txt ]; then
+            if grep -iFxq "$PR_USER" <(grep -v '^[[:space:]]*#' trusted-contributors.txt | tr -d '\r'); then
+              trusted=true
+            fi
+          fi
+          echo "trusted=$trusted" >> "$GITHUB_OUTPUT"
+          echo "PR by $PR_USER ($PR_ASSOC) -> trusted=$trusted"
+
+      - name: Fetch changed PR files
+        id: files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUM: ${{ github.event.pull_request.number }}
+        run: |
+          CHANGED=$(gh pr view "$PR_NUM" --repo "${{ github.repository }}" --json files --jq '.files[].path' | tr '\n' ' ')
+          echo "changed=$CHANGED" >> "$GITHUB_OUTPUT"
+          for f in $CHANGED; do
+            if [[ "$f" != movies/*.json ]]; then
+              echo "Non-movie file changed ($f) — manual review required."
+              exit 1
+            fi
+            mkdir -p "$(dirname "$f")"
+            gh api "repos/${{ github.repository }}/contents/$f?ref=${{ github.event.pull_request.head.sha }}" --jq '.content' | base64 -d > "$f"
+          done
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate JSON schema & TMDB artwork URLs
+        run: python scripts/validate_pr.py ${{ steps.files.outputs.changed }}
+
+      - name: Auto-merge if trusted
+        if: steps.trust.outputs.trusted == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUM: ${{ github.event.pull_request.number }}
+        run: gh pr merge "$PR_NUM" --repo "${{ github.repository }}" --squash --auto || gh pr merge "$PR_NUM" --repo "${{ github.repository }}" --squash

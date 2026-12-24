@@ -1,0 +1,2 @@
+# Trusted GitHub usernames allowed for automatic PR merge (one per line, case-insensitive).
+# Repo OWNER and COLLABORATOR accounts are always trusted automatically.

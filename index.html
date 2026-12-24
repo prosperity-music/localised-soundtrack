@@ -79,6 +79,44 @@
     object-fit: cover;
     display: block;
   }
+  .sb-profile-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .sb-logout-btn {
+    width: 34px;
+    height: 0;
+    opacity: 0;
+    margin-top: 0;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 1px solid transparent;
+    background: rgba(239,68,68,0.18);
+    color: #fca5a5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+    transform: translateY(-6px);
+    pointer-events: none;
+    transition: height 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+                margin-top 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+                opacity 0.2s ease,
+                transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+                background 0.15s ease;
+  }
+  .sb-profile-wrap.logged-in:hover .sb-logout-btn,
+  .sb-profile-wrap.logged-in:focus-within .sb-logout-btn {
+    height: 34px;
+    margin-top: 8px;
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+    border-color: rgba(239,68,68,0.4);
+  }
+  .sb-logout-btn:hover { background: rgba(239,68,68,0.34); color: #fff; }
   @media (min-width: 721px) {
     main, .chips-wrap { padding-left: 88px !important; }
   }
@@ -777,6 +815,30 @@
     transform-origin: left;
     animation: toastTimer 3.5s linear forwards;
   }
+  .toast-bar.warn {
+    background: #f87171;
+    animation: toastTimer 5s linear forwards;
+  }
+  .toast-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .toast-btn {
+    border: 1px solid var(--border);
+    background: rgba(255,255,255,0.08);
+    color: var(--text);
+    padding: 5px 11px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .toast-btn.danger {
+    background: #ef4444;
+    border-color: #ef4444;
+    color: #fff;
+  }
   @keyframes toastIn { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: translateY(0); } }
   @keyframes toastTimer { from { transform: scaleX(1); } to { transform: scaleX(0); } }
   .edit-previews { display: flex; gap: 12px; align-items: center; }
@@ -941,9 +1003,14 @@
   <button class="sb-btn" type="button" id="sbAdd" title="Add Movie">
     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
   </button>
-  <button class="sb-btn" type="button" id="sbAuth" title="GitHub Account">
-    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21a8 8 0 1 0-16 0"/><circle cx="12" cy="7" r="4"/></svg>
-  </button>
+  <div class="sb-profile-wrap" id="sbProfileWrap">
+    <button class="sb-btn" type="button" id="sbAuth" title="GitHub Account">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21a8 8 0 1 0-16 0"/><circle cx="12" cy="7" r="4"/></svg>
+    </button>
+    <button class="sb-logout-btn" type="button" id="sbLogout" title="Logout">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+    </button>
+  </div>
 </aside>
 <header>
   <div class="top-row">
@@ -1668,11 +1735,14 @@ function initGhAuth() {
     history.replaceState(null, "", cleanHash || (location.pathname + location.search));
   }
   const btn = document.getElementById("sbAuth");
+  const wrap = document.getElementById("sbProfileWrap");
+  const logoutBtn = document.getElementById("sbLogout");
   const defaultAuthSvg = `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21a8 8 0 1 0-16 0"/><circle cx="12" cy="7" r="4"/></svg>`;
   const updateBtn = () => {
     if (!btn) return;
-    btn.title = ghToken ? `@${ghUser || "GitHub"} (Logout)` : "Login with GitHub";
+    btn.title = ghToken ? `@${ghUser || "GitHub"}` : "Login with GitHub";
     btn.classList.toggle("active", Boolean(ghToken));
+    wrap?.classList.toggle("logged-in", Boolean(ghToken));
     btn.innerHTML = (ghToken && ghUser)
       ? `<img class="sb-avatar" src="https://github.com/${encodeURIComponent(ghUser)}.png?size=64" alt="${esc(ghUser)}" />`
       : defaultAuthSvg;
@@ -1685,14 +1755,38 @@ function initGhAuth() {
       .catch(() => { ghToken = ""; ghUser = ""; localStorage.removeItem("gh_token"); localStorage.removeItem("gh_user"); updateBtn(); });
   }
   btn?.addEventListener("click", () => {
-    if (ghToken) {
+    if (ghToken) return;
+    const redir = location.href.split("#")[0];
+    location.href = `${OAUTH_WORKER}/login?redirect=${encodeURIComponent(redir)}`;
+  });
+  logoutBtn?.addEventListener("click", () => {
+    const el = document.getElementById("toast");
+    if (!el || !ghToken) return;
+    el.innerHTML = `
+      <div>Log out of <b>@${esc(ghUser || "GitHub")}</b>?</div>
+      <div class="toast-actions">
+        <button type="button" class="toast-btn danger" id="confirmLogoutBtn">Confirm Logout</button>
+        <button type="button" class="toast-btn" id="cancelLogoutBtn">Cancel</button>
+      </div>
+      <div class="toast-bar warn"></div>
+    `;
+    el.classList.remove("open");
+    void el.offsetWidth;
+    el.classList.add("open");
+    clearTimeout(toastTimerId);
+    toastTimerId = setTimeout(() => el.classList.remove("open"), 5000);
+    document.getElementById("confirmLogoutBtn")?.addEventListener("click", () => {
+      clearTimeout(toastTimerId);
+      el.classList.remove("open");
       ghToken = ""; ghUser = "";
       localStorage.removeItem("gh_token"); localStorage.removeItem("gh_user");
       updateBtn();
-      return;
-    }
-    const redir = location.href.split("#")[0];
-    location.href = `${OAUTH_WORKER}/login?redirect=${encodeURIComponent(redir)}`;
+      showToast("Logged out");
+    });
+    document.getElementById("cancelLogoutBtn")?.addEventListener("click", () => {
+      clearTimeout(toastTimerId);
+      el.classList.remove("open");
+    });
   });
 }
 initGhAuth();

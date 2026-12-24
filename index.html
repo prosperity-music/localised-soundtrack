@@ -2008,16 +2008,32 @@ function openEditModal(mode, chosenLang) {
     if (!root) return;
     const isPhone = group === "phone";
     const slots = Array.from(root.querySelectorAll(".slot-item"));
+    const getVals = (sl, kind) => Array.from(sl.querySelectorAll(`input[data-pick="${kind}"]:checked`)).map(x => x.value);
+    const pairTakenElsewhere = (slotIdx, l, s) => slots.some((sl, idx) => {
+      if (idx === slotIdx) return false;
+      const oLangs = getVals(sl, "lang");
+      const oSongs = getVals(sl, "song");
+      return (oLangs.length ? oLangs : availLangs).includes(l) && oSongs.includes(s);
+    });
     slots.forEach((sl, idx) => {
       const lbl = sl.querySelector(".field > label");
       if (lbl) lbl.textContent = isPhone ? `Cover URL ${idx + 1}` : `Wide URL ${idx + 1}`;
       const hasRemaining = sl.querySelector('input[data-pick="song"][value="__remaining__"]')?.checked;
+      const myLangs = getVals(sl, "lang");
+      const checkLangs = myLangs.length ? myLangs : availLangs;
+      const mySongs = getVals(sl, "song");
       sl.querySelectorAll('input[data-pick="song"]').forEach(cb => {
         const isRem = cb.value === "__remaining__";
         if (hasRemaining && !isRem) cb.checked = false;
-        const disabled = hasRemaining && !isRem;
+        const takenAll = !cb.checked && checkLangs.length > 0 && checkLangs.every(l => pairTakenElsewhere(idx, l, cb.value));
+        const disabled = (hasRemaining && !isRem) || takenAll;
         cb.disabled = disabled;
         cb.closest(".lang-chk")?.classList.toggle("disabled", disabled);
+      });
+      sl.querySelectorAll('input[data-pick="lang"]').forEach(cb => {
+        const takenAll = !cb.checked && mySongs.length > 0 && mySongs.every(s => pairTakenElsewhere(idx, cb.value, s));
+        cb.disabled = takenAll;
+        cb.closest(".lang-chk")?.classList.toggle("disabled", takenAll);
       });
     });
   };

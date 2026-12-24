@@ -458,6 +458,29 @@
     max-width: 1220px;
     margin: 0 auto;
   }
+  .hero-fixed-bg {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    background-size: cover;
+    background-position: center center;
+    pointer-events: none;
+  }
+  .hero-fixed-bg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(180deg, rgba(16,20,30,0.12) 0%, rgba(16,20,30,0.38) 70%, rgba(16,20,30,0.88) 100%),
+      linear-gradient(90deg, rgba(14,19,30,0.86) 0%, rgba(14,19,30,0.56) 42%, rgba(14,19,30,0.20) 100%);
+  }
+  .hero-fixed-bg.pos-left::after {
+    background:
+      linear-gradient(180deg, rgba(16,20,30,0.12) 0%, rgba(16,20,30,0.38) 70%, rgba(16,20,30,0.88) 100%),
+      linear-gradient(270deg, rgba(14,19,30,0.86) 0%, rgba(14,19,30,0.56) 42%, rgba(14,19,30,0.20) 100%);
+  }
+  #modalContent > .sheet-inner { position: relative; z-index: 2; }
+  #modalContent .hero::before { display: none; }
   .hero {
     position: relative;
     width: 100%;
@@ -1317,7 +1340,30 @@
   .ver-title { font-size: 13px; font-weight: 600; }
   .ver-singers { font-size: 11px; color: var(--muted); }
   @media (max-width: 600px) {
-    .hero { flex-direction: column; align-items: flex-start; }
+    .hero-fixed-bg {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    background-size: cover;
+    background-position: center center;
+    pointer-events: none;
+  }
+  .hero-fixed-bg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(180deg, rgba(16,20,30,0.12) 0%, rgba(16,20,30,0.38) 70%, rgba(16,20,30,0.88) 100%),
+      linear-gradient(90deg, rgba(14,19,30,0.86) 0%, rgba(14,19,30,0.56) 42%, rgba(14,19,30,0.20) 100%);
+  }
+  .hero-fixed-bg.pos-left::after {
+    background:
+      linear-gradient(180deg, rgba(16,20,30,0.12) 0%, rgba(16,20,30,0.38) 70%, rgba(16,20,30,0.88) 100%),
+      linear-gradient(270deg, rgba(14,19,30,0.86) 0%, rgba(14,19,30,0.56) 42%, rgba(14,19,30,0.20) 100%);
+  }
+  #modalContent > .sheet-inner { position: relative; z-index: 2; }
+  #modalContent .hero::before { display: none; }
+  .hero { flex-direction: column; align-items: flex-start; }
     .hero-poster { width: 120px; }
     .grid { grid-template-columns: repeat(auto-fill, minmax(145px, 1fr)); gap: 12px; }
   }
@@ -1941,7 +1987,8 @@ function renderModal(flipFrom) {
 
   document.getElementById("modalContent").innerHTML = `
     <button class="close-btn" id="closeModal">← Back</button>
-    <div class="hero pos-${esc(widePos)}" style="${wideUrl ? `background-image:url('${esc(wideUrl)}');background-position:${esc(widePos)} center;` : ""}">
+    ${wideUrl ? `<div class="hero-fixed-bg pos-${esc(widePos)}" style="background-image:url('${esc(wideUrl)}');background-position:${esc(widePos)} center;"></div>` : ""}
+    <div class="hero pos-${esc(widePos)}">
       <div class="sheet-inner hero-inner" style="display:flex;gap:36px;align-items:center;width:100%;max-width:none;">
         ${posterUrl ? `
           <div class="hero-poster-wrap" data-full="${esc(rawPoster)}" data-orig="${esc(rawPoster)}" data-cap="${esc(m.movie + " — " + posterLabel)}">

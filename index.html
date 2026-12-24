@@ -495,15 +495,40 @@
   }
   .edit-btn:hover { background: rgba(255,255,255,0.16); }
   .edit-form {
-    padding: 20px 24px 28px;
+    padding: 18px 24px 24px;
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 16px;
   }
-  .field { display: flex; flex-direction: column; gap: 5px; }
+  .edit-section {
+    background: rgba(255,255,255,0.025);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .edit-sec-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .edit-sec-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text);
+    letter-spacing: 0.2px;
+  }
+  .edit-sec-hint {
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .field { display: flex; flex-direction: column; gap: 6px; flex: 1; min-width: 0; }
   .field label { font-size: 12px; color: var(--muted); font-weight: 600; }
   .field input, .field select {
-    background: var(--card);
+    background: rgba(11,13,18,0.55);
     color: var(--text);
     border: 1px solid var(--border);
     border-radius: 9px;
@@ -511,12 +536,13 @@
     font-size: 13px;
     outline: none;
     width: 100%;
+    transition: border-color 0.15s;
   }
   .field input:focus, .field select:focus { border-color: var(--accent2); }
   .lang-checks {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px;
+    gap: 7px;
     margin-top: 4px;
   }
   .lang-chk {
@@ -525,22 +551,30 @@
     gap: 5px;
     font-size: 12px;
     color: var(--muted);
-    background: var(--card);
+    background: rgba(255,255,255,0.04);
     border: 1px solid var(--border);
-    padding: 3px 9px;
+    padding: 4px 10px;
     border-radius: 999px;
     cursor: pointer;
     text-transform: capitalize;
+    transition: background 0.15s, border-color 0.15s, color 0.15s;
+  }
+  .lang-chk:hover { border-color: rgba(255,255,255,0.28); color: var(--text); }
+  .lang-chk:has(input:checked) {
+    background: rgba(167,139,250,0.22);
+    border-color: var(--accent2);
+    color: var(--text);
+    font-weight: 600;
   }
   .lang-chk input { width: 13px; height: 13px; accent-color: var(--accent2); margin: 0; }
-  .lang-chk.disabled { opacity: 0.35; cursor: not-allowed; pointer-events: none; }
+  .lang-chk.disabled { opacity: 0.3; cursor: not-allowed; pointer-events: none; }
   .add-slot-btn, .del-slot-btn {
     width: 36px;
     height: 36px;
     flex-shrink: 0;
     border-radius: 10px;
     border: 1px dashed var(--border);
-    background: var(--card);
+    background: rgba(255,255,255,0.05);
     color: var(--text);
     font-size: 20px;
     line-height: 1;
@@ -555,7 +589,24 @@
   .url-row { display: flex; align-items: center; gap: 8px; }
   .url-row input { flex: 1; min-width: 0; }
   .slot-stack { display: flex; flex-direction: column; gap: 12px; }
-  .slot-stack + .slot-stack { border-top: 1px solid var(--border); padding-top: 14px; }
+  .slot-item {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    background: rgba(0,0,0,0.18);
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 11px;
+    padding: 12px;
+  }
+  @media (max-width: 560px) { .slot-item { flex-direction: column; } }
+  .slot-prev {
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    object-fit: cover;
+    background: var(--card2);
+    flex-shrink: 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.35);
+  }
   .toast {
     position: fixed;
     top: 18px;
@@ -796,7 +847,7 @@
 </div>
 
 <div class="modal-backdrop" id="editBackdrop" style="z-index:75;background:rgba(0,0,0,0.75);backdrop-filter:blur(8px);">
-  <div class="modal" id="editContent" style="max-width:620px;height:auto;max-height:90vh;margin:5vh auto;border-radius:16px;border:1px solid var(--border);"></div>
+  <div class="modal" id="editContent" style="max-width:780px;width:calc(100vw - 24px);height:auto;max-height:90vh;margin:5vh auto;border-radius:18px;border:1px solid var(--border);"></div>
 </div>
 
 <div class="lightbox" id="lightbox">
@@ -1587,25 +1638,37 @@ function openEditModal(mode, chosenLang) {
     : ((lang && m.artwork?.tv_wide_by_lang?.[lang]?.position) || m.artwork?.tv_position || "center");
 
   document.getElementById("editContent").innerHTML = `
-    <div style="display:flex;justify-content:space-between;align-items:center;padding:18px 24px 0;">
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:18px 24px 14px;border-bottom:1px solid var(--border);background:rgba(255,255,255,0.02);">
       <div>
-        <h3 style="margin:0;font-size:17px;">Edit ${mode === "song" ? esc(v.title || s.canonical_title) : esc(m.movie)}</h3>
+        <h3 style="margin:0;font-size:18px;">Edit ${mode === "song" ? esc(v.title || s.canonical_title) : esc(m.movie)}</h3>
         <div style="font-size:12px;color:var(--muted);margin-top:2px;">${mode === "song" ? esc((v.singers || m.music_director || "") + " · " + lang) : esc((m.music_director || "") + " · " + lang)}</div>
       </div>
       <button class="edit-btn" type="button" id="closeEdit">Close</button>
     </div>
     <div class="edit-form">
-      <div id="phoneSlots" class="slot-stack"></div>
-      <div id="wideSlots" class="slot-stack"></div>
-      <div class="field">
-        <label>TV Focus Position</label>
-        <select id="edPos">
-          <option value="center" ${posVal === "center" ? "selected" : ""}>Center</option>
-          <option value="left" ${posVal === "left" ? "selected" : ""}>Left</option>
-          <option value="right" ${posVal === "right" ? "selected" : ""}>Right</option>
-        </select>
+      <div class="edit-section">
+        <div class="edit-sec-head">
+          <span class="edit-sec-title">Phone Cover (2:3)</span>
+          <span class="edit-sec-hint">${availLangs.length > 1 ? "Select languages for each URL" : "Portrait cover"}</span>
+        </div>
+        <div id="phoneSlots" class="slot-stack"></div>
       </div>
-      <div class="edit-note" id="editMsg">Click <b>Submit via GitHub</b> to open a pre-filled GitHub Issue — just click <b>Submit new issue</b> (no fork or paste needed).</div>
+      <div class="edit-section">
+        <div class="edit-sec-head">
+          <span class="edit-sec-title">TV Wide Banner (16:9)</span>
+          <span class="edit-sec-hint">${mode === "movie" ? "Select songs or Remaining for movie default" : "Landscape cover"}</span>
+        </div>
+        <div id="wideSlots" class="slot-stack"></div>
+        <div class="field" style="max-width:220px;">
+          <label>TV Focus Position</label>
+          <select id="edPos">
+            <option value="center" ${posVal === "center" ? "selected" : ""}>Center</option>
+            <option value="left" ${posVal === "left" ? "selected" : ""}>Left</option>
+            <option value="right" ${posVal === "right" ? "selected" : ""}>Right</option>
+          </select>
+        </div>
+      </div>
+      <div class="edit-note" id="editMsg">Click <b>Submit via GitHub</b> to auto-apply your changes directly.</div>
       <div class="edit-actions">
         <button class="btn-primary" type="button" id="submitGhBtn">Submit via GitHub</button>
         <button class="btn-secondary" type="button" id="copyJsonBtn">Copy Movie JSON</button>
@@ -1662,10 +1725,11 @@ function openEditModal(mode, chosenLang) {
       ? (mode === "song" && availLangs.length <= 1 ? `Song Cover URL (${esc(lang)})` : `Cover URL ${idx}`)
       : (mode === "song" ? "Song TV Wide URL (16:9)" : `Wide URL ${idx}`);
     const thumbSize = isPhone ? "w185" : "w500";
-    const imgStyle = isPhone ? "width:64px;aspect-ratio:2/3;" : "width:140px;aspect-ratio:16/9;";
+    const imgStyle = isPhone ? "width:64px;aspect-ratio:2/3;" : "width:148px;aspect-ratio:16/9;";
     const el = document.createElement("div");
     el.className = "slot-item";
     el.innerHTML = `
+      <img class="slot-prev" src="${esc(tmdb(initialUrl, thumbSize))}" style="${imgStyle}${initialUrl ? "" : "display:none;"}" />
       <div class="field">
         <label>${labelText}</label>
         <div class="url-row">
@@ -1677,9 +1741,6 @@ function openEditModal(mode, chosenLang) {
           <div class="lang-checks">
             ${opts.map(o => `<label class="lang-chk"><input type="checkbox" value="${esc(o.value)}" ${initialChecked.includes(o.value) ? "checked" : ""} /> ${esc(o.label)}</label>`).join("")}
           </div>` : ""}
-      </div>
-      <div class="edit-previews" style="margin-top:8px;">
-        <img class="slot-prev" src="${esc(tmdb(initialUrl, thumbSize))}" style="${imgStyle}${initialUrl ? "" : "display:none;"}" />
       </div>
     `;
     root.appendChild(el);

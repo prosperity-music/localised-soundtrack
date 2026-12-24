@@ -1577,7 +1577,7 @@ function openEditModal(mode, chosenLang) {
         <img id="prevWide" src="${esc(tmdb(wideVal, "w500"))}" style="width:140px;aspect-ratio:16/9;${wideVal ? "" : "display:none;"}" />
       </div>
       <div class="field">
-        <label>${mode === "song" ? `Song Cover URL (${esc(lang)})` : `Phone Cover URL (${esc(lang || "default")})`}</label>
+        <label>${mode === "song" ? `Song Cover URL (${esc(lang)})` : "Cover URL 1"}</label>
         <input id="edPhone" type="url" value="${esc(phoneVal)}" placeholder="https://image.tmdb.org/t/p/original/..." />
         ${availLangs.length > 1 ? `
           <div class="lang-checks" data-chk-group="phone">

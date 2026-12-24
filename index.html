@@ -465,7 +465,7 @@
     min-height: 100dvh;
     display: flex;
     gap: 36px;
-    padding: 72px 32px 48px;
+    padding: 72px 28px 48px;
     align-items: center;
     background-size: cover;
     background-position: center center;
@@ -486,67 +486,14 @@
     cursor: zoom-in;
   }
   .hero-poster {
-    width: 300px;
+    width: clamp(240px, 22vw, 340px);
     aspect-ratio: 2/3;
-    border-radius: 14px;
+    border-radius: 12px;
     object-fit: cover;
     border: 1px solid rgba(255,255,255,0.18);
     background: var(--card2);
     display: block;
-    box-shadow: 0 22px 54px rgba(0,0,0,0.68);
-  }
-  .hero-layout {
-    display: flex;
-    gap: 32px;
-    align-items: center;
-    width: 100%;
-  }
-  .hero-left {
-    width: 300px;
-    flex-shrink: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-  }
-  .hero-songs {
-    flex: 1;
-    min-width: 0;
-  }
-  .hero-songs .songs-wrap {
-    padding: 0;
-    display: grid;
-    grid-template-columns: repeat(3, max-content);
-    justify-content: end;
-    gap: 12px;
-  }
-  @media (max-width: 1240px) {
-    .hero-songs .songs-wrap { grid-template-columns: repeat(2, max-content); }
-  }
-  .hero-songs .song-card {
-    width: fit-content;
-    max-width: 100%;
-    padding: 8px;
-    gap: 8px;
-  }
-  .hero-songs .song-cover { height: 108px; }
-  .hero-songs .song-tv-box {
-    height: 108px;
-    aspect-ratio: 16/9;
-  }
-  @media (max-width: 780px) {
-    .hero-layout { flex-direction: column; align-items: flex-start; }
-    .hero-left { width: 100%; }
-    .hero-songs { width: 100%; }
-    .hero-songs .songs-wrap { grid-template-columns: 1fr; }
-  }
-  .hero-top-actions {
-    position: absolute;
-    top: 16px;
-    right: 20px;
-    z-index: 20;
-    display: flex;
-    gap: 8px;
-    align-items: center;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.65);
   }
   .cover-tag {
     position: absolute;
@@ -1134,8 +1081,8 @@
     padding: 4px 10px;
     border-radius: 8px;
   }
-  .hero-info h2 { margin: 0 0 6px; font-size: 24px; }
-  .hero-sub { color: var(--muted); font-size: 13px; margin-bottom: 10px; }
+  .hero-info h2 { margin: 0 0 8px; font-size: clamp(26px, 3vw, 42px); font-weight: 800; line-height: 1.15; }
+  .hero-sub { color: var(--muted); font-size: clamp(14px, 1.2vw, 18px); margin-bottom: 14px; }
   .songs-wrap {
     padding: 8px 28px 36px;
     display: flex;
@@ -1220,7 +1167,7 @@
   .ver-singers { font-size: 11px; color: var(--muted); }
   @media (max-width: 600px) {
     .hero { flex-direction: column; align-items: flex-start; }
-    .hero-poster { width: 150px; }
+    .hero-poster { width: 120px; }
     .grid { grid-template-columns: repeat(auto-fill, minmax(145px, 1fr)); gap: 12px; }
   }
 </style>
@@ -1829,44 +1776,38 @@ function renderModal() {
   document.getElementById("modalContent").innerHTML = `
     <button class="close-btn" id="closeModal">← Back</button>
     <div class="hero" style="${wideUrl ? `background-image:url('${esc(wideUrl)}')` : ""}">
-      <div class="hero-top-actions">
-        <button class="edit-btn" type="button" id="editMovieBtn">Edit</button>
-        <button class="edit-btn" type="button" id="shareMovieBtn">Share</button>
-      </div>
-      <div class="hero-layout">
-        <div class="hero-left">
-          ${posterUrl ? `
-            <div class="hero-poster-wrap" data-full="${esc(rawPoster)}" data-orig="${esc(rawPoster)}" data-cap="${esc(m.movie + " — " + posterLabel)}">
-              <img class="hero-poster" src="${esc(posterUrl)}" alt="${esc(m.movie)}" />
-            </div>` : ""}
-          <div class="hero-info">
-            <h2>${esc(m.movie)} ${m.year ? `<span style="color:var(--muted);font-weight:400;font-size:20px;">(${esc(m.year)})</span>` : ""}</h2>
-            <div class="hero-sub">${m.music_director ? `<span id="filterDirector" style="cursor:pointer;text-decoration:underline;text-underline-offset:3px;" title="Show all movies by ${esc(m.music_director)}">${esc(m.music_director)}</span>` : ""}</div>
-            <div class="poll-row" style="margin-top:12px;gap:10px;">
-              ${renderInlinePoll(m.movie_slug, "", modalLang)}
-              ${(m.languages || []).length ? `
-                <div class="lang-dd">
-                  <button class="lang-dd-btn" type="button">
-                    <span>${esc(modalLang || m.languages[0])}</span>
-                    <span class="lang-dd-sep"></span>
-                    <span>${m.languages.length} ▾</span>
-                  </button>
-                  <div class="lang-dd-menu">
-                    <div class="lang-dd-head">Languages</div>
-                    ${langItems}
-                  </div>
-                </div>` : ""}
-            </div>
-          </div>
-        </div>
-        <div class="hero-songs">
-          <div class="songs-wrap">
-            ${songsHtml || `<div class="empty">No tracks for selected language.</div>`}
+      <div class="sheet-inner" style="display:flex;gap:32px;align-items:center;width:100%;">
+        ${posterUrl ? `
+          <div class="hero-poster-wrap" data-full="${esc(rawPoster)}" data-orig="${esc(rawPoster)}" data-cap="${esc(m.movie + " — " + posterLabel)}">
+            <img class="hero-poster" src="${esc(posterUrl)}" alt="${esc(m.movie)}" />
+          </div>` : ""}
+        <div class="hero-info">
+          <h2>${esc(m.movie)} ${m.year ? `<span style="color:var(--muted);font-weight:400;font-size:20px;">(${esc(m.year)})</span>` : ""}</h2>
+          <div class="hero-sub">${m.music_director ? `<span id="filterDirector" style="cursor:pointer;text-decoration:underline;text-underline-offset:3px;" title="Show all movies by ${esc(m.music_director)}">${esc(m.music_director)}</span>` : ""}</div>
+          <div class="poll-row" style="margin-top:12px;gap:10px;">
+            ${renderInlinePoll(m.movie_slug, "", modalLang)}
+            ${(m.languages || []).length ? `
+              <div class="lang-dd">
+                <button class="lang-dd-btn" type="button">
+                  <span>${esc(modalLang || m.languages[0])}</span>
+                  <span class="lang-dd-sep"></span>
+                  <span>${m.languages.length} ▾</span>
+                </button>
+                <div class="lang-dd-menu">
+                  <div class="lang-dd-head">Languages</div>
+                  ${langItems}
+                </div>
+              </div>` : ""}
+            <button class="edit-btn" type="button" id="editMovieBtn">Edit</button>
+            <button class="edit-btn" type="button" id="shareMovieBtn">Share</button>
           </div>
         </div>
       </div>
     </div>
     <div class="sheet-inner">
+      <div class="songs-wrap">
+        ${songsHtml || `<div class="empty">No tracks for selected language.</div>`}
+      </div>
       <div class="comments-wrap" id="movieComments">
         <form class="comment-form" id="commentForm">
           <input type="text" id="commentInput" placeholder="Write feedback (e.g. Hindi cover needs update)..." maxlength="500" />

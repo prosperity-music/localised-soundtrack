@@ -516,24 +516,21 @@
   }
   .hero-songs .songs-wrap {
     padding: 0;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: wrap;
     gap: 12px;
+    align-items: flex-start;
   }
   .hero-songs .song-card {
-    width: 100%;
+    width: fit-content;
+    max-width: 100%;
     padding: 8px;
     gap: 8px;
   }
-  .hero-songs .song-cover { height: 92px; }
+  .hero-songs .song-cover { height: 108px; }
   .hero-songs .song-tv-box {
-    height: 92px;
-    flex: 1;
-    min-width: 0;
-    aspect-ratio: auto;
-  }
-  @media (max-width: 1120px) {
-    .hero-songs .songs-wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    height: 108px;
+    aspect-ratio: 16/9;
   }
   @media (max-width: 780px) {
     .hero-layout { flex-direction: column; align-items: flex-start; }

@@ -585,6 +585,7 @@
     transition: background 0.15s, border-color 0.15s, color 0.15s;
   }
   .add-slot-btn:hover { background: var(--card2); border-color: var(--accent2); }
+  .add-slot-btn.disabled { opacity: 0.3; cursor: not-allowed; pointer-events: none; }
   .del-slot-btn:hover { background: rgba(239,68,68,0.16); border-color: rgba(239,68,68,0.5); color: #fca5a5; }
   .url-row { display: flex; align-items: center; gap: 8px; }
   .url-row input { flex: 1; min-width: 0; }
@@ -1720,7 +1721,14 @@ function openEditModal(mode, chosenLang) {
         cb.closest(".lang-chk")?.classList.toggle("disabled", disabled);
       });
       const addBtn = sl.querySelector(".add-slot-btn");
-      if (addBtn) addBtn.style.display = slots.length < opts.length ? "inline-flex" : "none";
+      if (addBtn) {
+        const checkedVals = new Set(Array.from(root.querySelectorAll('input[type="checkbox"]:checked')).map(x => x.value));
+        const assignable = opts.filter(o => o.value !== "__remaining__");
+        const allSelected = assignable.length > 0 && assignable.every(o => checkedVals.has(o.value));
+        const canAdd = !allSelected && slots.length < opts.length;
+        addBtn.disabled = !canAdd;
+        addBtn.classList.toggle("disabled", !canAdd);
+      }
     });
   };
   const addCoverSlot = (group, initialUrl = "", initialChecked = [], initialPos = posVal) => {

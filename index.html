@@ -1299,7 +1299,8 @@ async function voteOnIssue(issueNum, content, btnEl) {
 
 async function loadPendingIssues() {
   try {
-    const res = await fetch(ISSUES_API, { cache: "no-store" });
+    const hdrs = ghToken ? { Authorization: `Bearer ${ghToken}` } : {};
+    const res = await fetch(ISSUES_API, { headers: hdrs, cache: "no-store" });
     if (!res.ok) return;
     const list = await res.json();
     pendingIssues = (Array.isArray(list) ? list : []).map(it => {
@@ -1310,7 +1311,7 @@ async function loadPendingIssues() {
     }).filter(Boolean);
     await Promise.all(pendingIssues.map(async it => {
       try {
-        const rr = await fetch(`${REPO_API}/issues/${it.number}/reactions?per_page=100`, { cache: "no-store" });
+        const rr = await fetch(`${REPO_API}/issues/${it.number}/reactions?per_page=100`, { headers: hdrs, cache: "no-store" });
         if (!rr.ok) return;
         const rlist = await rr.json();
         const plus = new Set(), minus = new Set();
@@ -1517,6 +1518,8 @@ function buildEditedMovieJson() {
   return m;
 }
 
+const commentState = new Map();
+
 async function loadMovieComments(movieSlug, lang) {
   const listEl = document.getElementById("commentsList");
   if (!listEl) return;
@@ -1526,19 +1529,51 @@ async function loadMovieComments(movieSlug, lang) {
     return;
   }
   try {
-    const res = await fetch(`${REPO_API}/issues/${it.number}/comments?per_page=50`, { cache: "no-store" });
+    const hdrs = ghToken ? { Authorization: `Bearer ${ghToken}` } : {};
+    const res = await fetch(`${REPO_API}/issues/${it.number}/comments?per_page=50`, { headers: hdrs, cache: "no-store" });
     if (!res.ok) return;
     const comments = await res.json();
     const visible = comments.filter(c => !c.user?.login?.endsWith("[bot]"));
-    listEl.innerHTML = visible.map(c => `
+    const me = ghUser?.toLowerCase();
+    await Promise.all(visible.map(async c => {
+      let up = c.reactions?.["+1"] || 0, down = c.reactions?.["-1"] || 0, myVote = null, myIds = [];
+      if (ghToken || (c.reactions?.total_count || 0) > 0) {
+        try {
+          const rr = await fetch(`${REPO_API}/issues/comments/${c.id}/reactions?per_page=100`, { headers: hdrs, cache: "no-store" });
+          if (rr.ok) {
+            const rlist = await rr.json();
+            const plus = new Set(), minus = new Set();
+            for (const r of rlist) {
+              const u = r.user?.login?.toLowerCase();
+              if (!u) continue;
+              if (r.content === "+1") plus.add(u);
+              else if (r.content === "-1") minus.add(u);
+              if (me && u === me && (r.content === "+1" || r.content === "-1")) { myVote = r.content; myIds.push(r.id); }
+            }
+            if (plus.size && minus.size) {
+              // exclude conflicting double-votes
+              up = [...plus].filter(u => !minus.has(u)).length;
+              down = [...minus].filter(u => !plus.has(u)).length;
+            } else {
+              up = plus.size; down = minus.size;
+            }
+          }
+        } catch (_) {}
+      }
+      commentState.set(c.id, { up, down, myVote, myIds });
+    }));
+    listEl.innerHTML = visible.map(c => {
+      const st = commentState.get(c.id) || { up: 0, down: 0, myVote: null };
+      return `
       <div class="comment-item" data-cid="${c.id}">
         <div class="comment-meta">@${esc(c.user?.login || "user")} · ${new Date(c.created_at).toLocaleDateString()}</div>
         <div>${esc(c.body)}</div>
         <div class="poll-row" style="margin-top:6px;">
-          <button class="poll-badge" type="button" style="padding:2px 9px;font-size:11px;" data-comment-id="${c.id}" data-creact="+1">👍 ${c.reactions?.["+1"] || 0}</button>
-          <button class="poll-badge" type="button" style="padding:2px 9px;font-size:11px;" data-comment-id="${c.id}" data-creact="-1">👎 ${c.reactions?.["-1"] || 0}</button>
+          <button class="poll-badge ${st.myVote === "+1" ? "voted" : ""}" type="button" style="padding:2px 9px;font-size:11px;" data-comment-id="${c.id}" data-creact="+1">👍 ${st.up}</button>
+          <button class="poll-badge ${st.myVote === "-1" ? "voted" : ""}" type="button" style="padding:2px 9px;font-size:11px;" data-comment-id="${c.id}" data-creact="-1">👎 ${st.down}</button>
         </div>
-      </div>`).join("");
+      </div>`;
+    }).join("");
   } catch (_) {}
 }
 
@@ -1601,60 +1636,53 @@ async function reactToComment(commentId, content, btnEl) {
     return;
   }
   const row = btnEl?.closest(".poll-row");
+  const st = commentState.get(commentId) || { up: 0, down: 0, myVote: null, myIds: [] };
   if (!row) return;
+  const upB = row.querySelector('[data-creact="+1"]');
+  const dnB = row.querySelector('[data-creact="-1"]');
+  const prevVote = st.myVote, prevUp = st.up, prevDown = st.down;
+
+  let nextUp = prevUp - (prevVote === "+1" ? 1 : 0);
+  let nextDown = prevDown - (prevVote === "-1" ? 1 : 0);
+  const nextVote = prevVote === content ? null : content;
+  if (nextVote === "+1") nextUp++;
+  if (nextVote === "-1") nextDown++;
+  st.myVote = nextVote;
+  st.up = Math.max(0, nextUp);
+  st.down = Math.max(0, nextDown);
+  commentState.set(commentId, st);
+  if (upB) { upB.textContent = `👍 ${st.up}`; upB.classList.toggle("voted", nextVote === "+1"); }
+  if (dnB) { dnB.textContent = `👎 ${st.down}`; dnB.classList.toggle("voted", nextVote === "-1"); }
+
   const headers = {
     Authorization: `Bearer ${ghToken}`,
     Accept: "application/vnd.github+json",
     "Content-Type": "application/json",
   };
-  btnEl.disabled = true;
   try {
-    const listRes = await fetch(`${REPO_API}/issues/comments/${commentId}/reactions?per_page=100`, { headers, cache: "no-store" });
-    if (!listRes.ok) {
-      const err = await listRes.json().catch(() => ({}));
-      alert(`GitHub error (${listRes.status}): ${err.message || "Reaction failed"}`);
-      return;
+    for (const id of (st.myIds || [])) {
+      const dr = await fetch(`${REPO_API}/issues/comments/${commentId}/reactions/${id}`, { method: "DELETE", headers });
+      if (!dr.ok && dr.status !== 404) throw new Error("Delete failed");
     }
-    const list = await listRes.json();
-    const me = ghUser?.toLowerCase();
-    const mine = me ? list.filter(r => r.user?.login?.toLowerCase() === me && (r.content === "+1" || r.content === "-1")) : [];
-    const hadSame = mine.some(r => r.content === content);
-    for (const r of mine) {
-      await fetch(`${REPO_API}/issues/comments/${commentId}/reactions/${r.id}`, { method: "DELETE", headers });
-    }
-    if (!hadSame) {
+    st.myIds = [];
+    if (nextVote) {
       const postRes = await fetch(`${REPO_API}/issues/comments/${commentId}/reactions`, {
         method: "POST",
         headers,
-        body: JSON.stringify({ content }),
+        body: JSON.stringify({ content: nextVote }),
       });
       if (!postRes.ok) {
         const err = await postRes.json().catch(() => ({}));
-        alert(`GitHub error (${postRes.status}): ${err.message || "Reaction failed"}`);
-        return;
+        throw new Error(`${postRes.status}: ${err.message || "Reaction failed"}`);
       }
+      const created = await postRes.json();
+      if (created?.id) st.myIds = [created.id];
     }
-    const freshRes = await fetch(`${REPO_API}/issues/comments/${commentId}/reactions?per_page=100`, { headers, cache: "no-store" });
-    if (freshRes.ok) {
-      const fresh = await freshRes.json();
-      const plus = new Set(), minus = new Set();
-      let myC = null;
-      for (const r of fresh) {
-        const u = r.user?.login?.toLowerCase();
-        if (!u) continue;
-        if (r.content === "+1") plus.add(u);
-        else if (r.content === "-1") minus.add(u);
-        if (me && u === me && (r.content === "+1" || r.content === "-1")) myC = r.content;
-      }
-      const upCnt = [...plus].filter(u => !minus.has(u)).length;
-      const dnCnt = [...minus].filter(u => !plus.has(u)).length;
-      const upB = row.querySelector('[data-creact="+1"]');
-      const dnB = row.querySelector('[data-creact="-1"]');
-      if (upB) { upB.textContent = `👍 ${upCnt}`; upB.classList.toggle("voted", myC === "+1"); }
-      if (dnB) { dnB.textContent = `👎 ${dnCnt}`; dnB.classList.toggle("voted", myC === "-1"); }
-    }
-  } finally {
-    btnEl.disabled = false;
+  } catch (err) {
+    if (err?.message) alert(`GitHub error: ${err.message}`);
+    st.myVote = prevVote; st.up = prevUp; st.down = prevDown;
+    if (upB) { upB.textContent = `👍 ${prevUp}`; upB.classList.toggle("voted", prevVote === "+1"); }
+    if (dnB) { dnB.textContent = `👎 ${prevDown}`; dnB.classList.toggle("voted", prevVote === "-1"); }
   }
 }
 

@@ -967,7 +967,7 @@
     <div class="top-actions">
       <div class="search-pill">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-        <input type="search" id="search" placeholder="Search movie, song, singer..." />
+        <input type="search" id="search" placeholder="Search in All..." />
       </div>
       <select id="sort">
         <option value="year" selected>Sort: Newest</option>
@@ -1131,6 +1131,11 @@ function getMovieCovers(m) {
 }
 
 function render() {
+  const sInp = document.getElementById("search");
+  if (sInp) {
+    const lbl = activeLang === "__new__" ? "New" : (activeLang === "all" ? "All" : activeLang.charAt(0).toUpperCase() + activeLang.slice(1));
+    sInp.placeholder = `Search in ${lbl}...`;
+  }
   const q = searchQuery.trim().toLowerCase();
   let list = movies.filter(m =>
     (activeLang === "all" || (activeLang === "__new__" ? window.isNewMovie?.(m) : (m.languages || []).includes(activeLang))) &&

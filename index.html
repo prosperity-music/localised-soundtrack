@@ -479,6 +479,30 @@
       linear-gradient(180deg, rgba(16,20,30,0.08) 0%, rgba(16,20,30,0.22) 82%, rgba(22,22,40,0.94) 100%),
       linear-gradient(90deg, rgba(14,19,30,0.90) 0%, rgba(14,19,30,0.62) 40%, rgba(14,19,30,0.22) 100%);
   }
+  .hero.pos-left::before {
+    background:
+      linear-gradient(180deg, rgba(16,20,30,0.08) 0%, rgba(16,20,30,0.22) 82%, rgba(22,22,40,0.94) 100%),
+      linear-gradient(270deg, rgba(14,19,30,0.90) 0%, rgba(14,19,30,0.62) 45%, rgba(14,19,30,0.18) 100%);
+  }
+  .hero.pos-left .hero-inner {
+    flex-direction: row-reverse;
+  }
+  .hero.pos-left .hero-info {
+    text-align: right;
+    align-items: flex-end;
+    display: flex;
+    flex-direction: column;
+  }
+  .hero.pos-left .poll-row {
+    justify-content: flex-end;
+  }
+  .hero.pos-left .lang-dd-menu {
+    left: auto;
+    right: 0;
+  }
+  .hero-poster-wrap, .hero-info {
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  }
   .hero > * { position: relative; z-index: 1; }
   .hero-poster-wrap {
     position: relative;
@@ -1733,15 +1757,17 @@ async function createAndVotePoll(movieSlug, songSlug, lang, content, btnEl) {
   }
 }
 
-function renderModal() {
+function renderModal(flipFrom) {
   const m = activeModalMovie;
   if (!m) return;
   const langPhone = modalLang && m.artwork?.phone_covers_by_lang?.[modalLang];
   const rawPoster = langPhone || m.artwork?.phone_cover_url;
   const posterLabel = langPhone ? `${modalLang} Cover` : "Default Cover";
   const posterUrl = tmdb(rawPoster, "w500");
-  const rawWide = (modalLang && m.artwork?.tv_wide_by_lang?.[modalLang]?.url) || m.artwork?.tv_wide_url;
+  const langWideObj = modalLang && m.artwork?.tv_wide_by_lang?.[modalLang];
+  const rawWide = langWideObj?.url || m.artwork?.tv_wide_url;
   const wideUrl = tmdb(rawWide, "w1280");
+  const widePos = langWideObj?.position || m.artwork?.tv_position || "center";
 
   const langItems = (m.languages || []).map(l =>
     `<button class="lang-dd-item ${modalLang === l ? "active" : ""}" type="button" data-mlang="${esc(l)}"><span>${esc(l)}</span>${modalLang === l ? "<span>✓</span>" : ""}</button>`
@@ -1775,8 +1801,8 @@ function renderModal() {
 
   document.getElementById("modalContent").innerHTML = `
     <button class="close-btn" id="closeModal">← Back</button>
-    <div class="hero" style="${wideUrl ? `background-image:url('${esc(wideUrl)}')` : ""}">
-      <div class="sheet-inner" style="display:flex;gap:32px;align-items:center;width:100%;">
+    <div class="hero pos-${esc(widePos)}" style="${wideUrl ? `background-image:url('${esc(wideUrl)}');background-position:${esc(widePos)} center;` : ""}">
+      <div class="sheet-inner hero-inner" style="display:flex;gap:36px;align-items:center;width:100%;">
         ${posterUrl ? `
           <div class="hero-poster-wrap" data-full="${esc(rawPoster)}" data-orig="${esc(rawPoster)}" data-cap="${esc(m.movie + " — " + posterLabel)}">
             <img class="hero-poster" src="${esc(posterUrl)}" alt="${esc(m.movie)}" />
@@ -1818,6 +1844,21 @@ function renderModal() {
     </div>
   `;
   loadMovieComments(m.movie_slug, modalLang);
+  if (flipFrom) {
+    const pEl = document.querySelector("#modalContent .hero-poster-wrap");
+    const iEl = document.querySelector("#modalContent .hero-info");
+    [[pEl, flipFrom.poster], [iEl, flipFrom.info]].forEach(([el, prev]) => {
+      if (!el || !prev) return;
+      const cur = el.getBoundingClientRect();
+      const dx = prev.left - cur.left, dy = prev.top - cur.top;
+      if (Math.abs(dx) < 1 && Math.abs(dy) < 1) return;
+      el.style.transition = "none";
+      el.style.transform = `translate(${dx}px, ${dy}px)`;
+      void el.offsetWidth;
+      el.style.transition = "";
+      el.style.transform = "";
+    });
+  }
 }
 
 document.getElementById("grid").addEventListener("click", e => {
@@ -2789,8 +2830,12 @@ document.getElementById("modalBackdrop").addEventListener("click", e => {
   }
   const tab = e.target.closest("[data-mlang]");
   if (tab) {
+    const flipFrom = {
+      poster: document.querySelector("#modalContent .hero-poster-wrap")?.getBoundingClientRect(),
+      info: document.querySelector("#modalContent .hero-info")?.getBoundingClientRect(),
+    };
     modalLang = tab.dataset.mlang || null;
-    renderModal();
+    renderModal(flipFrom);
     if (location.hash) history.replaceState(null, "", `#movie=${encodeURIComponent(activeModalMovie.movie_slug)}&lang=${encodeURIComponent(modalLang || "")}`);
   }
 });

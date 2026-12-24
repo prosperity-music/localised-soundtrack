@@ -674,34 +674,34 @@
   }
   .poster-lang-dd {
     position: relative;
-    width: 100%;
+    align-self: center;
     z-index: 30;
   }
   .poster-lang-btn {
-    width: 100%;
-    display: flex;
+    display: inline-flex;
     align-items: center;
-    justify-content: space-between;
-    padding: 10px 14px;
-    border-radius: 10px;
-    background: rgba(15, 23, 42, 0.86);
+    gap: 10px;
+    padding: 9px 16px;
+    border-radius: 999px;
+    background: rgba(13, 24, 43, 0.92);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(255,255,255,0.18);
+    border: 1px solid rgba(255,255,255,0.14);
     color: var(--text);
     font-size: 13px;
     font-weight: 700;
     text-transform: capitalize;
     cursor: pointer;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.4);
     transition: background 0.18s ease, border-color 0.18s ease;
   }
-  .poster-lang-dd:hover .poster-lang-btn { background: rgba(30, 41, 59, 0.96); border-color: rgba(255,255,255,0.34); }
+  .poster-lang-dd:hover .poster-lang-btn { background: rgba(23, 38, 64, 0.96); border-color: rgba(255,255,255,0.3); }
   .poster-lang-menu {
     position: absolute;
     bottom: calc(100% + 8px);
     top: auto;
-    left: 0;
-    right: 0;
+    left: 50%;
+    min-width: 185px;
     background: rgba(13, 17, 28, 0.96);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
@@ -710,7 +710,7 @@
     padding: 6px;
     box-shadow: 0 -16px 38px rgba(0,0,0,0.62);
     opacity: 0;
-    transform: translateY(8px) scale(0.97);
+    transform: translateX(-50%) translateY(8px) scale(0.97);
     transform-origin: bottom center;
     pointer-events: none;
     transition: opacity 0.2s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
@@ -718,7 +718,7 @@
   .poster-lang-dd:hover .poster-lang-menu,
   .poster-lang-dd:focus-within .poster-lang-menu {
     opacity: 1;
-    transform: translateY(0) scale(1);
+    transform: translateX(-50%) translateY(0) scale(1);
     pointer-events: auto;
   }
   .hero-poster {
@@ -2063,8 +2063,10 @@ function renderModal(flipFrom) {
             ${(m.languages || []).length ? `
               <div class="poster-lang-dd">
                 <button class="poster-lang-btn" type="button">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
                   <span>${esc(modalLang || m.languages[0])}</span>
-                  <span style="font-size:11px;opacity:0.75;">${m.languages.length} ▲</span>
+                  <span class="lang-dd-sep"></span>
+                  <span>${m.languages.length} ▾</span>
                 </button>
                 <div class="poster-lang-menu">
                   <div class="lang-dd-head">Select Language</div>

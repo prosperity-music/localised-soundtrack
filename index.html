@@ -2299,11 +2299,9 @@ function renderSongSheet(flipFrom) {
     `<button class="lang-dd-item ${songLang === l ? "active" : ""}" type="button" data-slang="${esc(l)}"><span>${esc(l)}</span>${songLang === l ? "<span>✓</span>" : ""}</button>`
   ).join("");
 
-  const activeIdx = Math.max(0, langs.indexOf(songLang || langs[0]));
-  const wheelHtml = langs.map((l, i) => {
-    const d = Math.min(2, Math.abs(i - activeIdx));
-    return `<button type="button" class="wheel-lang d${d}" data-slang="${esc(l)}">${esc(l)}</button>`;
-  }).join("");
+  const langItems = langs.map(l =>
+    `<button class="lang-dd-item ${songLang === l ? "active" : ""}" type="button" data-slang="${esc(l)}"><span>${esc(l)}</span>${songLang === l ? "<span>✓</span>" : ""}</button>`
+  ).join("");
 
   document.getElementById("songContent").innerHTML = `
     <button class="close-btn" id="closeSong">← Back</button>
@@ -2315,12 +2313,24 @@ function renderSongSheet(flipFrom) {
             <div class="hero-poster-wrap" data-full="${esc(rawCover)}" data-orig="${esc(rawCover)}" data-cap="${esc(s.canonical_title + " — " + coverTag)}">
               <img class="hero-poster" src="${esc(coverUrl)}" alt="${esc(v.title || s.canonical_title)}" />
             </div>
+            ${langs.length ? `
+              <div class="poster-lang-dd">
+                <button class="poster-lang-btn" type="button">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                  <span>${esc(songLang || langs[0])}</span>
+                  <span class="lang-dd-sep"></span>
+                  <span>${langs.length} ▾</span>
+                </button>
+                <div class="poster-lang-menu">
+                  <div class="lang-dd-head">Select Language</div>
+                  ${langItems}
+                </div>
+              </div>` : ""}
           </div>` : ""}
         <div class="hero-info">
           <h2>${esc(v.title || s.canonical_title)}</h2>
           <div class="hero-sub">${esc(m.movie)} · ${esc(v.singers || m.music_director || "")}</div>
         </div>
-        ${langs.length > 1 ? `<div class="song-lang-wheel">${wheelHtml}</div>` : ""}
       </div>
     </div>
   `;

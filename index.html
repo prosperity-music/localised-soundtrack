@@ -601,6 +601,32 @@
   .hero-lang-next:disabled { opacity: 0.3; cursor: default; pointer-events: none; }
   .hero-info { min-width: 0; flex: 1; padding-top: 18vh; }
   @media (max-width: 600px) { .hero-info { padding-top: 0; } }
+  .song-lang-wheel {
+    margin-left: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+    flex-shrink: 0;
+    padding-right: 6px;
+  }
+  .wheel-lang {
+    background: none;
+    border: none;
+    padding: 2px 0;
+    color: #ffffff;
+    text-transform: capitalize;
+    cursor: pointer;
+    text-align: right;
+    transition: opacity 0.28s ease, font-size 0.28s ease, transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .wheel-lang:hover { opacity: 0.9 !important; transform: translateX(-3px); }
+  .wheel-lang.d0 { opacity: 1; font-size: 22px; font-weight: 800; }
+  .wheel-lang.d1 { opacity: 0.52; font-size: 16px; font-weight: 600; }
+  .wheel-lang.d2 { opacity: 0.22; font-size: 13px; font-weight: 500; }
+  @media (max-width: 720px) {
+    .song-lang-wheel { flex-direction: row; flex-wrap: wrap; margin-left: 0; align-items: center; }
+  }
   .hero > * { position: relative; z-index: 1; }
   .hero-poster-wrap {
     position: relative;
@@ -2075,6 +2101,12 @@ function renderSongSheet(flipFrom) {
     `<button class="lang-dd-item ${songLang === l ? "active" : ""}" type="button" data-slang="${esc(l)}"><span>${esc(l)}</span>${songLang === l ? "<span>✓</span>" : ""}</button>`
   ).join("");
 
+  const activeIdx = Math.max(0, langs.indexOf(songLang || langs[0]));
+  const wheelHtml = langs.map((l, i) => {
+    const d = Math.min(2, Math.abs(i - activeIdx));
+    return `<button type="button" class="wheel-lang d${d}" data-slang="${esc(l)}">${esc(l)}</button>`;
+  }).join("");
+
   document.getElementById("songContent").innerHTML = `
     <button class="close-btn" id="closeSong">← Back</button>
     <button class="close-btn" id="shareSongBtn" style="left:auto;right:20px;">Share</button>
@@ -2088,6 +2120,7 @@ function renderSongSheet(flipFrom) {
           <h2>${esc(v.title || s.canonical_title)}</h2>
           <div class="hero-sub">${esc(m.movie)} · ${esc(v.singers || m.music_director || "")}</div>
         </div>
+        ${langs.length > 1 ? `<div class="song-lang-wheel">${wheelHtml}</div>` : ""}
       </div>
     </div>
     <div class="sheet-inner">

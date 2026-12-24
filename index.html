@@ -338,6 +338,49 @@
     display: none;
   }
   .modal-backdrop.open { display: block; }
+  .modal-backdrop.entering { animation: modalFadeIn 0.32s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+  @keyframes modalFadeIn { from { opacity: 0; } to { opacity: 1; } }
+  .modal-backdrop.entering .hero-bg { animation: heroBgIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+  @keyframes heroBgIn { from { opacity: 0; transform: scale(1.06); } to { opacity: 1; transform: scale(1); } }
+  .modal-backdrop.entering .hero-meta { animation: slideUpFade 0.42s cubic-bezier(0.22, 1, 0.36, 1) 0.08s backwards; }
+  .modal-backdrop.entering .hero-actions > *,
+  .modal-backdrop.entering .hero-meta .chip { animation: popIn 0.34s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+  .modal-backdrop.entering .hero-actions > *:nth-child(1) { animation-delay: 0.12s; }
+  .modal-backdrop.entering .hero-actions > *:nth-child(2) { animation-delay: 0.16s; }
+  .modal-backdrop.entering .hero-actions > *:nth-child(3) { animation-delay: 0.20s; }
+  .modal-backdrop.entering .hero-actions > *:nth-child(4) { animation-delay: 0.24s; }
+  .modal-backdrop.entering .song-card { animation: slideUpFade 0.38s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+  .modal-backdrop.entering .song-card:nth-child(1) { animation-delay: 0.10s; }
+  .modal-backdrop.entering .song-card:nth-child(2) { animation-delay: 0.14s; }
+  .modal-backdrop.entering .song-card:nth-child(3) { animation-delay: 0.18s; }
+  .modal-backdrop.entering .song-card:nth-child(4) { animation-delay: 0.22s; }
+  .modal-backdrop.entering .song-card:nth-child(5) { animation-delay: 0.26s; }
+  .modal-backdrop.entering .song-card:nth-child(6) { animation-delay: 0.30s; }
+  .modal-backdrop.entering .song-card:nth-child(n+7) { animation-delay: 0.34s; }
+  @keyframes slideUpFade {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes popIn {
+    from { opacity: 0; transform: scale(0.9) translateY(6px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+  }
+  .fly-poster {
+    position: fixed;
+    z-index: 65;
+    object-fit: cover;
+    pointer-events: none;
+    box-shadow: 0 18px 48px rgba(0,0,0,0.65);
+    transition: left 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+                top 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+                width 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+                height 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+                border-radius 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .edit-btn, .poll-badge, .modal-back, .song-card {
+    transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+  }
+  .edit-btn:active, .poll-badge:active, .modal-back:active { transform: scale(0.94); }
   .modal {
     background: transparent;
     width: 100%;
@@ -1199,16 +1242,55 @@ function applyHashState() {
 
 window.addEventListener("popstate", applyHashState);
 
-function openModal(slug) {
+function openModal(slug, sourceCard) {
   const m = movies.find(x => x.movie_slug === slug);
   if (!m) return;
+  const fromEl = sourceCard?.querySelector(".poster-box");
+  const fromRect = fromEl ? fromEl.getBoundingClientRect() : null;
+  const visibleImg = sourceCard?.querySelectorAll(".poster-track img")[Number(sourceCard?.querySelector(".poster-track")?.dataset.idx) || 0]
+    || sourceCard?.querySelector(".poster-box > img");
+  const fromSrc = visibleImg?.currentSrc || visibleImg?.src || "";
+
   activeModalMovie = m;
   const langs = m.languages || [];
   modalLang = (activeLang !== "all" && langs.includes(activeLang)) ? activeLang : (langs[0] || null);
   renderModal();
-  document.getElementById("modalBackdrop").classList.add("open");
+
+  const backdrop = document.getElementById("modalBackdrop");
+  backdrop.classList.remove("entering");
+  void backdrop.offsetWidth;
+  backdrop.classList.add("open", "entering");
   syncBodyScroll();
   pushViewState();
+  setTimeout(() => backdrop.classList.remove("entering"), 600);
+
+  const heroPoster = document.querySelector("#modalContent .hero-poster");
+  if (fromRect && heroPoster && fromSrc) {
+    const toRect = heroPoster.getBoundingClientRect();
+    if (toRect.width > 0 && toRect.height > 0) {
+      heroPoster.style.opacity = "0";
+      const fly = document.createElement("img");
+      fly.className = "fly-poster";
+      fly.src = fromSrc;
+      fly.style.left = `${fromRect.left}px`;
+      fly.style.top = `${fromRect.top}px`;
+      fly.style.width = `${fromRect.width}px`;
+      fly.style.height = `${fromRect.height}px`;
+      fly.style.borderRadius = "12px";
+      document.body.appendChild(fly);
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        fly.style.left = `${toRect.left}px`;
+        fly.style.top = `${toRect.top}px`;
+        fly.style.width = `${toRect.width}px`;
+        fly.style.height = `${toRect.height}px`;
+        fly.style.borderRadius = "10px";
+      }));
+      setTimeout(() => {
+        heroPoster.style.opacity = "1";
+        fly.remove();
+      }, 430);
+    }
+  }
 }
 
 function collectArtworkItems(m, filterLang) {
@@ -1415,7 +1497,7 @@ document.getElementById("grid").addEventListener("click", e => {
     return;
   }
   const card = e.target.closest(".card");
-  if (card) openModal(card.dataset.slug);
+  if (card) openModal(card.dataset.slug, card);
 });
 function openSongSheet(idx) {
   const m = activeModalMovie;

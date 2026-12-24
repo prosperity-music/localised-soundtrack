@@ -431,7 +431,7 @@
   }
   .fly-poster {
     position: fixed;
-    z-index: 65;
+    z-index: 72;
     object-fit: cover;
     pointer-events: none;
     box-shadow: 0 18px 48px rgba(0,0,0,0.65);
@@ -2196,17 +2196,52 @@ document.getElementById("grid").addEventListener("click", e => {
   const card = e.target.closest(".card");
   if (card) openModal(card.dataset.slug, card);
 });
-function openSongSheet(idx) {
+function openSongSheet(idx, sourceEl) {
   const m = activeModalMovie;
   const s = m?.songs?.[idx];
   if (!m || !s) return;
+  const srcImg = sourceEl?.querySelector("img");
+  const fromRect = srcImg ? srcImg.getBoundingClientRect() : null;
+  const fromSrc = srcImg?.currentSrc || srcImg?.src || "";
   activeSong = s;
   const langs = Object.keys(s.versions || {});
   songLang = (modalLang && langs.includes(modalLang)) ? modalLang : (langs[0] || null);
   renderSongSheet();
-  document.getElementById("songBackdrop").classList.add("open");
+  const sb = document.getElementById("songBackdrop");
+  sb.classList.remove("entering");
+  void sb.offsetWidth;
+  sb.classList.add("open", "entering");
   syncBodyScroll();
   pushViewState();
+  setTimeout(() => sb.classList.remove("entering"), 550);
+
+  const heroPoster = document.querySelector("#songContent .hero-poster");
+  if (fromRect && heroPoster && fromSrc) {
+    const toRect = heroPoster.getBoundingClientRect();
+    if (toRect.width > 0 && toRect.height > 0) {
+      heroPoster.style.opacity = "0";
+      const fly = document.createElement("img");
+      fly.className = "fly-poster";
+      fly.src = fromSrc;
+      fly.style.left = `${fromRect.left}px`;
+      fly.style.top = `${fromRect.top}px`;
+      fly.style.width = `${fromRect.width}px`;
+      fly.style.height = `${fromRect.height}px`;
+      fly.style.borderRadius = "10px";
+      document.body.appendChild(fly);
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        fly.style.left = `${toRect.left}px`;
+        fly.style.top = `${toRect.top}px`;
+        fly.style.width = `${toRect.width}px`;
+        fly.style.height = `${toRect.height}px`;
+        fly.style.borderRadius = "12px";
+      }));
+      setTimeout(() => {
+        heroPoster.style.opacity = "1";
+        fly.remove();
+      }, 430);
+    }
+  }
 }
 
 function renderSongSheet(flipFrom) {
@@ -2241,8 +2276,10 @@ function renderSongSheet(flipFrom) {
     <div class="hero pos-${esc(widePos)}" style="${wideUrl ? `background-image:url('${esc(wideUrl)}');background-position:${esc(widePos)} center;` : ""}">
       <div class="sheet-inner hero-inner" style="display:flex;gap:36px;align-items:center;width:100%;max-width:none;">
         ${coverUrl ? `
-          <div class="hero-poster-wrap" data-full="${esc(rawCover)}" data-orig="${esc(rawCover)}" data-cap="${esc(s.canonical_title + " — " + coverTag)}">
-            <img class="hero-poster" src="${esc(coverUrl)}" alt="${esc(v.title || s.canonical_title)}" />
+          <div class="hero-poster-col">
+            <div class="hero-poster-wrap" data-full="${esc(rawCover)}" data-orig="${esc(rawCover)}" data-cap="${esc(s.canonical_title + " — " + coverTag)}">
+              <img class="hero-poster" src="${esc(coverUrl)}" alt="${esc(v.title || s.canonical_title)}" />
+            </div>
           </div>` : ""}
         <div class="hero-info">
           <h2>${esc(v.title || s.canonical_title)}</h2>
@@ -3126,7 +3163,7 @@ document.getElementById("modalBackdrop").addEventListener("click", e => {
   }
   const songBtn = e.target.closest("[data-song-idx]");
   if (songBtn) {
-    openSongSheet(Number(songBtn.dataset.songIdx));
+    openSongSheet(Number(songBtn.dataset.songIdx), songBtn);
     return;
   }
   if (e.target.id === "heroLangPrev") {

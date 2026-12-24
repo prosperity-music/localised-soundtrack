@@ -32,26 +32,27 @@
   }
   .sidebar {
     position: fixed;
-    top: 16px;
+    top: 50%;
     left: 14px;
-    bottom: 16px;
-    width: 56px;
+    transform: translateY(-50%);
+    width: 48px;
     z-index: 30;
-    background: rgba(28, 27, 48, 0.42);
+    background: rgba(28, 27, 48, 0.48);
     backdrop-filter: blur(22px);
     -webkit-backdrop-filter: blur(22px);
     border: 1px solid var(--border);
-    border-radius: 18px;
+    border-radius: 999px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 14px 0;
-    gap: 10px;
+    padding: 10px 0;
+    gap: 8px;
+    box-shadow: 0 12px 32px rgba(0,0,0,0.25);
   }
   .sb-btn {
-    width: 38px;
-    height: 38px;
-    border-radius: 12px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
     border: 1px solid transparent;
     background: transparent;
     color: var(--muted);
@@ -64,13 +65,12 @@
     transition: background 0.15s ease, color 0.15s ease;
   }
   .sb-btn:hover, .sb-btn.active {
-    background: rgba(255,255,255,0.2);
+    background: rgba(255,255,255,0.22);
     color: var(--text);
-    border-color: rgba(255,255,255,0.24);
+    border-color: rgba(255,255,255,0.26);
   }
-  .sb-spacer { flex: 1; }
   @media (min-width: 721px) {
-    body { padding-left: 74px; }
+    body { padding-left: 68px; }
   }
   @media (max-width: 720px) {
     .sidebar { display: none; }
@@ -667,20 +667,16 @@
 <body>
 <aside class="sidebar" aria-label="Navigation">
   <button class="sb-btn active" type="button" id="sbHome" title="Home">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
   </button>
   <button class="sb-btn" type="button" id="sbTv" title="Song TV 16:9">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M8 21h8"/></svg>
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M8 21h8"/></svg>
   </button>
   <button class="sb-btn" type="button" id="sbAdd" title="Add Movie">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
   </button>
-  <a class="sb-btn" href="theme-studio.html" title="Theme Studio">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="10.5" r="2.5"/><circle cx="8.5" cy="7.5" r="2.5"/><circle cx="6.5" cy="12.5" r="2.5"/><path d="M12 22a10 10 0 1 1 10-10c0 2.2-1.8 4-4 4h-1.8a2 2 0 0 0-2 2c0 2.2-1 4-2.2 4z"/></svg>
-  </a>
-  <div class="sb-spacer"></div>
   <button class="sb-btn" type="button" id="sbAuth" title="GitHub Account">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21a8 8 0 1 0-16 0"/><circle cx="12" cy="7" r="4"/></svg>
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21a8 8 0 1 0-16 0"/><circle cx="12" cy="7" r="4"/></svg>
   </button>
 </aside>
 <header>

@@ -994,15 +994,8 @@ async function loadDb() {
   const allLangs = ["all", ...Array.from(langSet).sort()];
   chips.innerHTML = allLangs.map(l =>
     `<button class="chip ${l === activeLang ? "active" : ""}" data-lang="${esc(l)}">${esc(l)}</button>`
-  ).join("") + `<button class="chip" id="songTvFilter" data-tv="1">Song TV 16:9</button>`;
+  ).join("");
   chips.addEventListener("click", e => {
-    const tvBtn = e.target.closest("#songTvFilter");
-    if (tvBtn) {
-      onlySongTv = !onlySongTv;
-      tvBtn.classList.toggle("active", onlySongTv);
-      render();
-      return;
-    }
     const btn = e.target.closest(".chip[data-lang]");
     if (!btn) return;
     activeLang = btn.dataset.lang;
@@ -1010,7 +1003,6 @@ async function loadDb() {
     render();
   });
   render();
-  activateNextSlideCard();
   if (location.hash) applyHashState();
   loadPendingIssues();
 }
@@ -1032,6 +1024,10 @@ function matches(movie, q) {
 }
 
 function getMovieCovers(m) {
+  if (activeLang !== "all") {
+    const u = tmdb(m.artwork?.phone_covers_by_lang?.[activeLang] || m.artwork?.phone_cover_url, "w500");
+    return u ? [u] : [];
+  }
   const seen = new Set();
   const list = [];
   const add = raw => {
@@ -1083,7 +1079,7 @@ function render() {
         <div class="poster-dots">${dots}</div>`;
     }
     return `
-      <div class="card" data-slug="${esc(m.movie_slug)}">
+      <div class="card${covers.length > 1 ? " sliding" : ""}" data-slug="${esc(m.movie_slug)}">
         <div class="poster-box">
           ${posterHtml}
           <div class="card-title-hover">${esc(m.movie)}</div>

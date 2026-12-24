@@ -4,10 +4,12 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>Localised Soundtrack by Prosperity.Music</title>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
 <style>
+  @font-face {
+    font-family: 'Cintarini';
+    src: url('./fonts/Cintarini.ttf') format('truetype');
+    font-display: swap;
+  }
   :root {
     --bg: #9b97bc;
     --mesh: radial-gradient(at 15% 15%, #c5c2da 0%, transparent 55%),
@@ -155,12 +157,13 @@
   }
   .brand h1 { font-size: 18px; margin: 0; font-weight: 700; letter-spacing: -0.2px; display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px; }
   .brand-by { font-size: 12px; font-weight: 500; color: var(--muted); }
-  .brand-sig {
-    font-family: 'Dancing Script', 'Segoe Script', cursive;
+  .brand-pm { display: inline-flex; align-items: baseline; }
+  .brand-dot { color: #f97316; font-weight: 800; }
+  .brand-music {
+    font-family: 'Cintarini', 'Segoe Script', cursive;
     font-size: 22px;
-    font-weight: 700;
+    font-weight: 400;
     color: #fff;
-    letter-spacing: 0.2px;
   }
   .top-actions {
     display: flex;
@@ -1456,7 +1459,7 @@
         <path id="pgBack" fill="url(#pgCore)"/>
         <path id="pgFront" fill="url(#pgGlass)" stroke="url(#pgRim)" stroke-width="2.2"/>
       </svg>
-      <h1>Localised Soundtrack <span class="brand-by">by</span> <span class="brand-sig">Prosperity.Music</span></h1>
+      <h1>Localised Soundtrack <span class="brand-by">by</span> <span class="brand-pm">Prosperity<span class="brand-dot">.</span><span class="brand-music">Music</span></span></h1>
     </div>
     <div class="top-actions">
       <div class="search-pill">

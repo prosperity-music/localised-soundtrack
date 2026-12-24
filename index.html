@@ -733,6 +733,7 @@
 </div>
 
 <script>
+const RAW_DB = "https://raw.githubusercontent.com/prosperity-music/localised-soundtrack/main/db.min.json";
 const CDN_DB = "https://cdn.jsdelivr.net/gh/prosperity-music/localised-soundtrack@main/db.min.json";
 let movies = [];
 let activeLang = "all";
@@ -762,9 +763,10 @@ function esc(s) {
 
 async function loadDb() {
   let data = null;
-  for (const url of ["./db.min.json", CDN_DB]) {
+  const ts = Date.now();
+  for (const url of [`./db.min.json?v=${ts}`, `${RAW_DB}?v=${ts}`, CDN_DB]) {
     try {
-      const res = await fetch(url);
+      const res = await fetch(url, { cache: "no-store" });
       if (res.ok) { data = await res.json(); break; }
     } catch (_) {}
   }

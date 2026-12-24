@@ -2118,13 +2118,14 @@ function openEditModal(mode, chosenLang) {
         badge.textContent = hasRemaining ? "Movie Default" : (mySongs.length ? `${mySongs.length} Song${mySongs.length > 1 ? "s" : ""}` : "Select Songs");
       }
       const myLangs = getVals(sl, "lang");
-      const checkLangs = myLangs.length ? myLangs : availLangs;
       const mySongs = getVals(sl, "song");
       sl.querySelectorAll('input[data-pick="song"]').forEach(cb => {
         const isRem = cb.value === "__remaining__";
         if (hasRemaining && !isRem) cb.checked = false;
-        const takenAny = !cb.checked && checkLangs.length > 0 && checkLangs.some(l => pairTakenElsewhere(idx, l, cb.value));
-        const disabled = (hasRemaining && !isRem) || takenAny;
+        const taken = !cb.checked && (myLangs.length
+          ? myLangs.some(l => pairTakenElsewhere(idx, l, cb.value))
+          : availLangs.length > 0 && availLangs.every(l => pairTakenElsewhere(idx, l, cb.value)));
+        const disabled = (hasRemaining && !isRem) || taken;
         cb.disabled = disabled;
         cb.closest(".lang-chk")?.classList.toggle("disabled", disabled);
       });

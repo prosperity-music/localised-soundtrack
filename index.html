@@ -30,6 +30,51 @@
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     -webkit-font-smoothing: antialiased;
   }
+  .sidebar {
+    position: fixed;
+    top: 16px;
+    left: 14px;
+    bottom: 16px;
+    width: 56px;
+    z-index: 30;
+    background: rgba(28, 27, 48, 0.42);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 14px 0;
+    gap: 10px;
+  }
+  .sb-btn {
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+  .sb-btn:hover, .sb-btn.active {
+    background: rgba(255,255,255,0.2);
+    color: var(--text);
+    border-color: rgba(255,255,255,0.24);
+  }
+  .sb-spacer { flex: 1; }
+  @media (min-width: 721px) {
+    header, main { padding-left: 84px; }
+  }
+  @media (max-width: 720px) {
+    .sidebar { display: none; }
+  }
   header {
     position: sticky;
     top: 0;
@@ -620,6 +665,24 @@
 </style>
 </head>
 <body>
+<aside class="sidebar" aria-label="Navigation">
+  <button class="sb-btn active" type="button" id="sbHome" title="Home">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+  </button>
+  <button class="sb-btn" type="button" id="sbTv" title="Song TV 16:9">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M8 21h8"/></svg>
+  </button>
+  <button class="sb-btn" type="button" id="sbAdd" title="Add Movie">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+  <a class="sb-btn" href="theme-studio.html" title="Theme Studio">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="10.5" r="2.5"/><circle cx="8.5" cy="7.5" r="2.5"/><circle cx="6.5" cy="12.5" r="2.5"/><path d="M12 22a10 10 0 1 1 10-10c0 2.2-1.8 4-4 4h-1.8a2 2 0 0 0-2 2c0 2.2-1 4-2.2 4z"/></svg>
+  </a>
+  <div class="sb-spacer"></div>
+  <button class="sb-btn" type="button" id="sbAuth" title="GitHub Account">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21a8 8 0 1 0-16 0"/><circle cx="12" cy="7" r="4"/></svg>
+  </button>
+</aside>
 <header>
   <div class="wrap">
     <div class="top-row">
@@ -1765,6 +1828,26 @@ function openAddMovieModal() {
 }
 
 document.getElementById("addMovieBtn")?.addEventListener("click", openAddMovieModal);
+document.getElementById("sbAdd")?.addEventListener("click", openAddMovieModal);
+document.getElementById("sbAuth")?.addEventListener("click", () => document.getElementById("ghAuthBtn")?.click());
+document.getElementById("sbHome")?.addEventListener("click", () => {
+  onlySongTv = false;
+  activeLang = "all";
+  searchQuery = "";
+  const inp = document.getElementById("search");
+  if (inp) inp.value = "";
+  document.getElementById("songTvFilter")?.classList.remove("active");
+  document.getElementById("sbTv")?.classList.remove("active");
+  document.getElementById("sbHome")?.classList.add("active");
+  document.querySelectorAll("#langChips .chip[data-lang]").forEach(c => c.classList.toggle("active", c.dataset.lang === "all"));
+  render();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+document.getElementById("sbTv")?.addEventListener("click", () => {
+  document.getElementById("songTvFilter")?.click();
+  document.getElementById("sbTv")?.classList.toggle("active", onlySongTv);
+  document.getElementById("sbHome")?.classList.toggle("active", !onlySongTv);
+});
 
 async function copyShareUrl(btn) {
   try { await navigator.clipboard.writeText(location.href); } catch (_) {}

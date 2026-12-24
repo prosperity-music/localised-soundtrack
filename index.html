@@ -1876,18 +1876,6 @@ function renderModal(flipFrom) {
           <div class="hero-sub">${m.music_director ? `<span id="filterDirector" style="cursor:pointer;text-decoration:underline;text-underline-offset:3px;" title="Show all movies by ${esc(m.music_director)}">${esc(m.music_director)}</span>` : ""}</div>
           <div class="poll-row" style="margin-top:12px;gap:10px;">
             ${renderInlinePoll(m.movie_slug, "", modalLang)}
-            ${(m.languages || []).length ? `
-              <div class="lang-dd">
-                <button class="lang-dd-btn" type="button">
-                  <span>${esc(modalLang || m.languages[0])}</span>
-                  <span class="lang-dd-sep"></span>
-                  <span>${m.languages.length} ▾</span>
-                </button>
-                <div class="lang-dd-menu">
-                  <div class="lang-dd-head">Languages</div>
-                  ${langItems}
-                </div>
-              </div>` : ""}
             <button class="edit-btn" type="button" id="editMovieBtn">Edit</button>
             <button class="edit-btn" type="button" id="shareMovieBtn">Share</button>
           </div>

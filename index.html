@@ -1280,7 +1280,7 @@ function renderSongSheet() {
 
 const OAUTH_WORKER = "https://localised-soundtrack-oauth.black-firefly-294e.workers.dev";
 const REPO_API = "https://api.github.com/repos/prosperity-music/localised-soundtrack";
-const ISSUES_API = `${REPO_API}/issues?state=open&per_page=100`;
+const ISSUES_API = `${REPO_API}/issues?state=all&per_page=100`;
 let pendingIssues = [];
 let ghToken = localStorage.getItem("gh_token") || "";
 let ghUser = localStorage.getItem("gh_user") || "";

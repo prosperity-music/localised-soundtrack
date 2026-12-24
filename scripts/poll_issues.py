@@ -47,7 +47,7 @@ def count_unique_votes(num: int) -> tuple[int, int]:
 
 
 def main() -> None:
-    issues = gh_api(f"/repos/{REPO}/issues?state=open&per_page=50")
+    issues = gh_api(f"/repos/{REPO}/issues?state=all&per_page=50")
     for issue in issues:
         num = issue["number"]
         body = issue.get("body") or ""

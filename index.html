@@ -534,10 +534,11 @@
   }
   .lang-chk input { width: 13px; height: 13px; accent-color: var(--accent2); margin: 0; }
   .lang-chk.disabled { opacity: 0.35; cursor: not-allowed; pointer-events: none; }
-  .add-slot-btn {
-    width: 34px;
-    height: 34px;
-    border-radius: 999px;
+  .add-slot-btn, .del-slot-btn {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    border-radius: 10px;
     border: 1px dashed var(--border);
     background: var(--card);
     color: var(--text);
@@ -547,9 +548,12 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    transition: background 0.15s, border-color 0.15s;
+    transition: background 0.15s, border-color 0.15s, color 0.15s;
   }
   .add-slot-btn:hover { background: var(--card2); border-color: var(--accent2); }
+  .del-slot-btn:hover { background: rgba(239,68,68,0.16); border-color: rgba(239,68,68,0.5); color: #fca5a5; }
+  .url-row { display: flex; align-items: center; gap: 8px; }
+  .url-row input { flex: 1; min-width: 0; }
   .slot-stack { display: flex; flex-direction: column; gap: 12px; }
   .toast {
     position: fixed;
@@ -1611,19 +1615,21 @@ function openEditModal(mode, chosenLang) {
   const syncSlotCheckboxes = group => {
     const root = document.getElementById(group === "phone" ? "phoneSlots" : "wideSlots");
     if (!root) return;
+    const isPhone = group === "phone";
     const slots = Array.from(root.querySelectorAll(".slot-item"));
     const takenElsewhere = (slotIdx, l) => slots.some((sl, idx) => idx !== slotIdx && sl.querySelector(`input[type="checkbox"][value="${CSS.escape(l)}"]`)?.checked);
     slots.forEach((sl, idx) => {
+      const lbl = sl.querySelector(".field > label");
+      if (lbl && (isPhone ? availLangs.length > 1 : mode === "movie")) {
+        lbl.textContent = isPhone ? `Cover URL ${idx + 1}` : `Wide URL ${idx + 1}`;
+      }
       sl.querySelectorAll('input[type="checkbox"]').forEach(cb => {
         const disabled = !cb.checked && takenElsewhere(idx, cb.value);
         cb.disabled = disabled;
         cb.closest(".lang-chk")?.classList.toggle("disabled", disabled);
       });
       const addBtn = sl.querySelector(".add-slot-btn");
-      if (addBtn) {
-        const canAdd = idx === slots.length - 1 && slots.length < availLangs.length;
-        addBtn.style.display = canAdd ? "inline-flex" : "none";
-      }
+      if (addBtn) addBtn.style.display = slots.length < availLangs.length ? "inline-flex" : "none";
     });
   };
   const addCoverSlot = (group, initialUrl = "", initialLangs = []) => {
@@ -1632,7 +1638,8 @@ function openEditModal(mode, chosenLang) {
     const idx = root.querySelectorAll(".slot-item").length + 1;
     const isPhone = group === "phone";
     const showChecks = isPhone ? availLangs.length > 1 : (mode === "movie" && availLangs.length > 1);
-    const showAddBtn = showChecks;
+    const showAddBtn = showChecks && idx === 1;
+    const showDelBtn = idx > 1;
     const labelText = isPhone
       ? (mode === "song" && availLangs.length <= 1 ? `Song Cover URL (${esc(lang)})` : `Cover URL ${idx}`)
       : (mode === "song" ? "Song TV Wide URL (16:9)" : `Wide URL ${idx}`);
@@ -1643,7 +1650,11 @@ function openEditModal(mode, chosenLang) {
     el.innerHTML = `
       <div class="field">
         <label>${labelText}</label>
-        <input type="url" class="slot-url" value="${esc(initialUrl)}" placeholder="https://image.tmdb.org/t/p/original/..." />
+        <div class="url-row">
+          <input type="url" class="slot-url" value="${esc(initialUrl)}" placeholder="https://image.tmdb.org/t/p/original/..." />
+          ${showAddBtn ? `<button type="button" class="add-slot-btn" title="Add another ${isPhone ? "Cover" : "Wide"} URL">+</button>` : ""}
+          ${showDelBtn ? `<button type="button" class="del-slot-btn" title="Delete">&times;</button>` : ""}
+        </div>
         ${showChecks ? `
           <div class="lang-checks">
             ${availLangs.map(l => `<label class="lang-chk"><input type="checkbox" value="${esc(l)}" ${initialLangs.includes(l) ? "checked" : ""} /> ${esc(l)}</label>`).join("")}
@@ -1651,7 +1662,6 @@ function openEditModal(mode, chosenLang) {
       </div>
       <div class="edit-previews" style="margin-top:8px;">
         <img class="slot-prev" src="${esc(tmdb(initialUrl, thumbSize))}" style="${imgStyle}${initialUrl ? "" : "display:none;"}" />
-        ${showAddBtn ? `<button type="button" class="add-slot-btn" title="Add another ${isPhone ? "Cover" : "Wide"} URL">+</button>` : ""}
       </div>
     `;
     root.appendChild(el);
@@ -1666,6 +1676,10 @@ function openEditModal(mode, chosenLang) {
     });
     el.querySelector(".add-slot-btn")?.addEventListener("click", () => {
       addCoverSlot(group, "", []);
+    });
+    el.querySelector(".del-slot-btn")?.addEventListener("click", () => {
+      el.remove();
+      syncSlotCheckboxes(group);
     });
     syncSlotCheckboxes(group);
   };

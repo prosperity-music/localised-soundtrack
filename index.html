@@ -360,10 +360,19 @@
   .poll-badge {
     font-size: 12px;
     font-weight: 600;
-    padding: 4px 10px;
+    padding: 5px 12px;
     border-radius: 999px;
     background: var(--card2);
     border: 1px solid var(--border);
+    color: var(--text);
+    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease, transform 0.12s ease;
+  }
+  .poll-badge:active { transform: scale(0.95); }
+  .poll-badge.voted {
+    background: var(--text);
+    color: #0b0d12;
+    border-color: var(--text);
   }
   .edit-btn {
     background: rgba(255,255,255,0.08);
@@ -1093,35 +1102,53 @@ async function voteOnIssue(issueNum, content, btnEl) {
     location.href = `${OAUTH_WORKER}/login?redirect=${encodeURIComponent(redir)}`;
     return;
   }
-  if (btnEl) btnEl.disabled = true;
+  const it = pendingIssues.find(x => x.number === issueNum);
+  const row = btnEl?.closest(".poll-row");
+  if (!it || !row) return;
+  const upBtn = row.querySelector('[data-vote="+1"]');
+  const downBtn = row.querySelector('[data-vote="-1"]');
+  const prevVote = it.myVote || null;
+  const prevUp = it.uniqueUp ?? (it.reactions?.["+1"] || 0);
+  const prevDown = it.uniqueDown ?? (it.reactions?.["-1"] || 0);
+
+  // Optimistic instant update in-place
+  let nextUp = prevUp - (prevVote === "+1" ? 1 : 0);
+  let nextDown = prevDown - (prevVote === "-1" ? 1 : 0);
+  const nextVote = prevVote === content ? null : content;
+  if (nextVote === "+1") nextUp++;
+  if (nextVote === "-1") nextDown++;
+  it.myVote = nextVote;
+  it.uniqueUp = Math.max(0, nextUp);
+  it.uniqueDown = Math.max(0, nextDown);
+  if (upBtn) { upBtn.textContent = `👍 Real ${it.uniqueUp}`; upBtn.classList.toggle("voted", nextVote === "+1"); }
+  if (downBtn) { downBtn.textContent = `👎 Fake ${it.uniqueDown}`; downBtn.classList.toggle("voted", nextVote === "-1"); }
+
+  const headers = {
+    Authorization: `Bearer ${ghToken}`,
+    Accept: "application/vnd.github+json",
+    "Content-Type": "application/json",
+  };
   try {
-    const headers = {
-      Authorization: `Bearer ${ghToken}`,
-      Accept: "application/vnd.github+json",
-      "Content-Type": "application/json",
-    };
-    if (ghUser) {
-      const existingRes = await fetch(`${REPO_API}/issues/${issueNum}/reactions?per_page=100`, { headers, cache: "no-store" });
-      if (existingRes.ok) {
-        const list = await existingRes.json();
-        const mine = list.filter(r => r.user?.login?.toLowerCase() === ghUser.toLowerCase() && (r.content === "+1" || r.content === "-1"));
-        if (mine.some(r => r.content === content)) {
-          btnEl.textContent = content === "+1" ? "👍 Voted" : "👎 Voted";
-          return;
-        }
-        for (const r of mine) {
-          await fetch(`${REPO_API}/issues/${issueNum}/reactions/${r.id}`, { method: "DELETE", headers });
-        }
+    const oldIds = it.myVoteIds || [];
+    for (const id of oldIds) {
+      await fetch(`${REPO_API}/issues/${issueNum}/reactions/${id}`, { method: "DELETE", headers });
+    }
+    it.myVoteIds = [];
+    if (nextVote) {
+      const res = await fetch(`${REPO_API}/issues/${issueNum}/reactions`, {
+        method: "POST",
+        headers,
+        body: JSON.stringify({ content: nextVote }),
+      });
+      if (res.ok) {
+        const created = await res.json();
+        if (created?.id) it.myVoteIds = [created.id];
       }
     }
-    const res = await fetch(`${REPO_API}/issues/${issueNum}/reactions`, {
-      method: "POST",
-      headers,
-      body: JSON.stringify({ content }),
-    });
-    if (res.ok) await openPendingSheet();
-  } finally {
-    if (btnEl) btnEl.disabled = false;
+  } catch (_) {
+    it.myVote = prevVote; it.uniqueUp = prevUp; it.uniqueDown = prevDown;
+    if (upBtn) { upBtn.textContent = `👍 Real ${prevUp}`; upBtn.classList.toggle("voted", prevVote === "+1"); }
+    if (downBtn) { downBtn.textContent = `👎 Fake ${prevDown}`; downBtn.classList.toggle("voted", prevVote === "-1"); }
   }
 }
 
@@ -1150,6 +1177,10 @@ async function loadPendingIssues() {
         }
         it.uniqueUp = [...plus].filter(u => !minus.has(u)).length;
         it.uniqueDown = [...minus].filter(u => !plus.has(u)).length;
+        const me = ghUser?.toLowerCase();
+        const myReacts = me ? rlist.filter(r => r.user?.login?.toLowerCase() === me && (r.content === "+1" || r.content === "-1")) : [];
+        it.myVote = myReacts.length === 1 ? myReacts[0].content : null;
+        it.myVoteIds = myReacts.map(r => r.id);
       } catch (_) {}
     }));
     const btn = document.getElementById("openPendingBtn");
@@ -1187,8 +1218,8 @@ async function openPendingSheet() {
           <div style="font-weight:700;font-size:15px;">${esc(m?.movie || p.movie_slug)}${s ? " — " + esc(s.canonical_title) : ""} <span style="color:var(--muted);font-weight:400;font-size:12px;">(${esc(p.lang || "default")})</span></div>
           <div style="font-size:12px;color:var(--muted);">by @${esc(it.user?.login || "user")} · #${it.number}</div>
           <div class="poll-row">
-            <button class="poll-badge" type="button" style="cursor:pointer;color:var(--text);" data-vote-num="${it.number}" data-vote="+1">👍 Real ${up}</button>
-            <button class="poll-badge" type="button" style="cursor:pointer;color:var(--text);" data-vote-num="${it.number}" data-vote="-1">👎 Fake ${down}</button>
+            <button class="poll-badge ${it.myVote === "+1" ? "voted" : ""}" type="button" data-vote-num="${it.number}" data-vote="+1">👍 Real ${up}</button>
+            <button class="poll-badge ${it.myVote === "-1" ? "voted" : ""}" type="button" data-vote-num="${it.number}" data-vote="-1">👎 Fake ${down}</button>
           </div>
         </div>
       </div>`;

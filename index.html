@@ -2123,15 +2123,15 @@ function openEditModal(mode, chosenLang) {
       sl.querySelectorAll('input[data-pick="song"]').forEach(cb => {
         const isRem = cb.value === "__remaining__";
         if (hasRemaining && !isRem) cb.checked = false;
-        const takenAll = !cb.checked && checkLangs.length > 0 && checkLangs.every(l => pairTakenElsewhere(idx, l, cb.value));
-        const disabled = (hasRemaining && !isRem) || takenAll;
+        const takenAny = !cb.checked && checkLangs.length > 0 && checkLangs.some(l => pairTakenElsewhere(idx, l, cb.value));
+        const disabled = (hasRemaining && !isRem) || takenAny;
         cb.disabled = disabled;
         cb.closest(".lang-chk")?.classList.toggle("disabled", disabled);
       });
       sl.querySelectorAll('input[data-pick="lang"]').forEach(cb => {
-        const takenAll = !cb.checked && mySongs.length > 0 && mySongs.every(s => pairTakenElsewhere(idx, cb.value, s));
-        cb.disabled = takenAll;
-        cb.closest(".lang-chk")?.classList.toggle("disabled", takenAll);
+        const takenAny = !cb.checked && mySongs.length > 0 && mySongs.some(s => pairTakenElsewhere(idx, cb.value, s));
+        cb.disabled = takenAny;
+        cb.closest(".lang-chk")?.classList.toggle("disabled", takenAny);
       });
     });
     const tabBtn = document.querySelector(`.edit-tab[data-etab="${group}"]`);

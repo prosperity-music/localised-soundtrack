@@ -62,13 +62,28 @@ def main() -> None:
             u = str(upd.get("url") or "").strip()
             if not u:
                 continue
-            for l in (upd.get("langs") or []):
-                if l == primary or not l:
-                    art["tv_wide_url"] = u
-                    art["tv_position"] = pos
-                    (art.get("tv_wide_by_lang") or {}).pop(l, None)
+            targets = upd.get("targets") or upd.get("langs") or []
+            for target in targets:
+                if target == "__movie__":
+                    l = lang or primary
+                    if l == primary or not l:
+                        art["tv_wide_url"] = u
+                        art["tv_position"] = pos
+                        (art.get("tv_wide_by_lang") or {}).pop(l, None)
+                    else:
+                        art.setdefault("tv_wide_by_lang", {})[l] = {"url": u, "position": pos}
+                elif "targets" in upd:
+                    song = next((s for s in data.get("songs", []) if s.get("slug") == target), None)
+                    if song:
+                        song["tv_wide_url"] = u
+                        song["tv_position"] = pos
                 else:
-                    art.setdefault("tv_wide_by_lang", {})[l] = {"url": u, "position": pos}
+                    if target == primary or not target:
+                        art["tv_wide_url"] = u
+                        art["tv_position"] = pos
+                        (art.get("tv_wide_by_lang") or {}).pop(target, None)
+                    else:
+                        art.setdefault("tv_wide_by_lang", {})[target] = {"url": u, "position": pos}
     elif mode == "song":
         song_slug = str(patch.get("song_slug") or "").strip()
         song = next((s for s in data.get("songs", []) if s.get("slug") == song_slug), None)

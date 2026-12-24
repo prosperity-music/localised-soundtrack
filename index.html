@@ -1613,12 +1613,18 @@ function openEditModal(mode, chosenLang) {
       </div>
     </div>
   `;
+  const wideOptions = mode === "movie"
+    ? [{ value: "__movie__", label: "Movie" }, ...(m.songs || []).map(x => ({ value: x.slug, label: x.canonical_title }))]
+    : [];
+  const phoneOptions = availLangs.map(l => ({ value: l, label: l }));
+  const getGroupOptions = group => group === "phone" ? phoneOptions : wideOptions;
   const syncSlotCheckboxes = group => {
     const root = document.getElementById(group === "phone" ? "phoneSlots" : "wideSlots");
     if (!root) return;
     const isPhone = group === "phone";
+    const opts = getGroupOptions(group);
     const slots = Array.from(root.querySelectorAll(".slot-item"));
-    const takenElsewhere = (slotIdx, l) => slots.some((sl, idx) => idx !== slotIdx && sl.querySelector(`input[type="checkbox"][value="${CSS.escape(l)}"]`)?.checked);
+    const takenElsewhere = (slotIdx, val) => slots.some((sl, idx) => idx !== slotIdx && sl.querySelector(`input[type="checkbox"][value="${CSS.escape(val)}"]`)?.checked);
     slots.forEach((sl, idx) => {
       const lbl = sl.querySelector(".field > label");
       if (lbl && (isPhone ? availLangs.length > 1 : mode === "movie")) {
@@ -1630,15 +1636,16 @@ function openEditModal(mode, chosenLang) {
         cb.closest(".lang-chk")?.classList.toggle("disabled", disabled);
       });
       const addBtn = sl.querySelector(".add-slot-btn");
-      if (addBtn) addBtn.style.display = slots.length < availLangs.length ? "inline-flex" : "none";
+      if (addBtn) addBtn.style.display = slots.length < opts.length ? "inline-flex" : "none";
     });
   };
-  const addCoverSlot = (group, initialUrl = "", initialLangs = []) => {
+  const addCoverSlot = (group, initialUrl = "", initialChecked = []) => {
     const root = document.getElementById(group === "phone" ? "phoneSlots" : "wideSlots");
     if (!root) return;
     const idx = root.querySelectorAll(".slot-item").length + 1;
     const isPhone = group === "phone";
-    const showChecks = isPhone ? availLangs.length > 1 : (mode === "movie" && availLangs.length > 1);
+    const opts = getGroupOptions(group);
+    const showChecks = opts.length > 1;
     const showAddBtn = showChecks && idx === 1;
     const showDelBtn = idx > 1;
     const labelText = isPhone
@@ -1658,7 +1665,7 @@ function openEditModal(mode, chosenLang) {
         </div>
         ${showChecks ? `
           <div class="lang-checks">
-            ${availLangs.map(l => `<label class="lang-chk"><input type="checkbox" value="${esc(l)}" ${initialLangs.includes(l) ? "checked" : ""} /> ${esc(l)}</label>`).join("")}
+            ${opts.map(o => `<label class="lang-chk"><input type="checkbox" value="${esc(o.value)}" ${initialChecked.includes(o.value) ? "checked" : ""} /> ${esc(o.label)}</label>`).join("")}
           </div>` : ""}
       </div>
       <div class="edit-previews" style="margin-top:8px;">
@@ -1685,7 +1692,7 @@ function openEditModal(mode, chosenLang) {
     syncSlotCheckboxes(group);
   };
   addCoverSlot("phone", phoneVal, lang ? [lang] : []);
-  addCoverSlot("wide", wideVal, lang ? [lang] : []);
+  addCoverSlot("wide", wideVal, mode === "movie" ? ["__movie__"] : []);
   document.getElementById("editBackdrop").classList.add("open");
 }
 
@@ -1703,7 +1710,7 @@ function readGroupSlots(group, fallback) {
 function buildEditedMovieJson() {
   const m = JSON.parse(JSON.stringify(activeModalMovie));
   const phoneSlots = readGroupSlots("phone", editLang);
-  const wideSlots = readGroupSlots("wide", editLang);
+  const wideSlots = readGroupSlots("wide", editMode === "movie" ? "__movie__" : editLang);
   const pos = document.getElementById("edPos").value;
   const isValidUrl = u => !u || /^https:\/\/.+/i.test(u);
   if (phoneSlots.some(s => !isValidUrl(s.url)) || wideSlots.some(s => !isValidUrl(s.url))) {
@@ -1722,9 +1729,15 @@ function buildEditedMovieJson() {
     }
     for (const slot of wideSlots) {
       if (!slot.url) continue;
-      for (const l of slot.langs) {
-        if (l === primary) { m.artwork.tv_wide_url = slot.url; m.artwork.tv_position = pos; delete m.artwork.tv_wide_by_lang?.[l]; }
-        else { m.artwork.tv_wide_by_lang = m.artwork.tv_wide_by_lang || {}; m.artwork.tv_wide_by_lang[l] = { url: slot.url, position: pos }; }
+      for (const target of slot.langs) {
+        if (target === "__movie__") {
+          const l = editLang || primary;
+          if (l === primary) { m.artwork.tv_wide_url = slot.url; m.artwork.tv_position = pos; delete m.artwork.tv_wide_by_lang?.[l]; }
+          else { m.artwork.tv_wide_by_lang = m.artwork.tv_wide_by_lang || {}; m.artwork.tv_wide_by_lang[l] = { url: slot.url, position: pos }; }
+        } else {
+          const songObj = (m.songs || []).find(x => x.slug === target);
+          if (songObj) { songObj.tv_wide_url = slot.url; songObj.tv_position = pos; }
+        }
       }
     }
   } else if (editMode === "song" && activeSong) {
@@ -2092,20 +2105,24 @@ document.getElementById("songBackdrop").addEventListener("click", e => {
 });
 function buildPatchPayload() {
   const phoneSlots = readGroupSlots("phone", editLang).filter(s => s.url && s.langs.length);
-  const wideSlots = readGroupSlots("wide", editLang).filter(s => s.url && s.langs.length);
+  const wideSlots = readGroupSlots("wide", editMode === "movie" ? "__movie__" : editLang).filter(s => s.url && s.langs.length);
   const pos = document.getElementById("edPos").value;
   const firstPhone = phoneSlots[0] || { url: "", langs: editLang ? [editLang] : [] };
   const firstWide = wideSlots[0] || { url: "", langs: editLang ? [editLang] : [] };
+  const movieWideSlot = wideSlots.find(s => s.langs.includes("__movie__"));
   return {
     movie_slug: activeModalMovie.movie_slug,
     mode: editMode,
     lang: editLang || "",
     phone_langs: firstPhone.langs,
     ...(phoneSlots.length > 1 ? { phone_updates: phoneSlots } : {}),
-    ...(editMode === "movie" ? { wide_langs: firstWide.langs, ...(wideSlots.length > 1 ? { wide_updates: wideSlots } : {}) } : {}),
+    ...(editMode === "movie" ? {
+      wide_langs: movieWideSlot ? (editLang ? [editLang] : []) : [],
+      wide_updates: wideSlots.map(s => ({ url: s.url, targets: s.langs })),
+    } : {}),
     ...(editMode === "song" && activeSong ? { song_slug: activeSong.slug } : {}),
     phone: firstPhone.url,
-    wide: firstWide.url,
+    wide: editMode === "movie" ? (movieWideSlot?.url || "") : firstWide.url,
     position: pos,
   };
 }

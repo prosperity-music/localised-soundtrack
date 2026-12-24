@@ -606,7 +606,9 @@
     position: relative;
     flex-shrink: 0;
     cursor: zoom-in;
+    margin-top: -6vh;
   }
+  @media (max-width: 600px) { .hero-poster-wrap { margin-top: 0; } }
   .hero-poster {
     width: clamp(240px, 22vw, 340px);
     aspect-ratio: 2/3;

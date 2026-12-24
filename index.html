@@ -1543,6 +1543,12 @@ function openEditModal(mode, chosenLang) {
           <option value="right" ${posVal === "right" ? "selected" : ""}>Right</option>
         </select>
       </div>
+      ${mode === "song" ? `
+        <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--text);cursor:pointer;">
+          <input id="edAllLangs" type="checkbox" style="width:16px;height:16px;accent-color:var(--accent2);" />
+          Apply cover to all languages of this song
+        </label>
+      ` : ""}
       <div class="edit-note" id="editMsg">Click <b>Submit via GitHub</b> to open a pre-filled GitHub Issue — just click <b>Submit new issue</b> (no fork or paste needed).</div>
       <div class="edit-actions">
         <button class="btn-primary" type="button" id="submitGhBtn">Submit via GitHub</button>
@@ -1587,13 +1593,17 @@ function buildEditedMovieJson() {
     }
   } else if (editMode === "song" && activeSong) {
     const s = m.songs.find(x => x.slug === activeSong.slug);
+    const applyAll = document.getElementById("edAllLangs")?.checked;
     if (s) {
       const fbWide = (editLang && m.artwork?.tv_wide_by_lang?.[editLang]?.url) || m.artwork?.tv_wide_url || "";
       const fbPhone = (editLang && m.artwork?.phone_covers_by_lang?.[editLang]) || m.artwork?.phone_cover_url || "";
       if (wide && wide !== fbWide) { s.tv_wide_url = wide; s.tv_position = pos; } else if (!wide) { delete s.tv_wide_url; }
-      const v = s.versions?.[editLang];
-      if (v) {
-        if (phone && phone !== fbPhone) v.cover_url = phone; else if (!phone) delete v.cover_url;
+      const targetLangs = applyAll ? Object.keys(s.versions || {}) : [editLang];
+      for (const l of targetLangs) {
+        const v = s.versions?.[l];
+        if (!v) continue;
+        if (phone && (applyAll || phone !== fbPhone)) v.cover_url = phone;
+        else if (!phone) delete v.cover_url;
       }
     }
   }
@@ -1934,11 +1944,12 @@ function buildPatchPayload() {
   const phone = document.getElementById("edPhone").value.trim();
   const wide = document.getElementById("edWide").value.trim();
   const pos = document.getElementById("edPos").value;
+  const applyAll = Boolean(document.getElementById("edAllLangs")?.checked);
   return {
     movie_slug: activeModalMovie.movie_slug,
     mode: editMode,
     lang: editLang || "",
-    ...(editMode === "song" && activeSong ? { song_slug: activeSong.slug } : {}),
+    ...(editMode === "song" && activeSong ? { song_slug: activeSong.slug, all_langs: applyAll } : {}),
     phone,
     wide,
     position: pos,

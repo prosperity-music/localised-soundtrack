@@ -6,14 +6,14 @@ import sys
 import urllib.request
 from pathlib import Path
 
-TMDB_PREFIX = "https://image.tmdb.org/t/p/"
+TMDB_PREFIXES = ("https://image.tmdb.org/t/p/", "https://media.themoviedb.org/t/p/")
 VALID_POS = {"left", "right", "center"}
 
 
 def check_image_url(url: str, ctx: str) -> None:
-    if not url.startswith(TMDB_PREFIX):
-        raise ValueError(f"{ctx}: URL must start with {TMDB_PREFIX}: {url}")
-    check_url = url.replace("/t/p/original/", "/t/p/w185/")
+    if not url.startswith(TMDB_PREFIXES):
+        raise ValueError(f"{ctx}: URL must start with https://image.tmdb.org/t/p/ or https://media.themoviedb.org/t/p/: {url}")
+    check_url = url.replace("https://media.themoviedb.org/t/p/", "https://image.tmdb.org/t/p/").replace("/t/p/original/", "/t/p/w185/")
     req = urllib.request.Request(check_url, method="HEAD", headers={"User-Agent": "localised-soundtrack-ci"})
     with urllib.request.urlopen(req, timeout=12) as resp:
         if resp.status != 200:

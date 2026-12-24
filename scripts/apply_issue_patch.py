@@ -69,12 +69,14 @@ def main() -> None:
             song["tv_position"] = pos
         elif not wide:
             song.pop("tv_wide_url", None)
-        ver = (song.get("versions") or {}).get(lang)
-        if ver is not None:
-            if phone and phone != fb_phone:
-                ver["cover_url"] = phone
-            elif not phone:
-                ver.pop("cover_url", None)
+        target_langs = list((song.get("versions") or {}).keys()) if patch.get("all_langs") else [lang]
+        for l in target_langs:
+            ver = (song.get("versions") or {}).get(l)
+            if ver is not None:
+                if phone and (patch.get("all_langs") or phone != fb_phone):
+                    ver["cover_url"] = phone
+                elif not phone:
+                    ver.pop("cover_url", None)
     else:
         raise ValueError(f"Invalid patch mode: {mode}")
 

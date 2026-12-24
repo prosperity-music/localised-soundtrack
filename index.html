@@ -517,7 +517,8 @@
     scrollbar-width: none;
     scroll-behavior: smooth;
     padding: 4px 2px;
-    max-width: 900px;
+    flex: 1;
+    min-width: 0;
   }
   .hero-lang-row::-webkit-scrollbar { display: none; }
   .hero-lang-item {
@@ -575,7 +576,7 @@
   }
   .hero-lang-next:hover { background: rgba(255,255,255,0.2); }
   .hero-lang-next:active { transform: scale(0.92); }
-  .hero-info { min-width: 0; flex: 1; padding-top: 28vh; }
+  .hero-info { min-width: 0; flex: 1; padding-top: 18vh; }
   @media (max-width: 600px) { .hero-info { padding-top: 0; } }
   .hero > * { position: relative; z-index: 1; }
   .hero-poster-wrap {
@@ -1888,7 +1889,7 @@ function renderModal(flipFrom) {
   document.getElementById("modalContent").innerHTML = `
     <button class="close-btn" id="closeModal">← Back</button>
     <div class="hero pos-${esc(widePos)}" style="${wideUrl ? `background-image:url('${esc(wideUrl)}');background-position:${esc(widePos)} center;` : ""}">
-      <div class="sheet-inner hero-inner" style="display:flex;gap:36px;align-items:center;width:100%;">
+      <div class="sheet-inner hero-inner" style="display:flex;gap:36px;align-items:center;width:100%;max-width:none;">
         ${posterUrl ? `
           <div class="hero-poster-wrap" data-full="${esc(rawPoster)}" data-orig="${esc(rawPoster)}" data-cap="${esc(m.movie + " — " + posterLabel)}">
             <img class="hero-poster" src="${esc(posterUrl)}" alt="${esc(m.movie)}" />
@@ -1904,7 +1905,7 @@ function renderModal(flipFrom) {
           ${langCardsHtml ? `
             <div class="hero-lang-wrap">
               <div class="hero-lang-row" id="heroLangRow">${langCardsHtml}</div>
-              ${(m.languages || []).length > 3 ? `<button type="button" class="hero-lang-next" id="heroLangNext" title="Next">›</button>` : ""}
+              <button type="button" class="hero-lang-next" id="heroLangNext" style="display:none;" title="Next">›</button>
             </div>` : ""}
         </div>
       </div>
@@ -1924,7 +1925,18 @@ function renderModal(flipFrom) {
   `;
   loadMovieComments(m.movie_slug, modalLang);
   applyHeroFlip("modalContent", flipFrom);
+  syncHeroLangNext();
+  document.getElementById("heroLangRow")?.addEventListener("scroll", syncHeroLangNext, { passive: true });
 }
+
+function syncHeroLangNext() {
+  const row = document.getElementById("heroLangRow");
+  const btn = document.getElementById("heroLangNext");
+  if (!row || !btn) return;
+  const canScroll = row.scrollWidth > row.clientWidth + 4 && (row.scrollLeft + row.clientWidth) < row.scrollWidth - 4;
+  btn.style.display = canScroll ? "inline-flex" : "none";
+}
+window.addEventListener("resize", syncHeroLangNext);
 
 function applyHeroFlip(rootId, flipFrom) {
   if (!flipFrom) return;
@@ -1990,7 +2002,7 @@ function renderSongSheet(flipFrom) {
   document.getElementById("songContent").innerHTML = `
     <button class="close-btn" id="closeSong">← Back</button>
     <div class="hero pos-${esc(widePos)}" style="${wideUrl ? `background-image:url('${esc(wideUrl)}');background-position:${esc(widePos)} center;` : ""}">
-      <div class="sheet-inner hero-inner" style="display:flex;gap:36px;align-items:center;width:100%;">
+      <div class="sheet-inner hero-inner" style="display:flex;gap:36px;align-items:center;width:100%;max-width:none;">
         ${coverUrl ? `
           <div class="hero-poster-wrap" data-full="${esc(rawCover)}" data-orig="${esc(rawCover)}" data-cap="${esc(s.canonical_title + " — " + coverTag)}">
             <img class="hero-poster" src="${esc(coverUrl)}" alt="${esc(v.title || s.canonical_title)}" />

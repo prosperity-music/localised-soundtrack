@@ -1554,7 +1554,6 @@ function openEditModal(mode, chosenLang) {
         <input id="edPhone" type="url" value="${esc(phoneVal)}" placeholder="https://image.tmdb.org/t/p/original/..." />
         ${availLangs.length > 1 ? `
           <div class="lang-checks" data-chk-group="phone">
-            <label class="lang-chk"><input type="checkbox" data-chk-all="phone" /> All</label>
             ${availLangs.map(l => `<label class="lang-chk"><input type="checkbox" data-chk-lang="phone" value="${esc(l)}" ${l === lang ? "checked" : ""} /> ${esc(l)}</label>`).join("")}
           </div>` : ""}
       </div>
@@ -1563,7 +1562,6 @@ function openEditModal(mode, chosenLang) {
         <input id="edWide" type="url" value="${esc(wideVal)}" placeholder="https://image.tmdb.org/t/p/original/..." />
         ${mode === "movie" && availLangs.length > 1 ? `
           <div class="lang-checks" data-chk-group="wide">
-            <label class="lang-chk"><input type="checkbox" data-chk-all="wide" /> All</label>
             ${availLangs.map(l => `<label class="lang-chk"><input type="checkbox" data-chk-lang="wide" value="${esc(l)}" ${l === lang ? "checked" : ""} /> ${esc(l)}</label>`).join("")}
           </div>` : ""}
       </div>
@@ -1584,20 +1582,6 @@ function openEditModal(mode, chosenLang) {
     </div>
   `;
   document.getElementById("edLang")?.addEventListener("change", e => openEditModal(mode, e.target.value));
-  document.querySelectorAll("[data-chk-all]").forEach(allEl => {
-    allEl.addEventListener("change", () => {
-      const grp = allEl.dataset.chkAll;
-      document.querySelectorAll(`[data-chk-lang="${grp}"]`).forEach(cb => { cb.checked = allEl.checked; });
-    });
-  });
-  document.querySelectorAll("[data-chk-lang]").forEach(cb => {
-    cb.addEventListener("change", () => {
-      const grp = cb.dataset.chkLang;
-      const all = Array.from(document.querySelectorAll(`[data-chk-lang="${grp}"]`));
-      const allEl = document.querySelector(`[data-chk-all="${grp}"]`);
-      if (allEl) allEl.checked = all.length > 0 && all.every(x => x.checked);
-    });
-  });
   document.getElementById("edPhone").addEventListener("input", e => {
     const img = document.getElementById("prevPhone");
     const u = tmdb(e.target.value.trim(), "w185");

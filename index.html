@@ -262,23 +262,6 @@
     height: 100%;
     overflow: hidden;
   }
-  .card-title-hover {
-    position: absolute;
-    inset: auto 0 0 0;
-    padding: 28px 10px 10px;
-    background: linear-gradient(180deg, transparent 0%, rgba(11,13,18,0.88) 100%);
-    font-size: 13px;
-    font-weight: 600;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    opacity: 0;
-    transition: opacity 0.18s ease;
-    pointer-events: none;
-    z-index: 1;
-  }
-  .card:hover .card-title-hover { opacity: 1; }
-  .card:has(.poster-dots):hover .card-title-hover { padding-bottom: 28px; }
   .poster-box img {
     width: 100%;
     height: 100%;
@@ -294,8 +277,8 @@
   }
   .poster-dots {
     position: absolute;
-    bottom: 8px;
-    left: 8px;
+    top: 8px;
+    right: 8px;
     display: flex;
     gap: 4px;
     padding: 4px 7px;
@@ -1690,7 +1673,6 @@ function render() {
       <div class="card${covers.length > 1 ? " sliding" : ""}" data-slug="${esc(m.movie_slug)}">
         <div class="poster-box">
           ${posterHtml}
-          <div class="card-title-hover">${esc(m.movie)}</div>
         </div>
       </div>`;
   }).join("");

@@ -12,7 +12,7 @@ OUT_FILE = ROOT / "db.min.json"
 def main() -> None:
     movies = []
     for path in sorted(MOVIES_DIR.glob("*.json")):
-        with path.open("r", encoding="utf-8") as f:
+        with path.open("r", encoding="utf-8-sig") as f:
             data = json.load(f)
         if not data.get("movie_slug") or not isinstance(data.get("songs"), list):
             raise ValueError(f"Invalid movie schema in {path.name}")

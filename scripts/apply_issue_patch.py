@@ -34,7 +34,7 @@ def main() -> None:
     if not path.exists():
         raise ValueError(f"Movie file not found: {path.name}")
 
-    data = json.loads(path.read_text(encoding="utf-8"))
+    data = json.loads(path.read_text(encoding="utf-8-sig"))
     mode = patch.get("mode")
     lang = str(patch.get("lang") or "").strip()
     phone = str(patch.get("phone") or "").strip()

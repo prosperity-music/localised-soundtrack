@@ -24,7 +24,7 @@ def check_image_url(url: str, ctx: str) -> None:
 
 
 def validate_movie(path: Path) -> None:
-    data = json.loads(path.read_text(encoding="utf-8"))
+    data = json.loads(path.read_text(encoding="utf-8-sig"))
     for key in ("movie", "movie_slug", "music_director", "languages", "songs"):
         if not data.get(key):
             raise ValueError(f"{path.name}: missing required field '{key}'")

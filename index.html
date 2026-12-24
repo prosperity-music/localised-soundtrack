@@ -1749,7 +1749,7 @@ function applyHashState() {
   const mSlug = params.get("movie");
   const sSlug = params.get("song");
   if (!mSlug) {
-    document.getElementById("songBackdrop").classList.remove("open");
+    closeSongSheetAnimated();
     closeMovieModalAnimated();
     return;
   }
@@ -1771,10 +1771,10 @@ function applyHashState() {
       renderSongSheet();
       document.getElementById("songBackdrop").classList.add("open");
     } else {
-      document.getElementById("songBackdrop").classList.remove("open");
+      closeSongSheetAnimated();
     }
   } else {
-    document.getElementById("songBackdrop").classList.remove("open");
+    closeSongSheetAnimated();
   }
   syncBodyScroll();
 }
@@ -2193,6 +2193,44 @@ document.getElementById("grid").addEventListener("click", e => {
   const card = e.target.closest(".card");
   if (card) openModal(card.dataset.slug, card);
 });
+function closeSongSheetAnimated() {
+  const sb = document.getElementById("songBackdrop");
+  if (!sb.classList.contains("open") || sb.classList.contains("closing")) return;
+  const heroPoster = document.querySelector("#songContent .hero-poster");
+  const fromRect = heroPoster ? heroPoster.getBoundingClientRect() : null;
+  const fromSrc = heroPoster?.currentSrc || heroPoster?.src || "";
+  const sIdx = (activeModalMovie?.songs || []).findIndex(x => x.slug === activeSong?.slug);
+  const targetCard = sIdx >= 0 ? document.querySelector(`#modalContent .hero-lang-card[data-song-idx="${sIdx}"]`) : null;
+  const toRect = targetCard?.getBoundingClientRect();
+
+  sb.classList.remove("entering");
+  sb.classList.add("closing");
+  if (fromRect && toRect && fromSrc && toRect.width > 0 && toRect.height > 0) {
+    heroPoster.style.opacity = "0";
+    const fly = document.createElement("img");
+    fly.className = "fly-poster";
+    fly.src = fromSrc;
+    fly.style.left = `${fromRect.left}px`;
+    fly.style.top = `${fromRect.top}px`;
+    fly.style.width = `${fromRect.width}px`;
+    fly.style.height = `${fromRect.height}px`;
+    fly.style.borderRadius = "12px";
+    document.body.appendChild(fly);
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      fly.style.left = `${toRect.left}px`;
+      fly.style.top = `${toRect.top}px`;
+      fly.style.width = `${toRect.width}px`;
+      fly.style.height = `${toRect.height}px`;
+      fly.style.borderRadius = "10px";
+    }));
+    setTimeout(() => fly.remove(), 400);
+  }
+  setTimeout(() => {
+    sb.classList.remove("open", "closing");
+    syncBodyScroll();
+  }, 370);
+}
+
 function openSongSheet(idx, sourceEl) {
   const m = activeModalMovie;
   const s = m?.songs?.[idx];
@@ -3195,10 +3233,7 @@ document.getElementById("songBackdrop").addEventListener("click", e => {
   }
   if (e.target.id === "songBackdrop" || e.target.id === "closeSong") {
     if (location.hash.includes("song=")) history.back();
-    else {
-      document.getElementById("songBackdrop").classList.remove("open");
-      syncBodyScroll();
-    }
+    else closeSongSheetAnimated();
     return;
   }
   const zoom = e.target.closest("[data-full]");
@@ -3300,7 +3335,10 @@ document.addEventListener("keydown", e => {
     const lb = document.getElementById("lightbox");
     const sb = document.getElementById("songBackdrop");
     if (lb.classList.contains("open")) lb.classList.remove("open");
-    else if (sb.classList.contains("open")) sb.classList.remove("open");
+    else if (sb.classList.contains("open")) {
+      if (location.hash.includes("song=")) history.back();
+      else closeSongSheetAnimated();
+    }
     else if (location.hash) history.back();
     else closeMovieModalAnimated();
   }

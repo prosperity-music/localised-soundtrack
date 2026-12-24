@@ -2123,22 +2123,6 @@ function renderSongSheet(flipFrom) {
         ${langs.length > 1 ? `<div class="song-lang-wheel">${wheelHtml}</div>` : ""}
       </div>
     </div>
-    <div class="sheet-inner">
-      <div class="covers-section">
-        <div class="covers-row">
-          ${rawCover ? `
-            <div class="cover-tile phone" data-full="${esc(rawCover)}" data-orig="${esc(rawCover)}" data-cap="${esc(s.canonical_title + " — " + coverTag)}">
-              <img src="${esc(coverUrl)}" alt="${esc(coverTag)}" />
-              <span class="cover-tag">${esc(coverTag)}</span>
-            </div>` : ""}
-          ${rawWide ? `
-            <div class="cover-tile wide" data-full="${esc(rawWide)}" data-orig="${esc(rawWide)}" data-cap="${esc(s.canonical_title + " — " + wideTag)}">
-              <img src="${esc(wideUrl)}" alt="${esc(wideTag)}" />
-              <span class="cover-tag">${esc(wideTag)}</span>
-            </div>` : ""}
-        </div>
-      </div>
-    </div>
   `;
 }
 

@@ -60,6 +60,10 @@ def validate_movie(path: Path) -> None:
                 raise ValueError(f"{path.name}.{s['slug']}.{lang}: missing title or id")
             if v.get("cover_url"):
                 urls.append((v["cover_url"], f"{path.name}.{s['slug']}.{lang}.cover_url"))
+            if v.get("tv_wide_url"):
+                urls.append((v["tv_wide_url"], f"{path.name}.{s['slug']}.{lang}.tv_wide_url"))
+            if v.get("tv_position") and v.get("tv_position") not in VALID_POS:
+                raise ValueError(f"{path.name}.{s['slug']}.{lang}: invalid tv_position")
 
     seen = set()
     for url, ctx in urls:

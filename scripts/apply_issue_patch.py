@@ -45,21 +45,46 @@ def main() -> None:
 
     if mode == "movie":
         art = data.setdefault("artwork", {})
-        primary = (data.get("languages") or [None])[0]
-        phone_updates = patch.get("phone_updates") or ([{"url": phone, "langs": patch.get("phone_langs") or ([lang] if lang else [primary])}] if phone else [])
-        wide_updates = patch.get("wide_updates") or ([{"url": wide, "langs": patch.get("wide_langs") or ([lang] if lang else [primary])}] if wide else [])
+        all_langs = data.get("languages") or []
+        primary = all_langs[0] if all_langs else None
+        phone_updates = patch.get("phone_updates") or ([{"url": phone, "langs": patch.get("phone_langs") or ([lang] if lang else [primary]), "songs": ["__remaining__"]}] if phone else [])
+        wide_updates = patch.get("wide_updates") or ([{"url": wide, "langs": patch.get("wide_langs") or ([lang] if lang else [primary]), "songs": ["__remaining__"]}] if wide else [])
+
+        explicit_phone: set[tuple[str, str]] = set()
+        rem_phone_langs: set[str] = set()
         for upd in phone_updates:
             u = str(upd.get("url") or "").strip()
             if not u:
                 continue
-            for l in (upd.get("langs") or []):
-                if l == primary or not l:
-                    art["phone_cover_url"] = u
-                    (art.get("phone_covers_by_lang") or {}).pop(l, None)
-                else:
-                    art.setdefault("phone_covers_by_lang", {})[l] = u
-        explicit_songs = set()
-        has_remaining_wide = False
+            u_langs = upd.get("langs") or ([lang] if lang else [primary])
+            u_songs = upd.get("songs") or ["__remaining__"]
+            if "__remaining__" in u_songs:
+                for l in u_langs:
+                    if l:
+                        rem_phone_langs.add(l)
+                    if l == primary or not l:
+                        art["phone_cover_url"] = u
+                        (art.get("phone_covers_by_lang") or {}).pop(l, None)
+                    else:
+                        art.setdefault("phone_covers_by_lang", {})[l] = u
+            else:
+                for slug_t in u_songs:
+                    song = next((s for s in data.get("songs", []) if s.get("slug") == slug_t), None)
+                    if not song:
+                        continue
+                    for l in u_langs:
+                        ver = (song.get("versions") or {}).get(l)
+                        if ver is not None:
+                            ver["cover_url"] = u
+                            explicit_phone.add((slug_t, l))
+        if rem_phone_langs and any("songs" in upd for upd in phone_updates):
+            for song in data.get("songs", []):
+                for l in rem_phone_langs:
+                    if (song.get("slug"), l) not in explicit_phone:
+                        ((song.get("versions") or {}).get(l) or {}).pop("cover_url", None)
+
+        explicit_wide: set[tuple[str, str]] = set()
+        rem_wide_langs: set[str] = set()
         for upd in wide_updates:
             u = str(upd.get("url") or "").strip()
             if not u:
@@ -67,34 +92,74 @@ def main() -> None:
             slot_pos = str(upd.get("position") or pos).strip()
             if slot_pos not in VALID_POS:
                 slot_pos = pos
-            targets = upd.get("targets") or upd.get("langs") or []
-            for target in targets:
-                if target in ("__remaining__", "__movie__"):
-                    has_remaining_wide = True
-                    l = lang or primary
-                    if l == primary or not l:
-                        art["tv_wide_url"] = u
-                        art["tv_position"] = slot_pos
-                        (art.get("tv_wide_by_lang") or {}).pop(l, None)
-                    else:
-                        art.setdefault("tv_wide_by_lang", {})[l] = {"url": u, "position": slot_pos}
-                elif "targets" in upd:
-                    explicit_songs.add(target)
-                    song = next((s for s in data.get("songs", []) if s.get("slug") == target), None)
-                    if song:
-                        song["tv_wide_url"] = u
-                        song["tv_position"] = slot_pos
+            if "songs" in upd:
+                u_langs = upd.get("langs") or ([lang] if lang else [primary])
+                u_songs = upd.get("songs") or []
+                if "__remaining__" in u_songs:
+                    for l in u_langs:
+                        if l:
+                            rem_wide_langs.add(l)
+                        if l == primary or not l:
+                            art["tv_wide_url"] = u
+                            art["tv_position"] = slot_pos
+                            (art.get("tv_wide_by_lang") or {}).pop(l, None)
+                        else:
+                            art.setdefault("tv_wide_by_lang", {})[l] = {"url": u, "position": slot_pos}
                 else:
-                    if target == primary or not target:
-                        art["tv_wide_url"] = u
-                        art["tv_position"] = slot_pos
-                        (art.get("tv_wide_by_lang") or {}).pop(target, None)
+                    for slug_t in u_songs:
+                        song = next((s for s in data.get("songs", []) if s.get("slug") == slug_t), None)
+                        if not song:
+                            continue
+                        if all_langs and set(all_langs).issubset(set(u_langs)):
+                            song["tv_wide_url"] = u
+                            song["tv_position"] = slot_pos
+                            for l in u_langs:
+                                ((song.get("versions") or {}).get(l) or {}).pop("tv_wide_url", None)
+                                ((song.get("versions") or {}).get(l) or {}).pop("tv_position", None)
+                                explicit_wide.add((slug_t, l))
+                        else:
+                            for l in u_langs:
+                                ver = (song.get("versions") or {}).get(l)
+                                if ver is not None:
+                                    ver["tv_wide_url"] = u
+                                    ver["tv_position"] = slot_pos
+                                    explicit_wide.add((slug_t, l))
+            else:
+                targets = upd.get("targets") or upd.get("langs") or []
+                for target in targets:
+                    if target in ("__remaining__", "__movie__"):
+                        l = lang or primary
+                        if l:
+                            rem_wide_langs.add(l)
+                        if l == primary or not l:
+                            art["tv_wide_url"] = u
+                            art["tv_position"] = slot_pos
+                            (art.get("tv_wide_by_lang") or {}).pop(l, None)
+                        else:
+                            art.setdefault("tv_wide_by_lang", {})[l] = {"url": u, "position": slot_pos}
+                    elif "targets" in upd:
+                        for l in all_langs:
+                            explicit_wide.add((target, l))
+                        song = next((s for s in data.get("songs", []) if s.get("slug") == target), None)
+                        if song:
+                            song["tv_wide_url"] = u
+                            song["tv_position"] = slot_pos
                     else:
-                        art.setdefault("tv_wide_by_lang", {})[target] = {"url": u, "position": slot_pos}
-        if has_remaining_wide and any("targets" in upd for upd in wide_updates):
+                        if target == primary or not target:
+                            art["tv_wide_url"] = u
+                            art["tv_position"] = slot_pos
+                            (art.get("tv_wide_by_lang") or {}).pop(target, None)
+                        else:
+                            art.setdefault("tv_wide_by_lang", {})[target] = {"url": u, "position": slot_pos}
+        if rem_wide_langs and any(("targets" in upd or "songs" in upd) for upd in wide_updates):
             for song in data.get("songs", []):
-                if song.get("slug") not in explicit_songs:
+                s_slug = song.get("slug")
+                if all(l in rem_wide_langs and (s_slug, l) not in explicit_wide for l in all_langs):
                     song.pop("tv_wide_url", None)
+                for l in rem_wide_langs:
+                    if (s_slug, l) not in explicit_wide:
+                        ((song.get("versions") or {}).get(l) or {}).pop("tv_wide_url", None)
+                        ((song.get("versions") or {}).get(l) or {}).pop("tv_position", None)
     elif mode == "song":
         song_slug = str(patch.get("song_slug") or "").strip()
         song = next((s for s in data.get("songs", []) if s.get("slug") == song_slug), None)

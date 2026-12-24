@@ -1575,9 +1575,10 @@ function renderModal() {
     const rawVerCover = v.cover_url || (lang && m.artwork?.phone_covers_by_lang?.[lang]) || m.artwork?.phone_cover_url;
     const coverThumb = tmdb(rawVerCover, "w500");
     const langWideObj = lang && m.artwork?.tv_wide_by_lang?.[lang];
-    const rawSongTv = s.tv_wide_url || langWideObj?.url || m.artwork?.tv_wide_url;
+    const vObj = (lang && s.versions?.[lang]) || {};
+    const rawSongTv = vObj.tv_wide_url || s.tv_wide_url || langWideObj?.url || m.artwork?.tv_wide_url;
     const songTvThumb = tmdb(rawSongTv, "w500");
-    const tvPos = s.tv_position || langWideObj?.position || m.artwork?.tv_position || "center";
+    const tvPos = vObj.tv_position || s.tv_position || langWideObj?.position || m.artwork?.tv_position || "center";
     const displayTitle = v.title || s.canonical_title;
     const dur = fmtDur(v.duration_sec || s.approx_duration_sec);
     return `
@@ -1664,10 +1665,10 @@ function renderSongSheet() {
   const coverTag = v.cover_url ? `${songLang} Song Cover` : (songLang && m.artwork?.phone_covers_by_lang?.[songLang] ? `${songLang} Cover` : "Movie Cover");
 
   const langWideObj = songLang && m.artwork?.tv_wide_by_lang?.[songLang];
-  const rawWide = s.tv_wide_url || langWideObj?.url || m.artwork?.tv_wide_url;
+  const rawWide = v.tv_wide_url || s.tv_wide_url || langWideObj?.url || m.artwork?.tv_wide_url;
   const wideUrl = tmdb(rawWide, "w780");
-  const widePos = s.tv_position || langWideObj?.position || m.artwork?.tv_position || "center";
-  const wideTag = s.tv_wide_url ? "Song TV Wide BG" : (langWideObj?.url ? `${songLang} TV Wide BG` : "Movie TV Wide BG");
+  const widePos = v.tv_position || s.tv_position || langWideObj?.position || m.artwork?.tv_position || "center";
+  const wideTag = (v.tv_wide_url || s.tv_wide_url) ? "Song TV Wide BG" : (langWideObj?.url ? `${songLang} TV Wide BG` : "Movie TV Wide BG");
 
   const tabs = langs.map(l =>
     `<button class="chip ${songLang === l ? "active" : ""}" data-slang="${esc(l)}">${esc(l)}</button>`
@@ -1686,7 +1687,6 @@ function renderSongSheet() {
           <div class="hero-sub">${esc(m.movie)} · ${esc(v.singers || m.music_director || "")}</div>
           <div class="chips" style="padding:0;margin-bottom:10px;">${tabs}</div>
           <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
-            <button class="edit-btn" type="button" id="editSongBtn">Edit</button>
             <button class="edit-btn" type="button" id="shareSongBtn">Share</button>
           </div>
         </div>
@@ -1963,30 +1963,19 @@ let editLang = null;
 function openEditModal(mode, chosenLang) {
   const m = activeModalMovie;
   if (!m) return;
-  editMode = mode;
-  const s = mode === "song" ? activeSong : null;
-  const availLangs = mode === "song" ? Object.keys(s?.versions || {}) : (m.languages || []);
-  const lang = chosenLang || (mode === "song" ? songLang : modalLang) || availLangs[0] || "";
+  editMode = "movie";
+  const availLangs = m.languages || [];
+  const lang = chosenLang || modalLang || availLangs[0] || "";
   editLang = lang;
-  const v = (s && lang && s.versions?.[lang]) || {};
-
-  const fallbackPhone = (lang && m.artwork?.phone_covers_by_lang?.[lang]) || m.artwork?.phone_cover_url || "";
-  const fallbackWide = (lang && m.artwork?.tv_wide_by_lang?.[lang]?.url) || m.artwork?.tv_wide_url || "";
-  const phoneVal = mode === "song"
-    ? (v.cover_url || fallbackPhone)
-    : ((lang && m.artwork?.phone_covers_by_lang?.[lang]) || (lang === (m.languages || [])[0] ? m.artwork?.phone_cover_url : "") || "");
-  const wideVal = mode === "song"
-    ? (s.tv_wide_url || fallbackWide)
-    : ((lang && m.artwork?.tv_wide_by_lang?.[lang]?.url) || (lang === (m.languages || [])[0] ? m.artwork?.tv_wide_url : "") || "");
-  const posVal = mode === "song"
-    ? (s.tv_position || (lang && m.artwork?.tv_wide_by_lang?.[lang]?.position) || m.artwork?.tv_position || "center")
-    : ((lang && m.artwork?.tv_wide_by_lang?.[lang]?.position) || m.artwork?.tv_position || "center");
+  const posVal = (lang && m.artwork?.tv_wide_by_lang?.[lang]?.position) || m.artwork?.tv_position || "center";
+  const songOpts = [...(m.songs || []).map(x => ({ value: x.slug, label: x.canonical_title })), { value: "__remaining__", label: "Remaining" }];
+  const langOpts = availLangs.map(l => ({ value: l, label: l }));
 
   document.getElementById("editContent").innerHTML = `
     <div style="display:flex;justify-content:space-between;align-items:center;padding:18px 24px 14px;border-bottom:1px solid var(--border);background:rgba(255,255,255,0.02);">
       <div>
-        <h3 style="margin:0;font-size:18px;">Edit ${mode === "song" ? esc(v.title || s.canonical_title) : esc(m.movie)}</h3>
-        <div style="font-size:12px;color:var(--muted);margin-top:2px;">${mode === "song" ? esc((v.singers || m.music_director || "") + " · " + lang) : esc((m.music_director || "") + " · " + lang)}</div>
+        <h3 style="margin:0;font-size:18px;">Edit ${esc(m.movie)}</h3>
+        <div style="font-size:12px;color:var(--muted);margin-top:2px;">${esc((m.music_director || "") + (lang ? " · " + lang : ""))}</div>
       </div>
       <button class="edit-btn" type="button" id="closeEdit">Close</button>
     </div>
@@ -1994,14 +1983,14 @@ function openEditModal(mode, chosenLang) {
       <div class="edit-section">
         <div class="edit-sec-head">
           <span class="edit-sec-title">Phone Cover (2:3)</span>
-          <span class="edit-sec-hint">${availLangs.length > 1 ? "Select languages for each URL" : "Portrait cover"}</span>
+          <span class="edit-sec-hint">Select languages &amp; songs (or Remaining)</span>
         </div>
         <div id="phoneSlots" class="slot-stack"></div>
       </div>
       <div class="edit-section">
         <div class="edit-sec-head">
           <span class="edit-sec-title">TV Wide Banner (16:9)</span>
-          <span class="edit-sec-hint">${mode === "movie" ? "Select songs or Remaining for movie default" : "Landscape cover"}</span>
+          <span class="edit-sec-hint">Select languages &amp; songs (or Remaining)</span>
         </div>
         <div id="wideSlots" class="slot-stack"></div>
       </div>
@@ -2013,61 +2002,33 @@ function openEditModal(mode, chosenLang) {
       </div>
     </div>
   `;
-  const wideOptions = mode === "movie"
-    ? [...(m.songs || []).map(x => ({ value: x.slug, label: x.canonical_title })), { value: "__remaining__", label: "Remaining" }]
-    : [];
-  const phoneOptions = availLangs.map(l => ({ value: l, label: l }));
-  const getGroupOptions = group => group === "phone" ? phoneOptions : wideOptions;
+
   const syncSlotCheckboxes = group => {
     const root = document.getElementById(group === "phone" ? "phoneSlots" : "wideSlots");
     if (!root) return;
     const isPhone = group === "phone";
-    const opts = getGroupOptions(group);
     const slots = Array.from(root.querySelectorAll(".slot-item"));
-    const takenElsewhere = (slotIdx, val) => slots.some((sl, idx) => idx !== slotIdx && sl.querySelector(`input[type="checkbox"][value="${CSS.escape(val)}"]`)?.checked);
     slots.forEach((sl, idx) => {
       const lbl = sl.querySelector(".field > label");
-      if (lbl && (isPhone ? availLangs.length > 1 : mode === "movie")) {
-        lbl.textContent = isPhone ? `Cover URL ${idx + 1}` : `Wide URL ${idx + 1}`;
-      }
-      const isLast = idx === slots.length - 1;
-      const remInput = sl.querySelector('input[type="checkbox"][value="__remaining__"]');
-      if (remInput) {
-        const remLabel = remInput.closest(".lang-chk");
-        if (remLabel) remLabel.style.display = isLast ? "inline-flex" : "none";
-        if (!isLast) remInput.checked = false;
-      }
-      const hasRemaining = remInput?.checked;
-      sl.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+      if (lbl) lbl.textContent = isPhone ? `Cover URL ${idx + 1}` : `Wide URL ${idx + 1}`;
+      const hasRemaining = sl.querySelector('input[data-pick="song"][value="__remaining__"]')?.checked;
+      sl.querySelectorAll('input[data-pick="song"]').forEach(cb => {
         const isRem = cb.value === "__remaining__";
         if (hasRemaining && !isRem) cb.checked = false;
-        const disabled = (hasRemaining && !isRem) || (!cb.checked && takenElsewhere(idx, cb.value));
+        const disabled = hasRemaining && !isRem;
         cb.disabled = disabled;
         cb.closest(".lang-chk")?.classList.toggle("disabled", disabled);
       });
-      const addBtn = sl.querySelector(".add-slot-btn");
-      if (addBtn) {
-        const checkedVals = new Set(Array.from(root.querySelectorAll('input[type="checkbox"]:checked')).map(x => x.value));
-        const assignable = opts.filter(o => o.value !== "__remaining__");
-        const allSelected = assignable.length > 0 && assignable.every(o => checkedVals.has(o.value));
-        const canAdd = !allSelected && slots.length < opts.length;
-        addBtn.disabled = !canAdd;
-        addBtn.classList.toggle("disabled", !canAdd);
-      }
     });
   };
-  const addCoverSlot = (group, initialUrl = "", initialChecked = [], initialPos = posVal) => {
+
+  const addCoverSlot = (group, initialUrl = "", initialLangs = [], initialSongs = [], initialPos = posVal) => {
     const root = document.getElementById(group === "phone" ? "phoneSlots" : "wideSlots");
     if (!root) return;
     const idx = root.querySelectorAll(".slot-item").length + 1;
     const isPhone = group === "phone";
-    const opts = getGroupOptions(group);
-    const showChecks = opts.length > 1;
-    const showAddBtn = showChecks && idx === 1;
+    const showAddBtn = idx === 1;
     const showDelBtn = idx > 1;
-    const labelText = isPhone
-      ? (mode === "song" && availLangs.length <= 1 ? `Song Cover URL (${esc(lang)})` : `Cover URL ${idx}`)
-      : (mode === "song" ? "Song TV Wide URL (16:9)" : `Wide URL ${idx}`);
     const thumbSize = isPhone ? "w185" : "w500";
     const imgStyle = isPhone ? "width:64px;aspect-ratio:2/3;" : "width:148px;aspect-ratio:16/9;";
     const el = document.createElement("div");
@@ -2083,15 +2044,19 @@ function openEditModal(mode, chosenLang) {
           </select>` : ""}
       </div>
       <div class="field">
-        <label>${labelText}</label>
+        <label>${isPhone ? `Cover URL ${idx}` : `Wide URL ${idx}`}</label>
         <div class="url-row">
           <input type="url" class="slot-url" value="${esc(initialUrl)}" placeholder="https://image.tmdb.org/t/p/original/..." />
           ${showAddBtn ? `<button type="button" class="add-slot-btn" title="Add another ${isPhone ? "Cover" : "Wide"} URL">+</button>` : ""}
           ${showDelBtn ? `<button type="button" class="del-slot-btn" title="Delete">&times;</button>` : ""}
         </div>
-        ${showChecks ? `
+        ${langOpts.length > 1 ? `
           <div class="lang-checks">
-            ${opts.map(o => `<label class="lang-chk"><input type="checkbox" value="${esc(o.value)}" ${initialChecked.includes(o.value) ? "checked" : ""} /> ${esc(o.label)}</label>`).join("")}
+            ${langOpts.map(o => `<label class="lang-chk"><input type="checkbox" data-pick="lang" value="${esc(o.value)}" ${initialLangs.includes(o.value) ? "checked" : ""} /> ${esc(o.label)}</label>`).join("")}
+          </div>` : ""}
+        ${songOpts.length > 1 ? `
+          <div class="lang-checks" style="margin-top:6px;">
+            ${songOpts.map(o => `<label class="lang-chk"><input type="checkbox" data-pick="song" value="${esc(o.value)}" ${initialSongs.includes(o.value) ? "checked" : ""} /> ${esc(o.label)}</label>`).join("")}
           </div>` : ""}
       </div>
     `;
@@ -2106,7 +2071,7 @@ function openEditModal(mode, chosenLang) {
       cb.addEventListener("change", () => syncSlotCheckboxes(group));
     });
     el.querySelector(".add-slot-btn")?.addEventListener("click", () => {
-      addCoverSlot(group, "", []);
+      addCoverSlot(group, "", lang ? [lang] : [], ["__remaining__"]);
     });
     el.querySelector(".del-slot-btn")?.addEventListener("click", () => {
       el.remove();
@@ -2114,109 +2079,168 @@ function openEditModal(mode, chosenLang) {
     });
     syncSlotCheckboxes(group);
   };
-  const primary = (m.languages || [])[0];
-  const phoneMap = new Map();
-  for (const l of availLangs) {
-    const u = mode === "song"
-      ? (s?.versions?.[l]?.cover_url || "")
-      : (m.artwork?.phone_covers_by_lang?.[l] || (l === primary ? m.artwork?.phone_cover_url : "") || "");
-    if (!u) continue;
-    if (!phoneMap.has(u)) phoneMap.set(u, []);
-    phoneMap.get(u).push(l);
+
+  const primary = availLangs[0];
+  // 1. Prefill Phone: song-specific overrides first, then movie-level by lang
+  const songPhoneMap = new Map();
+  for (const song of (m.songs || [])) {
+    for (const l of availLangs) {
+      const u = song.versions?.[l]?.cover_url || "";
+      if (!u) continue;
+      if (!songPhoneMap.has(u)) songPhoneMap.set(u, { langs: new Set(), songs: new Set() });
+      songPhoneMap.get(u).langs.add(l);
+      songPhoneMap.get(u).songs.add(song.slug);
+    }
   }
-  if (phoneMap.size === 0) {
-    addCoverSlot("phone", phoneVal, lang ? [lang] : []);
+  const moviePhoneMap = new Map();
+  for (const l of availLangs) {
+    const u = m.artwork?.phone_covers_by_lang?.[l] || (l === primary ? m.artwork?.phone_cover_url : "") || "";
+    if (!u) continue;
+    if (!moviePhoneMap.has(u)) moviePhoneMap.set(u, new Set());
+    moviePhoneMap.get(u).add(l);
+  }
+  if (moviePhoneMap.size === 0 && songPhoneMap.size === 0) {
+    addCoverSlot("phone", "", lang ? [lang] : [], ["__remaining__"]);
   } else {
-    for (const [u, ls] of phoneMap) addCoverSlot("phone", u, ls);
-    if (lang && ![...phoneMap.values()].some(ls => ls.includes(lang))) addCoverSlot("phone", "", [lang]);
+    for (const [u, ls] of moviePhoneMap) addCoverSlot("phone", u, [...ls], ["__remaining__"]);
+    for (const [u, info] of songPhoneMap) addCoverSlot("phone", u, [...info.langs], [...info.songs]);
   }
 
-  if (mode === "movie") {
-    const wideMap = new Map();
-    const movieWide = (lang && m.artwork?.tv_wide_by_lang?.[lang]?.url) || (lang === primary ? m.artwork?.tv_wide_url : "") || m.artwork?.tv_wide_url || "";
-    for (const song of (m.songs || [])) {
-      const u = song.tv_wide_url || "";
-      if (!u || u === movieWide) continue;
-      if (!wideMap.has(u)) wideMap.set(u, { targets: [], pos: song.tv_position || posVal });
-      wideMap.get(u).targets.push(song.slug);
+  // 2. Prefill Wide: movie-level by lang first, then song-specific overrides
+  const movieWideMap = new Map();
+  for (const l of availLangs) {
+    const obj = m.artwork?.tv_wide_by_lang?.[l];
+    const u = obj?.url || (l === primary ? m.artwork?.tv_wide_url : "") || "";
+    if (!u) continue;
+    const p = obj?.position || m.artwork?.tv_position || "center";
+    const key = u + "|" + p;
+    if (!movieWideMap.has(key)) movieWideMap.set(key, { url: u, pos: p, langs: new Set() });
+    movieWideMap.get(key).langs.add(l);
+  }
+  const songWideMap = new Map();
+  for (const song of (m.songs || [])) {
+    let anyLangWide = false;
+    for (const l of availLangs) {
+      const vObj = song.versions?.[l];
+      if (vObj?.tv_wide_url) {
+        anyLangWide = true;
+        const p = vObj.tv_position || song.tv_position || "center";
+        const key = vObj.tv_wide_url + "|" + p;
+        if (!songWideMap.has(key)) songWideMap.set(key, { url: vObj.tv_wide_url, pos: p, langs: new Set(), songs: new Set() });
+        songWideMap.get(key).langs.add(l);
+        songWideMap.get(key).songs.add(song.slug);
+      }
     }
-    for (const [u, info] of wideMap) addCoverSlot("wide", u, info.targets, info.pos);
-    addCoverSlot("wide", movieWide, ["__remaining__"], posVal);
+    if (!anyLangWide && song.tv_wide_url) {
+      const p = song.tv_position || "center";
+      const key = song.tv_wide_url + "|" + p;
+      if (!songWideMap.has(key)) songWideMap.set(key, { url: song.tv_wide_url, pos: p, langs: new Set(availLangs), songs: new Set() });
+      songWideMap.get(key).songs.add(song.slug);
+    }
+  }
+  if (movieWideMap.size === 0 && songWideMap.size === 0) {
+    addCoverSlot("wide", "", lang ? [lang] : [], ["__remaining__"], posVal);
   } else {
-    addCoverSlot("wide", wideVal, [], posVal);
+    for (const info of movieWideMap.values()) addCoverSlot("wide", info.url, [...info.langs], ["__remaining__"], info.pos);
+    for (const info of songWideMap.values()) addCoverSlot("wide", info.url, [...info.langs], [...info.songs], info.pos);
   }
   document.getElementById("editBackdrop").classList.add("open");
 }
 
-function readGroupSlots(group, fallback) {
+function readGroupSlots(group, fallbackLang) {
   const root = document.getElementById(group === "phone" ? "phoneSlots" : "wideSlots");
   const items = root ? Array.from(root.querySelectorAll(".slot-item")) : [];
-  return items.map((sl, idx) => {
+  return items.map(sl => {
     const url = sl.querySelector(".slot-url")?.value.trim() || "";
-    const checked = Array.from(sl.querySelectorAll('input[type="checkbox"]:checked')).map(x => x.value);
-    const langs = checked.length ? checked : (idx === 0 && items.length === 1 && fallback ? [fallback] : []);
+    const langs = Array.from(sl.querySelectorAll('input[data-pick="lang"]:checked')).map(x => x.value);
+    const songs = Array.from(sl.querySelectorAll('input[data-pick="song"]:checked')).map(x => x.value);
     const pos = sl.querySelector(".slot-pos")?.value || "center";
-    return { url, langs, pos };
+    return {
+      url,
+      langs: langs.length ? langs : (fallbackLang ? [fallbackLang] : []),
+      songs: songs.length ? songs : ["__remaining__"],
+      pos,
+    };
   });
 }
 
 function buildEditedMovieJson() {
   const m = JSON.parse(JSON.stringify(activeModalMovie));
-  const phoneSlots = readGroupSlots("phone", editLang);
-  const wideSlots = readGroupSlots("wide", editMode === "movie" ? "__remaining__" : editLang);
+  const allLangs = m.languages || [];
+  const primary = allLangs[0];
+  const phoneSlots = readGroupSlots("phone", editLang || primary);
+  const wideSlots = readGroupSlots("wide", editLang || primary);
   const isValidUrl = u => !u || /^https:\/\/.+/i.test(u);
   if (phoneSlots.some(s => !isValidUrl(s.url)) || wideSlots.some(s => !isValidUrl(s.url))) {
     document.getElementById("editMsg").textContent = "Please enter valid https:// URLs.";
     return null;
   }
-  if (editMode === "movie") {
-    m.artwork = m.artwork || {};
-    const primary = (m.languages || [])[0];
-    for (const slot of phoneSlots) {
-      if (!slot.url) continue;
+  m.artwork = m.artwork || {};
+  const explicitPhone = new Set();
+  const remPhoneLangs = new Set();
+  for (const slot of phoneSlots) {
+    if (!slot.url) continue;
+    if (slot.songs.includes("__remaining__")) {
       for (const l of slot.langs) {
+        remPhoneLangs.add(l);
         if (l === primary) { m.artwork.phone_cover_url = slot.url; delete m.artwork.phone_covers_by_lang?.[l]; }
         else { m.artwork.phone_covers_by_lang = m.artwork.phone_covers_by_lang || {}; m.artwork.phone_covers_by_lang[l] = slot.url; }
       }
-    }
-    const explicitSongs = new Set();
-    let hasRemainingWide = false;
-    for (const slot of wideSlots) {
-      if (!slot.url) continue;
-      const slotPos = slot.pos || "center";
-      for (const target of slot.langs) {
-        if (target === "__remaining__" || target === "__movie__") {
-          hasRemainingWide = true;
-          const l = editLang || primary;
-          if (l === primary) { m.artwork.tv_wide_url = slot.url; m.artwork.tv_position = slotPos; delete m.artwork.tv_wide_by_lang?.[l]; }
-          else { m.artwork.tv_wide_by_lang = m.artwork.tv_wide_by_lang || {}; m.artwork.tv_wide_by_lang[l] = { url: slot.url, position: slotPos }; }
-        } else {
-          explicitSongs.add(target);
-          const songObj = (m.songs || []).find(x => x.slug === target);
-          if (songObj) { songObj.tv_wide_url = slot.url; songObj.tv_position = slotPos; }
-        }
-      }
-    }
-    if (hasRemainingWide) {
-      for (const songObj of (m.songs || [])) {
-        if (!explicitSongs.has(songObj.slug)) delete songObj.tv_wide_url;
-      }
-    }
-  } else if (editMode === "song" && activeSong) {
-    const s = m.songs.find(x => x.slug === activeSong.slug);
-    if (s) {
-      const fbWide = (editLang && m.artwork?.tv_wide_by_lang?.[editLang]?.url) || m.artwork?.tv_wide_url || "";
-      const fbPhone = (editLang && m.artwork?.phone_covers_by_lang?.[editLang]) || m.artwork?.phone_cover_url || "";
-      const wide = wideSlots[0]?.url || "";
-      const pos = wideSlots[0]?.pos || "center";
-      if (wide && wide !== fbWide) { s.tv_wide_url = wide; s.tv_position = pos; } else if (!wide) { delete s.tv_wide_url; }
-      for (const slot of phoneSlots) {
+    } else {
+      for (const slug of slot.songs) {
+        const songObj = (m.songs || []).find(x => x.slug === slug);
+        if (!songObj) continue;
         for (const l of slot.langs) {
-          const v = s.versions?.[l];
-          if (!v) continue;
-          if (slot.url && (phoneSlots.length > 1 || slot.langs.length > 1 || slot.url !== fbPhone)) v.cover_url = slot.url;
-          else if (!slot.url && phoneSlots.length === 1) delete v.cover_url;
+          const v = songObj.versions?.[l];
+          if (v) { v.cover_url = slot.url; explicitPhone.add(`${slug}|${l}`); }
         }
+      }
+    }
+  }
+  for (const songObj of (m.songs || [])) {
+    for (const l of remPhoneLangs) {
+      if (!explicitPhone.has(`${songObj.slug}|${l}`) && songObj.versions?.[l]) delete songObj.versions[l].cover_url;
+    }
+  }
+
+  const explicitWide = new Set();
+  const remWideLangs = new Set();
+  for (const slot of wideSlots) {
+    if (!slot.url) continue;
+    const slotPos = slot.pos || "center";
+    if (slot.songs.includes("__remaining__")) {
+      for (const l of slot.langs) {
+        remWideLangs.add(l);
+        if (l === primary) { m.artwork.tv_wide_url = slot.url; m.artwork.tv_position = slotPos; delete m.artwork.tv_wide_by_lang?.[l]; }
+        else { m.artwork.tv_wide_by_lang = m.artwork.tv_wide_by_lang || {}; m.artwork.tv_wide_by_lang[l] = { url: slot.url, position: slotPos }; }
+      }
+    } else {
+      for (const slug of slot.songs) {
+        const songObj = (m.songs || []).find(x => x.slug === slug);
+        if (!songObj) continue;
+        if (allLangs.length && allLangs.every(l => slot.langs.includes(l))) {
+          songObj.tv_wide_url = slot.url; songObj.tv_position = slotPos;
+          for (const l of slot.langs) {
+            if (songObj.versions?.[l]) { delete songObj.versions[l].tv_wide_url; delete songObj.versions[l].tv_position; }
+            explicitWide.add(`${slug}|${l}`);
+          }
+        } else {
+          for (const l of slot.langs) {
+            const v = songObj.versions?.[l];
+            if (v) { v.tv_wide_url = slot.url; v.tv_position = slotPos; explicitWide.add(`${slug}|${l}`); }
+          }
+        }
+      }
+    }
+  }
+  for (const songObj of (m.songs || [])) {
+    if (allLangs.length && allLangs.every(l => remWideLangs.has(l) && !explicitWide.has(`${songObj.slug}|${l}`))) {
+      delete songObj.tv_wide_url;
+    }
+    for (const l of remWideLangs) {
+      if (!explicitWide.has(`${songObj.slug}|${l}`) && songObj.versions?.[l]) {
+        delete songObj.versions[l].tv_wide_url;
+        delete songObj.versions[l].tv_position;
       }
     }
   }
@@ -2542,7 +2566,6 @@ document.getElementById("songBackdrop").addEventListener("click", e => {
     else voteOnIssue(Number(vBtn.dataset.voteNum), vBtn.dataset.vote, vBtn);
     return;
   }
-  if (e.target.id === "editSongBtn") { openEditModal("song"); return; }
   if (e.target.id === "songBackdrop" || e.target.id === "closeSong") {
     if (location.hash.includes("song=")) history.back();
     else {
@@ -2564,26 +2587,22 @@ document.getElementById("songBackdrop").addEventListener("click", e => {
   }
 });
 function buildPatchPayload() {
-  const phoneSlots = readGroupSlots("phone", editLang).filter(s => s.url && s.langs.length);
-  const wideSlots = readGroupSlots("wide", editMode === "movie" ? "__remaining__" : editLang).filter(s => s.url && s.langs.length);
-  const firstPhone = phoneSlots[0] || { url: "", langs: editLang ? [editLang] : [] };
-  const firstWide = wideSlots[0] || { url: "", langs: editLang ? [editLang] : [], pos: "center" };
-  const movieWideSlot = wideSlots.find(s => s.langs.includes("__remaining__") || s.langs.includes("__movie__"));
-  const pos = (editMode === "movie" ? (movieWideSlot?.pos || firstWide.pos) : firstWide.pos) || "center";
+  const fallback = editLang || (activeModalMovie.languages || [])[0] || "";
+  const phoneSlots = readGroupSlots("phone", fallback).filter(s => s.url && s.langs.length);
+  const wideSlots = readGroupSlots("wide", fallback).filter(s => s.url && s.langs.length);
+  const firstPhone = phoneSlots[0] || { url: "", langs: fallback ? [fallback] : [], songs: ["__remaining__"] };
+  const movieWideSlot = wideSlots.find(s => s.songs.includes("__remaining__")) || wideSlots[0] || { url: "", langs: fallback ? [fallback] : [], pos: "center" };
   return {
     movie_slug: activeModalMovie.movie_slug,
-    mode: editMode,
-    lang: editLang || "",
+    mode: "movie",
+    lang: fallback,
     phone_langs: firstPhone.langs,
-    ...(phoneSlots.length > 1 ? { phone_updates: phoneSlots.map(s => ({ url: s.url, langs: s.langs })) } : {}),
-    ...(editMode === "movie" ? {
-      wide_langs: movieWideSlot ? (editLang ? [editLang] : []) : [],
-      wide_updates: wideSlots.map(s => ({ url: s.url, targets: s.langs, position: s.pos })),
-    } : {}),
-    ...(editMode === "song" && activeSong ? { song_slug: activeSong.slug } : {}),
+    phone_updates: phoneSlots.map(s => ({ url: s.url, langs: s.langs, songs: s.songs })),
+    wide_langs: movieWideSlot.langs,
+    wide_updates: wideSlots.map(s => ({ url: s.url, langs: s.langs, songs: s.songs, position: s.pos })),
     phone: firstPhone.url,
-    wide: editMode === "movie" ? (movieWideSlot?.url || "") : firstWide.url,
-    position: pos,
+    wide: movieWideSlot.url,
+    position: movieWideSlot.pos || "center",
   };
 }
 

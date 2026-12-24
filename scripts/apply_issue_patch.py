@@ -64,6 +64,9 @@ def main() -> None:
             u = str(upd.get("url") or "").strip()
             if not u:
                 continue
+            slot_pos = str(upd.get("position") or pos).strip()
+            if slot_pos not in VALID_POS:
+                slot_pos = pos
             targets = upd.get("targets") or upd.get("langs") or []
             for target in targets:
                 if target in ("__remaining__", "__movie__"):
@@ -71,23 +74,23 @@ def main() -> None:
                     l = lang or primary
                     if l == primary or not l:
                         art["tv_wide_url"] = u
-                        art["tv_position"] = pos
+                        art["tv_position"] = slot_pos
                         (art.get("tv_wide_by_lang") or {}).pop(l, None)
                     else:
-                        art.setdefault("tv_wide_by_lang", {})[l] = {"url": u, "position": pos}
+                        art.setdefault("tv_wide_by_lang", {})[l] = {"url": u, "position": slot_pos}
                 elif "targets" in upd:
                     explicit_songs.add(target)
                     song = next((s for s in data.get("songs", []) if s.get("slug") == target), None)
                     if song:
                         song["tv_wide_url"] = u
-                        song["tv_position"] = pos
+                        song["tv_position"] = slot_pos
                 else:
                     if target == primary or not target:
                         art["tv_wide_url"] = u
-                        art["tv_position"] = pos
+                        art["tv_position"] = slot_pos
                         (art.get("tv_wide_by_lang") or {}).pop(target, None)
                     else:
-                        art.setdefault("tv_wide_by_lang", {})[target] = {"url": u, "position": pos}
+                        art.setdefault("tv_wide_by_lang", {})[target] = {"url": u, "position": slot_pos}
         if has_remaining_wide and any("targets" in upd for upd in wide_updates):
             for song in data.get("songs", []):
                 if song.get("slug") not in explicit_songs:

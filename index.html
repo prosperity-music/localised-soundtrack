@@ -607,6 +607,25 @@
     flex-shrink: 0;
     box-shadow: 0 4px 14px rgba(0,0,0,0.35);
   }
+  .slot-thumb-col {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+  .slot-pos {
+    background: rgba(11,13,18,0.65);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 5px 8px;
+    font-size: 11px;
+    font-weight: 600;
+    outline: none;
+    width: 148px;
+    cursor: pointer;
+  }
+  .slot-pos:focus { border-color: var(--accent2); }
   .toast {
     position: fixed;
     top: 18px;
@@ -1659,14 +1678,6 @@ function openEditModal(mode, chosenLang) {
           <span class="edit-sec-hint">${mode === "movie" ? "Select songs or Remaining for movie default" : "Landscape cover"}</span>
         </div>
         <div id="wideSlots" class="slot-stack"></div>
-        <div class="field" style="max-width:220px;">
-          <label>TV Focus Position</label>
-          <select id="edPos">
-            <option value="center" ${posVal === "center" ? "selected" : ""}>Center</option>
-            <option value="left" ${posVal === "left" ? "selected" : ""}>Left</option>
-            <option value="right" ${posVal === "right" ? "selected" : ""}>Right</option>
-          </select>
-        </div>
       </div>
       <div class="edit-note" id="editMsg">Click <b>Submit via GitHub</b> to auto-apply your changes directly.</div>
       <div class="edit-actions">
@@ -1712,7 +1723,7 @@ function openEditModal(mode, chosenLang) {
       if (addBtn) addBtn.style.display = slots.length < opts.length ? "inline-flex" : "none";
     });
   };
-  const addCoverSlot = (group, initialUrl = "", initialChecked = []) => {
+  const addCoverSlot = (group, initialUrl = "", initialChecked = [], initialPos = posVal) => {
     const root = document.getElementById(group === "phone" ? "phoneSlots" : "wideSlots");
     if (!root) return;
     const idx = root.querySelectorAll(".slot-item").length + 1;
@@ -1729,7 +1740,15 @@ function openEditModal(mode, chosenLang) {
     const el = document.createElement("div");
     el.className = "slot-item";
     el.innerHTML = `
-      <img class="slot-prev" src="${esc(tmdb(initialUrl, thumbSize))}" style="${imgStyle}${initialUrl ? "" : "display:none;"}" />
+      <div class="slot-thumb-col">
+        <img class="slot-prev" src="${esc(tmdb(initialUrl, thumbSize))}" style="${imgStyle}${initialUrl ? "" : "display:none;"}" />
+        ${!isPhone ? `
+          <select class="slot-pos" title="TV Focus Position">
+            <option value="center" ${initialPos === "center" ? "selected" : ""}>Focus: Center</option>
+            <option value="left" ${initialPos === "left" ? "selected" : ""}>Focus: Left</option>
+            <option value="right" ${initialPos === "right" ? "selected" : ""}>Focus: Right</option>
+          </select>` : ""}
+      </div>
       <div class="field">
         <label>${labelText}</label>
         <div class="url-row">
@@ -1785,13 +1804,13 @@ function openEditModal(mode, chosenLang) {
     for (const song of (m.songs || [])) {
       const u = song.tv_wide_url || "";
       if (!u || u === movieWide) continue;
-      if (!wideMap.has(u)) wideMap.set(u, []);
-      wideMap.get(u).push(song.slug);
+      if (!wideMap.has(u)) wideMap.set(u, { targets: [], pos: song.tv_position || posVal });
+      wideMap.get(u).targets.push(song.slug);
     }
-    for (const [u, targets] of wideMap) addCoverSlot("wide", u, targets);
-    addCoverSlot("wide", movieWide, ["__remaining__"]);
+    for (const [u, info] of wideMap) addCoverSlot("wide", u, info.targets, info.pos);
+    addCoverSlot("wide", movieWide, ["__remaining__"], posVal);
   } else {
-    addCoverSlot("wide", wideVal, []);
+    addCoverSlot("wide", wideVal, [], posVal);
   }
   document.getElementById("editBackdrop").classList.add("open");
 }
@@ -1803,7 +1822,8 @@ function readGroupSlots(group, fallback) {
     const url = sl.querySelector(".slot-url")?.value.trim() || "";
     const checked = Array.from(sl.querySelectorAll('input[type="checkbox"]:checked')).map(x => x.value);
     const langs = checked.length ? checked : (idx === 0 && items.length === 1 && fallback ? [fallback] : []);
-    return { url, langs };
+    const pos = sl.querySelector(".slot-pos")?.value || "center";
+    return { url, langs, pos };
   });
 }
 
@@ -1811,7 +1831,6 @@ function buildEditedMovieJson() {
   const m = JSON.parse(JSON.stringify(activeModalMovie));
   const phoneSlots = readGroupSlots("phone", editLang);
   const wideSlots = readGroupSlots("wide", editMode === "movie" ? "__remaining__" : editLang);
-  const pos = document.getElementById("edPos").value;
   const isValidUrl = u => !u || /^https:\/\/.+/i.test(u);
   if (phoneSlots.some(s => !isValidUrl(s.url)) || wideSlots.some(s => !isValidUrl(s.url))) {
     document.getElementById("editMsg").textContent = "Please enter valid https:// URLs.";
@@ -1831,16 +1850,17 @@ function buildEditedMovieJson() {
     let hasRemainingWide = false;
     for (const slot of wideSlots) {
       if (!slot.url) continue;
+      const slotPos = slot.pos || "center";
       for (const target of slot.langs) {
         if (target === "__remaining__" || target === "__movie__") {
           hasRemainingWide = true;
           const l = editLang || primary;
-          if (l === primary) { m.artwork.tv_wide_url = slot.url; m.artwork.tv_position = pos; delete m.artwork.tv_wide_by_lang?.[l]; }
-          else { m.artwork.tv_wide_by_lang = m.artwork.tv_wide_by_lang || {}; m.artwork.tv_wide_by_lang[l] = { url: slot.url, position: pos }; }
+          if (l === primary) { m.artwork.tv_wide_url = slot.url; m.artwork.tv_position = slotPos; delete m.artwork.tv_wide_by_lang?.[l]; }
+          else { m.artwork.tv_wide_by_lang = m.artwork.tv_wide_by_lang || {}; m.artwork.tv_wide_by_lang[l] = { url: slot.url, position: slotPos }; }
         } else {
           explicitSongs.add(target);
           const songObj = (m.songs || []).find(x => x.slug === target);
-          if (songObj) { songObj.tv_wide_url = slot.url; songObj.tv_position = pos; }
+          if (songObj) { songObj.tv_wide_url = slot.url; songObj.tv_position = slotPos; }
         }
       }
     }
@@ -1855,6 +1875,7 @@ function buildEditedMovieJson() {
       const fbWide = (editLang && m.artwork?.tv_wide_by_lang?.[editLang]?.url) || m.artwork?.tv_wide_url || "";
       const fbPhone = (editLang && m.artwork?.phone_covers_by_lang?.[editLang]) || m.artwork?.phone_cover_url || "";
       const wide = wideSlots[0]?.url || "";
+      const pos = wideSlots[0]?.pos || "center";
       if (wide && wide !== fbWide) { s.tv_wide_url = wide; s.tv_position = pos; } else if (!wide) { delete s.tv_wide_url; }
       for (const slot of phoneSlots) {
         for (const l of slot.langs) {
@@ -2215,19 +2236,19 @@ document.getElementById("songBackdrop").addEventListener("click", e => {
 function buildPatchPayload() {
   const phoneSlots = readGroupSlots("phone", editLang).filter(s => s.url && s.langs.length);
   const wideSlots = readGroupSlots("wide", editMode === "movie" ? "__remaining__" : editLang).filter(s => s.url && s.langs.length);
-  const pos = document.getElementById("edPos").value;
   const firstPhone = phoneSlots[0] || { url: "", langs: editLang ? [editLang] : [] };
-  const firstWide = wideSlots[0] || { url: "", langs: editLang ? [editLang] : [] };
+  const firstWide = wideSlots[0] || { url: "", langs: editLang ? [editLang] : [], pos: "center" };
   const movieWideSlot = wideSlots.find(s => s.langs.includes("__remaining__") || s.langs.includes("__movie__"));
+  const pos = (editMode === "movie" ? (movieWideSlot?.pos || firstWide.pos) : firstWide.pos) || "center";
   return {
     movie_slug: activeModalMovie.movie_slug,
     mode: editMode,
     lang: editLang || "",
     phone_langs: firstPhone.langs,
-    ...(phoneSlots.length > 1 ? { phone_updates: phoneSlots } : {}),
+    ...(phoneSlots.length > 1 ? { phone_updates: phoneSlots.map(s => ({ url: s.url, langs: s.langs })) } : {}),
     ...(editMode === "movie" ? {
       wide_langs: movieWideSlot ? (editLang ? [editLang] : []) : [],
-      wide_updates: wideSlots.map(s => ({ url: s.url, targets: s.langs })),
+      wide_updates: wideSlots.map(s => ({ url: s.url, targets: s.langs, position: s.pos })),
     } : {}),
     ...(editMode === "song" && activeSong ? { song_slug: activeSong.slug } : {}),
     phone: firstPhone.url,

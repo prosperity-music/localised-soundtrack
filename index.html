@@ -248,10 +248,9 @@
   }
   .card {
     position: relative;
-    aspect-ratio: 2 / 3;
-    background: var(--card2);
-    border-radius: 12px;
-    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
     cursor: pointer;
     transition: transform 0.18s ease;
   }
@@ -259,8 +258,19 @@
   .poster-box {
     position: relative;
     width: 100%;
-    height: 100%;
+    aspect-ratio: 2 / 3;
+    background: var(--card2);
+    border-radius: 12px;
     overflow: hidden;
+  }
+  .card-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding: 0 2px;
   }
   .poster-box img {
     width: 100%;
@@ -1664,6 +1674,7 @@ function render() {
         <div class="poster-box">
           ${posterHtml}
         </div>
+        <div class="card-name" title="${esc(m.movie)}">${esc(m.movie)}</div>
       </div>`;
   }).join("");
 }

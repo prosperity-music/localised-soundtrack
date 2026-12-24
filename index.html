@@ -280,46 +280,33 @@
     top: 8px;
     right: 8px;
     display: flex;
-    gap: 4px;
-    padding: 4px 7px;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 8px;
     border-radius: 999px;
-    background: rgba(11,13,18,0.55);
-    backdrop-filter: blur(6px);
+    background: rgba(11,13,18,0.62);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
     z-index: 2;
   }
   .poster-dot {
-    position: relative;
-    overflow: hidden;
-    width: 5px;
-    height: 5px;
-    border-radius: 999px;
-    background: rgba(255,255,255,0.32);
-    transition: width 0.25s ease;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.34);
+    transition: width 0.25s ease, height 0.25s ease, opacity 0.25s ease, background 0.25s ease, transform 0.25s ease;
     cursor: pointer;
+    flex-shrink: 0;
   }
   .poster-dot.active {
-    width: 24px;
-    background: rgba(255,255,255,0.45);
+    width: 7px;
+    height: 7px;
+    background: #6c8cff;
+    box-shadow: 0 0 8px rgba(108,140,255,0.65);
   }
-  .card.sliding .poster-dot.active {
-    background: rgba(255,255,255,0.32);
-  }
-  .card.sliding .poster-dot.active::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: #ffffff;
-    border-radius: 999px;
-    transform-origin: left;
-    animation: dotFill 2.8s linear forwards;
-  }
-  .card:hover .poster-dot.active::after {
-    animation-play-state: paused;
-  }
-  @keyframes dotFill {
-    from { transform: scaleX(0); }
-    to { transform: scaleX(1); }
-  }
+  .poster-dot.sm { width: 4px; height: 4px; opacity: 0.7; }
+  .poster-dot.xs { width: 2.5px; height: 2.5px; opacity: 0.5; }
+  .poster-dot.hide { width: 0; height: 0; opacity: 0; margin: 0 -2.5px; pointer-events: none; }
   .poster-fallback {
     width: 100%;
     height: 100%;
@@ -1664,7 +1651,10 @@ function render() {
       posterHtml = `<img src="${esc(covers[0])}" alt="${esc(m.movie)}" loading="lazy" />`;
     } else {
       const imgs = covers.map(u => `<img src="${esc(u)}" alt="${esc(m.movie)}" loading="lazy" />`).join("");
-      const dots = covers.map((_, i) => `<span class="poster-dot ${i === 0 ? "active" : ""}" data-idx="${i}"></span>`).join("");
+      const dots = covers.map((_, i) => {
+        const cls = i === 0 ? "active" : i === 3 ? "sm" : i === 4 ? "xs" : i > 4 ? "hide" : "";
+        return `<span class="poster-dot ${cls}" data-idx="${i}"></span>`;
+      }).join("");
       posterHtml = `
         <div class="poster-track" data-count="${covers.length}" data-idx="0">${imgs}</div>
         <div class="poster-dots">${dots}</div>`;
@@ -1685,7 +1675,13 @@ function setCardSlide(card, nextIdx) {
   const idx = ((nextIdx % count) + count) % count;
   track.dataset.idx = String(idx);
   track.style.transform = `translateX(-${idx * 100}%)`;
-  card.querySelectorAll(".poster-dot").forEach((d, i) => d.classList.toggle("active", i === idx));
+  card.querySelectorAll(".poster-dot").forEach((d, i) => {
+    const dist = Math.abs(i - idx);
+    d.classList.toggle("active", dist === 0);
+    d.classList.toggle("sm", dist === 3);
+    d.classList.toggle("xs", dist === 4);
+    d.classList.toggle("hide", dist > 4);
+  });
 }
 
 function activateNextSlideCard() {

@@ -1111,7 +1111,6 @@ function renderSongSheet() {
           <div class="chips" style="padding:0;margin-bottom:10px;">${tabs}</div>
           <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
             <button class="edit-btn" type="button" id="editSongBtn">Edit</button>
-            ${renderInlinePoll(m.movie_slug, s.slug, songLang)}
           </div>
         </div>
       </div>
@@ -1148,7 +1147,7 @@ function renderSongSheet() {
 
 const OAUTH_WORKER = "https://localised-soundtrack-oauth.black-firefly-294e.workers.dev";
 const REPO_API = "https://api.github.com/repos/prosperity-music/localised-soundtrack";
-const ISSUES_API = `${REPO_API}/issues?state=open&per_page=30`;
+const ISSUES_API = `${REPO_API}/issues?state=open&per_page=100`;
 let pendingIssues = [];
 let ghToken = localStorage.getItem("gh_token") || "";
 let ghUser = localStorage.getItem("gh_user") || "";

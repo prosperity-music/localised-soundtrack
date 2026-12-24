@@ -2230,8 +2230,8 @@ function openEditModal(mode, chosenLang) {
   if (moviePhoneMap.size === 0 && songPhoneMap.size === 0) {
     addCoverSlot("phone", "", lang ? [lang] : [], ["__remaining__"]);
   } else {
-    for (const [u, ls] of moviePhoneMap) addCoverSlot("phone", u, [...ls], ["__remaining__"]);
     for (const [u, info] of songPhoneMap) addCoverSlot("phone", u, [...info.langs], [...info.songs]);
+    for (const [u, ls] of moviePhoneMap) addCoverSlot("phone", u, [...ls], ["__remaining__"]);
   }
 
   // 2. Prefill Wide: movie-level by lang first, then song-specific overrides
@@ -2269,8 +2269,8 @@ function openEditModal(mode, chosenLang) {
   if (movieWideMap.size === 0 && songWideMap.size === 0) {
     addCoverSlot("wide", "", lang ? [lang] : [], ["__remaining__"], posVal);
   } else {
-    for (const info of movieWideMap.values()) addCoverSlot("wide", info.url, [...info.langs], ["__remaining__"], info.pos);
     for (const info of songWideMap.values()) addCoverSlot("wide", info.url, [...info.langs], [...info.songs], info.pos);
+    for (const info of movieWideMap.values()) addCoverSlot("wide", info.url, [...info.langs], ["__remaining__"], info.pos);
   }
   document.getElementById("editBackdrop").classList.add("open");
 }

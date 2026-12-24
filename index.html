@@ -6,19 +6,26 @@
 <title>Localised Soundtrack DB — Pan-India Music</title>
 <style>
   :root {
-    --bg: #0b0d12;
-    --card: #141821;
-    --card2: #1b2130;
-    --border: rgba(255,255,255,0.08);
-    --text: #f3f5f8;
-    --muted: #9aa4b2;
+    --bg: #9b97bc;
+    --mesh: radial-gradient(at 15% 15%, #c5c2da 0%, transparent 55%),
+            radial-gradient(at 85% 20%, #8783ab 0%, transparent 52%),
+            radial-gradient(at 20% 85%, #8d8bb0 0%, transparent 55%),
+            radial-gradient(at 85% 85%, #cac2dc 0%, transparent 55%),
+            linear-gradient(135deg, #a7a3c7 0%, #8e8ab0 50%, #bcb7d4 100%);
+    --card: rgba(24, 24, 42, 0.42);
+    --card2: rgba(24, 24, 42, 0.62);
+    --border: rgba(255,255,255,0.22);
+    --text: #ffffff;
+    --muted: rgba(245, 244, 255, 0.78);
     --accent: #ff4d6d;
-    --accent2: #5b8cff;
+    --accent2: #6c8cff;
   }
   * { box-sizing: border-box; }
   body {
     margin: 0;
-    background: var(--bg);
+    min-height: 100vh;
+    background: var(--mesh);
+    background-attachment: fixed;
     color: var(--text);
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     -webkit-font-smoothing: antialiased;
@@ -27,12 +34,13 @@
     position: sticky;
     top: 0;
     z-index: 20;
-    background: rgba(11,13,18,0.78);
-    backdrop-filter: blur(20px);
+    background: rgba(28, 27, 48, 0.42);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
     border-bottom: 1px solid var(--border);
-    padding: 14px 24px;
+    padding: 14px 20px;
   }
-  .wrap { max-width: 1380px; margin: 0 auto; }
+  .wrap { max-width: 1360px; margin: 0 auto; }
   .top-row {
     display: flex;
     flex-wrap: wrap;
@@ -41,15 +49,8 @@
     justify-content: space-between;
   }
   .brand { display: flex; align-items: center; gap: 10px; }
-  .brand-dot {
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-    background: linear-gradient(135deg, var(--accent), var(--accent2));
-    box-shadow: 0 0 12px rgba(255,77,109,0.6);
-  }
-  .brand h1 { font-size: 18px; margin: 0; font-weight: 700; letter-spacing: -0.3px; }
-  .stats { font-size: 12px; color: var(--muted); background: rgba(255,255,255,0.04); padding: 3px 9px; border-radius: 999px; border: 1px solid var(--border); }
+  .brand h1 { font-size: 18px; margin: 0; font-weight: 700; letter-spacing: -0.2px; }
+  .stats { font-size: 12px; color: var(--muted); }
   .controls {
     display: flex;
     flex-wrap: wrap;
@@ -58,58 +59,16 @@
     margin-top: 12px;
   }
   input[type="search"], select {
-    background: rgba(20,24,33,0.9);
+    background: var(--card);
     color: var(--text);
     border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 10px 14px;
+    border-radius: 10px;
+    padding: 9px 12px;
     font-size: 14px;
     outline: none;
-    transition: border-color 0.15s ease, background 0.15s ease;
   }
   input[type="search"] { flex: 1 1 260px; min-width: 200px; }
-  input[type="search"]:focus, select:focus { border-color: var(--accent2); background: var(--card2); }
-  .spotlight {
-    position: relative;
-    height: 290px;
-    border-radius: 18px;
-    overflow: hidden;
-    margin-bottom: 22px;
-    border: 1px solid var(--border);
-    background-size: cover;
-    background-position: center 22%;
-    display: flex;
-    align-items: flex-end;
-    cursor: pointer;
-    box-shadow: 0 20px 50px rgba(0,0,0,0.55);
-    transition: transform 0.22s ease, border-color 0.22s ease;
-  }
-  .spotlight:hover { border-color: rgba(255,255,255,0.22); }
-  .spotlight::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(90deg, rgba(11,13,18,0.94) 0%, rgba(11,13,18,0.65) 48%, rgba(11,13,18,0.18) 100%),
-                linear-gradient(180deg, transparent 40%, rgba(11,13,18,0.88) 100%);
-  }
-  .spotlight-body {
-    position: relative;
-    z-index: 1;
-    padding: 26px 30px;
-    max-width: 560px;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-  .spotlight-kicker {
-    font-size: 11px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.9px;
-    color: var(--accent);
-  }
-  .spotlight-title { font-size: 28px; font-weight: 800; letter-spacing: -0.4px; margin: 0; line-height: 1.15; }
-  .spotlight-sub { font-size: 13px; color: #cbd5e1; }
+  input[type="search"]:focus, select:focus { border-color: var(--accent2); }
   .chips {
     display: flex;
     gap: 6px;
@@ -144,14 +103,12 @@
     position: relative;
     aspect-ratio: 2 / 3;
     background: var(--card2);
-    border-radius: 13px;
-    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 12px;
     overflow: hidden;
     cursor: pointer;
-    box-shadow: 0 8px 22px rgba(0,0,0,0.42);
-    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    transition: transform 0.18s ease;
   }
-  .card:hover { transform: translateY(-4px) scale(1.02); border-color: rgba(255,255,255,0.22); box-shadow: 0 14px 32px rgba(0,0,0,0.65); }
+  .card:hover { transform: scale(1.02); }
   .poster-box {
     position: relative;
     width: 100%;
@@ -278,12 +235,12 @@
     position: fixed;
     inset: 0;
     z-index: 50;
-    background: var(--bg);
+    background: var(--mesh);
     display: none;
   }
   .modal-backdrop.open { display: block; }
   .modal {
-    background: var(--bg);
+    background: transparent;
     width: 100%;
     height: 100%;
     overflow-y: auto;
@@ -310,7 +267,7 @@
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(180deg, rgba(11,13,18,0.12) 0%, rgba(11,13,18,0.65) 62%, var(--bg) 100%);
+    background: linear-gradient(180deg, rgba(28,27,48,0.18) 0%, rgba(28,27,48,0.58) 62%, rgba(142,138,176,0.92) 96%, #9b97bc 100%);
   }
   .hero > * { position: relative; z-index: 1; }
   .hero-poster-wrap {
@@ -667,7 +624,6 @@
   <div class="wrap">
     <div class="top-row">
       <div class="brand">
-        <span class="brand-dot"></span>
         <h1>Localised Soundtrack DB</h1>
         <span class="stats" id="stats">Loading database...</span>
       </div>
@@ -691,7 +647,6 @@
 </header>
 
 <main class="wrap">
-  <div id="spotlightWrap"></div>
   <div class="grid" id="grid"></div>
   <div class="empty" id="empty" style="display:none;">No matching movies or songs found.</div>
 </main>
@@ -827,41 +782,6 @@ function getMovieCovers(m) {
   return list;
 }
 
-let spotlightIdx = 0;
-
-function renderSpotlight(list) {
-  const wrap = document.getElementById("spotlightWrap");
-  if (!wrap) return;
-  const featured = list.filter(m => m.artwork?.tv_wide_url && (m.songs || []).some(s => s.tv_wide_url));
-  if (searchQuery.trim() || activeLang !== "all" || onlySongTv || !featured.length) {
-    wrap.innerHTML = "";
-    return;
-  }
-  const m = featured[spotlightIdx % featured.length];
-  const wide = tmdb(m.artwork.tv_wide_url, "w1280");
-  const pos = m.artwork.tv_position || "center";
-  wrap.innerHTML = `
-    <div class="spotlight" data-spot-slug="${esc(m.movie_slug)}" style="background-image:url('${esc(wide)}');background-position:${esc(pos)} 22%;">
-      <div class="spotlight-body">
-        <div class="spotlight-kicker">Featured Soundtrack · ${(m.languages || []).length} Languages</div>
-        <h2 class="spotlight-title">${esc(m.movie)} ${m.year ? `<span style="font-weight:400;opacity:0.65;font-size:20px;">(${esc(m.year)})</span>` : ""}</h2>
-        <div class="spotlight-sub">${esc(m.music_director || "")} · ${(m.songs || []).length} songs</div>
-      </div>
-    </div>`;
-}
-
-document.getElementById("spotlightWrap")?.addEventListener("click", e => {
-  const sp = e.target.closest("[data-spot-slug]");
-  if (sp) openModal(sp.dataset.spotSlug);
-});
-
-setInterval(() => {
-  if (document.getElementById("modalBackdrop").classList.contains("open")) return;
-  if (searchQuery.trim() || activeLang !== "all" || onlySongTv) return;
-  spotlightIdx++;
-  renderSpotlight(movies);
-}, 6500);
-
 function render() {
   const q = searchQuery.trim().toLowerCase();
   let list = movies.filter(m =>
@@ -875,7 +795,6 @@ function render() {
     if (sortBy === "langs") return (b.languages?.length || 0) - (a.languages?.length || 0);
     return (a.movie || "").localeCompare(b.movie || "");
   });
-  renderSpotlight(list);
 
   const grid = document.getElementById("grid");
   const empty = document.getElementById("empty");

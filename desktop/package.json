@@ -1,0 +1,14 @@
+{
+  "name": "localised-soundtrack-desktop",
+  "version": "1.0.0",
+  "description": "Localised Soundtrack by Prosperity.Music Desktop App",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-packager . \"Localised Soundtrack\" --platform=win32 --arch=x64 --out=dist --overwrite --ignore=\"^/dist\""
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-packager": "^17.1.2"
+  }
+}

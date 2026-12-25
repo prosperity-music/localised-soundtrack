@@ -3073,26 +3073,161 @@ async function reactToComment(commentId, content, btnEl) {
 }
 
 function openAddMovieModal() {
+  const isDesk = Boolean(window.desktopApi?.isDesktop);
+  let addSource = isDesk ? "saavn" : "itunes";
+  let fetchedSongs = [];
+
   document.getElementById("editContent").innerHTML = `
-    <div style="display:flex;justify-content:space-between;align-items:center;padding:18px 24px 0;">
-      <h3 style="margin:0;font-size:17px;">Request New Movie</h3>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:16px 24px 12px;border-bottom:1px solid var(--border);background:rgba(255,255,255,0.02);">
+      <div>
+        <h3 style="margin:0;font-size:18px;">Add New Movie</h3>
+        <div style="font-size:12px;color:var(--muted);margin-top:2px;">${isDesk ? "Direct JioSaavn &amp; YT Music search (no proxy)" : "Search album via iTunes or enter manually"}</div>
+      </div>
       <button class="edit-btn" type="button" id="closeEdit">Close</button>
     </div>
     <div class="edit-form">
-      <div class="field"><label>Movie Name *</label><input id="newName" type="text" placeholder="e.g. Coolie" /></div>
-      <div style="display:flex;gap:10px;">
-        <div class="field" style="flex:1;"><label>Year</label><input id="newYear" type="number" placeholder="2025" /></div>
-        <div class="field" style="flex:2;"><label>Music Director *</label><input id="newDir" type="text" placeholder="e.g. Anirudh Ravichander" /></div>
+      <div class="slot-item" style="flex-direction:column;gap:10px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;width:100%;flex-wrap:wrap;gap:8px;">
+          <span style="font-size:12px;font-weight:700;color:var(--text);">Auto-Fill Search</span>
+          <div style="display:flex;gap:6px;">
+            ${isDesk ? `
+              <button type="button" class="chip active" data-asrc="saavn" style="padding:4px 10px;">JioSaavn</button>
+              <button type="button" class="chip" data-asrc="ytm" style="padding:4px 10px;">YT Music</button>
+            ` : `<button type="button" class="chip active" data-asrc="itunes" style="padding:4px 10px;">iTunes</button>`}
+          </div>
+        </div>
+        <div class="url-row" style="width:100%;">
+          <input id="addSearchInput" type="search" placeholder="Search movie or soundtrack..." style="border-radius:10px;padding:9px 12px;width:100%;" />
+          <button type="button" class="btn-secondary" id="addSearchBtn" style="flex-shrink:0;">Search</button>
+        </div>
+        <div id="addSearchRes" style="display:none;gap:10px;overflow-x:auto;width:100%;padding:2px 0;"></div>
       </div>
-      <div class="field"><label>Languages (comma-separated)</label><input id="newLangs" type="text" placeholder="tamil, telugu, hindi, kannada" /></div>
-      <div class="field"><label>Phone Cover URL (2:3 TMDB)</label><input id="newPhone" type="url" placeholder="https://image.tmdb.org/t/p/original/..." /></div>
-      <div class="field"><label>TV Wide URL (16:9 TMDB)</label><input id="newWide" type="url" placeholder="https://image.tmdb.org/t/p/original/..." /></div>
-      <div class="edit-note" id="addMsg">Submits a New Movie request to GitHub.</div>
-      <div class="edit-actions">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <div class="field" style="flex:2;min-width:180px;"><label>Movie Name *</label><input id="newName" type="text" placeholder="e.g. Coolie" /></div>
+        <div class="field" style="flex:1;min-width:90px;"><label>Year</label><input id="newYear" type="number" placeholder="2025" /></div>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <div class="field" style="flex:1;min-width:180px;"><label>Music Director *</label><input id="newDir" type="text" placeholder="e.g. Anirudh Ravichander" /></div>
+        <div class="field" style="flex:1;min-width:180px;"><label>Languages (comma-separated)</label><input id="newLangs" type="text" placeholder="tamil, telugu, hindi, kannada" /></div>
+      </div>
+      <div class="slot-item">
+        <img id="newPhonePrev" class="slot-prev" style="width:60px;aspect-ratio:2/3;display:none;" />
+        <div class="field"><label>Phone Cover URL (2:3 TMDB)</label><input id="newPhone" type="url" placeholder="https://image.tmdb.org/t/p/original/..." /></div>
+      </div>
+      <div class="slot-item">
+        <img id="newWidePrev" class="slot-prev" style="width:136px;aspect-ratio:16/9;display:none;" />
+        <div class="field"><label>TV Wide URL (16:9 TMDB)</label><input id="newWide" type="url" placeholder="https://image.tmdb.org/t/p/original/..." /></div>
+      </div>
+      <div id="addTracksWrap" style="display:none;">
+        <div class="slot-sub-label" id="addTracksLabel">Tracks (0)</div>
+        <div id="addTracksList" style="display:flex;flex-direction:column;gap:6px;max-height:160px;overflow-y:auto;margin-top:6px;"></div>
+      </div>
+    </div>
+    <div class="edit-footer">
+      <div class="edit-note" id="addMsg">Search &amp; pick an album or fill details, then submit to GitHub.</div>
+      <div class="edit-actions" style="margin-top:0;">
         <button class="btn-primary" type="button" id="submitNewMovieBtn">Submit Movie Request</button>
       </div>
     </div>
   `;
+
+  const renderTracksPreview = () => {
+    const wrap = document.getElementById("addTracksWrap");
+    const list = document.getElementById("addTracksList");
+    const lbl = document.getElementById("addTracksLabel");
+    if (!fetchedSongs.length) { wrap.style.display = "none"; return; }
+    wrap.style.display = "block";
+    lbl.textContent = `Fetched Tracks (${fetchedSongs.length})`;
+    list.innerHTML = fetchedSongs.map((t, i) => `
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:6px 10px;border-radius:8px;background:rgba(255,255,255,0.04);font-size:12px;">
+        <span><b>${i + 1}. ${esc(t.title)}</b> <span style="color:var(--muted);">· ${esc(t.singers || "")}</span></span>
+        <span style="color:var(--muted);font-size:11px;">${esc(t.yt_id || t.id || fmtDur(t.duration_sec) || "")}</span>
+      </div>`).join("");
+  };
+
+  document.querySelectorAll("[data-asrc]").forEach(b => {
+    b.addEventListener("click", () => {
+      addSource = b.dataset.asrc;
+      document.querySelectorAll("[data-asrc]").forEach(x => x.classList.toggle("active", x === b));
+    });
+  });
+
+  document.getElementById("newPhone").addEventListener("input", e => {
+    const img = document.getElementById("newPhonePrev");
+    const u = tmdb(e.target.value.trim(), "w185");
+    img.src = u; img.style.display = u ? "block" : "none";
+  });
+  document.getElementById("newWide").addEventListener("input", e => {
+    const img = document.getElementById("newWidePrev");
+    const u = tmdb(e.target.value.trim(), "w500");
+    img.src = u; img.style.display = u ? "block" : "none";
+  });
+
+  const runAddSearch = async () => {
+    const q = document.getElementById("addSearchInput").value.trim();
+    const resEl = document.getElementById("addSearchRes");
+    if (!q) return;
+    resEl.style.display = "flex";
+    resEl.innerHTML = `<div style="font-size:12px;color:var(--muted);">Searching ${esc(addSource)}...</div>`;
+    try {
+      let items = [];
+      if (addSource === "saavn" && window.desktopApi) {
+        items = (await window.desktopApi.searchSaavn(q)).map(a => ({ src: "saavn", id: a.id, title: a.title, sub: `${a.music || ""} ${a.year ? "· " + a.year : ""}`, img: a.image }));
+      } else if (addSource === "ytm" && window.desktopApi) {
+        items = (await window.desktopApi.searchYtm(q)).map(a => ({ src: "ytm", id: a.browseId, title: a.title, sub: a.subtitle || "", img: a.image }));
+      } else {
+        const r = await fetch(`https://itunes.apple.com/search?term=${encodeURIComponent(q)}&entity=album&country=IN&limit=10`);
+        const d = await r.json();
+        items = (d.results || []).map(a => ({ src: "itunes", id: String(a.collectionId), title: a.collectionName, sub: `${a.artistName || ""} · ${(a.releaseDate || "").slice(0, 4)}`, img: (a.artworkUrl100 || "").replace("100x100", "400x400"), year: (a.releaseDate || "").slice(0, 4), artist: a.artistName }));
+      }
+      if (!items.length) { resEl.innerHTML = `<div style="font-size:12px;color:var(--muted);">No results found.</div>`; return; }
+      resEl.innerHTML = items.map((it, idx) => `
+        <button type="button" data-pick-res="${idx}" style="display:flex;gap:8px;align-items:center;min-width:210px;max-width:240px;padding:7px;border-radius:10px;border:1px solid var(--border);background:rgba(255,255,255,0.04);color:var(--text);cursor:pointer;text-align:left;flex-shrink:0;">
+          ${it.img ? `<img src="${esc(it.img)}" style="width:44px;height:44px;border-radius:7px;object-fit:cover;flex-shrink:0;" />` : ""}
+          <div style="min-width:0;">
+            <div style="font-size:12px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${esc(it.title)}</div>
+            <div style="font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${esc(it.sub)}</div>
+          </div>
+        </button>`).join("");
+      resEl.querySelectorAll("[data-pick-res]").forEach(btn => {
+        btn.addEventListener("click", async () => {
+          const it = items[Number(btn.dataset.pickRes)];
+          document.getElementById("addMsg").textContent = "Loading album tracks...";
+          try {
+            if (it.src === "saavn") {
+              const alb = await window.desktopApi.getSaavnAlbum(it.id);
+              document.getElementById("newName").value = alb.title || it.title;
+              if (alb.year) document.getElementById("newYear").value = alb.year;
+              if (alb.music) document.getElementById("newDir").value = alb.music;
+              if (alb.language) document.getElementById("newLangs").value = alb.language;
+              fetchedSongs = alb.songs || [];
+            } else if (it.src === "ytm") {
+              const alb = await window.desktopApi.getYtmAlbum(it.id);
+              document.getElementById("newName").value = alb.title || it.title;
+              fetchedSongs = alb.songs || [];
+            } else {
+              const r = await fetch(`https://itunes.apple.com/lookup?id=${encodeURIComponent(it.id)}&entity=song&country=IN`);
+              const d = await r.json();
+              const tracks = (d.results || []).filter(x => x.wrapperType === "track");
+              document.getElementById("newName").value = it.title;
+              if (it.year) document.getElementById("newYear").value = it.year;
+              if (it.artist) document.getElementById("newDir").value = it.artist;
+              fetchedSongs = tracks.map(t => ({ title: t.trackName, singers: t.artistName || "", duration_sec: Math.round((t.trackTimeMillis || 0) / 1000) }));
+            }
+            renderTracksPreview();
+            document.getElementById("addMsg").textContent = `Loaded ${fetchedSongs.length} tracks! Add TMDB cover URLs & submit.`;
+          } catch (err) {
+            document.getElementById("addMsg").textContent = "Failed to load album: " + (err?.message || err);
+          }
+        });
+      });
+    } catch (err) {
+      resEl.innerHTML = `<div style="font-size:12px;color:#fca5a5;">Search error: ${esc(err?.message || err)}</div>`;
+    }
+  };
+  document.getElementById("addSearchBtn")?.addEventListener("click", runAddSearch);
+  document.getElementById("addSearchInput")?.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); runAddSearch(); } });
+
   document.getElementById("submitNewMovieBtn").addEventListener("click", async () => {
     const name = document.getElementById("newName").value.trim();
     const year = Number(document.getElementById("newYear").value) || undefined;
@@ -3105,7 +3240,15 @@ function openAddMovieModal() {
       return;
     }
     const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
-    const payload = { movie: name, movie_slug: slug, ...(year ? { year } : {}), music_director: dir, languages: langs.length ? langs : ["hindi"], artwork: { ...(phone ? { phone_cover_url: phone } : {}), ...(wide ? { tv_wide_url: wide } : {}) } };
+    const payload = {
+      movie: name,
+      movie_slug: slug,
+      ...(year ? { year } : {}),
+      music_director: dir,
+      languages: langs.length ? langs : ["hindi"],
+      artwork: { ...(phone ? { phone_cover_url: phone } : {}), ...(wide ? { tv_wide_url: wide } : {}) },
+      ...(fetchedSongs.length ? { songs: fetchedSongs } : {}),
+    };
     const title = `New Movie: ${name}${year ? ` (${year})` : ""}`;
     const body = `### New Movie Request\n\n\`\`\`json\n${JSON.stringify(payload, null, 2)}\n\`\`\``;
     if (ghToken) {

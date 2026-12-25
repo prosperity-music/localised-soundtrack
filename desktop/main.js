@@ -76,7 +76,7 @@ ipcMain.handle("ytm:searchAlbums", async (_, query) => {
       const r = it.musicResponsiveListItemRenderer;
       if (!r) continue;
       const browseId = r.navigationEndpoint?.browseEndpoint?.browseId;
-      if (!browseId) continue;
+      if (!browseId || !browseId.startsWith("MPREb_")) continue;
       const title = r.flexColumns?.[0]?.musicResponsiveListItemFlexColumnRenderer?.text?.runs?.[0]?.text || "";
       const subRuns = r.flexColumns?.[1]?.musicResponsiveListItemFlexColumnRenderer?.text?.runs || [];
       const subtitle = subRuns.map(x => x.text).join("");
